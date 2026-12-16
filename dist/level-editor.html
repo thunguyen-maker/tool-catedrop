@@ -95,6 +95,10 @@ body.playing .editonly{display:none}
 .slot{background:#cfd1d8;border:2px solid #b6b9c4}
 .slot.card{background:linear-gradient(#f7fbff,#d9e9ff);border:2px solid #6ea5ec}
 .slot.hot{outline:3px solid var(--blue)}
+
+.adbar{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:8px;font-size:12px;color:#888}
+.adbar button{padding:4px 10px;cursor:pointer}
+.adbar button:disabled{opacity:.4;cursor:not-allowed}
 </style>
 <style>
 /* ---- play ---- */
@@ -181,8 +185,8 @@ body.playing .editonly{display:none}
     </section>
     <section class="panel editonly"><h3>Tạo nhanh</h3>
       <div class="form">
-        <label>Độ khó (dùng ô chờ)<select id="genDiff"><option value="easy">Dễ (0-2 lần)</option><option value="normal" selected>Vừa (3-5 lần)</option><option value="hard">Khó (6+ lần)</option></select></label>
-        <label>Moves dư thêm<input id="genSlack" type="number" value="6" min="0"></label>
+        <label>Độ khó (dùng ô chờ)<select id="genDiff"><option value="exact" selected>Chuẩn: không cần ô chờ (tối thiểu = số thẻ)</option><option value="easy">Dễ (0-2 lần)</option><option value="normal">Vừa (3-5 lần)</option><option value="hard">Khó (6+ lần)</option></select></label>
+        <label>Moves dư thêm<input id="genSlack" type="number" value="0" min="0"></label>
         <label>Số thẻ ❓ bí ẩn<input id="genMystery" type="number" value="0" min="0"></label>
       </div>
       <label class="muted"><input type="checkbox" id="genMoves" checked> Tự đặt moves = tối thiểu + dư</label>
@@ -400,7 +404,7 @@ function generateLevel(L,diff,mysteryCount){
   }
   const cap=capacity(L);
   if(pool.length>cap)return{error:`Cần ${pool.length} thẻ nhưng bàn chỉ chứa ${cap}. Tăng số hàng bài úp hoặc giảm số lượng yêu cầu.`};
-  const[lo,hi]={easy:[0,2],normal:[3,5],hard:[6,99]}[diff]||[0,99];
+  const[lo,hi]={exact:[0,0],easy:[0,2],normal:[3,5],hard:[6,99]}[diff]||[0,99];
   let best=null,bestD=1e9,tries=0,fallback=null;const t0=performance.now();
   while(performance.now()-t0<2500&&tries<800){
     tries++;
@@ -475,7 +479,7 @@ function delLevel(i){
 function renderSettings(){const L=cur();$('#fName').value=L.name;$('#fMoves').value=L.moves;$('#fSlots').value=L.waitSlots;$('#fHidden').value=L.hiddenRows;$('#fAds').value=L.adSlots;}
 function bindSettings(){
   $('#fName').oninput=e=>{cur().name=e.target.value;save();renderLevels();renderJSON();};
-  $('#fMoves').oninput=e=>{cur().moves=Math.max(1,+e.target.value||1);save();renderJSON();renderSolve();};
+  $('#fMoves').oninput=e=>{cur().moves=Math.max(1,+e.target.value||1);save();renderJSON();renderSolve();renderStats();};
   $('#fSlots').onchange=e=>{cur().waitSlots=clamp(+e.target.value||3,1,5);renderSettings();changed();};
   $('#fAds').onchange=e=>{cur().adSlots=clamp(+e.target.value||0,0,3);renderSettings();changed();};
   $('#fHidden').onchange=e=>{const L=cur();const min=Math.max(0,...L.cols.map((col,c)=>col.length-visOf(c)));
@@ -596,6 +600,14 @@ function renderEditor(){
   for(let i=0;i<L.waitSlots;i++)sr.append(el('div','cell slot'));
   for(let i=0;i<L.adSlots;i++){const e=el('div','cell slot locked','<span>▶</span>free');e.title='Ô khóa – mở bằng xem quảng cáo';sr.append(e);}
   wrap.append(sr);
+  const ab=el('div','adbar');
+  const addB=el('button','','＋ Thêm ô quảng cáo'),delB=el('button','','－ Bớt');
+  addB.disabled=L.adSlots>=3;delB.disabled=L.adSlots<=0;
+  addB.title='Thêm 1 ô chờ khóa (mở bằng xem quảng cáo), tối đa 3';
+  addB.onclick=()=>{if(L.adSlots<3){L.adSlots++;renderSettings();changed();}};
+  delB.onclick=()=>{if(L.adSlots>0){L.adSlots--;renderSettings();changed();}};
+  ab.append(addB,delB,el('span','',`${L.adSlots}/3 ô quảng cáo`));
+  wrap.append(ab);
   wrap.addEventListener('click',e=>{const c=e.target.closest('.cell[data-c]');if(c)paint(+c.dataset.c,+c.dataset.d);});
   wrap.addEventListener('contextmenu',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;e.preventDefault();paint(+c.dataset.c,+c.dataset.d,true);});
   wrap.addEventListener('dragstart',e=>{const c=e.target.closest('.cell[data-c]');if(!c||+c.dataset.i<0){e.preventDefault();return;}e.dataTransfer.setData('text/plain',c.dataset.c+','+c.dataset.i);e.dataTransfer.effectAllowed='move';});
@@ -637,12 +649,16 @@ function renderStats(){
   const known=new Set(L.topics.map(t=>t.id)),stray=L.cols.flat().filter(k=>!known.has(k.topic)).length;
   const total=L.cols.flat().length,sum=L.topics.reduce((a,t)=>a+t.required,0);
   h+=`<div class="muted" style="margin-top:6px">Thẻ trên bàn: <b>${total}</b> / sức chứa ${capacity(L)} · Σ yêu cầu: <b>${sum}</b></div>`;
+  h+=`<div class="msg ${L.moves<total?'bad':'ok'}" style="background:#f0f6ff;color:#1c2a45">Lượt tối thiểu lý tưởng = số thẻ = <b>${total}</b> (mỗi thẻ 1 lượt).
+    Moves hiện tại: <b>${L.moves}</b>${L.moves<total?' ⚠ ít hơn số thẻ → không thể thắng':` (dư ${L.moves-total})`}
+    <div class="row" style="margin-top:5px"><button id="btnMovesCards" class="sm">Đặt moves = ${total} (số thẻ)</button></div></div>`;
   const seen={},dup=new Set();L.cols.flat().forEach(k=>{if(seen[k.icon])dup.add(k.icon);seen[k.icon]=1;});
   if(dup.size)h+=`<div class="msg bad">Icon bị trùng: ${[...dup].map(esc).join(' ')} – mỗi icon chỉ được dùng 1 thẻ.</div>`;
   const mys=L.cols.flat().filter(k=>k.element==='mystery').length;
   if(mys)h+=`<div class="muted">❓ Thẻ bí ẩn: <b>${mys}</b> (chỉ lật khi kéo đúng 1 thẻ kề sát vào chủ đề)</div>`;
   if(stray)h+=`<div class="msg warn">${stray} thẻ thuộc chủ đề không có trong danh sách yêu cầu → không bao giờ xếp được.</div>`;
   box.innerHTML=h;
+  $('#btnMovesCards').onclick=()=>{L.moves=Math.max(1,total);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderSolve(){
   const L=cur(),b=$('#solveBox');let h='<div class="row" style="margin-top:8px"><button id="btnSolve" class="sm pri">▶ Kiểm tra giải được</button>';
@@ -672,11 +688,11 @@ function startPlay(){
   clearInterval(adTimer);
   P={L:clone(L),cols:L.cols.map(col=>col.map(k=>({topic:k.topic,icon:k.icon,element:k.element,revealed:false,uid:++uidc}))),
      slots:Array(total).fill(null),locked:Array.from({length:total},(_,i)=>i>=L.waitSlots),ad:null,
-     prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set()};
+     prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set(),topicExtra:0};
   P.pos=posMap();P.prevAct=activeIdx();renderPlay();
 }
 function posMap(){const m=new Map();P.cols.forEach((col,c)=>{const n=col.length;for(let j=Math.max(0,n-visOf(c));j<n;j++)m.set(col[j].uid,VIS-1-(n-1-j));});return m;}
-function activeIdx(){const a=[];P.L.topics.forEach((t,i)=>{if(a.length<MAX_ACTIVE&&P.prog[i]<t.required)a.push(i);});return a;}
+function activeIdx(){const a=[];P.L.topics.forEach((t,i)=>{if(a.length<MAX_ACTIVE+P.topicExtra&&P.prog[i]<t.required)a.push(i);});return a;}
 function queuedCount(act){return P.L.topics.filter((t,i)=>P.prog[i]<t.required&&!act.includes(i)).length;}
 function renderPlay(){
   const L=P.L,act=activeIdx(),stage=$('#stage');stage.innerHTML='';
@@ -693,10 +709,11 @@ function renderPlay(){
   P.cols.forEach((col,c)=>{const hid=c===TCOL?queuedCount(act):Math.max(0,col.length-visOf(c));
     const b=el('div','stackbar');b.style.visibility=hid?'visible':'hidden';for(let i=0;i<Math.min(hid,6);i++)b.append(el('i'));sk.append(b);});
   ph.append(sk);
-  const grid=el('div','pgrid'),newPos=posMap(),anyLocked=P.locked.includes(true);
+  const grid=el('div','pgrid'),newPos=posMap();
   for(let v=0;v<VIS;v++)for(let c=0;c<COLS;c++){
-    if(c===TCOL&&v>=TOPIC_ROWS){
-      const e=el('div','cell free'+(anyLocked?'':' off'),'<span>▶</span>free');if(anyLocked)e.dataset.ad='any';grid.append(e);continue;
+    if(c===TCOL&&v>=TOPIC_ROWS+P.topicExtra){
+      /* ô "free" cột giữa: xem quảng cáo để mở thêm 1 chủ đề (không đụng tới ô chờ) */
+      const e=el('div','cell free','<span>▶</span>free');e.dataset.ad='topic';grid.append(e);continue;
     }
     if(c===TCOL){
       const ti=act[v];
@@ -742,13 +759,17 @@ function renderPlay(){
 /* ---- quảng cáo: mở khóa ô chờ ---- */
 function startAd(target){
   if(!P||P.over||P.ad)return;
-  const i=target==='any'?P.locked.indexOf(true):+target;
-  if(i<0||!P.locked[i])return;
-  P.ad={i,left:3};renderPlay();
+  const topic=target==='topic',i=topic?-1:+target;
+  if(topic?P.topicExtra>=VIS-TOPIC_ROWS:!P.locked[i])return;
+  P.ad={i,topic,left:3};renderPlay();
   clearInterval(adTimer);
   adTimer=setInterval(()=>{
     if(!P||!P.ad){clearInterval(adTimer);return;}
-    if(--P.ad.left<=0){P.locked[P.ad.i]=false;P.unlocked=P.ad.i;P.ad=null;clearInterval(adTimer);toast('Đã mở khóa 1 ô chờ');}
+    if(--P.ad.left<=0){
+      if(P.ad.topic){P.topicExtra++;toast('Đã mở thêm 1 chủ đề');}
+      else{P.locked[P.ad.i]=false;P.unlocked=P.ad.i;toast('Đã mở khóa 1 ô chờ');}
+      P.ad=null;clearInterval(adTimer);
+    }
     renderPlay();
   },1000);
 }

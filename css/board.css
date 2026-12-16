@@ -32,3 +32,7 @@
 .slot{background:#cfd1d8;border:2px solid #b6b9c4}
 .slot.card{background:linear-gradient(#f7fbff,#d9e9ff);border:2px solid #6ea5ec}
 .slot.hot{outline:3px solid var(--blue)}
+
+.adbar{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:8px;font-size:12px;color:#888}
+.adbar button{padding:4px 10px;cursor:pointer}
+.adbar button:disabled{opacity:.4;cursor:not-allowed}

@@ -5,11 +5,11 @@ function startPlay(){
   clearInterval(adTimer);
   P={L:clone(L),cols:L.cols.map(col=>col.map(k=>({topic:k.topic,icon:k.icon,element:k.element,revealed:false,uid:++uidc}))),
      slots:Array(total).fill(null),locked:Array.from({length:total},(_,i)=>i>=L.waitSlots),ad:null,
-     prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set()};
+     prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set(),topicExtra:0};
   P.pos=posMap();P.prevAct=activeIdx();renderPlay();
 }
 function posMap(){const m=new Map();P.cols.forEach((col,c)=>{const n=col.length;for(let j=Math.max(0,n-visOf(c));j<n;j++)m.set(col[j].uid,VIS-1-(n-1-j));});return m;}
-function activeIdx(){const a=[];P.L.topics.forEach((t,i)=>{if(a.length<MAX_ACTIVE&&P.prog[i]<t.required)a.push(i);});return a;}
+function activeIdx(){const a=[];P.L.topics.forEach((t,i)=>{if(a.length<MAX_ACTIVE+P.topicExtra&&P.prog[i]<t.required)a.push(i);});return a;}
 function queuedCount(act){return P.L.topics.filter((t,i)=>P.prog[i]<t.required&&!act.includes(i)).length;}
 function renderPlay(){
   const L=P.L,act=activeIdx(),stage=$('#stage');stage.innerHTML='';
@@ -26,10 +26,11 @@ function renderPlay(){
   P.cols.forEach((col,c)=>{const hid=c===TCOL?queuedCount(act):Math.max(0,col.length-visOf(c));
     const b=el('div','stackbar');b.style.visibility=hid?'visible':'hidden';for(let i=0;i<Math.min(hid,6);i++)b.append(el('i'));sk.append(b);});
   ph.append(sk);
-  const grid=el('div','pgrid'),newPos=posMap(),anyLocked=P.locked.includes(true);
+  const grid=el('div','pgrid'),newPos=posMap();
   for(let v=0;v<VIS;v++)for(let c=0;c<COLS;c++){
-    if(c===TCOL&&v>=TOPIC_ROWS){
-      const e=el('div','cell free'+(anyLocked?'':' off'),'<span>▶</span>free');if(anyLocked)e.dataset.ad='any';grid.append(e);continue;
+    if(c===TCOL&&v>=TOPIC_ROWS+P.topicExtra){
+      /* ô "free" cột giữa: xem quảng cáo để mở thêm 1 chủ đề (không đụng tới ô chờ) */
+      const e=el('div','cell free','<span>▶</span>free');e.dataset.ad='topic';grid.append(e);continue;
     }
     if(c===TCOL){
       const ti=act[v];
@@ -75,13 +76,17 @@ function renderPlay(){
 /* ---- quảng cáo: mở khóa ô chờ ---- */
 function startAd(target){
   if(!P||P.over||P.ad)return;
-  const i=target==='any'?P.locked.indexOf(true):+target;
-  if(i<0||!P.locked[i])return;
-  P.ad={i,left:3};renderPlay();
+  const topic=target==='topic',i=topic?-1:+target;
+  if(topic?P.topicExtra>=VIS-TOPIC_ROWS:!P.locked[i])return;
+  P.ad={i,topic,left:3};renderPlay();
   clearInterval(adTimer);
   adTimer=setInterval(()=>{
     if(!P||!P.ad){clearInterval(adTimer);return;}
-    if(--P.ad.left<=0){P.locked[P.ad.i]=false;P.unlocked=P.ad.i;P.ad=null;clearInterval(adTimer);toast('Đã mở khóa 1 ô chờ');}
+    if(--P.ad.left<=0){
+      if(P.ad.topic){P.topicExtra++;toast('Đã mở thêm 1 chủ đề');}
+      else{P.locked[P.ad.i]=false;P.unlocked=P.ad.i;toast('Đã mở khóa 1 ô chờ');}
+      P.ad=null;clearInterval(adTimer);
+    }
     renderPlay();
   },1000);
 }

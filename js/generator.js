@@ -10,7 +10,7 @@ function generateLevel(L,diff,mysteryCount){
   }
   const cap=capacity(L);
   if(pool.length>cap)return{error:`Cần ${pool.length} thẻ nhưng bàn chỉ chứa ${cap}. Tăng số hàng bài úp hoặc giảm số lượng yêu cầu.`};
-  const[lo,hi]={easy:[0,2],normal:[3,5],hard:[6,99]}[diff]||[0,99];
+  const[lo,hi]={exact:[0,0],easy:[0,2],normal:[3,5],hard:[6,99]}[diff]||[0,99];
   let best=null,bestD=1e9,tries=0,fallback=null;const t0=performance.now();
   while(performance.now()-t0<2500&&tries<800){
     tries++;
