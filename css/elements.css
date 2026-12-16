@@ -1,0 +1,10 @@
+/* ---- Element: thẻ bí ẩn (mystery) ---- */
+.cell.card.mystery{background:linear-gradient(#3a3d46,#15171c);border:2px solid #555a66;box-shadow:0 3px 0 #0b0c0f;cursor:not-allowed}
+.cell.card.mystery .qmark{font-size:44px;font-weight:900;color:#e9ecf5;text-shadow:0 2px 0 #000}
+.cell.card.mystery.flip .ic{animation:flip .3s .1s backwards}
+@keyframes reveal{0%{transform:scaleX(1)}50%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+.cell.card.revealing{animation:reveal .45s}
+/* editor: thấy icon thật mờ + huy hiệu ? */
+.edit .cell.card.el-mystery{outline:2px dashed #15171c;outline-offset:-5px}
+.elb{position:absolute;left:3px;top:2px;font-size:13px;line-height:1;background:#15171c;color:#fff;border-radius:50%;width:18px;height:18px;display:grid;place-items:center;font-weight:900}
+.hcell .elb{width:13px;height:13px;font-size:9px;left:2px;top:1px}

@@ -1,0 +1,32 @@
+/* ---- play ---- */
+.phone{width:calc(5*var(--cw) + 4*var(--gap) + 52px);background:#fdf3e3;border-radius:20px;overflow:hidden;box-shadow:0 6px 24px rgba(20,40,90,.25);position:relative}
+.phead{background:var(--blue);color:#fff;text-align:center;padding:14px 0 0}
+.phead b{display:block;font-size:13px;letter-spacing:1px}
+.pill.mid{color:#d98200}.pill.low{color:#d12c2c}
+.pill.tick{animation:bump .25s}
+.mbar{height:8px;margin:0 22px;border-radius:6px;background:rgba(255,255,255,.3);overflow:hidden}
+.mbar i{display:block;height:100%;background:#7dffb0;border-radius:6px;transition:width .3s,background .3s}
+.mbar.mid i{background:#ffc247}.mbar.low i{background:#ff6b6b}
+.mtxt{font-size:11px;opacity:.85;margin:4px 0 10px}
+.pill{display:inline-block;margin:6px 0 8px;background:#fff;color:var(--blue);font-weight:800;border-radius:20px;padding:2px 22px;font-size:15px}
+.stackrow{display:grid;grid-template-columns:repeat(5,var(--cw));gap:var(--gap);justify-content:center;background:var(--blue)}
+.stackbar{height:38px;background:#143fa8;border-radius:8px 8px 0 0;display:flex;flex-direction:column;justify-content:flex-end;gap:3px;padding:6px 10px}
+.stackbar i{display:block;height:4px;border-radius:2px;background:rgba(255,255,255,.45)}
+.pgrid{display:grid;grid-template-columns:repeat(5,var(--cw));gap:var(--gap);justify-content:center;padding:16px 0 4px}
+.pfoot{padding:6px 0 18px}
+.pfoot .slotsrow{margin-top:8px}
+.ghost{position:fixed;z-index:100;pointer-events:none;transform:scale(1.1) rotate(-4deg);opacity:.95;box-shadow:0 10px 20px rgba(0,0,0,.3)}
+.lift{opacity:.25}
+@keyframes fall{from{transform:translateY(calc(var(--fall)*-1*(var(--ch) + var(--gap))))}to{transform:none}}
+@keyframes flip{from{transform:scaleX(0)}to{transform:none}}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@keyframes pop{from{transform:scale(.5);opacity:0}to{transform:none;opacity:1}}
+@keyframes bump{50%{transform:scale(1.12)}}
+.fall{animation:fall .3s cubic-bezier(.3,1.2,.5,1)}
+.flip .ic{animation:flip .3s .1s backwards}
+.shake{animation:shake .25s}
+.pop{animation:pop .3s}
+.bump{animation:bump .25s}
+.overlay{position:absolute;inset:0;background:rgba(10,25,60,.65);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;font-size:26px;font-weight:800;text-align:center}
+.overlay small{font-size:13px;font-weight:400}
+.ptools{display:flex;gap:8px;justify-content:center;margin-top:12px}
