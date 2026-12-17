@@ -52,3 +52,19 @@ details{margin-top:6px}summary{cursor:pointer;color:var(--blue2)}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#1c2a45;color:#fff;padding:8px 14px;border-radius:8px;opacity:0;transition:.25s;pointer-events:none;z-index:200}
 #toast.show{opacity:1}
 body.playing .editonly{display:none}
+
+.aimg{width:1.4em;height:1.4em;object-fit:contain;vertical-align:middle;pointer-events:none;-webkit-user-drag:none}
+.noimg{font-size:.6em;color:#555}
+.cell .ic:has(.aimg),.cell .ic:has(.noimg){display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.cell .ic .aimg{width:92%;height:92%}
+.tile .ico .aimg{width:30px;height:30px}.qtile span .aimg{width:18px;height:18px}
+.icons button .aimg{width:30px;height:30px}
+
+.catsearch{margin:6px 0}.catsearch input{width:100%;box-sizing:border-box}
+.catres{max-height:190px;overflow:auto;margin-top:4px;display:flex;flex-direction:column;gap:2px}
+.catitem{display:flex;align-items:center;gap:8px;text-align:left;padding:2px 6px}
+.catitem .aimg{width:28px;height:28px;flex:none}.catitem span{flex:1}.catitem small{color:#999}
+
+.mgbox{display:flex;flex-direction:column;gap:6px;margin:8px 0;padding:8px;border:1px solid #e6dcc6;border-radius:8px;background:#fffaf0}
+.mgbox label{display:flex;flex-direction:column;gap:2px;font-size:12px;color:#666}.mgbox input{font-size:13px}
+.catitem .ic{width:28px;height:28px;flex:none;display:flex;align-items:center;justify-content:center;font-size:20px}

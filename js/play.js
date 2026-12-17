@@ -52,7 +52,7 @@ function renderPlay(){
   P.slots.forEach((k,i)=>{
     if(P.locked[i]){const e=el('div','cell slot locked','<span>▶</span>free');e.dataset.ad=i;sr.append(e);return;}
     const e=el('div','cell slot'+(k?' card':'')+(P.unlocked===i?' pop':''));e.dataset.i=i;
-    if(k){e.dataset.src='slot';e.innerHTML=`<span class="ic">${esc(k.icon)}</span>`;}sr.append(e);
+    if(k){e.dataset.src='slot';e.innerHTML=`<span class="ic">${iconHtml(k.icon)}</span>`;}sr.append(e);
   });
   foot.append(sr);ph.append(foot);
   if(P.ad){

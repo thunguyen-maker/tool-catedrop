@@ -1,12 +1,12 @@
 /* ================= editor board ================= */
 function changed(){lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
-function topicTileHtml(L,t,cnt){const cat=catById(t.id);return `<span class="cnt">${cnt}/${t.required}</span><span class="ico">${esc(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
+function topicTileHtml(L,t,cnt){const cat=catById(t.id);return `<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
 function cardCell(L,c,d,hidden){
   const loc=locate(L,c,d),card=loc.i>=0?L.cols[c][loc.i]:null;
   const e=el('div','cell '+(hidden?'hcell ':'')+(card?'card':'empty'));
   e.dataset.c=c;e.dataset.d=d;e.dataset.i=loc.i;
   if(card){e.draggable=true;const d=elementOf(card);
-    e.innerHTML=`<span class="ic">${esc(card.icon)}</span><i class="dot" style="background:${catColor(card.topic)}"></i>`+(d?`<i class="elb">${d.badge}</i>`:'');
+    e.innerHTML=`<span class="ic">${iconHtml(card.icon)}</span><i class="dot" style="background:${catColor(card.topic)}"></i>`+(d?`<i class="elb">${d.badge}</i>`:'');
     if(d)e.classList.add('el-'+d.id);e.title=card.topic+(d?` · ${d.name}`:'');}
   return e;
 }
@@ -15,7 +15,7 @@ function queueCell(L,r,H){
   const q=L.topics.slice(MAX_ACTIVE),k=H-1-r,t=q[k];
   if(!t)return el('div','hgap');
   const cat=catById(t.id);
-  const e=el('div','cell hcell qtile',`<span>${esc(cat&&cat.icons[0]||'❓')}</span><b>${esc(t.name)}</b><i class="qn">#${MAX_ACTIVE+k+1}</i>`);
+  const e=el('div','cell hcell qtile',`<span>${iconHtml(cat&&cat.icons[0]||'❓')}</span><b>${esc(t.name)}</b><i class="qn">#${MAX_ACTIVE+k+1}</i>`);
   e.title=`Chủ đề #${MAX_ACTIVE+k+1}: ${t.name} (${t.required} thẻ)`;
   if(r===0&&q.length>H)e.insertAdjacentHTML('beforeend',`<em class="more" title="Còn ${q.length-H} chủ đề nữa trong hàng chờ">+${q.length-H}</em>`);
   return e;

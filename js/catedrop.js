@@ -1,0 +1,30 @@
+/* ================= nhập thẳng level gốc của Catedrop (level_XXXX.json) =================
+ * Nhận object có board_top_down / reserve_columns, trả về level theo định dạng của tool (xem tools/convert_catedrop.js).
+ *  - cột giữa: 3 collector = chủ đề đang hiện; reserve_columns[2] = chủ đề xếp hàng chờ; collector need=0 bị bỏ.
+ *  - reserve_columns[c] = thẻ úp (trên->dưới) nằm phía trên các thẻ trên bàn.
+ *  - card -> icon "img:<category>/<variant>"; flag=1 -> thẻ bí ẩn "?". */
+const isCatedrop=o=>!!(o&&typeof o==='object'&&Array.isArray(o.board_top_down));
+function catedropToLevel(j){
+  const col=[];(j.board_top_down||[]).forEach(r=>{const x=r[TCOL];if(x&&x.type==='collector')col.push(x);});
+  ((j.reserve_columns||[])[TCOL]||[]).forEach(x=>{if(x&&x.type==='collector')col.push(x);});
+  const topics=col.filter(c=>c.need>0).map(c=>({id:'c'+c.category,name:c.name,required:c.need}));
+  const columns=[];let total=0;
+  for(let c=0;c<COLS;c++){
+    const cards=c===TCOL?[]:[...((j.reserve_columns||[])[c]||[]),...(j.board_top_down||[]).map(r=>r[c])]
+      .filter(x=>x&&x.type==='card').map(x=>{const o={topic:'c'+x.category,icon:`img:${x.category}/${x.variant}`};if(x.flag===1)o.element='mystery';return o;});
+    total+=cards.length;columns.push({column:c,faceDown:Math.max(0,cards.length-VIS),cards});
+  }
+  return{level:j.order||j.stage_id,name:'Catedrop '+(j.order||j.stage_id||''),moves:Math.max(30,total*2),waitSlots:3,adSlots:2,
+    layout:{hiddenRows:Math.max(0,...columns.map(c=>c.faceDown))},topics,columns};
+}
+
+/* ---- danh mục chủ đề Catedrop (js/catalog.js) ---- */
+const CAT_BY_ID=new Map((typeof CATALOG!=='undefined'?CATALOG:[]).map(c=>[c[0],c]));
+/* id dạng 'c1009' -> chủ đề trong thư viện (tự tạo, ẩn khỏi danh sách chip) với đủ ảnh của nhóm đó. Không phải nhóm Catedrop -> null. */
+function catalogLib(id){
+  if(!/^c-?\d+$/.test(String(id)))return null;
+  const c=CAT_BY_ID.get(+String(id).slice(1));if(!c)return null;
+  let cat=catById(id);if(!cat){cat={id,name:c[1],color:randColor(),icons:[],hidden:true};store.lib.push(cat);}
+  c[2].forEach(v=>{const ic='img:'+c[0]+'/'+v;if(!cat.icons.includes(ic))cat.icons.push(ic);});
+  return cat;
+}

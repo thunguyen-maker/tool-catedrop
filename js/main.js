@@ -14,11 +14,15 @@ $('#lvDup').onclick=()=>{const c=clone(cur());c.name+=' (copy)';store.levels.spl
 $('#btnExport').onclick=()=>download(`level_${String(store.cur+1).padStart(3,'0')}.json`,JSON.stringify(exportLevel(cur(),store.cur),null,2));
 $('#btnExportAll').onclick=()=>download('levels.json',JSON.stringify({game:'card-sort',version:1,levels:store.levels.map(exportLevel)},null,2));
 $('#btnImport').onclick=()=>$('#file').click();
-$('#file').onchange=e=>{const f=e.target.files[0];if(!f)return;const rd=new FileReader();
-  rd.onload=()=>{try{const d=JSON.parse(rd.result);const arr=Array.isArray(d)?d:Array.isArray(d.levels)?d.levels:[d];
+$('#file').onchange=async e=>{const fl=[...e.target.files];e.target.value='';if(!fl.length)return;
+  try{const arr=[];
+    for(const f of fl.sort((x,y)=>x.name.localeCompare(y.name,undefined,{numeric:true}))){
+      const d=JSON.parse(await f.text());const part=Array.isArray(d)?d:Array.isArray(d.levels)?d.levels:[d];
+      part.forEach(x=>{if(x&&(isCatedrop(x)||Array.isArray(x.topics)||Array.isArray(x.columns)))arr.push(x);});}   // bỏ qua file lạ (vd index.json)
+    if(!arr.length)throw new Error('không thấy level nào trong file đã chọn');
     const ls=arr.map(importLevel);const first=store.levels.length;ls.forEach(l=>store.levels.push(l));store.cur=first;lastSolve=null;save();fullRender();toast(`Đã nhập ${ls.length} level`);}
-    catch(err){toast('Lỗi nhập: '+err.message);}};rd.readAsText(f);e.target.value='';};
-$('#jsonApply').onclick=()=>{try{const L=importLevel(JSON.parse($('#json').value));store.levels[store.cur]=L;lastSolve=null;save();$('#json').blur();fullRender();toast('Đã áp dụng JSON');}catch(err){toast('JSON lỗi: '+err.message);}};
+  catch(err){toast('Lỗi nhập: '+err.message);}};
+$('#jsonApply').onclick=()=>{try{const d=JSON.parse($('#json').value);const L=importLevel(Array.isArray(d)?d[0]:Array.isArray(d.levels)?d.levels[0]:d);store.levels[store.cur]=L;lastSolve=null;save();$('#json').blur();fullRender();toast('Đã áp dụng JSON');}catch(err){toast('JSON lỗi: '+err.message);}};
 $('#jsonCopy').onclick=()=>copyText($('#json').value);
 $('#json').onblur=renderJSON;
 $('#btnGen').onclick=()=>{

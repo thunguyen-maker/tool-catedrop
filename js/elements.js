@@ -26,7 +26,7 @@ const ELEMENTS={
 
 const elementOf=card=>card&&card.element&&ELEMENTS[card.element]||null;
 function isLocked(card){const d=elementOf(card);return !!(d&&d.locked(card));}
-function cardFaceHtml(card){const d=elementOf(card);return d&&d.locked(card)?d.faceHtml(card):`<span class="ic">${esc(card.icon)}</span>`;}
+function cardFaceHtml(card){const d=elementOf(card);return d&&d.locked(card)?d.faceHtml(card):`<span class="ic">${iconHtml(card.icon)}</span>`;}
 function cardOut(k){const o={topic:k.topic,icon:k.icon};if(elementOf(k))o.element=k.element;return o;}   // dùng khi xuất JSON
 function cardIn(x){const o={topic:String(x.topic),icon:String(x.icon)};if(x.element&&ELEMENTS[x.element])o.element=x.element;return o;} // dùng khi nhập JSON
 

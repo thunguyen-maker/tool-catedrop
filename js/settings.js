@@ -6,5 +6,5 @@ function bindSettings(){
   $('#fSlots').onchange=e=>{cur().waitSlots=clamp(+e.target.value||3,1,5);renderSettings();changed();};
   $('#fAds').onchange=e=>{cur().adSlots=clamp(+e.target.value||0,0,3);renderSettings();changed();};
   $('#fHidden').onchange=e=>{const L=cur();const min=Math.max(0,...L.cols.map((col,c)=>col.length-visOf(c)));
-    L.hiddenRows=clamp(+e.target.value||0,min,8);if(+e.target.value<min)toast(`Có cột đang có ${min} thẻ úp, không thể giảm thấp hơn`);renderSettings();changed();};
+    L.hiddenRows=clamp(+e.target.value||0,min,80);if(+e.target.value<min)toast(`Có cột đang có ${min} thẻ úp, không thể giảm thấp hơn`);renderSettings();changed();};
 }
