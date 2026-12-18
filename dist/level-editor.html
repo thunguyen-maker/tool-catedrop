@@ -166,24 +166,6 @@ body.playing .canvas-check{display:none}
 
 /* Use the vertical space left by the removed editor wait-slot row. */
 .hzone{height:max(180px,calc(100vh - 500px));max-height:52vh;grid-auto-rows:minmax(46px,1fr)}.hzone .hcell{height:100%!important;min-height:46px}
-
-/* Final editor fit: board owns the viewport; only the blue stack scrolls vertically. */
-#center{overflow:hidden;min-height:0;min-width:0;padding:8px;align-items:stretch}
-#stage{overflow:hidden;min-height:0;min-width:0;height:100%;padding:4px 0 0;align-items:stretch}
-.board.edit{width:min(100%,calc(5*var(--cw) + 4*var(--gap) + 86px));max-width:100%;height:100%;max-height:100%;min-height:0;overflow:hidden;padding:10px 26px 12px;display:flex;flex-direction:column}
-.board.edit .hint{flex:0 0 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:6px}
-.board.edit .hzone{flex:1 1 auto;width:100%;max-width:100%;height:auto;min-height:140px;max-height:none;overflow-x:hidden;overflow-y:auto;grid-template-columns:repeat(5,var(--cw));grid-auto-rows:minmax(42px,1fr);padding:6px 17px 6px 0;margin:0 auto 6px;scrollbar-gutter:stable}
-.board.edit .hzone .hcell{height:100%!important;min-height:42px}
-.board.edit .grid{flex:0 0 auto;width:100%;grid-template-columns:repeat(5,var(--cw));gap:var(--gap);margin:0 auto}
-.board.edit .grid .cell{height:clamp(52px,6.3vh,72px)}
-.board.edit .slotsrow{flex:0 0 auto}
-.board.edit .adbar{flex:0 0 auto}
-.board.edit .stack-tools{flex:0 0 auto}
-@media (max-width:1150px){.board.edit{padding-left:18px;padding-right:18px;width:min(100%,calc(5*var(--cw) + 4*var(--gap) + 70px))}.board.edit .hzone{padding-right:15px}}
-@media (max-width:900px){.board.edit{padding-left:12px;padding-right:12px;width:min(100%,calc(5*var(--cw) + 4*var(--gap) + 56px))}.board.edit .hzone{padding-right:12px}}
-
-/* Keep the whole board visible; the stack itself, not the page, gets the vertical scroll. */
-.board.edit .hzone{flex:0 1 auto;height:min(360px,calc(100% - 430px));min-height:150px;max-height:360px}
 </style>
 <style>
 /* ---- play ---- */
