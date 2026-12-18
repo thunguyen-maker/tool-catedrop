@@ -102,3 +102,5 @@ body.playing .canvas-check{display:none}
 .board.edit .stack-tools{top:38px;right:5px;gap:4px;align-items:center;background:transparent;border:0;padding:0;}
 .board.edit .stack-tools b{display:none}.board.edit .stack-tools .stack-depth{display:inline-block;margin:0;padding:2px 5px;background:#fff;color:var(--blue2);border:1px solid var(--line);border-radius:6px;font-size:11px;white-space:nowrap}
 .cell.swap-hot{outline:4px solid #f08a24!important;box-shadow:0 0 0 5px #f08a2466,0 4px 0 #d96818!important;transform:scale(1.04);z-index:12}
+
+.board.edit.stack-zoom{width:min(92vw,760px);padding-left:22px;padding-right:22px}.board.edit.stack-zoom .hzone{max-height:calc(100vh - 105px);min-height:55vh}.board.edit.stack-zoom .grid,.board.edit.stack-zoom .slotsrow,.board.edit.stack-zoom .adbar{opacity:.22;filter:grayscale(1);pointer-events:none}.board.edit.stack-zoom .stack-tools{right:10px;top:10px}.board.edit.stack-zoom .stack-tools button:last-child{background:#f1a31c;color:#fff;border-color:#d78200}

@@ -8,6 +8,7 @@ let emptyLevel=null;
 let dirtyLevels=new WeakSet();
 const editLast=new WeakMap(),editUndoStack=new WeakMap(),editRedoStack=new WeakMap();
 let selectedEditCell=null;
+let stackZoom=false;
 let selectedEditCells=new Set();
 let mode='edit', tool='brush', brush={topic:'c1009',icon:'img:1009/0'}, lastSolve=null;
 const $=s=>document.querySelector(s);
