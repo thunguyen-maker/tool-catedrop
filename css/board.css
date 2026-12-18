@@ -38,5 +38,5 @@
 .adbar button:disabled{opacity:.4;cursor:not-allowed}
 
 /* Keep the editor stack inside the board width; only its vertical area scrolls. */
-.hzone{width:100%;margin:0 0 6px;padding:6px 0;grid-template-columns:repeat(5,minmax(0,1fr));overflow-x:hidden;overflow-y:auto;max-height:min(30vh,300px)}
+.hzone{width:calc(5*var(--cw) + 4*var(--gap));margin:0 auto 6px;padding:6px 0;grid-template-columns:repeat(5,var(--cw));overflow-x:hidden;overflow-y:auto;max-height:min(30vh,300px)}
 .hzone .cell{width:100%}

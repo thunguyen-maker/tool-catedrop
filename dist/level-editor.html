@@ -96,6 +96,8 @@ dialog{border:2px solid #7f91aa;border-radius:12px;box-shadow:0 16px 45px #1c2a4
 #right{overflow:auto;min-width:0}.panel-tabs{position:sticky;top:-10px;z-index:40;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:5px;background:#e5edf8;border:1.5px solid var(--line);border-radius:9px;margin-bottom:8px}.panel-tabs button{padding:6px 4px;font-size:12px}.canvas-check{position:absolute;z-index:50;left:12px;top:12px;width:310px;max-height:48vh;overflow:auto;background:#fff;border:2px solid #7f91aa;border-radius:10px;padding:8px;box-shadow:0 5px 18px #1c2a4533}.canvas-check h3{font-size:13px;margin:0 0 5px}.canvas-check #stats table.st{gap:3px}.canvas-check #stats table.st tr{padding:3px 5px;font-size:10px}.canvas-check #solveBox{font-size:11px}.canvas-check #solveBox .row{margin-top:4px!important}
 .full-slot{margin-top:6px;width:100%;font-weight:700;background:#e8f0ff;border-color:#8eaddc}.full-slot:hover{background:#d6e5fb}
 body.playing .canvas-check{display:none}
+
+.stack-tools{position:relative;justify-content:center;min-height:28px}.stack-tools .stack-depth{margin-right:0}.stack-tools button{position:absolute;right:7px}.stack-tools button:first-of-type{right:92px}.stack-tools button:last-of-type{right:7px}
 </style>
 <style>
 /* ---- board ---- */
@@ -138,7 +140,7 @@ body.playing .canvas-check{display:none}
 .adbar button:disabled{opacity:.4;cursor:not-allowed}
 
 /* Keep the editor stack inside the board width; only its vertical area scrolls. */
-.hzone{width:100%;margin:0 0 6px;padding:6px 0;grid-template-columns:repeat(5,minmax(0,1fr));overflow-x:hidden;overflow-y:auto;max-height:min(30vh,300px)}
+.hzone{width:calc(5*var(--cw) + 4*var(--gap));margin:0 auto 6px;padding:6px 0;grid-template-columns:repeat(5,var(--cw));overflow-x:hidden;overflow-y:auto;max-height:min(30vh,300px)}
 .hzone .cell{width:100%}
 </style>
 <style>
