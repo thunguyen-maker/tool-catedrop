@@ -4,10 +4,11 @@ function makeTransformPicker(currentId,opts,onChange){
   input.placeholder='🔎 Nhập tên nhóm...';
   const catFor=id=>catById(id)||catalogLib(id);
   const drawCurrent=id=>{const c=catFor(id),ic=c&&((paletteIcons(c)[0])||c.icons[0]);current.innerHTML=(ic?iconHtml(ic):'🖼️')+' '+esc(c?c.name:id);};
+  const closeOthers=()=>document.querySelectorAll('#transformRows .transform-results').forEach(x=>{if(x!==results)x.hidden=true;});
   const fill=()=>{results.innerHTML='';const q=input.value.trim().toLowerCase();opts.filter(o=>!q||o.name.toLowerCase().includes(q)).slice(0,60).forEach(o=>{
-    const c=catFor(o.id),ic=c&&((paletteIcons(c)[0])||c.icons[0]),b=el('button','transform-result');b.innerHTML=(ic?iconHtml(ic):'🖼️')+'<span>'+esc(o.name)+'</span>';b.onclick=()=>{drawCurrent(o.id);onChange(o.id);results.hidden=true;input.value='';};results.append(b);
+    const c=catFor(o.id),ic=c&&((paletteIcons(c)[0])||c.icons[0]),b=el('button','transform-result');b.innerHTML=(ic?iconHtml(ic):'🖼️')+'<span>'+esc(o.name)+'</span>';b.onclick=()=>{drawCurrent(o.id);onChange(o.id);results.hidden=true;input.value='';closeOthers();};results.append(b);
   });if(!results.children.length)results.append(el('div','muted','Không tìm thấy nhóm.'));};
-  drawCurrent(currentId);current.onclick=()=>{results.hidden=!results.hidden;if(!results.hidden){input.focus();fill();}};input.onfocus=()=>{results.hidden=false;fill();};input.oninput=fill;results.hidden=true;wrap.append(current,input,results);return wrap;
+  drawCurrent(currentId);current.onclick=()=>{closeOthers();results.hidden=!results.hidden;if(!results.hidden){input.focus();fill();}};input.onfocus=()=>{closeOthers();results.hidden=false;fill();};input.oninput=fill;results.hidden=true;wrap.append(current,input,results);return wrap;
 }
 function transformCategories(){
   const L=cur(),cats=[...new Set(L.topics.map(t=>t.id))];

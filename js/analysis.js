@@ -18,14 +18,14 @@ function solvedScore(L,r,base){
 function analysisOf(L){return analysisCache.get(L)||heuristicAnalysis(L);}
 let analysisRun=0;
 function scheduleAnalysis(){
-  const run=++analysisRun,list=store.levels.slice(),cap=2200;let i=0;
+  const run=++analysisRun,list=store.levels.slice(),caps=[2200,12000,50000];let i=0;
   // Hiện điểm nền cho toàn bộ 200 level ngay lập tức; solver sẽ cập nhật dần từng level.
   list.forEach(L=>{if(!analysisCache.has(L))analysisCache.set(L,heuristicAnalysis(L));});
   renderLevels();
   const step=()=>{
     if(run!==analysisRun)return;
     if(i>=list.length)return;
-    const L=list[i++];let r;try{r=solve(L,cap);}catch(e){r={status:'unknown',nodes:0};}
+    const L=list[i++];let r={status:'unknown',nodes:0};for(const cap of caps){try{r=solve(L,cap);}catch(e){r={status:'unknown',nodes:0};}if(r.status!=='unknown')break;}
     const base=analysisCache.get(L)||heuristicAnalysis(L),score=solvedScore(L,r,base);
     analysisCache.set(L,{score,tier:tierFor(score),status:r.status,solve:r});
     if(cur()===L){lastSolve=r;renderSolve();}
