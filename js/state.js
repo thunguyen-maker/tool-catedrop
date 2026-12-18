@@ -47,10 +47,12 @@ function usableStore(s){
 }
 function readLS(k){try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;}}
 function load(){
-  // Không tự mở lại bộ level trong localStorage sau khi reload.
-  // Người dùng chủ động bấm “Mở nhanh level” để nạp Levels + Art.
-  store={levels:[],cur:0,lib:clone(DEFAULT_LIB)};
-  emptyLevel=null;loadNote='';
+  // Mặc định mở bộ Levels đi kèm project; không dùng bản nháp localStorage.
+  store={levels:[],cur:0,lib:clone(DEFAULT_LIB)};emptyLevel=null;loadNote='';
+  if(typeof DEFAULT_LEVELS!=='undefined'&&DEFAULT_LEVELS.length){
+    try{store.levels=DEFAULT_LEVELS.map(importLevel);store.cur=0;levelFileHandles=new WeakMap();}
+    catch(e){console.warn('default levels',e);store.levels=[];}
+  }
 }
 
 

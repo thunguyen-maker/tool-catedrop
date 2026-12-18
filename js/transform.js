@@ -25,10 +25,11 @@ function transformedLevel(L,mapping){
   return out;
 }
 function renderTransformPreview(L){
-  const box=$('#transformPreview');box.innerHTML='<div class="msg ok">Bản nháp đã tạo. Vị trí card, element, hàng úp và moves được giữ nguyên.</div>';
-  const grid=el('div','transform-preview');L.cols.forEach((col,c)=>{const d=el('div','transform-col');d.append(el('b','',`Cột ${c+1}`));col.forEach(card=>{const x=el('div','transform-card');x.innerHTML=iconHtml(card.icon,card.art);x.title=card.topic;d.append(x);});grid.append(d);});box.append(grid);
+  const old=store.levels[store.cur];store.levels[store.cur]=L;renderEditor();const markup=$('#stage').innerHTML;store.levels[store.cur]=old;renderEditor();
+  const box=$('#transformPreview');box.innerHTML='<div class="msg ok">Bản nháp đầy đủ của level: giữ nguyên vị trí card, hàng úp, element và moves.</div><div class="transform-editor-preview"></div>';
+  box.querySelector('.transform-editor-preview').innerHTML=markup;
 }
 $('#lvTransform').onclick=transformCategories;
 $('#transformClose').onclick=()=>$('#transformDialog').close();
 $('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformApply').disabled=false;}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
-$('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};
+$('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();scheduleAnalysis();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};

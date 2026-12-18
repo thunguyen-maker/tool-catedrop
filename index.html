@@ -26,12 +26,12 @@
     <div class="row" style="margin-bottom:8px"><button id="lvAdd" class="pri sm">+ Level mới</button><button id="lvDup" class="sm">Nhân bản</button></div>
     <button id="lvOpen" class="pri" title="Chọn thư mục dự án có Levels và Art, hoặc chọn thẳng thư mục Levels">📁 Mở nhanh level</button>
     <div id="levels"></div>
-    <button id="lvTransform" class="pri lv-transform">🔄 Biến đổi category</button>
     <p class="muted">Tự động lưu vào trình duyệt (localStorage). Nhớ <b>Xuất</b> JSON để lưu thành file.</p>
   </aside>
   <section id="center"><div id="stage"></div></section>
   <aside id="right">
     <section class="panel editonly"><h3>Thiết lập level</h3>
+      <button id="lvTransform" class="pri lv-transform">✦ Chỉnh sửa nhanh</button>
       <div class="form">
         <label>Tên<input id="fName"></label>
         <label>Số lượt (moves)<input id="fMoves" type="number" min="1"></label>
@@ -77,6 +77,7 @@
 <script src="js/generator.js"></script>
 <script src="js/catalog.js"></script>
 <script src="js/catedrop.js"></script>
+<script src="js/default-levels.js"></script>
 <script src="js/io.js"></script>
 <script src="js/levels.js"></script>
 <script src="js/transform.js"></script>
@@ -85,6 +86,7 @@
 <script src="js/palette.js"></script>
 <script src="js/editor.js"></script>
 <script src="js/checks.js"></script>
+<script src="js/analysis.js"></script>
 <script src="js/play.js"></script>
 <script src="js/main.js"></script>
 </body>
