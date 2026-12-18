@@ -28,7 +28,7 @@ function renderEditor(){
   wrap.append(el('div','hint','Khối xanh = <b>bài úp</b>. Bấm ô để đặt đúng vị trí; kéo thả để đổi chỗ.'));
   const stackTools=el('div','stack-tools');stackTools.innerHTML=`<b>Stack bài úp</b><span class="stack-depth">${H} hàng</span>`;
   const minus=el('button','sm','−'),plus=el('button','sm pri','＋ Thêm hàng');minus.title='Bớt 1 hàng bài úp';plus.title='Thêm 1 hàng bài úp';minus.disabled=H<=0;minus.onclick=()=>{if(L.hiddenRows>0){L.hiddenRows--;changed();}};plus.onclick=()=>{if(L.hiddenRows<80){L.hiddenRows++;changed();}};stackTools.append(minus,plus);wrap.append(stackTools);
-  if(H>0){const hz=el('div','hzone');for(let r=0;r<H;r++)for(let c=0;c<COLS;c++)hz.append(c===TCOL?queueCell(L,r,H):cardCell(L,c,r,true));wrap.append(hz);}
+  if(H>0){const hz=el('div','hzone');for(let r=0;r<H;r++)for(let c=0;c<COLS;c++)hz.append(c===TCOL?queueCell(L,r,H):cardCell(L,c,r,true));wrap.append(hz);requestAnimationFrame(()=>{hz.scrollTop=hz.scrollHeight;});}
   const grid=el('div','grid');
   for(let v=0;v<VIS;v++)for(let c=0;c<COLS;c++){
     if(c===TCOL){
