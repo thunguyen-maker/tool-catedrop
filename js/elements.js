@@ -70,7 +70,7 @@ function cardFaceHtml(card){
 }
 function elementBadgeHtml(card){const d=elementOf(card);if(!d)return'';
   return `<i class="elb el-${d.id}"${d.badgeStyle?` style="${d.badgeStyle(card)}"`:''}>${d.badgeText?d.badgeText(card):d.badge}</i>`;}
-function cardOut(k){const o={topic:k.topic,icon:k.icon};if(k.art)o.art=k.art;const d=elementOf(k);
+function cardOut(k){const o={topic:k.topic,icon:k.icon};const key=String(k.icon||'').startsWith('img:')?String(k.icon).slice(4):'';const art=k.art||(key&&typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key]);if(art)o.art=art;const d=elementOf(k);
   if(d){o.element=k.element;if(d.param)o[d.param.key]=k[d.param.key]!==undefined?k[d.param.key]:d.param.def;}return o;}   // dùng khi xuất JSON
 function cardIn(x){const o={topic:String(x.topic),icon:String(x.icon)};if(x.art)o.art=String(x.art);
   let id=x.element,params=x;

@@ -378,7 +378,7 @@ function cardFaceHtml(card){
 }
 function elementBadgeHtml(card){const d=elementOf(card);if(!d)return'';
   return `<i class="elb el-${d.id}"${d.badgeStyle?` style="${d.badgeStyle(card)}"`:''}>${d.badgeText?d.badgeText(card):d.badge}</i>`;}
-function cardOut(k){const o={topic:k.topic,icon:k.icon};if(k.art)o.art=k.art;const d=elementOf(k);
+function cardOut(k){const o={topic:k.topic,icon:k.icon};const key=String(k.icon||'').startsWith('img:')?String(k.icon).slice(4):'';const art=k.art||(key&&typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key]);if(art)o.art=art;const d=elementOf(k);
   if(d){o.element=k.element;if(d.param)o[d.param.key]=k[d.param.key]!==undefined?k[d.param.key]:d.param.def;}return o;}   // dùng khi xuất JSON
 function cardIn(x){const o={topic:String(x.topic),icon:String(x.icon)};if(x.art)o.art=String(x.art);
   let id=x.element,params=x;
@@ -1596,20 +1596,20 @@ function fallbackCopy(t){const x=el('textarea');x.value=t;document.body.append(x
 <script>
 /* ---- js/levels.js ---- */
 /* ================= level list ================= */
-function levelDifficulty(L){const a=analysisOf(L);return {score:a.score,tier:a.tier,status:a.status,solve:a.solve};}
+function levelDifficulty(L){return {score:null,tier:'',status:'disabled',solve:null};}
 
 function renderLevels(){
   const box=$('#levels');box.innerHTML='';
   if(!store.levels.length){box.append(el('div','muted','Chưa mở level nào. Bấm “Mở nhanh level” để nạp bộ level.'));return;}
   store.levels.forEach((L,i)=>{
-    const d=el('div','lv'+(i===store.cur?' on':'')),info=levelDifficulty(L);
-    d.innerHTML=`<span class="n">${i+1}</span><span class="lv-main"><b class="t">${esc(L.name)}</b><small>Điểm ${info.score} · ${info.tier}${info.status==='solved'&&info.solve?` · giải ${info.solve.minMoves} lượt`:''}${info.status==='pending'?' · Đang chấm…':info.status==='estimated'?' · Ước tính':''}${isDirty(L)?' · <em>Chưa lưu</em>':''}</small></span>`;
+    const d=el('div','lv'+(i===store.cur?' on':''));
+    d.innerHTML=`<span class="n">${i+1}</span><span class="lv-main"><b class="t">${esc(L.name)}</b><small>${isDirty(L)?'<em>Chưa lưu</em>':''}</small></span>`;
     if(L._isNew){const x=el('button','lv-delete','×');x.title='Xóa level mới';x.onclick=e=>{e.stopPropagation();delLevel(i);};d.append(x);}
     d.onclick=()=>switchLevel(i);box.append(d);
   });
 }
 
-function switchLevel(i){store.cur=i;lastSolve=analysisOf(cur()).solve||null;save();fullRender();}
+function switchLevel(i){store.cur=i;lastSolve=null;save();fullRender();}
 function moveLevel(i,d){const j=i+d;if(j<0||j>=store.levels.length)return;const a=store.levels;[a[i],a[j]]=[a[j],a[i]];if(store.cur===i)store.cur=j;else if(store.cur===j)store.cur=i;save();renderLevels();renderJSON();}
 function delLevel(i){
   if(!confirm(`Xóa "${store.levels[i].name}"?`))return;
@@ -1664,7 +1664,7 @@ function renderTransformPreview(L){
 $('#lvTransform').onclick=transformCategories;
 $('#transformClose').onclick=()=>$('#transformDialog').close();
 $('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformApply').disabled=false;$('#transformPlay').disabled=false;}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
-$('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();scheduleAnalysis();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};
+$('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};
 
 $('#transformPlay').onclick=()=>{if(!transformState.draft)return;$('#transformDialog').close();mode='play';$('#tabEdit').className='';$('#tabPlay').className='on';startPlay(transformState.draft);};
 </script>
@@ -1762,7 +1762,7 @@ function catalogSearch(){
 <script>
 /* ---- js/editor.js ---- */
 /* ================= editor board ================= */
-function changed(){syncColsFromEditor();markDirty();lastSolve=null;save();scheduleAnalysis();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
+function changed(){syncColsFromEditor();markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
 const hasKey=t=>!!t&&t.key!==undefined&&t.key!==null&&t.key!=='';
 function topicTileHtml(L,t,cnt){const cat=catById(t.id);return (hasKey(t)?`<span class="g-key" title="Chìa ${lockName(t.key)}">${gimg('key','',tint(t.key))}</span>`:'')+`<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
 function cardCell(L,c,d,hidden){
@@ -2228,7 +2228,7 @@ async function importFiles(fl,replace=true){
     const first=store.levels.length;
     parsed.forEach(({level,handle})=>{store.levels.push(level);if(handle)levelFileHandles.set(level,handle);});
     store.cur=first;lastSolve=null;save();fullRender();
-    scheduleAnalysis();toast(`Đã nhập ${parsed.length} level · đã xóa danh sách cũ`+(art?` · ${art} ảnh từ thư mục Art`:'')+(bad.length?` · ${bad.length} file lỗi`:''));
+    toast(`Đã nhập ${parsed.length} level · đã xóa danh sách cũ`+(art?` · ${art} ảnh từ thư mục Art`:'')+(bad.length?` · ${bad.length} file lỗi`:''));
   }catch(err){toast('Lỗi nhập: '+err.message);}
 }
 $('#jsonApply').onclick=()=>{try{const d=JSON.parse($('#json').value);const L=importLevel(Array.isArray(d)?d[0]:Array.isArray(d.levels)?d.levels[0]:d);store.levels[store.cur]=L;markDirty(L);lastSolve=null;save();$('#json').blur();fullRender();toast('Đã áp dụng JSON');}catch(err){toast('JSON lỗi: '+err.message);}};
@@ -2248,7 +2248,7 @@ $('#btnGen').onclick=()=>{
 $('#btnShuffle').onclick=()=>{const L=cur();const lens=L.cols.map(c=>c.length);const all=shuffle(L.cols.flat());let p=0;L.cols=lens.map(n=>{const a=all.slice(p,p+n);p+=n;return a;});changed();};
 $('#btnClear').onclick=()=>{if(!confirm('Xóa toàn bộ thẻ trên bàn?'))return;cur().cols=[[],[],[],[],[]];changed();};
 
-load();bindSettings();fullRender();scheduleAnalysis();if(loadNote)setTimeout(()=>toast(loadNote),300);
+load();bindSettings();fullRender();if(loadNote)setTimeout(()=>toast(loadNote),300);
 </script>
 </body>
 </html>
