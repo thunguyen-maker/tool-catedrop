@@ -36,10 +36,10 @@ input,select,textarea{font:inherit;border:1px solid var(--line);border-radius:6p
 textarea{width:100%;height:220px;font:11px/1.35 Consolas,monospace;resize:vertical}
 .muted{color:var(--mute);font-size:12px}
 .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-.lv{display:flex;align-items:center;gap:6px;padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;margin-bottom:6px;cursor:pointer}
+.lv{display:flex;align-items:center;gap:8px;padding:8px 9px;border:1px solid var(--line);border-radius:9px;background:#fff;margin-bottom:6px;cursor:pointer;transition:.15s}.lv:hover{border-color:#9db8ee;box-shadow:0 2px 8px rgba(31,94,216,.08)}
 .lv.on{border-color:var(--blue);background:#e8f0ff}
 .lv .n{font-weight:700;color:var(--blue2);min-width:20px}
-.lv .t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lv .lv-main{flex:1;min-width:0}.lv .t{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lv-main small{display:block;color:var(--mute);font-size:10px;margin-top:2px}.lv-main em{color:#bd6b00;font-style:normal;font-weight:700}
 .trow{display:grid;grid-template-columns:auto 1fr 52px auto;gap:5px;align-items:center;margin-bottom:6px;padding:6px;border:1px solid var(--line);border-radius:8px}
 .trow.act{border-color:var(--orange);background:#fff9ee}
 .trow .badge{font-size:10px;color:var(--mute);grid-column:1/-1}
@@ -76,6 +76,8 @@ body.playing .editonly{display:none}
 .mgbox label{display:flex;flex-direction:column;gap:2px;font-size:12px;color:#666}.mgbox input{font-size:13px}
 .catitem .ic{width:28px;height:28px;flex:none;display:flex;align-items:center;justify-content:center;font-size:20px}
 .transform-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center;margin:5px 0}.transform-from{font-weight:600}.transform-preview{display:flex;gap:6px;max-height:180px;overflow:auto;margin-top:8px}.transform-col{min-width:54px;padding:4px;border:1px solid var(--line);border-radius:6px}.transform-col>b{font-size:10px}.transform-card{width:34px;height:42px;margin-top:3px;border:1px solid var(--line);border-radius:4px;display:flex;align-items:center;justify-content:center;overflow:hidden}.transform-card .aimg{width:100%;height:100%;object-fit:contain}
+
+.lv-transform{width:100%;margin:8px 0 10px;padding:10px 8px;font-weight:700;box-shadow:0 3px 8px rgba(31,94,216,.18)}
 </style>
 <style>
 /* ---- board ---- */
@@ -129,8 +131,8 @@ body.playing .editonly{display:none}
 .mbar.mid i{background:#ffc247}.mbar.low i{background:#ff6b6b}
 .mtxt{font-size:11px;opacity:.85;margin:4px 0 10px}
 .pill{display:inline-block;margin:6px 0 8px;background:#fff;color:var(--blue);font-weight:800;border-radius:20px;padding:2px 22px;font-size:15px}
-.stackrow{display:grid;grid-template-columns:repeat(5,var(--cw));gap:var(--gap);justify-content:center;background:var(--blue)}
-.stackbar{height:38px;background:#143fa8;border-radius:8px 8px 0 0;display:flex;flex-direction:column;justify-content:flex-end;gap:3px;padding:6px 10px}
+.stackrow{display:grid;grid-template-columns:repeat(5,minmax(84px,1fr));gap:8px;justify-content:center;background:var(--blue);width:min(100%,560px);margin:0 auto;padding:7px 8px}
+.stackbar{height:54px;position:relative;background:#143fa8;border:2px solid rgba(255,255,255,.2);border-radius:9px 9px 5px 5px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:8px 10px;cursor:grab;transition:.15s}.stackbar:hover{background:#2457c5;border-color:#fff;transform:translateY(-2px)}.stackcount{position:absolute;right:6px;top:3px;color:#fff;font-size:12px;line-height:16px;background:#0c2b78;border-radius:9px;padding:0 5px}
 .stackbar i{display:block;height:4px;border-radius:2px;background:rgba(255,255,255,.45)}
 .pgrid{display:grid;grid-template-columns:repeat(5,var(--cw));gap:var(--gap);justify-content:center;padding:16px 0 4px}
 .pfoot{padding:6px 0 18px}
@@ -221,8 +223,8 @@ body.playing .editonly{display:none}
   <aside id="left">
     <div class="row" style="margin-bottom:8px"><button id="lvAdd" class="pri sm">+ Level mới</button><button id="lvDup" class="sm">Nhân bản</button></div>
     <button id="lvOpen" class="pri" title="Chọn thư mục dự án có Levels và Art, hoặc chọn thẳng thư mục Levels">📁 Mở nhanh level</button>
-    <button id="lvTransform" class="sm" style="width:100%;margin-top:6px">🔄 Biến đổi category</button>
     <div id="levels"></div>
+    <button id="lvTransform" class="pri lv-transform">🔄 Biến đổi category</button>
     <p class="muted">Tự động lưu vào trình duyệt (localStorage). Nhớ <b>Xuất</b> JSON để lưu thành file.</p>
   </aside>
   <section id="center"><div id="stage"></div></section>
@@ -507,6 +509,7 @@ const LS='catedrop-level-tool-v2', LS_OLD='cardsort-level-tool-v1';
 let loadNote='';
 let store={levels:[],cur:0,lib:[]};
 let emptyLevel=null;
+let dirtyLevels=new WeakSet();
 let mode='edit', tool='brush', brush={topic:'c1009',icon:'img:1009/0'}, lastSolve=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
@@ -528,6 +531,9 @@ function newLevel(name){return{name:name||'Level',moves:40,waitSlots:3,adSlots:2
   cols:[[],[],[],[],[]]};}
 // localStorage chỉ chứa ~5 MB: nếu ghi lỗi (thường do quá nhiều level) thì báo ra thay vì im lặng mất dữ liệu khi tải lại trang
 let saveWarned=false;
+function markDirty(L=cur()){if(L&&store.levels.includes(L))dirtyLevels.add(L);}
+function markSaved(L){if(L&&store.levels.includes(L))dirtyLevels.delete(L);}
+function isDirty(L){return !!(L&&dirtyLevels.has(L));}
 function save(){try{localStorage.setItem(LS,JSON.stringify(store));saveWarned=false;}
   catch(e){console.warn('save',e);if(!saveWarned){saveWarned=true;toast('⚠ Không lưu được vào trình duyệt ('+(e.name||'lỗi')+') – level sẽ mất khi tải lại trang. Hãy Xuất ra file hoặc bớt level.');}}}
 // Dữ liệu cũ có thể còn thẻ trong cột chủ đề -> chuyển sang các cột khác còn chỗ.
@@ -690,7 +696,7 @@ async function saveCurrentFile(){
       if(requested!=='granted')throw new Error('chưa cấp quyền ghi');
     }
     const w=await h.createWritable();await w.write(JSON.stringify(exportLevel(L,store.cur),null,2));await w.close();
-    toast('Đã lưu đè file gốc của level');
+    markSaved(L);renderLevels();toast('Đã lưu đè file gốc của level');
   }catch(err){toast('Không lưu được file: '+err.message);}
 }
 async function exportJson(name,text){
@@ -731,17 +737,21 @@ function fallbackCopy(t){const x=el('textarea');x.value=t;document.body.append(x
 <script>
 /* ---- js/levels.js ---- */
 /* ================= level list ================= */
+function levelDifficulty(L){
+  const cards=L.cols.flat().length,hidden=L.cols.reduce((n,c,i)=>n+(i===TCOL?0:Math.max(0,c.length-visOf(i))),0);
+  const gimmicks=L.cols.flat().filter(k=>k.element).length,score=Math.max(1,Math.min(100,Math.round(cards*.75+hidden*1.8+gimmicks*3+(5-L.waitSlots)*4)));
+  return {score,tier:score<35?'Dễ':score<65?'Vừa':score<85?'Khó':'Rất khó'};
+}
 function renderLevels(){
   const box=$('#levels');box.innerHTML='';
   if(!store.levels.length){box.append(el('div','muted','Chưa mở level nào. Bấm “Mở nhanh level” để nạp bộ level.'));return;}
   store.levels.forEach((L,i)=>{
-    const d=el('div','lv'+(i===store.cur?' on':''));
-    d.innerHTML=`<span class="n">${i+1}</span><span class="t">${esc(L.name)}</span>`;
-    const mk=(txt,fn,dis)=>{const b=el('button','sm',txt);b.disabled=!!dis;b.onclick=e=>{e.stopPropagation();fn();};return b;};
-    d.append(mk('↑',()=>moveLevel(i,-1),i===0),mk('↓',()=>moveLevel(i,1),i===store.levels.length-1),mk('✕',()=>delLevel(i)));
+    const d=el('div','lv'+(i===store.cur?' on':'')),info=levelDifficulty(L);
+    d.innerHTML=`<span class="n">${i+1}</span><span class="lv-main"><b class="t">${esc(L.name)}</b><small>Điểm ${info.score} · ${info.tier}${isDirty(L)?' · <em>Chưa lưu</em>':''}</small></span>`;
     d.onclick=()=>switchLevel(i);box.append(d);
   });
 }
+
 function switchLevel(i){store.cur=i;lastSolve=null;save();fullRender();}
 function moveLevel(i,d){const j=i+d;if(j<0||j>=store.levels.length)return;const a=store.levels;[a[i],a[j]]=[a[j],a[i]];if(store.cur===i)store.cur=j;else if(store.cur===j)store.cur=i;save();renderLevels();renderJSON();}
 function delLevel(i){
@@ -786,15 +796,15 @@ function renderTransformPreview(L){
 $('#lvTransform').onclick=transformCategories;
 $('#transformClose').onclick=()=>$('#transformDialog').close();
 $('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformApply').disabled=false;}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
-$('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;transformState.draft=null;save();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};
+$('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};
 </script>
 <script>
 /* ---- js/settings.js ---- */
 /* ================= settings & topics ================= */
 function renderSettings(){const L=cur();$('#fName').value=L.name;$('#fMoves').value=L.moves;$('#fSlots').value=L.waitSlots;$('#fHidden').value=L.hiddenRows;$('#fAds').value=L.adSlots;}
 function bindSettings(){
-  $('#fName').oninput=e=>{cur().name=e.target.value;save();renderLevels();renderJSON();};
-  $('#fMoves').oninput=e=>{cur().moves=Math.max(1,+e.target.value||1);save();renderJSON();renderSolve();renderStats();};
+  $('#fName').oninput=e=>{cur().name=e.target.value;markDirty();save();renderLevels();renderJSON();};
+  $('#fMoves').oninput=e=>{cur().moves=Math.max(1,+e.target.value||1);markDirty();save();renderJSON();renderSolve();renderStats();};
   $('#fSlots').onchange=e=>{cur().waitSlots=clamp(+e.target.value||3,1,5);renderSettings();changed();};
   $('#fAds').onchange=e=>{cur().adSlots=clamp(+e.target.value||0,0,3);renderSettings();changed();};
   $('#fHidden').onchange=e=>{const L=cur();const min=Math.max(0,...L.cols.map((col,c)=>col.length-visOf(c)));
@@ -890,7 +900,7 @@ function catalogSearch(){
 <script>
 /* ---- js/editor.js ---- */
 /* ================= editor board ================= */
-function changed(){lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
+function changed(){markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
 const hasKey=t=>!!t&&t.key!==undefined&&t.key!==null&&t.key!=='';
 function topicTileHtml(L,t,cnt){const cat=catById(t.id);return (hasKey(t)?`<span class="g-key" title="Chìa ${lockName(t.key)}">${gimg('key','',tint(t.key))}</span>`:'')+`<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
 function cardCell(L,c,d,hidden){
@@ -1005,7 +1015,7 @@ function renderStats(){
   }
   if(stray)h+=`<div class="msg warn">${stray} thẻ thuộc chủ đề không có trong danh sách yêu cầu → không bao giờ xếp được.</div>`;
   box.innerHTML=h;
-  $('#btnMovesCards').onclick=()=>{L.moves=Math.max(1,total);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
+  $('#btnMovesCards').onclick=()=>{L.moves=Math.max(1,total);markDirty(L);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderSolve(){
   const L=cur(),b=$('#solveBox');let h='<div class="row" style="margin-top:8px"><button id="btnSolve" class="sm pri">▶ Kiểm tra giải được</button>';
@@ -1022,7 +1032,7 @@ function renderSolve(){
   }
   b.innerHTML=h;
   $('#btnSolve').onclick=()=>{b.insertAdjacentHTML('beforeend','<div class="msg warn">Đang tính…</div>');setTimeout(()=>{lastSolve=solve(cur(),400000);renderSolve();},20);};
-  const sm=$('#btnSetMoves');if(sm)sm.onclick=()=>{L.moves=lastSolve.minMoves+(+$('#genSlack').value||0);renderSettings();save();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
+  const sm=$('#btnSetMoves');if(sm)sm.onclick=()=>{L.moves=lastSolve.minMoves+(+$('#genSlack').value||0);markDirty(L);renderSettings();save();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderJSON(){const ta=$('#json');if(document.activeElement===ta)return;ta.value=JSON.stringify(exportLevel(cur(),store.cur),null,2);}
 </script>
@@ -1055,7 +1065,7 @@ function renderPlay(){
   /* thanh bài úp: cột thường = số thẻ úp, cột giữa = số chủ đề đang chờ */
   const sk=el('div','stackrow');
   P.cols.forEach((col,c)=>{const hid=c===TCOL?queuedCount(act):Math.max(0,col.length-visOf(c));
-    const b=el('div','stackbar');b.style.visibility=hid?'visible':'hidden';if(c!==TCOL&&hid){b.dataset.swapC=c;b.title='Kéo thẻ trên board lên đây để swap với thẻ dưới cùng của cột';}for(let i=0;i<Math.min(hid,6);i++)b.append(el('i'));sk.append(b);});
+    const b=el('div','stackbar');b.style.visibility=hid?'visible':'hidden';if(c!==TCOL&&hid){b.dataset.swapC=c;b.title='Kéo thẻ trên board lên đây để swap với thẻ dưới cùng của cột';}b.append(el('b','stackcount',String(hid)));for(let i=0;i<Math.min(hid,6);i++)b.append(el('i'));sk.append(b);});
   ph.append(sk);
   const grid=el('div','pgrid'),newPos=posMap();
   for(let v=0;v<VIS;v++)for(let c=0;c<COLS;c++){
@@ -1246,11 +1256,11 @@ $('#tabEdit').onclick=()=>{mode='edit';fullRender();};
 $('#tabPlay').onclick=()=>{mode='play';fullRender();};
 $('#toolBrush').onclick=()=>{tool='brush';renderPalette();};
 $('#toolErase').onclick=()=>{tool='erase';renderPalette();};
-$('#lvAdd').onclick=()=>{store.levels.push(newLevel('Level '+(store.levels.length+1)));store.cur=store.levels.length-1;lastSolve=null;save();fullRender();};
-$('#lvDup').onclick=()=>{const c=clone(cur());c.name+=' (copy)';store.levels.splice(store.cur+1,0,c);store.cur++;lastSolve=null;save();fullRender();};
+$('#lvAdd').onclick=()=>{const L=newLevel('Level '+(store.levels.length+1));store.levels.push(L);store.cur=store.levels.length-1;markDirty(L);lastSolve=null;save();fullRender();};
+$('#lvDup').onclick=()=>{const c=clone(cur());c.name+=' (copy)';store.levels.splice(store.cur+1,0,c);store.cur++;markDirty(c);lastSolve=null;save();fullRender();};
 $('#lvOpen').onclick=importLevelFolder;
 $('#btnSaveFile').onclick=saveCurrentFile;
-$('#btnExport').onclick=()=>exportJson(`level_${String(store.cur+1).padStart(4,'0')}.json`,JSON.stringify(exportLevel(cur(),store.cur),null,2));
+$('#btnExport').onclick=async()=>{await exportJson(`level_${String(store.cur+1).padStart(4,'0')}.json`,JSON.stringify(exportLevel(cur(),store.cur),null,2));markSaved(cur());renderLevels();};
 $('#btnExportAll').onclick=async()=>{
   const levels=store.levels.map(exportLevel);
   if(levelsDirHandle){
@@ -1290,7 +1300,7 @@ async function importFiles(fl,replace=true){
     toast(`Đã nhập ${parsed.length} level · đã xóa danh sách cũ`+(art?` · ${art} ảnh từ thư mục Art`:'')+(bad.length?` · ${bad.length} file lỗi`:''));
   }catch(err){toast('Lỗi nhập: '+err.message);}
 }
-$('#jsonApply').onclick=()=>{try{const d=JSON.parse($('#json').value);const L=importLevel(Array.isArray(d)?d[0]:Array.isArray(d.levels)?d.levels[0]:d);store.levels[store.cur]=L;lastSolve=null;save();$('#json').blur();fullRender();toast('Đã áp dụng JSON');}catch(err){toast('JSON lỗi: '+err.message);}};
+$('#jsonApply').onclick=()=>{try{const d=JSON.parse($('#json').value);const L=importLevel(Array.isArray(d)?d[0]:Array.isArray(d.levels)?d.levels[0]:d);store.levels[store.cur]=L;markDirty(L);lastSolve=null;save();$('#json').blur();fullRender();toast('Đã áp dụng JSON');}catch(err){toast('JSON lỗi: '+err.message);}};
 $('#jsonCopy').onclick=()=>copyText($('#json').value);
 $('#json').onblur=renderJSON;
 $('#btnGen').onclick=()=>{

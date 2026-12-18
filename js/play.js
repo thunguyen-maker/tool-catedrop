@@ -25,7 +25,7 @@ function renderPlay(){
   /* thanh bài úp: cột thường = số thẻ úp, cột giữa = số chủ đề đang chờ */
   const sk=el('div','stackrow');
   P.cols.forEach((col,c)=>{const hid=c===TCOL?queuedCount(act):Math.max(0,col.length-visOf(c));
-    const b=el('div','stackbar');b.style.visibility=hid?'visible':'hidden';if(c!==TCOL&&hid){b.dataset.swapC=c;b.title='Kéo thẻ trên board lên đây để swap với thẻ dưới cùng của cột';}for(let i=0;i<Math.min(hid,6);i++)b.append(el('i'));sk.append(b);});
+    const b=el('div','stackbar');b.style.visibility=hid?'visible':'hidden';if(c!==TCOL&&hid){b.dataset.swapC=c;b.title='Kéo thẻ trên board lên đây để swap với thẻ dưới cùng của cột';}b.append(el('b','stackcount',String(hid)));for(let i=0;i<Math.min(hid,6);i++)b.append(el('i'));sk.append(b);});
   ph.append(sk);
   const grid=el('div','pgrid'),newPos=posMap();
   for(let v=0;v<VIS;v++)for(let c=0;c<COLS;c++){

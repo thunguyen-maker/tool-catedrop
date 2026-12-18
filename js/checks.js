@@ -30,7 +30,7 @@ function renderStats(){
   }
   if(stray)h+=`<div class="msg warn">${stray} thẻ thuộc chủ đề không có trong danh sách yêu cầu → không bao giờ xếp được.</div>`;
   box.innerHTML=h;
-  $('#btnMovesCards').onclick=()=>{L.moves=Math.max(1,total);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
+  $('#btnMovesCards').onclick=()=>{L.moves=Math.max(1,total);markDirty(L);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderSolve(){
   const L=cur(),b=$('#solveBox');let h='<div class="row" style="margin-top:8px"><button id="btnSolve" class="sm pri">▶ Kiểm tra giải được</button>';
@@ -47,6 +47,6 @@ function renderSolve(){
   }
   b.innerHTML=h;
   $('#btnSolve').onclick=()=>{b.insertAdjacentHTML('beforeend','<div class="msg warn">Đang tính…</div>');setTimeout(()=>{lastSolve=solve(cur(),400000);renderSolve();},20);};
-  const sm=$('#btnSetMoves');if(sm)sm.onclick=()=>{L.moves=lastSolve.minMoves+(+$('#genSlack').value||0);renderSettings();save();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
+  const sm=$('#btnSetMoves');if(sm)sm.onclick=()=>{L.moves=lastSolve.minMoves+(+$('#genSlack').value||0);markDirty(L);renderSettings();save();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderJSON(){const ta=$('#json');if(document.activeElement===ta)return;ta.value=JSON.stringify(exportLevel(cur(),store.cur),null,2);}

@@ -58,7 +58,7 @@ async function saveCurrentFile(){
       if(requested!=='granted')throw new Error('chưa cấp quyền ghi');
     }
     const w=await h.createWritable();await w.write(JSON.stringify(exportLevel(L,store.cur),null,2));await w.close();
-    toast('Đã lưu đè file gốc của level');
+    markSaved(L);renderLevels();toast('Đã lưu đè file gốc của level');
   }catch(err){toast('Không lưu được file: '+err.message);}
 }
 async function exportJson(name,text){

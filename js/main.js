@@ -9,11 +9,11 @@ $('#tabEdit').onclick=()=>{mode='edit';fullRender();};
 $('#tabPlay').onclick=()=>{mode='play';fullRender();};
 $('#toolBrush').onclick=()=>{tool='brush';renderPalette();};
 $('#toolErase').onclick=()=>{tool='erase';renderPalette();};
-$('#lvAdd').onclick=()=>{store.levels.push(newLevel('Level '+(store.levels.length+1)));store.cur=store.levels.length-1;lastSolve=null;save();fullRender();};
-$('#lvDup').onclick=()=>{const c=clone(cur());c.name+=' (copy)';store.levels.splice(store.cur+1,0,c);store.cur++;lastSolve=null;save();fullRender();};
+$('#lvAdd').onclick=()=>{const L=newLevel('Level '+(store.levels.length+1));store.levels.push(L);store.cur=store.levels.length-1;markDirty(L);lastSolve=null;save();fullRender();};
+$('#lvDup').onclick=()=>{const c=clone(cur());c.name+=' (copy)';store.levels.splice(store.cur+1,0,c);store.cur++;markDirty(c);lastSolve=null;save();fullRender();};
 $('#lvOpen').onclick=importLevelFolder;
 $('#btnSaveFile').onclick=saveCurrentFile;
-$('#btnExport').onclick=()=>exportJson(`level_${String(store.cur+1).padStart(4,'0')}.json`,JSON.stringify(exportLevel(cur(),store.cur),null,2));
+$('#btnExport').onclick=async()=>{await exportJson(`level_${String(store.cur+1).padStart(4,'0')}.json`,JSON.stringify(exportLevel(cur(),store.cur),null,2));markSaved(cur());renderLevels();};
 $('#btnExportAll').onclick=async()=>{
   const levels=store.levels.map(exportLevel);
   if(levelsDirHandle){
@@ -53,7 +53,7 @@ async function importFiles(fl,replace=true){
     toast(`Đã nhập ${parsed.length} level · đã xóa danh sách cũ`+(art?` · ${art} ảnh từ thư mục Art`:'')+(bad.length?` · ${bad.length} file lỗi`:''));
   }catch(err){toast('Lỗi nhập: '+err.message);}
 }
-$('#jsonApply').onclick=()=>{try{const d=JSON.parse($('#json').value);const L=importLevel(Array.isArray(d)?d[0]:Array.isArray(d.levels)?d.levels[0]:d);store.levels[store.cur]=L;lastSolve=null;save();$('#json').blur();fullRender();toast('Đã áp dụng JSON');}catch(err){toast('JSON lỗi: '+err.message);}};
+$('#jsonApply').onclick=()=>{try{const d=JSON.parse($('#json').value);const L=importLevel(Array.isArray(d)?d[0]:Array.isArray(d.levels)?d.levels[0]:d);store.levels[store.cur]=L;markDirty(L);lastSolve=null;save();$('#json').blur();fullRender();toast('Đã áp dụng JSON');}catch(err){toast('JSON lỗi: '+err.message);}};
 $('#jsonCopy').onclick=()=>copyText($('#json').value);
 $('#json').onblur=renderJSON;
 $('#btnGen').onclick=()=>{

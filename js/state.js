@@ -5,6 +5,7 @@ const LS='catedrop-level-tool-v2', LS_OLD='cardsort-level-tool-v1';
 let loadNote='';
 let store={levels:[],cur:0,lib:[]};
 let emptyLevel=null;
+let dirtyLevels=new WeakSet();
 let mode='edit', tool='brush', brush={topic:'c1009',icon:'img:1009/0'}, lastSolve=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
@@ -26,6 +27,9 @@ function newLevel(name){return{name:name||'Level',moves:40,waitSlots:3,adSlots:2
   cols:[[],[],[],[],[]]};}
 // localStorage chỉ chứa ~5 MB: nếu ghi lỗi (thường do quá nhiều level) thì báo ra thay vì im lặng mất dữ liệu khi tải lại trang
 let saveWarned=false;
+function markDirty(L=cur()){if(L&&store.levels.includes(L))dirtyLevels.add(L);}
+function markSaved(L){if(L&&store.levels.includes(L))dirtyLevels.delete(L);}
+function isDirty(L){return !!(L&&dirtyLevels.has(L));}
 function save(){try{localStorage.setItem(LS,JSON.stringify(store));saveWarned=false;}
   catch(e){console.warn('save',e);if(!saveWarned){saveWarned=true;toast('⚠ Không lưu được vào trình duyệt ('+(e.name||'lỗi')+') – level sẽ mất khi tải lại trang. Hãy Xuất ra file hoặc bớt level.');}}}
 // Dữ liệu cũ có thể còn thẻ trong cột chủ đề -> chuyển sang các cột khác còn chỗ.
