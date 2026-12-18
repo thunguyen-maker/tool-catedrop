@@ -151,9 +151,9 @@ function bindDrag(root){
     g.style.cssText=`width:${r.width}px;height:${r.height}px;left:${r.left}px;top:${r.top}px;`;document.body.append(g);e.classList.add('lift');
     let hover=null;
     const mv=m=>{g.style.left=(m.clientX-ox)+'px';g.style.top=(m.clientY-oy)+'px';const t=targetAt(m.clientX,m.clientY);
-      if(hover&&hover!==t)hover.classList.remove('hot');if(t&&canDrop(src,t))t.classList.add('hot');hover=t;};
+      if(hover&&hover!==t){hover.classList.remove('hot');hover.classList.remove('drop-hot');}if(t&&canDrop(src,t)){t.classList.add(t.dataset.swapC!==undefined?'drop-hot':'hot');}hover=t;};
     const up=m=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);removeEventListener('pointercancel',up);
-      g.remove();e.classList.remove('lift');if(hover)hover.classList.remove('hot');
+      g.remove();e.classList.remove('lift');if(hover){hover.classList.remove('hot');hover.classList.remove('drop-hot');}
       const t=targetAt(m.clientX,m.clientY);
       if(t&&canDrop(src,t))applyMove(src,t);
       else if(t&&t.dataset.ti!==undefined)applyWrong(src,t);          // thả sai chủ đề -> trừ 1 lượt

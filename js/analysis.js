@@ -1,8 +1,19 @@
 const analysisCache=new WeakMap();
+function analysisBounds(){
+  const vals=store.levels.map(L=>({cards:L.cols.flat().length,hidden:L.cols.reduce((n,c,i)=>n+(i===TCOL?0:Math.max(0,c.length-visOf(i))),0)}));
+  const range=k=>{const a=vals.map(x=>x[k]);return [Math.min(...a,0),Math.max(...a,1)];};return {cards:range('cards'),hidden:range('hidden')};
+}
+function norm(v,r){return r[1]===r[0]?0.5:(v-r[0])/(r[1]-r[0]);}
+function tierFor(score){return score<30?'Dễ':score<55?'Vừa':score<78?'Khó':'Rất khó';}
 function heuristicAnalysis(L){
-  const cards=L.cols.flat().length,hidden=L.cols.reduce((n,c,i)=>n+(i===TCOL?0:Math.max(0,c.length-visOf(i))),0),g=L.cols.flat().filter(k=>k.element).length;
-  const score=Math.max(1,Math.min(100,Math.round(cards*.75+hidden*1.8+g*3+(5-L.waitSlots)*4)));
-  return {score,tier:score<35?'Dễ':score<65?'Vừa':score<85?'Khó':'Rất khó',status:'pending',solve:null};
+  const cards=L.cols.flat().length,hidden=L.cols.reduce((n,c,i)=>n+(i===TCOL?0:Math.max(0,c.length-visOf(i))),0),g=L.cols.flat().filter(k=>k.element).length,b=analysisBounds();
+  const score=Math.max(1,Math.min(100,Math.round(8+norm(cards,b.cards)*48+norm(hidden,b.hidden)*28+Math.min(10,g*2)+(5-L.waitSlots)*2)));
+  return {score,tier:tierFor(score),status:'pending',solve:null};
+}
+function solvedScore(L,r,base){
+  if(!r||r.status!=='solved')return base.score;
+  const cards=Math.max(1,L.cols.flat().length),extra=Math.max(0,r.minMoves-cards);
+  return Math.max(1,Math.min(100,Math.round(base.score+Math.min(12,extra/cards*30))));
 }
 function analysisOf(L){return analysisCache.get(L)||heuristicAnalysis(L);}
 function scheduleAnalysis(){
@@ -10,8 +21,7 @@ function scheduleAnalysis(){
   const step=()=>{
     const batch=Math.min(2,list.length-i);
     for(let n=0;n<batch;n++){const L=list[i++];if(analysisCache.has(L))continue;const base=heuristicAnalysis(L);let r;try{r=solve(L,cap);}catch(e){r={status:'unknown',nodes:0};}
-      let score=base.score,tier=base.tier;
-      if(r.status==='solved'){score=Math.max(score,Math.min(100,Math.round(18+r.minMoves*.72+base.score*.35)));tier=score<35?'Dễ':score<65?'Vừa':score<85?'Khó':'Rất khó';}
+      const score=solvedScore(L,r,base),tier=tierFor(score);
       analysisCache.set(L,{score,tier,status:r.status,solve:r});
       if(cur()===L){lastSolve=r;renderSolve();}
     }
