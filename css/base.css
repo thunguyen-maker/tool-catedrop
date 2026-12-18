@@ -132,3 +132,16 @@ body.playing .canvas-check{display:none}
 body.playing.preview-playing .canvas-check{display:block}
 body.playing.preview-playing #checkToggle{display:block}
 .ptools button{white-space:nowrap}
+
+/* Quick-edit category picker and preview are roomy, scrollable dialogs. */
+.transform-settings-dialog{width:min(92vw,900px);max-height:88vh;overflow:auto;padding:22px}
+.transform-settings-dialog h3,.transform-preview-dialog h3{font-size:18px;margin:0 0 8px;color:var(--blue2)}
+.transform-settings-dialog #transformRows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-height:58vh;overflow:auto;padding:4px 6px 6px 0}
+.transform-settings-dialog .transform-row{grid-template-columns:minmax(150px,1fr) minmax(250px,1.25fr);gap:12px;padding:10px;border:1px solid #c5d3e8;border-radius:9px;background:#f8fbff;margin:0;min-height:86px}
+.transform-settings-dialog .transform-from{display:flex;align-items:center;gap:7px;font-size:14px}.transform-settings-dialog .transform-from .aimg{width:42px;height:42px}
+.transform-picker{gap:5px}.transform-current{min-height:42px;font-size:14px;text-align:left}.transform-current .aimg{width:34px;height:34px}.transform-picker>input{font-size:13px;padding:8px}.transform-results{max-height:330px;overflow-y:auto}.transform-result{min-height:42px;font-size:13px}.transform-result .aimg{width:36px;height:36px}
+.transform-layout-options{margin-top:12px;padding:12px;border:1.5px solid #8eaddc;border-radius:10px;background:#f2f7ff}.transform-layout-options h4{margin:0 0 7px;color:var(--blue2)}.transform-layout-options label{display:block;margin:6px 0}.transform-layout-options small{color:var(--mute)}
+.transform-preview-dialog{width:min(94vw,1080px);max-width:1080px;max-height:92vh;overflow:auto;padding:18px}.transform-preview-dialog #transformPreview{min-height:0}.transform-preview-dialog .transform-editor-preview{max-height:60vh;overflow:auto}.transform-preview-actions{position:sticky;bottom:0;padding-top:10px;background:#fff;z-index:2}
+@media(max-width:800px){.transform-settings-dialog #transformRows{grid-template-columns:1fr}.transform-settings-dialog .transform-row{grid-template-columns:1fr}.transform-settings-dialog{width:95vw}.transform-preview-dialog{width:95vw}}
+
+.transform-more{padding:6px;text-align:center;color:var(--mute);font-size:10px;border-top:1px solid #dbe5f2;pointer-events:none}

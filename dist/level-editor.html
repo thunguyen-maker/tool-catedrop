@@ -139,6 +139,19 @@ body.playing .canvas-check{display:none}
 body.playing.preview-playing .canvas-check{display:block}
 body.playing.preview-playing #checkToggle{display:block}
 .ptools button{white-space:nowrap}
+
+/* Quick-edit category picker and preview are roomy, scrollable dialogs. */
+.transform-settings-dialog{width:min(92vw,900px);max-height:88vh;overflow:auto;padding:22px}
+.transform-settings-dialog h3,.transform-preview-dialog h3{font-size:18px;margin:0 0 8px;color:var(--blue2)}
+.transform-settings-dialog #transformRows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-height:58vh;overflow:auto;padding:4px 6px 6px 0}
+.transform-settings-dialog .transform-row{grid-template-columns:minmax(150px,1fr) minmax(250px,1.25fr);gap:12px;padding:10px;border:1px solid #c5d3e8;border-radius:9px;background:#f8fbff;margin:0;min-height:86px}
+.transform-settings-dialog .transform-from{display:flex;align-items:center;gap:7px;font-size:14px}.transform-settings-dialog .transform-from .aimg{width:42px;height:42px}
+.transform-picker{gap:5px}.transform-current{min-height:42px;font-size:14px;text-align:left}.transform-current .aimg{width:34px;height:34px}.transform-picker>input{font-size:13px;padding:8px}.transform-results{max-height:330px;overflow-y:auto}.transform-result{min-height:42px;font-size:13px}.transform-result .aimg{width:36px;height:36px}
+.transform-layout-options{margin-top:12px;padding:12px;border:1.5px solid #8eaddc;border-radius:10px;background:#f2f7ff}.transform-layout-options h4{margin:0 0 7px;color:var(--blue2)}.transform-layout-options label{display:block;margin:6px 0}.transform-layout-options small{color:var(--mute)}
+.transform-preview-dialog{width:min(94vw,1080px);max-width:1080px;max-height:92vh;overflow:auto;padding:18px}.transform-preview-dialog #transformPreview{min-height:0}.transform-preview-dialog .transform-editor-preview{max-height:60vh;overflow:auto}.transform-preview-actions{position:sticky;bottom:0;padding-top:10px;background:#fff;z-index:2}
+@media(max-width:800px){.transform-settings-dialog #transformRows{grid-template-columns:1fr}.transform-settings-dialog .transform-row{grid-template-columns:1fr}.transform-settings-dialog{width:95vw}.transform-preview-dialog{width:95vw}}
+
+.transform-more{padding:6px;text-align:center;color:var(--mute);font-size:10px;border-top:1px solid #dbe5f2;pointer-events:none}
 </style>
 <style>
 /* ---- board ---- */
@@ -345,7 +358,8 @@ body.playing.preview-playing #checkToggle{display:block}
   </aside>
 </main>
 <div id="toast"></div>
-<dialog id="transformDialog"><h3>🔄 Biến đổi category</h3><p class="muted">Chọn category thay thế cho từng category của level. Vị trí card và element được giữ nguyên; ảnh sẽ được bốc ngẫu nhiên từ category mới.</p><div id="transformRows"></div><div id="transformPreview"></div><div class="row" style="margin-top:8px"><button id="transformBuild" class="pri">Xem bản nháp</button><button id="transformPlay" class="pri" disabled>▶ Chơi thử bản nháp</button><button id="transformApply" class="pri" disabled>Áp dụng bản nháp</button><button id="transformClose">Đóng</button></div></dialog>
+<dialog id="transformDialog" class="transform-settings-dialog"><h3>🔄 Chỉnh sửa nhanh</h3><p class="muted">Đổi category hoặc tráo layout mà không thay đổi core puzzle và độ khó. Các thay đổi chỉ nằm trong bản nháp cho đến khi áp dụng.</p><div id="transformRows"></div><section class="transform-layout-options"><h4>Tráo layout giữ nguyên độ khó</h4><label><input type="checkbox" id="transformShuffleBoard"> Đảo vị trí các thẻ đang ở board trong từng cột <small>(không đảo stack)</small></label><label><input type="checkbox" id="transformShuffleColumns"> Đảo các cột thẻ hình <small>(đảo nguyên cột: board + stack vẫn đi cùng nhau)</small></label></section><div class="row" style="margin-top:10px"><button id="transformBuild" class="pri">Xem bản nháp</button><button id="transformClose">Đóng</button></div></dialog>
+<dialog id="transformPreviewDialog" class="transform-preview-dialog"><h3>👁 Bản nháp chỉnh sửa nhanh</h3><div id="transformPreview"></div><div class="row transform-preview-actions"><button id="transformPreviewEdit">← Chỉnh lại</button><button id="transformPreviewPlay" class="pri">▶ Chơi thử bản nháp</button><button id="transformPreviewApply" class="pri">Áp dụng bản nháp</button><button id="transformPreviewClose">Đóng</button></div></dialog>
 <script>
 /* ---- js/art-manifest.js ---- */
 /* Generated card-art lookup: category/variant -> Art path. */
@@ -1699,30 +1713,63 @@ function delLevel(i){
 </script>
 <script>
 /* ---- js/transform.js ---- */
-const transformState={mapping:new Map(),draft:null};
+const transformState={mapping:new Map(),draft:null,options:{shuffleBoard:false,shuffleColumns:false}};
 function makeTransformPicker(currentId,opts,onChange){
   const wrap=el('div','transform-picker'),input=el('input'),current=el('button','transform-current'),results=el('div','transform-results');
+  const pageSize=20;let filtered=[],cursor=0,query='';
   input.placeholder='🔎 Nhập tên nhóm...';
   const catFor=id=>catById(id)||catalogLib(id);
   const drawCurrent=id=>{const c=catFor(id),ic=c&&((paletteIcons(c)[0])||c.icons[0]);current.innerHTML=(ic?iconHtml(ic):'🖼️')+' '+esc(c?c.name:id);};
   const closeOthers=()=>document.querySelectorAll('#transformRows .transform-results').forEach(x=>{if(x!==results)x.hidden=true;});
-  const fill=()=>{results.innerHTML='';const q=input.value.trim().toLowerCase();opts.filter(o=>!q||o.name.toLowerCase().includes(q)).slice(0,60).forEach(o=>{
-    const c=catFor(o.id),ic=c&&((paletteIcons(c)[0])||c.icons[0]),b=el('button','transform-result');b.innerHTML=(ic?iconHtml(ic):'🖼️')+'<span>'+esc(o.name)+'</span>';b.onclick=()=>{drawCurrent(o.id);onChange(o.id);results.hidden=true;input.value='';closeOthers();};results.append(b);
-  });if(!results.children.length)results.append(el('div','muted','Không tìm thấy nhóm.'));};
-  drawCurrent(currentId);current.onclick=()=>{closeOthers();results.hidden=!results.hidden;if(!results.hidden){input.focus();fill();}};input.onfocus=()=>{closeOthers();results.hidden=false;fill();};input.oninput=fill;results.hidden=true;wrap.append(current,input,results);return wrap;
+  const addMore=()=>{
+    const end=Math.min(cursor+pageSize,filtered.length);
+    for(;cursor<end;cursor++){
+      const o=filtered[cursor],c=catFor(o.id),ic=c&&((paletteIcons(c)[0])||c.icons[0]);
+      const b=el('button','transform-result');b.innerHTML=(ic?iconHtml(ic):'🖼️')+'<span>'+esc(o.name)+'</span>';
+      b.onclick=()=>{drawCurrent(o.id);onChange(o.id);results.hidden=true;input.value='';closeOthers();};results.append(b);
+    }
+    const old=results.querySelector('.transform-more');if(old)old.remove();
+    if(cursor<filtered.length){
+      const more=el('div','transform-more',`Đang hiện ${cursor}/${filtered.length} nhóm · kéo xuống để tải thêm`);results.append(more);
+    }
+  };
+  const fill=()=>{
+    query=input.value.trim().toLowerCase();filtered=opts.filter(o=>!query||o.name.toLowerCase().includes(query));cursor=0;results.innerHTML='';
+    if(!filtered.length){results.append(el('div','muted','Không tìm thấy nhóm.'));return;}
+    addMore();
+  };
+  results.addEventListener('scroll',()=>{if(results.scrollTop+results.clientHeight>=results.scrollHeight-40)addMore();});
+  drawCurrent(currentId);current.onclick=()=>{closeOthers();results.hidden=!results.hidden;if(!results.hidden){input.focus();fill();}};input.onfocus=()=>{closeOthers();results.hidden=false;if(query!==input.value.trim().toLowerCase()||!results.children.length)fill();};input.oninput=fill;results.hidden=true;wrap.append(current,input,results);return wrap;
 }
-function transformCategories(){
+
+function openTransformSettings(reset=true){
   const L=cur(),cats=[...new Set(L.topics.map(t=>t.id))];
   if(!cats.length)return toast('Level chưa có category để biến đổi');
-  const opts=availablePaletteCatalog().map(c=>({id:'c'+c[0],name:c[1]}));
-  const rows=$('#transformRows');rows.innerHTML='';transformState.mapping=new Map(cats.map(id=>[id,id]));
+  const usedIds=usedPaletteIds();
+  const hasArt=id=>{const prefix=String(id)+'/';return (typeof ART_MANIFEST!=='undefined'&&Object.keys(ART_MANIFEST).some(k=>k.startsWith(prefix)))||(typeof PACK_ART!=='undefined'&&Object.keys(PACK_ART).some(k=>k.startsWith(prefix)));};
+  // Chỉ hiện các category thật sự đang dùng trong bộ level hiện tại (mặc định
+  // là 200 level) và có art trong manifest, tránh hiện nhóm chỉ có mã số.
+  const opts=(typeof CATALOG!=='undefined'?CATALOG:[])
+    .filter(c=>usedIds.has('c'+c[0])&&hasArt(c[0]))
+    .map(c=>({id:'c'+c[0],name:c[1]}));
+  const rows=$('#transformRows');rows.innerHTML='';
+  if(reset)transformState.mapping=new Map(cats.map(id=>[id,id]));
   cats.forEach(id=>{
     const cat=catById(id)||catalogLib(id),row=el('label','transform-row');row.dataset.from=id;
     const oldIcon=cat&&((paletteIcons(cat)[0])||cat.icons[0]);row.append(el('span','transform-from',`${oldIcon?iconHtml(oldIcon):'🖼️'} ${esc(cat?cat.name:id)}`));
-    row.append(makeTransformPicker(id,opts,to=>transformState.mapping.set(id,to)));rows.append(row);
+    const selected=transformState.mapping.get(id)||id;
+    row.append(makeTransformPicker(selected,opts,to=>transformState.mapping.set(id,to)));rows.append(row);
   });
-  $('#transformPreview').innerHTML='';$('#transformApply').disabled=true;$('#transformPlay').disabled=true;$('#transformDialog').showModal();
+  const sb=$('#transformShuffleBoard'),sc=$('#transformShuffleColumns');
+  if(sb)sb.checked=!!transformState.options.shuffleBoard;
+  if(sc)sc.checked=!!transformState.options.shuffleColumns;
+  $('#transformDialog').showModal();
 }
+function transformCategories(){
+  transformState.options={shuffleBoard:false,shuffleColumns:false};
+  openTransformSettings(true);
+}
+
 function transformedLevel(L,mapping){
   const out=clone(L),pools=new Map();
   const targetCat=id=>catById(id)||catalogLib(id);
@@ -1778,6 +1825,32 @@ function transformedLevel(L,mapping){
     const c=targetCat(id);
     out.topics.push({id,name:c?c.name:id,required:n});
   });
+  return applyLayoutTransforms(out,transformState.options);
+}
+function shuffleArray(a){
+  if(a.length<2)return a;
+  const before=a.slice();
+  for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
+  if(a.every((x,i)=>x===before[i]))[a[0],a[1]]=[a[1],a[0]];
+  return a;
+}
+function applyLayoutTransforms(out,options){
+  ensureEditorSlots(out);
+  const cardsCols=out.editSlots;
+  const cardCols=[0,1,3,4];
+  if(options.shuffleBoard){
+    cardCols.forEach(c=>{
+      const start=out.hiddenRows,end=Math.min(cardsCols[c].length,start+VIS);
+      const board=cardsCols[c].slice(start,end),shuffled=shuffleArray(board.slice());
+      for(let i=0;i<shuffled.length;i++)cardsCols[c][start+i]=shuffled[i];
+    });
+  }
+  if(options.shuffleColumns){
+    const order=shuffleArray(cardCols.slice());
+    const snapshot=new Map(cardCols.map(c=>[c,cardsCols[c]]));
+    cardCols.forEach((c,i)=>cardsCols[c]=snapshot.get(order[i]));
+  }
+  out.cols=cardsCols.map(col=>col.filter(Boolean));
   return out;
 }
 function renderTransformPreview(L){
@@ -1795,21 +1868,22 @@ function renderTransformPreview(L){
 }
 $('#lvTransform').onclick=transformCategories;
 $('#transformClose').onclick=()=>$('#transformDialog').close();
-$('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformApply').disabled=false;$('#transformPlay').disabled=false;}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
-$('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};
-
-$('#transformPlay').onclick=()=>{if(!transformState.draft)return;$('#transformDialog').close();mode='play';$('#tabEdit').className='';$('#tabPlay').className='on';startPlay(transformState.draft);};
+$('#transformShuffleBoard').onchange=e=>{transformState.options.shuffleBoard=e.target.checked;};
+$('#transformShuffleColumns').onchange=e=>{transformState.options.shuffleColumns=e.target.checked;};
+$('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformDialog').close();$('#transformPreviewDialog').showModal();}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
+function applyTransformDraft(){
+  if(!transformState.draft)return;
+  store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();fullRender();$('#transformPreviewDialog').close();toast('Đã áp dụng bản biến đổi');
+}
+$('#transformPreviewApply').onclick=applyTransformDraft;
+$('#transformPreviewPlay').onclick=()=>{if(!transformState.draft)return;$('#transformPreviewDialog').close();mode='play';$('#tabEdit').className='';$('#tabPlay').className='on';startPlay(transformState.draft);};
+$('#transformPreviewEdit').onclick=()=>{$('#transformPreviewDialog').close();openTransformSettings(false);};
+$('#transformPreviewClose').onclick=()=>$('#transformPreviewDialog').close();
 function returnToTransformDraft(){
   if(!transformState.draft)return;
-  clearInterval(adTimer);
-  P=null;
-  mode='edit';
-  document.body.classList.remove('playing','preview-playing');
-  fullRender();
-  $('#transformApply').disabled=false;
-  $('#transformPlay').disabled=false;
-  $('#transformDialog').showModal();
-  renderTransformPreview(transformState.draft);
+  clearInterval(adTimer);P=null;mode='edit';
+  document.body.classList.remove('playing','preview-playing');fullRender();
+  $('#transformPreviewDialog').showModal();renderTransformPreview(transformState.draft);
 }
 </script>
 <script>
