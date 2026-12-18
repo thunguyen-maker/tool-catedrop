@@ -35,11 +35,11 @@
 .phone{width:min(96vw,580px);background:#26352e;border:3px solid #14231c;border-radius:28px;box-shadow:0 18px 42px rgba(10,25,18,.35);padding:0 10px 12px}
 .phead{margin:0 -10px;background:linear-gradient(135deg,#193b2b,#2f6b4b);padding:16px 18px 10px;border-radius:24px 24px 0 0;box-shadow:0 3px 0 rgba(0,0,0,.18)}
 .phead b{font-size:14px;letter-spacing:1.6px}.pill{font-size:16px;padding:4px 24px;margin:8px 0;background:#f7f5e9;color:#1d5138;box-shadow:0 2px 0 rgba(0,0,0,.18)}
-.stackrow{height:94px;grid-template-columns:repeat(5,minmax(92px,1fr));gap:10px;width:100%;max-width:none;background:#193b2b;padding:10px 8px 12px}
+.stackrow{height:94px;grid-template-columns:repeat(5,var(--cw));gap:var(--gap);width:calc(5*var(--cw) + 4*var(--gap));max-width:none;background:#193b2b;padding:10px 0 12px}
 .stackbar{height:72px;border-radius:12px;background:linear-gradient(180deg,#347d58,#23583f);border:3px solid #75b891;box-shadow:0 4px 0 #102d20; padding:17px 12px 8px;cursor:grab}
 .stackbar:hover{background:linear-gradient(180deg,#4a986d,#2e6e4d);border-color:#d5f3df;transform:translateY(-3px) scale(1.02)}
 .stackbar:active{cursor:grabbing;transform:scale(.98)}.stackbar i{height:5px;background:rgba(235,255,242,.65)}.stackcount{top:5px;right:7px;font-size:14px;line-height:20px;padding:0 7px;background:#102d20;border:1px solid #aee1c1}
 .pgrid{background:#f5f1e6;border-radius:16px;padding:18px 12px 10px;box-shadow:0 6px 18px rgba(0,0,0,.22);grid-template-columns:repeat(5,var(--cw));gap:var(--gap)}
 .pgrid .cell.card{box-shadow:0 4px 0 rgba(0,0,0,.2);border-color:#d4cdbd}.pfoot{padding:10px 0 12px}.pfoot .slotsrow{background:#f5f1e6;border-radius:14px;padding:10px 8px;margin-top:10px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
 .ptools{margin-top:12px}.ptools button{background:#edf5ef;border-color:#b4cdbb;color:#193b2b;font-weight:700}.ptools button:hover{background:#fff}
-@media (max-width:620px){.phone{width:calc(100vw - 18px);padding-left:6px;padding-right:6px}.phead{margin-left:-6px;margin-right:-6px}.stackrow{gap:5px;padding-left:4px;padding-right:4px}.stackbar{padding-left:6px;padding-right:6px}.pgrid{padding-left:4px;padding-right:4px}}
+@media (max-width:620px){.phone{width:calc(100vw - 18px);padding-left:6px;padding-right:6px}.phead{margin-left:-6px;margin-right:-6px}.stackrow{gap:var(--gap);padding-left:0;padding-right:0}.stackbar{padding-left:6px;padding-right:6px}.pgrid{padding-left:4px;padding-right:4px}}
