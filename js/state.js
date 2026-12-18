@@ -1,11 +1,15 @@
 /* ================= state ================= */
-const LS='cardsort-level-tool-v1';
-let store={levels:[],cur:0,lib:[],art:{}};
+/* Khóa lưu mới (v2). Khóa cũ v1 có thể còn dữ liệu từ bản prototype / bản chuyển đổi cũ (thẻ là emoji) – nhất là khi mở index.html
+ * trực tiếp (file://): mọi trang file:// dùng chung 1 localStorage. Dữ liệu v1 chỉ được dùng lại nếu thẻ Catedrop là ảnh thật; không bị xóa. */
+const LS='catedrop-level-tool-v2', LS_OLD='cardsort-level-tool-v1';
+let loadNote='';
+let store={levels:[],cur:0,lib:[]};
+let emptyLevel=null;
 let mode='edit', tool='brush', brush={topic:'c1009',icon:'img:1009/0'}, lastSolve=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
-const cur=()=>store.levels[store.cur];
+const cur=()=>store.levels[store.cur]||(emptyLevel||(emptyLevel=newLevel('Chưa mở level')));
 const catById=id=>store.lib.find(c=>c.id===id);
 const catColor=id=>(catById(id)||{color:'#888'}).color;
 const clone=o=>JSON.parse(JSON.stringify(o));
@@ -16,25 +20,29 @@ function splitEmoji(s){s=s.trim();if(!s)return[];if(window.Intl&&Intl.Segmenter)
 function newLevel(name){return{name:name||'Level',moves:40,waitSlots:3,adSlots:2,hiddenRows:3,
   topics:[{id:'c1009',name:'Flower',required:6},{id:'c195',name:'Babies',required:4},{id:'c413',name:'Baby Items',required:6}],
   cols:[[],[],[],[],[]]};}
-function save(){try{localStorage.setItem(LS,JSON.stringify(store));}catch(e){}}
+// localStorage chỉ chứa ~5 MB: nếu ghi lỗi (thường do quá nhiều level) thì báo ra thay vì im lặng mất dữ liệu khi tải lại trang
+let saveWarned=false;
+function save(){try{localStorage.setItem(LS,JSON.stringify(store));saveWarned=false;}
+  catch(e){console.warn('save',e);if(!saveWarned){saveWarned=true;toast('⚠ Không lưu được vào trình duyệt ('+(e.name||'lỗi')+') – level sẽ mất khi tải lại trang. Hãy Xuất ra file hoặc bớt level.');}}}
 // Dữ liệu cũ có thể còn thẻ trong cột chủ đề -> chuyển sang các cột khác còn chỗ.
 function migrateLevel(L){
   if(L.adSlots===undefined)L.adSlots=2;
   const moved=L.cols[TCOL].splice(0);
   moved.forEach(k=>{const c=[0,1,3,4].filter(c=>L.cols[c].length<capOf(L,c)).sort((a,b)=>L.cols[a].length-L.cols[b].length)[0];if(c!==undefined)L.cols[c].unshift(k);});
 }
+const isCatId=id=>/^c-?\d+$/.test(String(id));
+// dữ liệu dùng được: có level, có lib, không phải toàn chủ đề emoji, và mọi thẻ thuộc nhóm Catedrop đều là ảnh ("img:...")
+function usableStore(s){
+  if(!(s&&Array.isArray(s.levels)&&s.levels.length&&s.lib))return false;
+  if(s.levels.every(L=>L.topics.length&&!L.topics.some(t=>isCatId(t.id))))return false;
+  return s.levels.every(L=>(L.cols||[]).flat().every(k=>!isCatId(k.topic)||String(k.icon).startsWith('img:')));
+}
+function readLS(k){try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;}}
 function load(){
-  try{const s=JSON.parse(localStorage.getItem(LS));
-    const isCat=id=>/^c-?\d+$/.test(String(id));
-    // dữ liệu cũ toàn chủ đề emoji tự tạo -> bỏ, bắt đầu lại với chủ đề Catedrop
-    const old=s&&s.levels&&s.levels.length&&s.levels.every(L=>L.topics.length&&!L.topics.some(t=>isCat(t.id)));
-    if(s&&s.levels&&s.levels.length&&s.lib&&!old){store=s;store.art=store.art||{};store.cur=clamp(store.cur|0,0,s.levels.length-1);store.levels.forEach(migrateLevel);
-      const used=new Set();store.levels.forEach(L=>{L.topics.forEach(t=>used.add(t.id));L.cols.flat().forEach(k=>used.add(k.topic));});
-      store.lib=store.lib.filter(c=>c.custom||isCat(c.id)||used.has(c.id));return;}}catch(e){}
-  store={levels:[],cur:0,lib:clone(DEFAULT_LIB),art:{}};
-  const L=newLevel('Level 1');L.topics.forEach(t=>catalogLib(t.id));
-  store.levels.push(L);
-  const r=generateLevel(L,'normal');if(!r.error){L.cols=r.cols;if(r.solve)L.moves=r.solve.minMoves+6;}
+  // Không tự mở lại bộ level trong localStorage sau khi reload.
+  // Người dùng chủ động bấm “Mở nhanh level” để nạp Levels + Art.
+  store={levels:[],cur:0,lib:clone(DEFAULT_LIB)};
+  emptyLevel=null;loadNote='';
 }
 
 

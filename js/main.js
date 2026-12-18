@@ -11,17 +11,48 @@ $('#toolBrush').onclick=()=>{tool='brush';renderPalette();};
 $('#toolErase').onclick=()=>{tool='erase';renderPalette();};
 $('#lvAdd').onclick=()=>{store.levels.push(newLevel('Level '+(store.levels.length+1)));store.cur=store.levels.length-1;lastSolve=null;save();fullRender();};
 $('#lvDup').onclick=()=>{const c=clone(cur());c.name+=' (copy)';store.levels.splice(store.cur+1,0,c);store.cur++;lastSolve=null;save();fullRender();};
-$('#btnExport').onclick=()=>download(`level_${String(store.cur+1).padStart(3,'0')}.json`,JSON.stringify(exportLevel(cur(),store.cur),null,2));
-$('#btnExportAll').onclick=()=>download('levels.json',JSON.stringify({game:'card-sort',version:1,levels:store.levels.map(exportLevel)},null,2));
+$('#lvOpen').onclick=importLevelFolder;
+$('#btnSaveFile').onclick=saveCurrentFile;
+$('#btnExport').onclick=()=>exportJson(`level_${String(store.cur+1).padStart(4,'0')}.json`,JSON.stringify(exportLevel(cur(),store.cur),null,2));
+$('#btnExportAll').onclick=async()=>{
+  const levels=store.levels.map(exportLevel);
+  if(levelsDirHandle){
+    let ok=0;for(let i=0;i<levels.length;i++)if(await writeLevelsFile(`level_${String(i+1).padStart(4,'0')}.json`,JSON.stringify(levels[i],null,2)))ok++;
+    if(ok===levels.length)toast(`Đã xuất ${ok} level vào thư mục Levels`);
+  }else exportJson('levels.json',JSON.stringify({game:'card-sort',version:1,levels},null,2));
+};
 $('#btnImport').onclick=()=>$('#file').click();
-$('#file').onchange=async e=>{const fl=[...e.target.files];e.target.value='';if(!fl.length)return;
-  try{const arr=[];
-    for(const f of fl.sort((x,y)=>x.name.localeCompare(y.name,undefined,{numeric:true}))){
-      const d=JSON.parse(await f.text());const part=Array.isArray(d)?d:Array.isArray(d.levels)?d.levels:[d];
-      part.forEach(x=>{if(x&&(isCatedrop(x)||Array.isArray(x.topics)||Array.isArray(x.columns)))arr.push(x);});}   // bỏ qua file lạ (vd index.json)
-    if(!arr.length)throw new Error('không thấy level nào trong file đã chọn');
-    const ls=arr.map(importLevel);const first=store.levels.length;ls.forEach(l=>store.levels.push(l));store.cur=first;lastSolve=null;save();fullRender();toast(`Đã nhập ${ls.length} level`);}
-  catch(err){toast('Lỗi nhập: '+err.message);}};
+$('#file').onchange=e=>{const fl=[...e.target.files];e.target.value='';importFiles(fl,true);};
+$('#dir').onchange=e=>{const fl=[...e.target.files];e.target.value='';importFiles(fl,true);};
+/* Nhập danh sách file (chọn file lẻ hoặc cả thư mục). File .json không phải level (index.json, card_manifest.json…) bị bỏ qua.
+ * Ảnh .png/.webp/.jpg đi kèm (thư mục Art/ của gói) được dùng cho thẻ có trường "art" trùng đường dẫn. */
+async function importFiles(fl,replace=true){
+  if(!fl.length)return;
+  const hasLevelsFolder=fl.some(f=>/(^|\/)Levels\//i.test('/'+filePath(f)));
+  const jsons=fl.filter(f=>/\.json$/i.test(f.name)&&(!hasLevelsFolder||/(^|\/)Levels\//i.test('/'+filePath(f)))).sort((x,y)=>filePath(x).localeCompare(filePath(y),undefined,{numeric:true}));
+  const imgs=new Map();   // mọi đuôi đường dẫn (theo ranh giới thư mục) -> File
+  fl.filter(f=>/\.(png|webp|jpe?g)$/i.test(f.name)&&/(^|\/)Art\//i.test('/'+filePath(f))).forEach(f=>{const s=filePath(f).split('/');for(let i=0;i<s.length;i++)imgs.set(s.slice(i).join('/').toLowerCase(),f);});
+  const arr=[],bad=[];
+  for(const f of jsons){
+    try{const d=JSON.parse(await f.text());const part=Array.isArray(d)?d:Array.isArray(d.levels)?d.levels:[d];
+      part.forEach(x=>{if(x&&(isCatedrop(x)||Array.isArray(x.topics)||Array.isArray(x.columns)))arr.push({data:x,handle:part.length===1?f.__levelHandle:null});});}
+    catch(err){bad.push(f.name);}
+  }
+  if(!arr.length)return toast(jsons.length?'Không thấy level nào trong các file đã chọn':'Không có file .json nào trong lựa chọn');
+  let art=0;
+  arr.forEach(({data:x})=>{if(!isCatedrop(x))return;
+    [...x.board_top_down.flat(),...x.reserve_columns.flat()].forEach(c=>{
+      if(c&&c.type==='card'&&c.art){const key=c.category+'/'+c.variant,f=imgs.get(String(c.art).toLowerCase());
+        if(f&&!PACK_ART[key]){PACK_ART[key]=URL.createObjectURL(f);art++;}}});});
+  try{
+    const parsed=arr.map(({data,handle})=>({level:importLevel(data),handle}));
+    if(replace){store.levels=[];store.cur=0;levelFileHandles=new WeakMap();}
+    const first=store.levels.length;
+    parsed.forEach(({level,handle})=>{store.levels.push(level);if(handle)levelFileHandles.set(level,handle);});
+    store.cur=first;lastSolve=null;save();fullRender();
+    toast(`Đã nhập ${parsed.length} level · đã xóa danh sách cũ`+(art?` · ${art} ảnh từ thư mục Art`:'')+(bad.length?` · ${bad.length} file lỗi`:''));
+  }catch(err){toast('Lỗi nhập: '+err.message);}
+}
 $('#jsonApply').onclick=()=>{try{const d=JSON.parse($('#json').value);const L=importLevel(Array.isArray(d)?d[0]:Array.isArray(d.levels)?d.levels[0]:d);store.levels[store.cur]=L;lastSolve=null;save();$('#json').blur();fullRender();toast('Đã áp dụng JSON');}catch(err){toast('JSON lỗi: '+err.message);}};
 $('#jsonCopy').onclick=()=>copyText($('#json').value);
 $('#json').onblur=renderJSON;
@@ -39,4 +70,4 @@ $('#btnGen').onclick=()=>{
 $('#btnShuffle').onclick=()=>{const L=cur();const lens=L.cols.map(c=>c.length);const all=shuffle(L.cols.flat());let p=0;L.cols=lens.map(n=>{const a=all.slice(p,p+n);p+=n;return a;});changed();};
 $('#btnClear').onclick=()=>{if(!confirm('Xóa toàn bộ thẻ trên bàn?'))return;cur().cols=[[],[],[],[],[]];changed();};
 
-load();bindSettings();fullRender();
+load();bindSettings();fullRender();if(loadNote)setTimeout(()=>toast(loadNote),300);

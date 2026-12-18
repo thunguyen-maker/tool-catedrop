@@ -14,14 +14,17 @@
   <h1>🃏 Card Sort · Level Editor</h1>
   <div class="tabs"><button id="tabEdit" class="on">✏️ Chỉnh sửa</button><button id="tabPlay">▶ Chơi thử</button></div>
   <div class="spacer"></div>
-  <button id="btnImport">📂 Nhập JSON</button>
+  <button id="btnImport" title="Chọn 1 hoặc nhiều file .json">📂 Nhập JSON</button>
+  <button id="btnSaveFile" title="Ghi đè file gốc của level đang chọn" >💾 Lưu file</button>
   <button id="btnExport" class="pri">⬇ Xuất level này</button>
   <button id="btnExportAll">⬇ Xuất tất cả</button>
   <input type="file" id="file" accept=".json,application/json" multiple hidden>
+  <input type="file" id="dir" webkitdirectory multiple hidden>
 </header>
 <main>
   <aside id="left">
     <div class="row" style="margin-bottom:8px"><button id="lvAdd" class="pri sm">+ Level mới</button><button id="lvDup" class="sm">Nhân bản</button></div>
+    <button id="lvOpen" class="pri" title="Chọn thư mục dự án có Levels và Art, hoặc chọn thẳng thư mục Levels">📁 Mở nhanh level</button>
     <div id="levels"></div>
     <p class="muted">Tự động lưu vào trình duyệt (localStorage). Nhớ <b>Xuất</b> JSON để lưu thành file.</p>
   </aside>

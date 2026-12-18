@@ -1,6 +1,7 @@
 /* ================= level list ================= */
 function renderLevels(){
   const box=$('#levels');box.innerHTML='';
+  if(!store.levels.length){box.append(el('div','muted','Chưa mở level nào. Bấm “Mở nhanh level” để nạp bộ level.'));return;}
   store.levels.forEach((L,i)=>{
     const d=el('div','lv'+(i===store.cur?' on':''));
     d.innerHTML=`<span class="n">${i+1}</span><span class="t">${esc(L.name)}</span>`;

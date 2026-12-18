@@ -7,11 +7,14 @@ const isCatedrop=o=>!!(o&&typeof o==='object'&&Array.isArray(o.board_top_down));
 function catedropToLevel(j){
   const col=[];(j.board_top_down||[]).forEach(r=>{const x=r[TCOL];if(x&&x.type==='collector')col.push(x);});
   ((j.reserve_columns||[])[TCOL]||[]).forEach(x=>{if(x&&x.type==='collector')col.push(x);});
-  const topics=col.filter(c=>c.need>0).map(c=>({id:'c'+c.category,name:c.name,required:c.need}));
+  // collector flag=4 (GimmickType.Key) -> chủ đề mang chìa, extra = màu
+  const topics=col.filter(c=>c.need>0).map(c=>{const t={id:'c'+c.category,name:c.name,required:c.need};if(+c.flag===4)t.key=lockIdx(+c.extra||0);return t;});
   const columns=[];let total=0;
   for(let c=0;c<COLS;c++){
     const cards=c===TCOL?[]:[...((j.reserve_columns||[])[c]||[]),...(j.board_top_down||[]).map(r=>r[c])]
-      .filter(x=>x&&x.type==='card').map(x=>{const o={topic:'c'+x.category,icon:`img:${x.category}/${x.variant}`};if(x.flag===1)o.element='mystery';return o;});
+      .filter(x=>x&&x.type==='card').map(x=>{const o={topic:'c'+x.category,icon:`img:${x.category}/${x.variant}`};if(x.art)o.art=x.art;const f=+x.flag;
+        // flag = GimmickType: 1 Question · 2 Ice (extra = số đếm) · 3 Lock (extra = màu)
+        if(f===1)o.element='mystery';else if(f===2)setElement(o,'ice',clamp(+x.extra||3,1,30));else if(f===3)setElement(o,'lock',lockIdx(+x.extra||0));return o;});
     total+=cards.length;columns.push({column:c,faceDown:Math.max(0,cards.length-VIS),cards});
   }
   return{level:j.order||j.stage_id,name:'Catedrop '+(j.order||j.stage_id||''),moves:Math.max(30,total*2),waitSlots:3,adSlots:2,

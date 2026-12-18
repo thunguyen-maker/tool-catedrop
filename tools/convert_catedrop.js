@@ -7,7 +7,8 @@
 //  - reserve_columns[c]: thẻ úp của cột c (trên -> dưới), nằm phía trên các thẻ trên bàn.
 //    reserve_columns[2]: các collector xếp hàng chờ (chủ đề #4, #5...).
 //  - card{category,variant} -> icon "img:<category>/<variant>" (ảnh assets/cards/<category>/<variant>.webp).
-//  - card flag=1 -> element "mystery" (thẻ "?"). collector need=0 -> bỏ qua.
+//  - flag = GimmickType: card 1 -> "mystery" (thẻ "?"), 2 -> "ice" (count = extra), 3 -> "lock" (color = extra);
+//    collector 4 -> chủ đề mang chìa (key = extra). collector need=0 -> bỏ qua.
 //  - move_count gốc = 0 (không giới hạn) -> đặt số lượt = 2 x số thẻ.
 const fs = require('fs'), path = require('path');
 const dir = process.argv[2];
@@ -15,14 +16,16 @@ if (!dir) { console.error('Thiếu đường dẫn thư mục levels_out'); proc
 const files = fs.readdirSync(path.join(dir, 'levels')).filter(f => /^level_\d+\.json$/.test(f)).sort();
 const from = +process.argv[3] || 1, to = +process.argv[4] || files.length;
 
-const card = x => { const o = { topic: 'c' + x.category, icon: `img:${x.category}/${x.variant}` }; if (x.flag === 1) o.element = 'mystery'; return o; };
+const card = x => { const o = { topic: 'c' + x.category, icon: `img:${x.category}/${x.variant}` }; const f = +x.flag, e = +x.extra || 0;
+  if (f === 1) o.element = 'mystery'; else if (f === 2) { o.element = 'ice'; o.count = Math.max(1, e || 3); } else if (f === 3) { o.element = 'lock'; o.color = e; }
+  return o; };
 const out = [];
 for (let n = from; n <= to && n <= files.length; n++) {
   const j = JSON.parse(fs.readFileSync(path.join(dir, 'levels', files[n - 1]), 'utf8'));
   const collectors = [];
   j.board_top_down.forEach(r => { const x = r[2]; if (x && x.type === 'collector') collectors.push(x); });
   (j.reserve_columns[2] || []).forEach(x => { if (x.type === 'collector') collectors.push(x); });
-  const topics = collectors.filter(c => c.need > 0).map(c => ({ id: 'c' + c.category, name: c.name, required: c.need }));
+  const topics = collectors.filter(c => c.need > 0).map(c => { const t = { id: 'c' + c.category, name: c.name, required: c.need }; if (+c.flag === 4) t.key = +c.extra || 0; return t; });
   const columns = [];
   let total = 0;
   for (let c = 0; c < 5; c++) {

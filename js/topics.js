@@ -21,7 +21,12 @@ function renderTopics(){
     const nm=el('input');nm.value=t.name;nm.title='Tên hiển thị';nm.style.gridColumn='2/4';nm.oninput=()=>{t.name=nm.value;changed();};
     row.append(dot,sel,rq,ops);
     // dòng tên + nút
-    const r2=el('div');r2.style.cssText='grid-column:1/-1;display:flex;gap:6px';nm.style.flex='1';r2.append(nm,ops);
+    // Chìa (Key): hoàn thành chủ đề này -> mở mọi ổ khóa cùng màu
+    const ks=document.createElement('select');ks.title='Chìa khóa: hoàn thành chủ đề này sẽ mở mọi ổ khóa cùng màu';ks.className='keysel';
+    ks.add(new Option('🔑 —',''));LOCK_COLORS.forEach((c,k)=>ks.add(new Option('🔑 '+c[0],k)));
+    ks.value=hasKey(t)?String(lockIdx(t.key)):'';const paintKs=()=>{ks.style.borderColor=hasKey(t)?lockHex(t.key):'';ks.style.borderWidth=hasKey(t)?'2px':'';};paintKs();
+    ks.onchange=()=>{if(ks.value==='')delete t.key;else t.key=+ks.value;paintKs();changed();};
+    const r2=el('div');r2.style.cssText='grid-column:1/-1;display:flex;gap:6px';nm.style.flex='1';r2.append(nm,ks,ops);
     row.innerHTML='';row.append(el('span','badge',i<MAX_ACTIVE?`#${i+1} · hiện từ đầu`:`#${i+1} · hàng chờ`),dot,sel,rq,r2);
     box.append(row);
   });

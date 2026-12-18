@@ -1,13 +1,14 @@
 /* ================= editor board ================= */
 function changed(){lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
-function topicTileHtml(L,t,cnt){const cat=catById(t.id);return `<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
+const hasKey=t=>!!t&&t.key!==undefined&&t.key!==null&&t.key!=='';
+function topicTileHtml(L,t,cnt){const cat=catById(t.id);return (hasKey(t)?`<span class="g-key" title="Chìa ${lockName(t.key)}">${gimg('key','',tint(t.key))}</span>`:'')+`<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
 function cardCell(L,c,d,hidden){
   const loc=locate(L,c,d),card=loc.i>=0?L.cols[c][loc.i]:null;
   const e=el('div','cell '+(hidden?'hcell ':'')+(card?'card':'empty'));
   e.dataset.c=c;e.dataset.d=d;e.dataset.i=loc.i;
   if(card){e.draggable=true;const d=elementOf(card);
-    e.innerHTML=`<span class="ic">${iconHtml(card.icon)}</span><i class="dot" style="background:${catColor(card.topic)}"></i>`+(d?`<i class="elb">${d.badge}</i>`:'');
-    if(d)e.classList.add('el-'+d.id);e.title=card.topic+(d?` · ${d.name}`:'');}
+    e.innerHTML=`<span class="ic">${iconHtml(card.icon,card.art)}</span>`+(d&&d.overlay&&!hidden?`<span class="g-ov g-${d.id}">${d.overlay(card)}</span>`:'')+`<i class="dot" style="background:${catColor(card.topic)}"></i>`+elementBadgeHtml(card);
+    if(d)e.classList.add('el-'+d.id);e.title=card.topic+(d?` · ${d.name}`+(d.param?(d.param.colors?' '+lockName(card.color):' '+card.count):''):'');}
   return e;
 }
 // Ô trong vùng bài úp của cột giữa: chủ đề đang chờ. Hàng sát dưới = chủ đề #4, lên trên = #5, #6…
@@ -17,6 +18,7 @@ function queueCell(L,r,H){
   const cat=catById(t.id);
   const e=el('div','cell hcell qtile',`<span>${iconHtml(cat&&cat.icons[0]||'❓')}</span><b>${esc(t.name)}</b><i class="qn">#${MAX_ACTIVE+k+1}</i>`);
   e.title=`Chủ đề #${MAX_ACTIVE+k+1}: ${t.name} (${t.required} thẻ)`;
+  if(hasKey(t))e.insertAdjacentHTML('beforeend',`<span class="g-key qk">${gimg('key','',tint(t.key))}</span>`);
   if(r===0&&q.length>H)e.insertAdjacentHTML('beforeend',`<em class="more" title="Còn ${q.length-H} chủ đề nữa trong hàng chờ">+${q.length-H}</em>`);
   return e;
 }
@@ -60,12 +62,13 @@ function paint(c,d,forceErase){
   if(tool==='erase'||forceErase){if(loc.i<0)return;col.splice(loc.i,1);}
   else if(tool==='mark'){                       // gắn / gỡ element lên thẻ có sẵn
     if(loc.i<0)return;const k=col[loc.i];
-    if(k.element&&k.element===brush.element||!brush.element)delete k.element;else k.element=brush.element;
+    const d=ELEMENTS[brush.element],same=k.element===brush.element&&(!d||!d.param||k[d.param.key]===brushParam());
+    if(same||!brush.element)setElement(k,null);else setElement(k,brush.element,brushParam());
   }
   else{
     const dupe=L.cols.some((cl,ci)=>cl.some((x,xi)=>x.icon===brush.icon&&!(ci===c&&xi===loc.i)));
     if(dupe)return toast(`Icon ${brush.icon} đã có trên bàn – mỗi icon chỉ được dùng 1 thẻ`);
-    const k={topic:brush.topic,icon:brush.icon};if(brush.element)k.element=brush.element;if(loc.i>=0)col[loc.i]=k;else if(col.length<capOf(L,c))col.unshift(k);else return;}
+    const k={topic:brush.topic,icon:brush.icon};if(brush.element)setElement(k,brush.element,brushParam());if(loc.i>=0)col[loc.i]=k;else if(col.length<capOf(L,c))col.unshift(k);else return;}
   changed();
 }
 function moveCard(sc,si,tc,td){

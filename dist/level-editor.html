@@ -161,6 +161,47 @@ body.playing .editonly{display:none}
 .edit .cell.card.el-mystery{outline:2px dashed #15171c;outline-offset:-5px}
 .elb{position:absolute;left:3px;top:2px;font-size:13px;line-height:1;background:#15171c;color:#fff;border-radius:50%;width:18px;height:18px;display:grid;place-items:center;font-weight:900}
 .hcell .elb{width:13px;height:13px;font-size:9px;left:2px;top:1px}
+
+/* ---- Gimmick overlay chung (băng / xích + ổ khóa) ---- */
+.cell .g-ov{position:absolute;inset:0;pointer-events:none;border-radius:inherit;overflow:visible}
+.cell.card.gl{cursor:not-allowed}
+/* Băng: phủ kín thẻ, số đếm trên badge (ice_count_badge) */
+.g-ov .g-ice{position:absolute;inset:-2px;width:calc(100% + 4px);height:calc(100% + 4px);border-radius:11px;opacity:.88}
+.g-ov .g-cnt{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);min-width:30px;padding:0 6px;height:20px;line-height:20px;
+  background:url(../assets/gimmick/ice_count_badge.png) center/100% 100% no-repeat;color:#fff;font:900 15px/20px system-ui,sans-serif;text-align:center;
+  -webkit-text-stroke:3px #2b7fd0;paint-order:stroke fill}
+.cell.g-tick .g-cnt{animation:gtick .35s}
+@keyframes gtick{0%{transform:translateX(-50%) scale(1)}40%{transform:translateX(-50%) scale(1.45)}100%{transform:translateX(-50%) scale(1)}}
+.cell.g-tick .g-ice{animation:gcrack .3s}
+@keyframes gcrack{30%{transform:translate(-2px,1px)}60%{transform:translate(2px,-1px)}}
+/* Băng vỡ: lớp băng mờ dần + 4 mảnh văng ra */
+.g-break .g-ice{animation:gbreak .35s forwards}
+@keyframes gbreak{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.15)}}
+.g-break .g-shard{position:absolute;left:50%;top:50%;width:46%;margin:-23% 0 0 -23%;opacity:0;animation:gshard .55s ease-out forwards}
+.g-shard.s1{--dx:-70%;--dy:-80%;--r:-160deg}.g-shard.s2{--dx:80%;--dy:-70%;--r:150deg}
+.g-shard.s3{--dx:-80%;--dy:75%;--r:-120deg}.g-shard.s4{--dx:75%;--dy:85%;--r:170deg}
+@keyframes gshard{0%{opacity:1;transform:translate(0,0) scale(.6) rotate(0)}100%{opacity:0;transform:translate(calc(var(--dx)*2),calc(var(--dy)*2 + 40%)) scale(1) rotate(var(--r))}}
+/* Khóa: xích chéo + ổ khóa màu ở giữa */
+.g-ov .g-chain{position:absolute;left:-6%;top:-4%;width:112%;height:108%;object-fit:fill}
+.g-ov .g-lock{position:absolute;left:50%;top:50%;width:52%;transform:translate(-50%,-50%)}
+.g-opening .g-chain{animation:gchain .6s ease-in forwards}
+.g-opening .g-lock{animation:glock .6s forwards}
+@keyframes gchain{0%{transform:none;opacity:1}100%{transform:translateY(55%) rotate(8deg);opacity:0}}
+@keyframes glock{0%{transform:translate(-50%,-50%) scale(1)}25%{transform:translate(-50%,-50%) scale(1.3)}100%{transform:translate(-50%,-30%) scale(.7);opacity:0}}
+.g-flykey{position:fixed;z-index:120;pointer-events:none;object-fit:contain;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+/* Chìa trên ô chủ đề */
+.tile .g-key{position:absolute;right:2px;top:2px;width:24px;height:24px;transform:rotate(-35deg);pointer-events:none}
+.tile .g-key img,.qtile .g-key img{width:100%;height:100%;object-fit:contain}
+.qtile .g-key.qk{position:absolute;left:-6px;top:-7px;width:16px;height:16px;transform:rotate(-35deg)}
+/* editor: huy hiệu element */
+.elb.el-ice{width:auto;border-radius:9px;padding:0 4px;background:#2b7fd0;font-size:11px}
+.elb.el-lock{border:1.5px solid #fff}
+.edit .cell.card.el-ice .g-ice{opacity:.6}
+.edit .cell.card.el-lock .g-chain{opacity:.75}
+.elparam{gap:3px;align-items:center;font-size:12px;margin-left:4px}
+.swatch{width:20px;height:20px;padding:0;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #9aa}
+.swatch.on{box-shadow:0 0 0 2px #1c2a45}
+.keysel{max-width:96px}
 </style>
 </head>
 <body>
@@ -168,14 +209,17 @@ body.playing .editonly{display:none}
   <h1>🃏 Card Sort · Level Editor</h1>
   <div class="tabs"><button id="tabEdit" class="on">✏️ Chỉnh sửa</button><button id="tabPlay">▶ Chơi thử</button></div>
   <div class="spacer"></div>
-  <button id="btnImport">📂 Nhập JSON</button>
+  <button id="btnImport" title="Chọn 1 hoặc nhiều file .json">📂 Nhập JSON</button>
+  <button id="btnSaveFile" title="Ghi đè file gốc của level đang chọn" >💾 Lưu file</button>
   <button id="btnExport" class="pri">⬇ Xuất level này</button>
   <button id="btnExportAll">⬇ Xuất tất cả</button>
   <input type="file" id="file" accept=".json,application/json" multiple hidden>
+  <input type="file" id="dir" webkitdirectory multiple hidden>
 </header>
 <main>
   <aside id="left">
     <div class="row" style="margin-bottom:8px"><button id="lvAdd" class="pri sm">+ Level mới</button><button id="lvDup" class="sm">Nhân bản</button></div>
+    <button id="lvOpen" class="pri" title="Chọn thư mục dự án có Levels và Art, hoặc chọn thẳng thư mục Levels">📁 Mở nhanh level</button>
     <div id="levels"></div>
     <p class="muted">Tự động lưu vào trình duyệt (localStorage). Nhớ <b>Xuất</b> JSON để lưu thành file.</p>
   </aside>
@@ -225,45 +269,101 @@ const COLS=5, VIS=4, TOPIC_ROWS=3, TCOL=2, MAX_ACTIVE=3;
 const visOf=c=>c===TCOL?0:VIS;      // số hàng thẻ nhìn thấy của mỗi cột
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 
-/* Icon dạng ảnh: "img:<nhóm>/<số>" -> assets/cards/<nhóm>/<số>.webp (ảnh thẻ của game Catedrop). Icon khác = emoji/text. */
-const ART_BASE=(location.pathname.includes('/dist/')?'../':'')+'assets/cards/';
-function iconHtml(ic){ic=String(ic==null?'':ic);
-  if(ic.startsWith('img:'))return '<img class="aimg" draggable="false" alt="" src="'+((typeof store!=='undefined'&&store.art&&store.art[ic.slice(4)])||ART_BASE+ic.slice(4)+'.webp')+'" onerror="this.replaceWith(Object.assign(document.createElement(\'b\'),{className:\'noimg\',textContent:\''+ic.slice(4).split('/')[1]+'\'}))">';
+/* Icon dạng ảnh: "img:<nhóm>/<số>" -> ảnh tương ứng trong thư mục Art của bộ level. */
+// Ảnh thẻ chỉ được nạp từ thư mục Art khi nhập bộ level.
+const PACK_ART={};
+function iconHtml(ic,art){ic=String(ic==null?'':ic);
+  if(ic.startsWith('img:')){const key=ic.slice(4),raw=PACK_ART[key]||art,src=raw&&String(raw).startsWith('Art/')?((location.pathname.includes('/dist/')?'../':'')+raw):raw;
+    return src?'<img class="aimg" draggable="false" alt="" src="'+src+'">':'<b class="noimg">'+esc(key.split('/')[1]||'?')+'</b>';}
   return esc(ic);}
 </script>
 <script>
 /* ---- js/elements.js ---- */
-/* ================= ELEMENTS =================
- * Các "element" đặc biệt gắn lên 1 lá bài. Mỗi thẻ trong level có thể có thêm  { "element": "<id>" }.
+/* ================= ELEMENTS (gimmick) =================
+ * Các "element" đặc biệt gắn lên 1 lá bài: { "element": "<id>", ...tham số }.
  * File này là nơi duy nhất khai báo element -> muốn thêm element mới, thêm 1 mục vào ELEMENTS
  * (rồi nếu luật của nó ảnh hưởng tới việc giải level thì sửa solver.js cho khớp).
  *
- * Hiện có:
- *   mystery  – Thẻ bí ẩn "?": hiện thẻ đen có dấu ?, không thấy icon, không kéo được.
- *              Chỉ mở ra (thành thẻ thường) khi người chơi kéo ĐÚNG một lá bài KỀ SÁT nó
- *              (trên / dưới / trái / phải, không tính chéo) vào đúng chủ đề.
+ * Luật lấy theo game gốc (GDD sheet Element + metadata GimmickType/BoardVM + video hướng dẫn):
+ *   mystery – Thẻ bí ẩn "?" (flag=1): thẻ đen, không kéo được. Lật khi kéo ĐÚNG 1 thẻ KỀ SÁT
+ *             (trên/dưới/trái/phải) vào chủ đề.
+ *   ice     – Băng (flag=2, extra = số đếm): thẻ phủ băng có số, không kéo được. Mỗi lượt di chuyển
+ *             (thẻ vào chủ đề hoặc xuống ô chờ) giảm 1 trên MỌI thẻ băng đang nằm trên bàn;
+ *             về 0 băng vỡ thành 4 mảnh và thẻ dùng được.        JSON: { "element":"ice", "count":3 }
+ *   lock    – Khóa (flag=3, extra = màu): thẻ bị xích + ổ khóa màu, không kéo được. Mở khi chủ đề mang
+ *             CHÌA cùng màu được hoàn thành: chìa bay tới mọi ổ cùng màu (kể cả thẻ còn úp), xích rơi.
+ *             Ổ không còn chìa nào cùng màu (chủ đề mang chìa đã xong / không có) tự mở để tránh kẹt.
+ *                                                                  JSON: { "element":"lock", "color":0 }
+ *   Chìa (Key, flag=4 trên ô collector) gắn lên CHỦ ĐỀ:            JSON topic: { ..., "key":0 }
  *
- * Trường của mỗi element:
- *   name, badge      : tên + biểu tượng hiển thị trong editor
- *   locked(card)     : true => thẻ đang bị khóa (không kéo được, ẩn icon)
- *   faceHtml(card)   : HTML mặt thẻ khi đang khóa (màn chơi)
- *   revealOnNeighborScored : true => mở khóa khi thẻ kề bên được xếp đúng chủ đề
+ * Trạng thái lúc chơi (không xuất ra JSON): revealed (mystery), n (số băng còn lại), open (đã mở khóa).
  */
+const GIM_BASE=(location.pathname.includes('/dist/')?'../':'')+'assets/gimmick/';
+const gimg=(f,cls,extra)=>`<img class="${cls}" draggable="false" alt="" src="${GIM_BASE}${f}.png"${extra||''}>`;
+// Màu ổ khóa / chìa theo colorId (bảng màu thật nằm trên server – GimmickColor; đây là bảng mô phỏng)
+const LOCK_COLORS=[['Đỏ','#ff4d4d'],['Xanh dương','#3f86ff'],['Xanh lá','#2fbf55'],['Vàng','#ffc21a'],['Tím','#a35cff'],['Cam','#ff8a1f'],['Hồng','#ff5fb4'],['Ngọc','#1fc7c7']];
+const lockIdx=i=>((i|0)%LOCK_COLORS.length+LOCK_COLORS.length)%LOCK_COLORS.length;
+const lockHex=i=>LOCK_COLORS[lockIdx(i)][1];
+const lockName=i=>LOCK_COLORS[lockIdx(i)][0];
+const tint=i=>` style="filter:url(#gk${lockIdx(i)})"`;     // sprite trắng nhân với màu (giữ bóng đổ), chạy được cả khi mở file://
+(function(){
+  const hx=h=>[1,3,5].map(k=>(parseInt(h.substr(k,2),16)/255).toFixed(3));
+  const svg=`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${LOCK_COLORS.map((c,i)=>{const[r,g,b]=hx(c[1]);
+    return `<filter id="gk${i}" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="${r} 0 0 0 0  0 ${g} 0 0 0  0 0 ${b} 0 0  0 0 0 1 0"/></filter>`;}).join('')}</defs></svg>`;
+  const put=()=>document.body.insertAdjacentHTML('afterbegin',svg);
+  if(document.body)put();else document.addEventListener('DOMContentLoaded',put);
+})();
+const iceLeft=k=>k.n!==undefined?k.n:Math.max(1,k.count|0||3);
+
 const ELEMENTS={
   mystery:{
-    id:'mystery',name:'Thẻ bí ẩn',badge:'❓',
+    id:'mystery',name:'Thẻ bí ẩn',badge:'❓',flag:1,
     desc:'Thẻ đen "?" – chỉ lật khi kéo đúng 1 lá kề sát (trên/dưới/trái/phải) vào chủ đề.',
-    locked:card=>!card.revealed,
-    faceHtml:()=>'<span class="qmark">?</span>',
+    locked:k=>!k.revealed,
+    face:(k,locked)=>locked?'<span class="qmark">?</span>':null,
     revealOnNeighborScored:true
+  },
+  ice:{
+    id:'ice',name:'Băng',badge:'🧊',flag:2,
+    desc:'Thẻ phủ băng có số. Mỗi lượt di chuyển giảm 1 trên mọi thẻ băng trên bàn; về 0 băng vỡ, thẻ dùng được.',
+    param:{key:'count',label:'Số lượt',def:3,min:1,max:30},
+    locked:k=>iceLeft(k)>0,
+    overlay:k=>gimg('ice','g-ice')+`<span class="g-cnt">${iceLeft(k)}</span>`,
+    badgeText:k=>'🧊'+iceLeft(k)
+  },
+  lock:{
+    id:'lock',name:'Khóa',badge:'🔒',flag:3,
+    desc:'Thẻ bị xích + ổ khóa màu. Mở khi hoàn thành chủ đề mang chìa cùng màu (gắn chìa ở bảng Chủ đề).',
+    param:{key:'color',label:'Màu',def:0,colors:true},
+    locked:k=>!k.open,
+    overlay:k=>gimg('lock_chain','g-chain')+gimg('lock','g-lock',tint(k.color)),
+    badgeStyle:k=>`background:${lockHex(k.color)}`
   }
 };
 
 const elementOf=card=>card&&card.element&&ELEMENTS[card.element]||null;
 function isLocked(card){const d=elementOf(card);return !!(d&&d.locked(card));}
-function cardFaceHtml(card){const d=elementOf(card);return d&&d.locked(card)?d.faceHtml(card):`<span class="ic">${iconHtml(card.icon)}</span>`;}
-function cardOut(k){const o={topic:k.topic,icon:k.icon};if(elementOf(k))o.element=k.element;return o;}   // dùng khi xuất JSON
-function cardIn(x){const o={topic:String(x.topic),icon:String(x.icon)};if(x.element&&ELEMENTS[x.element])o.element=x.element;return o;} // dùng khi nhập JSON
+/* Mặt thẻ: mystery khóa = "?"; ice/lock = icon thật + lớp phủ sprite (băng / xích + ổ khóa). */
+function cardFaceHtml(card){
+  const d=elementOf(card),locked=!!(d&&d.locked(card)),f=d&&d.face&&d.face(card,locked);
+  if(f)return f;
+  return `<span class="ic">${iconHtml(card.icon,card.art)}</span>${locked&&d.overlay?`<span class="g-ov g-${d.id}">${d.overlay(card)}</span>`:''}`;
+}
+function elementBadgeHtml(card){const d=elementOf(card);if(!d)return'';
+  return `<i class="elb el-${d.id}"${d.badgeStyle?` style="${d.badgeStyle(card)}"`:''}>${d.badgeText?d.badgeText(card):d.badge}</i>`;}
+function cardOut(k){const o={topic:k.topic,icon:k.icon};if(k.art)o.art=k.art;const d=elementOf(k);
+  if(d){o.element=k.element;if(d.param)o[d.param.key]=k[d.param.key]!==undefined?k[d.param.key]:d.param.def;}return o;}   // dùng khi xuất JSON
+function cardIn(x){const o={topic:String(x.topic),icon:String(x.icon)};if(x.art)o.art=String(x.art);
+  let id=x.element,params=x;
+  // Nhận luôn format gimmick của tool phân tích: g:{type:'ice'|'lock'|'question', n/color}.
+  if(!id&&x.g&&x.g.type){id=x.g.type==='question'?'mystery':x.g.type;params=x.g;}
+  const d=id&&ELEMENTS[id];
+  if(d){o.element=id;if(d.param){const p=d.param,v=params[p.key]!==undefined?+params[p.key]:params.n!==undefined?+params.n:p.def;o[p.key]=p.colors?lockIdx(v):clamp(v|0,p.min,p.max);}}
+  return o;} // dùng khi nhập JSON
+function setElement(k,id,param){
+  delete k.element;delete k.count;delete k.color;
+  const d=ELEMENTS[id];if(!d)return;k.element=id;if(d.param)k[d.param.key]=param!==undefined?param:d.param.def;
+}
 
 /* Các ô KỀ SÁT (trên/dưới/trái/phải) của thẻ ở cột c, chỉ số j (trong mảng cột, trên->dưới),
  * trong vùng nhìn thấy. len(c) = số thẻ của cột c. Dùng chung cho màn chơi và solver.
@@ -282,14 +382,28 @@ function neighborCells(c,j,len){
 }
 
 /* ---- UI chọn element trong editor ---- */
+function brushParam(){const d=ELEMENTS[brush.element];if(!d||!d.param)return undefined;
+  const v=brush[d.param.key];return v!==undefined?v:d.param.def;}
 function renderElementPicker(){
   const box=$('#elemRow');if(!box)return;box.innerHTML='';
   const mk=(id,label,title)=>{const b=el('button','sm'+((brush.element||'')===id?' on':''),label);b.title=title||'';
     b.onclick=()=>{brush.element=id||'';renderPalette();};box.append(b);};
   mk('','Thẻ thường','Đặt thẻ bình thường');
   Object.values(ELEMENTS).forEach(d=>mk(d.id,`${d.badge} ${d.name}`,d.desc));
+  const d=ELEMENTS[brush.element];
+  if(d&&d.param){
+    const p=d.param,w=el('span','row elparam',p.label+': ');
+    if(p.colors){
+      LOCK_COLORS.forEach((c,i)=>{const b=el('button','sm swatch'+(brushParam()===i?' on':''),'');b.style.background=c[1];b.title=c[0];
+        b.onclick=()=>{brush.color=i;renderPalette();};w.append(b);});
+    }else{
+      const inp=el('input');inp.type='number';inp.min=p.min;inp.max=p.max;inp.value=brushParam();inp.style.width='52px';
+      inp.oninput=()=>{brush[p.key]=clamp(+inp.value||p.def,p.min,p.max);$('#brushPrev').innerHTML=iconHtml(brush.icon)+' '+d.badge+brush[p.key];};w.append(inp);
+    }
+    box.append(w);
+  }
   const m=el('button','sm'+(tool==='mark'?' on':''),'🏷 Gắn/gỡ lên thẻ có sẵn');
-  m.title='Click vào thẻ đã đặt để gắn element đang chọn (hoặc gỡ nếu đã có)';
+  m.title='Click vào thẻ đã đặt để gắn element đang chọn (hoặc gỡ nếu đã có y hệt)';
   m.onclick=()=>{tool=tool==='mark'?'brush':'mark';renderPalette();};box.append(m);
 }
 </script>
@@ -302,11 +416,17 @@ function capacity(L){let s=0;for(let c=0;c<COLS;c++)s+=capOf(L,c);return s;}
 /* Solver: cards đưa vào chủ đề đang active luôn có lợi -> chỉ phân nhánh khi đưa thẻ xuống ô chờ. */
 function solve(L,nodeCap){
   const T=L.topics, idx=new Map(T.map((t,i)=>[t.id,i])), need=T.map(t=>t.required);
-  // Mã thẻ: i = chủ đề i (thẻ thường/đã mở) · i+MYS = thẻ bí ẩn còn khóa · -1 = chủ đề không có trong level
-  const MYS=100;
-  const cnt=T.map(()=>0), rem0=L.cols.map(col=>col.map(k=>{const i=idx.has(k.topic)?idx.get(k.topic):-1;if(i>=0)cnt[i]++;return i>=0&&k.element==='mystery'?i+MYS:i;}));
-  // Thẻ bí ẩn mở khi thẻ KỀ SÁT được xếp vào chủ đề (phải khớp luật trong elements.js / play.js)
-  const scored=(rem,c,j)=>{neighborCells(c,j,cc=>rem[cc].length).forEach(([cc,jj])=>{if(rem[cc][jj]>=MYS)rem[cc][jj]-=MYS;});};
+  // Mã thẻ (số): topic + 100*kind + 1000*tham số.  topic 0..98 = chủ đề, 99 = không có trong level.
+  //   kind 0 = thẻ thường/đã mở · 1 = bí ẩn còn khóa · 2 = băng (tham số = số còn lại) · 3 = khóa (tham số = màu)
+  // Luật phải khớp elements.js / play.js.
+  const tp=v=>{const x=v%100;return x===99?-1:x;}, kind=v=>Math.floor(v/100)%10, par=v=>Math.floor(v/1000);
+  const keyOf=T.map(t=>hasKey(t)?lockIdx(t.key):-1);
+  const cnt=T.map(()=>0), rem0=L.cols.map(col=>col.map(k=>{const i=idx.has(k.topic)?idx.get(k.topic):-1;if(i>=0)cnt[i]++;const b=i<0?99:i;
+    if(k.element==='mystery')return b+100;if(k.element==='ice')return b+200+1000*iceLeft(k);if(k.element==='lock')return b+300+1000*lockIdx(k.color);return b;}));
+  const scored=(rem,c,j)=>{neighborCells(c,j,cc=>rem[cc].length).forEach(([cc,jj])=>{if(kind(rem[cc][jj])===1)rem[cc][jj]=tp(rem[cc][jj])<0?99:tp(rem[cc][jj]);});};
+  const tickIce=rem=>{for(let c=0;c<COLS;c++){const r=rem[c];for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++)if(kind(r[j])===2){const n=par(r[j])-1,b=r[j]%100;r[j]=n<=0?b:b+200+1000*n;}}};
+  const openColor=(rem,col)=>{for(const r of rem)for(let j=0;j<r.length;j++)if(kind(r[j])===3&&par(r[j])===col)r[j]=r[j]%100;};
+  const scoreTopic=(rem,prog,i)=>{prog[i]++;if(keyOf[i]>=0&&prog[i]===need[i])openColor(rem,keyOf[i]);};
   for(let i=0;i<T.length;i++) if(cnt[i]<need[i]) return {status:'invalid',nodes:0};
   const sumNeed=need.reduce((a,b)=>a+b,0), maxSlots=L.waitSlots;
   let nodes=0,aborted=false,visited=new Map(),lastUsed=0;
@@ -318,19 +438,31 @@ function solve(L,nodeCap){
     let again=true;
     while(again){
       again=false;const a=act(prog);
-      for(let i=0;i<slots.length;i++)if(a.includes(slots[i])){prog[slots[i]]++;slots.splice(i,1);again=true;break;}
+      for(let i=0;i<slots.length;i++)if(a.includes(slots[i])){tickIce(rem);const t=slots[i];slots.splice(i,1);scoreTopic(rem,prog,t);again=true;break;}
       if(again)continue;
-      for(let c=0;c<COLS&&!again;c++){const r=rem[c];for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++)if(a.includes(r[j])){prog[r[j]]++;scored(rem,c,j);r.splice(j,1);again=true;break;}}
+      for(let c=0;c<COLS&&!again;c++){const r=rem[c];for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++)if(kind(r[j])===0&&a.includes(tp(r[j]))){
+        const t=tp(r[j]);scored(rem,c,j);tickIce(rem);r.splice(j,1);scoreTopic(rem,prog,t);again=true;break;}}
     }
     if(done(prog)){lastUsed=used;return true;}
-    if(budget<=0||slots.length>=maxSlots)return false;
-    const key=rem.map(r=>r.join(',')).join('|')+'#'+slots.slice().sort().join(',');
+    if(budget<=0)return false;
+    const key=rem.map(r=>r.join(',')).join('|')+'#'+slots.slice().sort().join(',')+'#'+prog.join(',');
     const seen=visited.get(key);if(seen!==undefined&&seen>=budget)return false;visited.set(key,budget);
     for(let c=0;c<COLS;c++){const r=rem[c];
       for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++){
-        if(r[j]>=MYS)continue;   // thẻ bí ẩn chưa mở: không kéo được
-        const nr=rem.map(x=>x.slice());const t=nr[c].splice(j,1)[0];
+        if(kind(r[j])!==0)continue;   // thẻ bí ẩn / băng / khóa: không kéo được
+        if(slots.length>=maxSlots)break;
+        const nr=rem.map(x=>x.slice());tickIce(nr);const t=tp(nr[c].splice(j,1)[0]);
         if(dfs(nr,slots.concat([t]),prog,budget-1,used+1))return true;
+        if(aborted)return false;
+      }}
+    // Luật Swap: đổi một thẻ đang hiện với thẻ dưới cùng của chồng úp cùng cột.
+    // Swap tốn 1 move nhưng không chiếm ô chờ.
+    for(let c=0;c<COLS;c++){const r=rem[c],hidden=Math.max(0,r.length-visOf(c));if(!hidden)continue;
+      const top=hidden-1;
+      for(let j=hidden;j<r.length;j++){
+        if(kind(r[j])!==0)continue;
+        const nr=rem.map(x=>x.slice());tickIce(nr);[nr[c][top],nr[c][j]]=[nr[c][j],nr[c][top]];
+        if(dfs(nr,slots,prog,budget-1,used+1))return true;
         if(aborted)return false;
       }}
     return false;
@@ -361,13 +493,17 @@ const DEFAULT_LIB=[];
 <script>
 /* ---- js/state.js ---- */
 /* ================= state ================= */
-const LS='cardsort-level-tool-v1';
-let store={levels:[],cur:0,lib:[],art:{}};
+/* Khóa lưu mới (v2). Khóa cũ v1 có thể còn dữ liệu từ bản prototype / bản chuyển đổi cũ (thẻ là emoji) – nhất là khi mở index.html
+ * trực tiếp (file://): mọi trang file:// dùng chung 1 localStorage. Dữ liệu v1 chỉ được dùng lại nếu thẻ Catedrop là ảnh thật; không bị xóa. */
+const LS='catedrop-level-tool-v2', LS_OLD='cardsort-level-tool-v1';
+let loadNote='';
+let store={levels:[],cur:0,lib:[]};
+let emptyLevel=null;
 let mode='edit', tool='brush', brush={topic:'c1009',icon:'img:1009/0'}, lastSolve=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
-const cur=()=>store.levels[store.cur];
+const cur=()=>store.levels[store.cur]||(emptyLevel||(emptyLevel=newLevel('Chưa mở level')));
 const catById=id=>store.lib.find(c=>c.id===id);
 const catColor=id=>(catById(id)||{color:'#888'}).color;
 const clone=o=>JSON.parse(JSON.stringify(o));
@@ -378,25 +514,29 @@ function splitEmoji(s){s=s.trim();if(!s)return[];if(window.Intl&&Intl.Segmenter)
 function newLevel(name){return{name:name||'Level',moves:40,waitSlots:3,adSlots:2,hiddenRows:3,
   topics:[{id:'c1009',name:'Flower',required:6},{id:'c195',name:'Babies',required:4},{id:'c413',name:'Baby Items',required:6}],
   cols:[[],[],[],[],[]]};}
-function save(){try{localStorage.setItem(LS,JSON.stringify(store));}catch(e){}}
+// localStorage chỉ chứa ~5 MB: nếu ghi lỗi (thường do quá nhiều level) thì báo ra thay vì im lặng mất dữ liệu khi tải lại trang
+let saveWarned=false;
+function save(){try{localStorage.setItem(LS,JSON.stringify(store));saveWarned=false;}
+  catch(e){console.warn('save',e);if(!saveWarned){saveWarned=true;toast('⚠ Không lưu được vào trình duyệt ('+(e.name||'lỗi')+') – level sẽ mất khi tải lại trang. Hãy Xuất ra file hoặc bớt level.');}}}
 // Dữ liệu cũ có thể còn thẻ trong cột chủ đề -> chuyển sang các cột khác còn chỗ.
 function migrateLevel(L){
   if(L.adSlots===undefined)L.adSlots=2;
   const moved=L.cols[TCOL].splice(0);
   moved.forEach(k=>{const c=[0,1,3,4].filter(c=>L.cols[c].length<capOf(L,c)).sort((a,b)=>L.cols[a].length-L.cols[b].length)[0];if(c!==undefined)L.cols[c].unshift(k);});
 }
+const isCatId=id=>/^c-?\d+$/.test(String(id));
+// dữ liệu dùng được: có level, có lib, không phải toàn chủ đề emoji, và mọi thẻ thuộc nhóm Catedrop đều là ảnh ("img:...")
+function usableStore(s){
+  if(!(s&&Array.isArray(s.levels)&&s.levels.length&&s.lib))return false;
+  if(s.levels.every(L=>L.topics.length&&!L.topics.some(t=>isCatId(t.id))))return false;
+  return s.levels.every(L=>(L.cols||[]).flat().every(k=>!isCatId(k.topic)||String(k.icon).startsWith('img:')));
+}
+function readLS(k){try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;}}
 function load(){
-  try{const s=JSON.parse(localStorage.getItem(LS));
-    const isCat=id=>/^c-?\d+$/.test(String(id));
-    // dữ liệu cũ toàn chủ đề emoji tự tạo -> bỏ, bắt đầu lại với chủ đề Catedrop
-    const old=s&&s.levels&&s.levels.length&&s.levels.every(L=>L.topics.length&&!L.topics.some(t=>isCat(t.id)));
-    if(s&&s.levels&&s.levels.length&&s.lib&&!old){store=s;store.art=store.art||{};store.cur=clamp(store.cur|0,0,s.levels.length-1);store.levels.forEach(migrateLevel);
-      const used=new Set();store.levels.forEach(L=>{L.topics.forEach(t=>used.add(t.id));L.cols.flat().forEach(k=>used.add(k.topic));});
-      store.lib=store.lib.filter(c=>c.custom||isCat(c.id)||used.has(c.id));return;}}catch(e){}
-  store={levels:[],cur:0,lib:clone(DEFAULT_LIB),art:{}};
-  const L=newLevel('Level 1');L.topics.forEach(t=>catalogLib(t.id));
-  store.levels.push(L);
-  const r=generateLevel(L,'normal');if(!r.error){L.cols=r.cols;if(r.solve)L.moves=r.solve.minMoves+6;}
+  // Không tự mở lại bộ level trong localStorage sau khi reload.
+  // Người dùng chủ động bấm “Mở nhanh level” để nạp Levels + Art.
+  store={levels:[],cur:0,lib:clone(DEFAULT_LIB)};
+  emptyLevel=null;loadNote='';
 }
 
 
@@ -451,11 +591,14 @@ const isCatedrop=o=>!!(o&&typeof o==='object'&&Array.isArray(o.board_top_down));
 function catedropToLevel(j){
   const col=[];(j.board_top_down||[]).forEach(r=>{const x=r[TCOL];if(x&&x.type==='collector')col.push(x);});
   ((j.reserve_columns||[])[TCOL]||[]).forEach(x=>{if(x&&x.type==='collector')col.push(x);});
-  const topics=col.filter(c=>c.need>0).map(c=>({id:'c'+c.category,name:c.name,required:c.need}));
+  // collector flag=4 (GimmickType.Key) -> chủ đề mang chìa, extra = màu
+  const topics=col.filter(c=>c.need>0).map(c=>{const t={id:'c'+c.category,name:c.name,required:c.need};if(+c.flag===4)t.key=lockIdx(+c.extra||0);return t;});
   const columns=[];let total=0;
   for(let c=0;c<COLS;c++){
     const cards=c===TCOL?[]:[...((j.reserve_columns||[])[c]||[]),...(j.board_top_down||[]).map(r=>r[c])]
-      .filter(x=>x&&x.type==='card').map(x=>{const o={topic:'c'+x.category,icon:`img:${x.category}/${x.variant}`};if(x.flag===1)o.element='mystery';return o;});
+      .filter(x=>x&&x.type==='card').map(x=>{const o={topic:'c'+x.category,icon:`img:${x.category}/${x.variant}`};if(x.art)o.art=x.art;const f=+x.flag;
+        // flag = GimmickType: 1 Question · 2 Ice (extra = số đếm) · 3 Lock (extra = màu)
+        if(f===1)o.element='mystery';else if(f===2)setElement(o,'ice',clamp(+x.extra||3,1,30));else if(f===3)setElement(o,'lock',lockIdx(+x.extra||0));return o;});
     total+=cards.length;columns.push({column:c,faceDown:Math.max(0,cards.length-VIS),cards});
   }
   return{level:j.order||j.stage_id,name:'Catedrop '+(j.order||j.stage_id||''),moves:Math.max(30,total*2),waitSlots:3,adSlots:2,
@@ -476,10 +619,76 @@ function catalogLib(id){
 <script>
 /* ---- js/io.js ---- */
 /* ================= import / export ================= */
+// Trình duyệt không được phép tự ý ghi vào một thư mục trên máy người dùng.
+// Sau khi người dùng chọn thư mục Levels một lần, File System Access API cho
+// phép editor đọc/ghi các file level trực tiếp vào thư mục đó.
+let levelsDirHandle=null;
+let levelFileHandles=new WeakMap();
+const filePath=f=>f.__levelPath||f.webkitRelativePath||f.name;
+
+async function importLevelFolder(){
+  if(!window.showDirectoryPicker){
+    $('#dir').click();
+    return;
+  }
+  try{
+    const root=await window.showDirectoryPicker({mode:'readwrite',id:'catedrop-levels'});
+    // Có thể chọn thẳng Levels hoặc chọn thư mục dự án chứa cả Levels và Art.
+    try{levelsDirHandle=await root.getDirectoryHandle('Levels');}
+    catch(e){try{levelsDirHandle=await root.getDirectoryHandle('levels');}catch(e2){levelsDirHandle=root;}}
+    await importFiles(await readDirectoryFiles(root),true);
+    updateLevelsButton();
+  }catch(err){
+    if(err.name!=='AbortError')toast('Không mở được thư mục Levels: '+err.message);
+  }
+}
+function updateLevelsButton(){
+  const b=$('#lvOpen');if(b)b.textContent=levelsDirHandle?'📁 Levels ✓':'📁 Mở nhanh level';
+}
+async function readDirectoryFiles(handle,path=''){
+  const out=[];
+  for await(const [name,entry] of handle.entries()){
+    const p=path?path+'/'+name:name;
+    if(entry.kind==='file'){
+      const f=await entry.getFile();Object.defineProperties(f,{__levelPath:{value:p},__levelHandle:{value:entry}});out.push(f);
+    }else if(entry.kind==='directory')out.push(...await readDirectoryFiles(entry,p));
+  }
+  return out;
+}
+async function writeLevelsFile(name,text){
+  if(!levelsDirHandle)return false;
+  try{
+    const perm=await levelsDirHandle.queryPermission({mode:'readwrite'});
+    if(perm!=='granted'){
+      const requested=await levelsDirHandle.requestPermission({mode:'readwrite'});
+      if(requested!=='granted')throw new Error('chưa cấp quyền ghi');
+    }
+    const h=await levelsDirHandle.getFileHandle(name,{create:true});
+    const w=await h.createWritable();await w.write(text);await w.close();
+    return true;
+  }catch(err){toast('Không ghi được '+name+': '+err.message);return false;}
+}
+async function saveCurrentFile(){
+  const L=cur(),h=levelFileHandles.get(L);
+  if(!h){toast('Level này chưa có file gốc để ghi đè. Hãy dùng Xuất level này.');return;}
+  try{
+    const perm=h.queryPermission?await h.queryPermission({mode:'readwrite'}):'granted';
+    if(perm!=='granted'){
+      const requested=await h.requestPermission({mode:'readwrite'});
+      if(requested!=='granted')throw new Error('chưa cấp quyền ghi');
+    }
+    const w=await h.createWritable();await w.write(JSON.stringify(exportLevel(L,store.cur),null,2));await w.close();
+    toast('Đã lưu đè file gốc của level');
+  }catch(err){toast('Không lưu được file: '+err.message);}
+}
+async function exportJson(name,text){
+  if(await writeLevelsFile(name,text)){toast('Đã xuất '+name+' vào thư mục Levels');return;}
+  download(name,text);
+}
 function exportLevel(L,i){
   return{level:i+1,name:L.name,moves:L.moves,waitSlots:L.waitSlots,adSlots:L.adSlots,
     layout:{columns:COLS,visibleRows:VIS,hiddenRows:L.hiddenRows,topicColumn:TCOL,topicRows:TOPIC_ROWS,cardOrder:'top-to-bottom'},
-    topics:L.topics.map(t=>({id:t.id,name:t.name,required:t.required})),
+    topics:L.topics.map(t=>{const o={id:t.id,name:t.name,required:t.required};if(hasKey(t))o.key=lockIdx(t.key);return o;}),
     columns:L.cols.map((cards,c)=>({column:c,faceDown:Math.max(0,cards.length-visOf(c)),cards:cards.map(cardOut)}))};
 }
 function ensureLib(L){
@@ -493,7 +702,8 @@ function importLevel(o){
   if(!o||typeof o!=='object'||!(Array.isArray(o.topics)||Array.isArray(o.columns)))throw new Error('JSON không đúng định dạng level (cần topics/columns hoặc board_top_down)');
   const hid=o.layout&&Number.isInteger(o.layout.hiddenRows)?o.layout.hiddenRows:3;
   const L={name:o.name||('Level '+(o.level||'')),moves:Math.max(1,+o.moves||30),waitSlots:clamp(+o.waitSlots||3,1,5),adSlots:clamp(+o.adSlots||0,0,3),hiddenRows:clamp(hid,0,80),topics:[],cols:Array.from({length:COLS},()=>[])};
-  (o.topics||[]).forEach(t=>{if(t&&t.id!=null)L.topics.push({id:String(t.id),name:String(t.name!=null?t.name:t.id),required:Math.max(1,+t.required||1)});});
+  (o.topics||[]).forEach(t=>{if(t&&t.id!=null){const x={id:String(t.id),name:String(t.name!=null?t.name:t.id),required:Math.max(1,+t.required||1)};
+    if(t.key!==undefined&&t.key!==null&&t.key!=='')x.key=lockIdx(+t.key);L.topics.push(x);}});
   (o.columns||[]).forEach((cc,k)=>{const c=Number.isInteger(cc.column)?cc.column:k;if(c<0||c>=COLS)return;
     L.cols[c]=(cc.cards||[]).filter(x=>x&&x.icon!=null).map(cardIn);});
   L.cols.forEach((col,c)=>{const need=col.length-visOf(c);if(need>L.hiddenRows)L.hiddenRows=need;});
@@ -511,6 +721,7 @@ function fallbackCopy(t){const x=el('textarea');x.value=t;document.body.append(x
 /* ================= level list ================= */
 function renderLevels(){
   const box=$('#levels');box.innerHTML='';
+  if(!store.levels.length){box.append(el('div','muted','Chưa mở level nào. Bấm “Mở nhanh level” để nạp bộ level.'));return;}
   store.levels.forEach((L,i)=>{
     const d=el('div','lv'+(i===store.cur?' on':''));
     d.innerHTML=`<span class="n">${i+1}</span><span class="t">${esc(L.name)}</span>`;
@@ -566,7 +777,12 @@ function renderTopics(){
     const nm=el('input');nm.value=t.name;nm.title='Tên hiển thị';nm.style.gridColumn='2/4';nm.oninput=()=>{t.name=nm.value;changed();};
     row.append(dot,sel,rq,ops);
     // dòng tên + nút
-    const r2=el('div');r2.style.cssText='grid-column:1/-1;display:flex;gap:6px';nm.style.flex='1';r2.append(nm,ops);
+    // Chìa (Key): hoàn thành chủ đề này -> mở mọi ổ khóa cùng màu
+    const ks=document.createElement('select');ks.title='Chìa khóa: hoàn thành chủ đề này sẽ mở mọi ổ khóa cùng màu';ks.className='keysel';
+    ks.add(new Option('🔑 —',''));LOCK_COLORS.forEach((c,k)=>ks.add(new Option('🔑 '+c[0],k)));
+    ks.value=hasKey(t)?String(lockIdx(t.key)):'';const paintKs=()=>{ks.style.borderColor=hasKey(t)?lockHex(t.key):'';ks.style.borderWidth=hasKey(t)?'2px':'';};paintKs();
+    ks.onchange=()=>{if(ks.value==='')delete t.key;else t.key=+ks.value;paintKs();changed();};
+    const r2=el('div');r2.style.cssText='grid-column:1/-1;display:flex;gap:6px';nm.style.flex='1';r2.append(nm,ks,ops);
     row.innerHTML='';row.append(el('span','badge',i<MAX_ACTIVE?`#${i+1} · hiện từ đầu`:`#${i+1} · hàng chờ`),dot,sel,rq,r2);
     box.append(row);
   });
@@ -583,7 +799,7 @@ function renderPalette(){
   if(!cat){const t=cur().topics[0];cat=t&&(catById(t.id)||catalogLib(t.id))||catalogLib('c1009');}
   if(brush.topic!==cat.id||!brush.icon){brush.topic=cat.id;brush.icon=cat.icons[0];}
   const eb=brush.element&&ELEMENTS[brush.element];
-  $('#brushPrev').innerHTML=iconHtml(brush.icon)+' '+esc(cat?cat.name:'')+(eb?' '+eb.badge:'');
+  $('#brushPrev').innerHTML=iconHtml(brush.icon)+' '+esc(cat?cat.name:'')+(eb?' '+eb.badge+(eb.param?(eb.param.colors?' '+lockName(brushParam()):brushParam()):''):'');
   renderElementPicker();
   $('#toolBrush').className=tool==='brush'?'on':'';$('#toolErase').className=tool==='erase'?'on':'';
   const chips=el('div','chips');
@@ -602,7 +818,6 @@ function renderPalette(){
   addT.onclick=()=>{const L=cur();if(L.topics.some(t=>t.id===cat.id))return toast('Chủ đề này đã có trong level');
     L.topics.push({id:cat.id,name:cat.name,required:6});changed();renderTopics();toast('Đã thêm chủ đề '+cat.name);};
   box.append(addT);
-  box.append(manageSection(cat));
 }
 
 /* ---- tìm chủ đề trong danh mục Catedrop ---- */
@@ -611,8 +826,7 @@ function catalogSearch(){
   const res=el('div','catres');
   const fill=()=>{res.innerHTML='';const q=(window._catQ||'').trim().toLowerCase();
     if(!q){res.append(el('div','hint','Gõ tên để tìm. Chọn 1 chủ đề → toàn bộ ảnh của nó hiện bên dưới để vẽ.'));return;}
-    const mine=store.lib.filter(c=>c.custom).map(c=>['c'+c.id.slice(1),c.name,c.icons]);
-    const hit=[...mine,...CATALOG.map(c=>['c'+c[0],c[1],c[2].map(v=>'img:'+c[0]+'/'+v)])].filter(c=>c[1].toLowerCase().includes(q));
+    const hit=[...CATALOG.map(c=>['c'+c[0],c[1],c[2].map(v=>'img:'+c[0]+'/'+v)])].filter(c=>c[1].toLowerCase().includes(q));
     hit.slice(0,40).forEach(c=>{const b=el('button','catitem',`<span class="ic">${iconHtml(c[2][0])}</span><span>${esc(c[1])}</span><small>${c[2].length}</small>`);
       b.onclick=()=>{const cat=catById(c[0])||catalogLib(c[0]);brush.topic=cat.id;brush.icon=cat.icons[0];tool='brush';save();renderPalette();};res.append(b);});
     if(!hit.length)res.append(el('div','hint','Không thấy chủ đề nào.'));
@@ -621,63 +835,21 @@ function catalogSearch(){
   fill();wrap.append(inp,res);return wrap;
 }
 
-/* ---- quản lý / tạo chủ đề mới ----
- * Một chủ đề trong data Catedrop gồm:  category (ID nhóm, số) · name (tên chủ đề = tên thẻ) · các ảnh thẻ: assets/cards/<category>/<variant>.webp
- * (variant = 0,1,2…). Mỗi thẻ trên bàn = { category, name, variant }.  "need" (số thẻ cần gom) đặt riêng cho từng level ở khung "Chủ đề yêu cầu". */
-function nextCatId(){const ids=[...CAT_BY_ID.keys(),...store.lib.map(c=>/^c-?\d+$/.test(c.id)?+c.id.slice(1):0)];return Math.max(0,...ids)+1;}
-function readArt(file){return new Promise((ok,no)=>{const img=new Image(),u=URL.createObjectURL(file);
-  img.onload=()=>{const m=192,s=Math.min(1,m/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*s);c.height=Math.round(img.height*s);
-    c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/webp',0.85));};
-  img.onerror=()=>{URL.revokeObjectURL(u);no(new Error('Không đọc được ảnh '+file.name));};img.src=u;});}
-function manageSection(cat){
-  const d=el('details');d.innerHTML=`<summary>Quản lý chủ đề / icon</summary>
-    <div class="mgbox"><b>＋ Tạo chủ đề mới</b>
-      <label>ID nhóm (category – số, không trùng data)<input id="ncId" type="number" value="${nextCatId()}"></label>
-      <label>Tên chủ đề (name)<input id="ncName" placeholder="vd: Sushi"></label>
-      <label>Ảnh thẻ (nhiều ảnh – lần lượt thành ảnh số 0,1,2…)<input id="ncFiles" type="file" accept="image/*" multiple></label>
-      <label>…hoặc emoji (không bắt buộc, dán nhiều emoji)<input id="ncEmoji" placeholder="🌸🌺"></label>
-      <button id="ncBtn" class="sm">Tạo chủ đề</button></div>
-    ${cat.custom?`<div class="mgbox"><b>Chủ đề "${esc(cat.name)}" (tự tạo)</b>
-      <label>Thêm ảnh thẻ<input id="ncAdd" type="file" accept="image/*" multiple></label>
-      <label>Thêm emoji<input id="ncAddEmoji" placeholder="🌸🌺"><button id="ncAddEmojiBtn" class="sm">Thêm</button></label>
-      <button id="ncDel" class="sm">Xóa chủ đề này</button></div>`:''}
-    <div class="hint">Ảnh tự thêm được lưu trong trình duyệt (localStorage). Muốn dùng trong game thật, chép ảnh vào <code>assets/cards/&lt;ID&gt;/&lt;số&gt;.webp</code>.</div>`;
-  const q=s=>d.querySelector(s);
-  const addImgs=async(c,files)=>{const idn=+c.id.slice(1);let n=c.icons.filter(x=>x.startsWith('img:'+idn+'/')).length;
-    for(const f of files){const key=idn+'/'+n;store.art[key]=await readArt(f);c.icons.push('img:'+key);n++;}};
-  q('#ncBtn').onclick=async()=>{
-    const idn=Math.trunc(+q('#ncId').value),name=q('#ncName').value.trim(),files=[...q('#ncFiles').files],em=splitEmoji(q('#ncEmoji').value);
-    if(!Number.isFinite(idn)||!q('#ncId').value)return toast('Cần ID nhóm (số)');
-    if(!name)return toast('Cần tên chủ đề');
-    if(CAT_BY_ID.has(idn)||store.lib.some(c=>c.id==='c'+idn))return toast('ID '+idn+' đã tồn tại – chọn số khác');
-    if(!files.length&&!em.length)return toast('Cần ít nhất 1 ảnh hoặc 1 emoji');
-    try{const c={id:'c'+idn,name,color:randColor(),icons:[],custom:true};store.lib.push(c);
-      await addImgs(c,files);em.forEach(x=>c.icons.push(x));
-      brush.topic=c.id;brush.icon=c.icons[0];tool='brush';save();window._palOpen=true;renderPalette();renderTopics();toast('Đã tạo chủ đề '+name);}
-    catch(e){store.lib=store.lib.filter(c=>c.id!=='c'+idn);toast(e.message);}};
-  if(cat.custom){
-    q('#ncAdd').onchange=async e=>{try{await addImgs(cat,[...e.target.files]);save();window._palOpen=true;renderPalette();}catch(err){toast(err.message);}};
-    q('#ncAddEmojiBtn').onclick=()=>{const l=splitEmoji(q('#ncAddEmoji').value);if(!l.length)return;l.forEach(x=>{if(!cat.icons.includes(x))cat.icons.push(x);});save();window._palOpen=true;renderPalette();};
-    q('#ncDel').onclick=()=>{const used=store.levels.some(L=>L.topics.some(t=>t.id===cat.id)||L.cols.flat().some(k=>k.topic===cat.id));
-      if(used)return toast('Chủ đề đang được dùng trong level, không xóa được');if(!confirm('Xóa chủ đề "'+cat.name+'"?'))return;
-      store.lib=store.lib.filter(c=>c!==cat);Object.keys(store.art).forEach(k=>{if(k.startsWith(cat.id.slice(1)+'/'))delete store.art[k];});
-      brush={topic:'c1009',icon:'img:1009/0'};save();renderPalette();renderTopics();};
-  }
-  d.open=!!window._palOpen;d.ontoggle=()=>{window._palOpen=d.open;};return d;
-}
+/* Ảnh thẻ chỉ lấy từ thư mục Art đi kèm bộ level. */
 </script>
 <script>
 /* ---- js/editor.js ---- */
 /* ================= editor board ================= */
 function changed(){lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
-function topicTileHtml(L,t,cnt){const cat=catById(t.id);return `<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
+const hasKey=t=>!!t&&t.key!==undefined&&t.key!==null&&t.key!=='';
+function topicTileHtml(L,t,cnt){const cat=catById(t.id);return (hasKey(t)?`<span class="g-key" title="Chìa ${lockName(t.key)}">${gimg('key','',tint(t.key))}</span>`:'')+`<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
 function cardCell(L,c,d,hidden){
   const loc=locate(L,c,d),card=loc.i>=0?L.cols[c][loc.i]:null;
   const e=el('div','cell '+(hidden?'hcell ':'')+(card?'card':'empty'));
   e.dataset.c=c;e.dataset.d=d;e.dataset.i=loc.i;
   if(card){e.draggable=true;const d=elementOf(card);
-    e.innerHTML=`<span class="ic">${iconHtml(card.icon)}</span><i class="dot" style="background:${catColor(card.topic)}"></i>`+(d?`<i class="elb">${d.badge}</i>`:'');
-    if(d)e.classList.add('el-'+d.id);e.title=card.topic+(d?` · ${d.name}`:'');}
+    e.innerHTML=`<span class="ic">${iconHtml(card.icon,card.art)}</span>`+(d&&d.overlay&&!hidden?`<span class="g-ov g-${d.id}">${d.overlay(card)}</span>`:'')+`<i class="dot" style="background:${catColor(card.topic)}"></i>`+elementBadgeHtml(card);
+    if(d)e.classList.add('el-'+d.id);e.title=card.topic+(d?` · ${d.name}`+(d.param?(d.param.colors?' '+lockName(card.color):' '+card.count):''):'');}
   return e;
 }
 // Ô trong vùng bài úp của cột giữa: chủ đề đang chờ. Hàng sát dưới = chủ đề #4, lên trên = #5, #6…
@@ -687,6 +859,7 @@ function queueCell(L,r,H){
   const cat=catById(t.id);
   const e=el('div','cell hcell qtile',`<span>${iconHtml(cat&&cat.icons[0]||'❓')}</span><b>${esc(t.name)}</b><i class="qn">#${MAX_ACTIVE+k+1}</i>`);
   e.title=`Chủ đề #${MAX_ACTIVE+k+1}: ${t.name} (${t.required} thẻ)`;
+  if(hasKey(t))e.insertAdjacentHTML('beforeend',`<span class="g-key qk">${gimg('key','',tint(t.key))}</span>`);
   if(r===0&&q.length>H)e.insertAdjacentHTML('beforeend',`<em class="more" title="Còn ${q.length-H} chủ đề nữa trong hàng chờ">+${q.length-H}</em>`);
   return e;
 }
@@ -730,12 +903,13 @@ function paint(c,d,forceErase){
   if(tool==='erase'||forceErase){if(loc.i<0)return;col.splice(loc.i,1);}
   else if(tool==='mark'){                       // gắn / gỡ element lên thẻ có sẵn
     if(loc.i<0)return;const k=col[loc.i];
-    if(k.element&&k.element===brush.element||!brush.element)delete k.element;else k.element=brush.element;
+    const d=ELEMENTS[brush.element],same=k.element===brush.element&&(!d||!d.param||k[d.param.key]===brushParam());
+    if(same||!brush.element)setElement(k,null);else setElement(k,brush.element,brushParam());
   }
   else{
     const dupe=L.cols.some((cl,ci)=>cl.some((x,xi)=>x.icon===brush.icon&&!(ci===c&&xi===loc.i)));
     if(dupe)return toast(`Icon ${brush.icon} đã có trên bàn – mỗi icon chỉ được dùng 1 thẻ`);
-    const k={topic:brush.topic,icon:brush.icon};if(brush.element)k.element=brush.element;if(loc.i>=0)col[loc.i]=k;else if(col.length<capOf(L,c))col.unshift(k);else return;}
+    const k={topic:brush.topic,icon:brush.icon};if(brush.element)setElement(k,brush.element,brushParam());if(loc.i>=0)col[loc.i]=k;else if(col.length<capOf(L,c))col.unshift(k);else return;}
   changed();
 }
 function moveCard(sc,si,tc,td){
@@ -765,6 +939,20 @@ function renderStats(){
   if(dup.size)h+=`<div class="msg bad">Icon bị trùng: ${[...dup].map(esc).join(' ')} – mỗi icon chỉ được dùng 1 thẻ.</div>`;
   const mys=L.cols.flat().filter(k=>k.element==='mystery').length;
   if(mys)h+=`<div class="muted">❓ Thẻ bí ẩn: <b>${mys}</b> (chỉ lật khi kéo đúng 1 thẻ kề sát vào chủ đề)</div>`;
+  const ices=L.cols.flat().filter(k=>k.element==='ice');
+  if(ices.length)h+=`<div class="muted">🧊 Thẻ băng: <b>${ices.length}</b> (số đếm ${[...new Set(ices.map(iceLeft))].sort((a,b)=>a-b).join(', ')} – giảm 1 mỗi lượt di chuyển)</div>`;
+  const locks=L.cols.flat().filter(k=>k.element==='lock'),lc=new Map();locks.forEach(k=>lc.set(lockIdx(k.color),(lc.get(lockIdx(k.color))||0)+1));
+  const keys=new Map();L.topics.forEach(t=>{if(hasKey(t))keys.set(lockIdx(t.key),t.name);});
+  if(locks.length||keys.size){
+    h+=`<div class="muted">🔒 Khóa: ${[...lc].map(([c,n])=>`<i class="dotc" style="background:${lockHex(c)}"></i>${n} ${lockName(c)}`).join(' · ')||'0'}`+
+       ` · 🔑 Chìa: ${[...keys].map(([c,nm])=>`<i class="dotc" style="background:${lockHex(c)}"></i>${esc(nm)}`).join(' · ')||'0'}</div>`;
+    const noKey=[...lc.keys()].filter(c=>!keys.has(c)),noLock=[...keys.keys()].filter(c=>!lc.has(c));
+    if(noKey.length)h+=`<div class="msg warn">Ổ khóa ${noKey.map(lockName).join(', ')} không có chủ đề nào mang chìa cùng màu → level sẽ bị khóa/không giải được nếu không bổ sung chìa.</div>`;
+    if(noLock.length)h+=`<div class="msg warn">Chìa ${noLock.map(lockName).join(', ')} không mở ổ khóa nào.</div>`;
+    // Thẻ bị khóa thuộc chính chủ đề mang chìa cùng màu -> không thể hoàn thành chủ đề đó
+    L.topics.forEach(t=>{if(!hasKey(t))return;const self=locks.filter(k=>k.topic===t.id&&lockIdx(k.color)===lockIdx(t.key)).length;
+      if(self&&(cnt[t.id]||0)-self<t.required)h+=`<div class="msg bad">${self} thẻ "${esc(t.name)}" bị khóa bằng chính màu chìa của chủ đề "${esc(t.name)}" → chủ đề này không thể hoàn thành.</div>`;});
+  }
   if(stray)h+=`<div class="msg warn">${stray} thẻ thuộc chủ đề không có trong danh sách yêu cầu → không bao giờ xếp được.</div>`;
   box.innerHTML=h;
   $('#btnMovesCards').onclick=()=>{L.moves=Math.max(1,total);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
@@ -795,9 +983,10 @@ let P=null,uidc=0,adTimer=null;
 function startPlay(){
   const L=cur(),total=L.waitSlots+L.adSlots;
   clearInterval(adTimer);
-  P={L:clone(L),cols:L.cols.map(col=>col.map(k=>({topic:k.topic,icon:k.icon,element:k.element,revealed:false,uid:++uidc}))),
+  P={L:clone(L),cols:L.cols.map(col=>col.map(k=>{const o=Object.assign({},k,{revealed:false,uid:++uidc});if(k.element==='ice')o.n=iceLeft(k);if(k.element==='lock')o.open=false;return o;})),
      slots:Array(total).fill(null),locked:Array.from({length:total},(_,i)=>i>=L.waitSlots),ad:null,
-     prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set(),topicExtra:0};
+     prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set(),topicExtra:0,
+     iceTick:new Set(),iceBreak:new Set(),unlockFx:[],keyFrom:null,swapMode:false};
   P.pos=posMap();P.prevAct=activeIdx();renderPlay();
 }
 function posMap(){const m=new Map();P.cols.forEach((col,c)=>{const n=col.length;for(let j=Math.max(0,n-visOf(c));j<n;j++)m.set(col[j].uid,VIS-1-(n-1-j));});return m;}
@@ -831,13 +1020,17 @@ function renderPlay(){
     }
     const col=P.cols[c],n=col.length,j=n-1-(VIS-1-v),card=(j>=0&&j<n&&j>=n-visOf(c))?col[j]:null;
     if(!card){grid.append(el('div','cell empty'));continue;}
-    const prev=P.pos.get(card.uid),locked=isLocked(card);let cls='cell card'+(locked?' mystery':'');
-    const e=el('div','');
+    const prev=P.pos.get(card.uid),locked=isLocked(card),fxU=P.unlockFx.some(f=>f.uid===card.uid);
+    let cls='cell card'+(locked?(card.element==='mystery'?' mystery':' gl'):'');
+    const e=el('div','');e.dataset.uid=card.uid;
     if(!locked){e.dataset.src='board';e.dataset.c=c;e.dataset.j=j;}      // thẻ khóa: không kéo được
     if(prev===undefined){cls+=' fall flip';e.style.setProperty('--fall',1);}
     else if(prev<v){cls+=' fall';e.style.setProperty('--fall',v-prev);}
     if(P.revealed.has(card.uid))cls+=' revealing';
-    e.className=cls;e.innerHTML=cardFaceHtml(card);grid.append(e);
+    if(P.iceTick.has(card.uid))cls+=' g-tick';
+    let face=cardFaceHtml(fxU?Object.assign({},card,{open:false}):card);   // ổ vừa mở: vẽ còn khóa, anim chìa bay tới rồi mới mở
+    if(P.iceBreak.has(card.uid))face+=`<span class="g-ov g-ice g-break">${gimg('ice','g-ice')}${[1,2,3,4].map(i=>gimg('ice_shard_'+i,'g-shard s'+i)).join('')}</span>`;
+    e.className=cls;e.innerHTML=face;grid.append(e);
   }
   ph.append(grid);
   const foot=el('div','pfoot'),sr=el('div','slotsrow');sr.style.setProperty('--n',P.slots.length);
@@ -856,13 +1049,47 @@ function renderPlay(){
     const r=el('div','row');const b1=el('button','pri','Chơi lại'),b2=el('button','','↶ Undo');b1.onclick=startPlay;b2.onclick=undo;r.append(b1,b2);o.append(r);ph.append(o);
   }
   const wrap=el('div');wrap.append(ph);
-  const tools=el('div','ptools');const u=el('button','','↶ Undo'),r=el('button','','⟲ Chơi lại');u.onclick=undo;r.onclick=startPlay;tools.append(u,r);wrap.append(tools);
+  const tools=el('div','ptools');const u=el('button','','↶ Undo'),r=el('button','','⟲ Chơi lại'),sw=el('button',P.swapMode?'pri':'','↔ Swap');u.onclick=undo;r.onclick=startPlay;sw.title='Bật Swap, sau đó bấm một thẻ đang hiện trên board để đổi với thẻ dưới cùng của cột úp cùng cột';sw.onclick=()=>{P.swapMode=!P.swapMode;renderPlay();};tools.append(u,r,sw);wrap.append(tools);
   stage.append(wrap);
   ph.querySelectorAll('[data-ad]').forEach(e=>e.onclick=()=>startAd(e.dataset.ad));
   if(P.shakeSrc){const s=P.shakeSrc,q=s.type==='board'?`[data-src=board][data-c="${s.c}"][data-j="${s.j}"]`:`[data-src=slot][data-i="${s.i}"]`;
     const e=ph.querySelector(q);if(e){e.classList.add('shake');}}
   P.pos=newPos;P.prevAct=act;P.bump=-1;P.wrongTi=-1;P.shakeSrc=null;P.unlocked=-1;P.revealed=new Set();
+  const ufx=P.unlockFx,kf=P.keyFrom;P.unlockFx=[];P.keyFrom=null;P.iceTick=new Set();P.iceBreak=new Set();
   bindDrag(ph);
+  playUnlockFx(ph,ufx,kf);
+}
+
+/* ---- Gimmick: Băng (Ice) + Khóa/Chìa (Lock & Key) ---- */
+// Mở mọi ổ cùng màu (cả thẻ còn úp); thẻ đang hiện trên bàn thì chạy anim
+function openLocks(color,viaKey){
+  P.cols.forEach((col,c)=>{const n=col.length;col.forEach((k,j)=>{
+    if(k.element==='lock'&&!k.open&&lockIdx(k.color)===color){k.open=true;if(j>=n-visOf(c))P.unlockFx.push({uid:k.uid,color,key:viaKey});}});});
+}
+// Mỗi lượt di chuyển: mọi thẻ băng đang nằm trên bàn (vùng nhìn thấy) giảm 1
+function tickIce(){P.cols.forEach((col,c)=>{const n=col.length;for(let j=Math.max(0,n-visOf(c));j<n;j++){const k=col[j];
+  if(k.element==='ice'&&k.n>0){k.n--;(k.n===0?P.iceBreak:P.iceTick).add(k.uid);}}});}
+// Chìa bay từ ô chủ đề vừa hoàn thành tới từng ổ khóa cùng màu -> ổ bật mở, xích rơi
+function playUnlockFx(root,list,from){
+  list.forEach((f,n)=>{
+    const e=root.querySelector(`.cell.card[data-uid="${f.uid}"]`);if(!e)return;
+    const open=()=>{const lk=e.querySelector('.g-lock');if(lk)lk.src=GIM_BASE+'lock_open.png';e.classList.add('g-opening');
+      setTimeout(()=>{const ov=e.querySelector('.g-ov.g-lock');if(ov)ov.remove();e.classList.remove('g-opening');},650);};
+    if(!f.key||!from||!e.animate){setTimeout(open,120);return;}
+    const r=e.getBoundingClientRect(),sz=r.width*.55;
+    const k=document.createElement('img');k.src=GIM_BASE+'key.png';k.className='g-flykey';k.style.filter=`url(#gk${lockIdx(f.color)})`;
+    k.style.cssText+=`;width:${sz}px;height:${sz}px;left:${from.left+from.width/2-sz/2}px;top:${from.top+from.height/2-sz/2}px`;
+    document.body.append(k);
+    const dx=r.left+r.width/2-(from.left+from.width/2),dy=r.top+r.height/2-(from.top+from.height/2);
+    const a=k.animate([
+      {transform:'translate(0,0) scale(.4) rotate(0deg)',opacity:0},
+      {transform:'translate(0,-18px) scale(1.25) rotate(-12deg)',opacity:1,offset:.25},     // chìa bật ra khỏi ô chủ đề
+      {transform:'translate(0,-22px) scale(1.25) rotate(12deg)',offset:.45},                 // lắc nhẹ
+      {transform:`translate(${dx}px,${dy}px) scale(.9) rotate(${dx<0?-90:90}deg)`,offset:.85}, // lao tới ổ khóa
+      {transform:`translate(${dx}px,${dy}px) scale(.8) rotate(${dx<0?-90:90}deg)`,opacity:0}],
+      {duration:900,delay:n*90,easing:'ease-in-out',fill:'forwards'});
+    a.onfinish=()=>{k.remove();open();};
+  });
 }
 
 /* ---- quảng cáo: mở khóa ô chờ ---- */
@@ -897,6 +1124,7 @@ function bindDrag(root){
   root.querySelectorAll('.cell.card[data-src]').forEach(e=>e.addEventListener('pointerdown',ev=>{
     if(P.over||P.ad||ev.button>0)return;ev.preventDefault();
     const src=e.dataset.src==='board'?{type:'board',c:+e.dataset.c,j:+e.dataset.j}:{type:'slot',i:+e.dataset.i};
+    if(P.swapMode){if(src.type==='board')swapBoardCard(src.c,src.j);return;}
     const r=e.getBoundingClientRect(),ox=ev.clientX-r.left,oy=ev.clientY-r.top;
     const g=e.cloneNode(true);g.classList.remove('fall','flip');g.classList.add('ghost');
     g.style.cssText=`width:${r.width}px;height:${r.height}px;left:${r.left}px;top:${r.top}px;`;document.body.append(g);e.classList.add('lift');
@@ -912,6 +1140,15 @@ function bindDrag(root){
     addEventListener('pointermove',mv);addEventListener('pointerup',up);addEventListener('pointercancel',up);
   }));
 }
+function swapBoardCard(c,j){
+  const col=P.cols[c],hidden=Math.max(0,col.length-visOf(c));
+  if(c===TCOL||j<hidden||j>=col.length||!hidden)return toast('Cột này chưa có thẻ úp để swap');
+  if(isLocked(col[j]))return toast('Thẻ đang bị khóa');
+  pushHist();
+  tickIce();
+  const top=hidden-1;[col[top],col[j]]=[col[j],col[top]];
+  P.moves--;P.swapMode=false;checkEnd();renderPlay();
+}
 function applyMove(src,t){
   pushHist();let card;
   const toTopic=t.dataset.ti!==undefined;
@@ -920,8 +1157,11 @@ function applyMove(src,t){
     const k=P.cols[c][j];const d=elementOf(k);
     if(d&&d.revealOnNeighborScored&&isLocked(k)){k.revealed=true;P.revealed.add(k.uid);}
   });
+  tickIce();             // băng giảm theo lượt (tính trên các thẻ đang có trên bàn lúc di chuyển)
   if(src.type==='board')card=P.cols[src.c].splice(src.j,1)[0];else{card=P.slots[src.i];P.slots[src.i]=null;}
-  if(toTopic){P.prog[+t.dataset.ti]++;P.bump=+t.dataset.ti;}else P.slots[+t.dataset.i]=card;
+  if(toTopic){const ti=+t.dataset.ti,tp=P.L.topics[ti];P.prog[ti]++;P.bump=ti;
+    if(hasKey(tp)&&P.prog[ti]===tp.required){P.keyFrom=t.getBoundingClientRect();openLocks(lockIdx(tp.key),true);}}   // chủ đề mang chìa hoàn thành
+  else P.slots[+t.dataset.i]=card;
   P.moves--;checkEnd();renderPlay();
 }
 function applyWrong(src,t){
@@ -932,6 +1172,7 @@ function hasMove(){
   const act=activeIdx().map(i=>P.L.topics[i].id),free=P.slots.some((k,i)=>k===null&&!P.locked[i]);
   if(P.slots.some(k=>k&&act.includes(k.topic)))return true;
   for(let c=0;c<COLS;c++){const col=P.cols[c];for(let j=Math.max(0,col.length-visOf(c));j<col.length;j++){if(isLocked(col[j]))continue;if(free||act.includes(col[j].topic))return true;}}
+  for(let c=0;c<COLS;c++){const col=P.cols[c],hidden=Math.max(0,col.length-visOf(c));if(hidden>0){for(let j=hidden;j<col.length;j++)if(!isLocked(col[j]))return true;}}
   return false;
 }
 function checkEnd(){
@@ -955,17 +1196,48 @@ $('#toolBrush').onclick=()=>{tool='brush';renderPalette();};
 $('#toolErase').onclick=()=>{tool='erase';renderPalette();};
 $('#lvAdd').onclick=()=>{store.levels.push(newLevel('Level '+(store.levels.length+1)));store.cur=store.levels.length-1;lastSolve=null;save();fullRender();};
 $('#lvDup').onclick=()=>{const c=clone(cur());c.name+=' (copy)';store.levels.splice(store.cur+1,0,c);store.cur++;lastSolve=null;save();fullRender();};
-$('#btnExport').onclick=()=>download(`level_${String(store.cur+1).padStart(3,'0')}.json`,JSON.stringify(exportLevel(cur(),store.cur),null,2));
-$('#btnExportAll').onclick=()=>download('levels.json',JSON.stringify({game:'card-sort',version:1,levels:store.levels.map(exportLevel)},null,2));
+$('#lvOpen').onclick=importLevelFolder;
+$('#btnSaveFile').onclick=saveCurrentFile;
+$('#btnExport').onclick=()=>exportJson(`level_${String(store.cur+1).padStart(4,'0')}.json`,JSON.stringify(exportLevel(cur(),store.cur),null,2));
+$('#btnExportAll').onclick=async()=>{
+  const levels=store.levels.map(exportLevel);
+  if(levelsDirHandle){
+    let ok=0;for(let i=0;i<levels.length;i++)if(await writeLevelsFile(`level_${String(i+1).padStart(4,'0')}.json`,JSON.stringify(levels[i],null,2)))ok++;
+    if(ok===levels.length)toast(`Đã xuất ${ok} level vào thư mục Levels`);
+  }else exportJson('levels.json',JSON.stringify({game:'card-sort',version:1,levels},null,2));
+};
 $('#btnImport').onclick=()=>$('#file').click();
-$('#file').onchange=async e=>{const fl=[...e.target.files];e.target.value='';if(!fl.length)return;
-  try{const arr=[];
-    for(const f of fl.sort((x,y)=>x.name.localeCompare(y.name,undefined,{numeric:true}))){
-      const d=JSON.parse(await f.text());const part=Array.isArray(d)?d:Array.isArray(d.levels)?d.levels:[d];
-      part.forEach(x=>{if(x&&(isCatedrop(x)||Array.isArray(x.topics)||Array.isArray(x.columns)))arr.push(x);});}   // bỏ qua file lạ (vd index.json)
-    if(!arr.length)throw new Error('không thấy level nào trong file đã chọn');
-    const ls=arr.map(importLevel);const first=store.levels.length;ls.forEach(l=>store.levels.push(l));store.cur=first;lastSolve=null;save();fullRender();toast(`Đã nhập ${ls.length} level`);}
-  catch(err){toast('Lỗi nhập: '+err.message);}};
+$('#file').onchange=e=>{const fl=[...e.target.files];e.target.value='';importFiles(fl,true);};
+$('#dir').onchange=e=>{const fl=[...e.target.files];e.target.value='';importFiles(fl,true);};
+/* Nhập danh sách file (chọn file lẻ hoặc cả thư mục). File .json không phải level (index.json, card_manifest.json…) bị bỏ qua.
+ * Ảnh .png/.webp/.jpg đi kèm (thư mục Art/ của gói) được dùng cho thẻ có trường "art" trùng đường dẫn. */
+async function importFiles(fl,replace=true){
+  if(!fl.length)return;
+  const hasLevelsFolder=fl.some(f=>/(^|\/)Levels\//i.test('/'+filePath(f)));
+  const jsons=fl.filter(f=>/\.json$/i.test(f.name)&&(!hasLevelsFolder||/(^|\/)Levels\//i.test('/'+filePath(f)))).sort((x,y)=>filePath(x).localeCompare(filePath(y),undefined,{numeric:true}));
+  const imgs=new Map();   // mọi đuôi đường dẫn (theo ranh giới thư mục) -> File
+  fl.filter(f=>/\.(png|webp|jpe?g)$/i.test(f.name)&&/(^|\/)Art\//i.test('/'+filePath(f))).forEach(f=>{const s=filePath(f).split('/');for(let i=0;i<s.length;i++)imgs.set(s.slice(i).join('/').toLowerCase(),f);});
+  const arr=[],bad=[];
+  for(const f of jsons){
+    try{const d=JSON.parse(await f.text());const part=Array.isArray(d)?d:Array.isArray(d.levels)?d.levels:[d];
+      part.forEach(x=>{if(x&&(isCatedrop(x)||Array.isArray(x.topics)||Array.isArray(x.columns)))arr.push({data:x,handle:part.length===1?f.__levelHandle:null});});}
+    catch(err){bad.push(f.name);}
+  }
+  if(!arr.length)return toast(jsons.length?'Không thấy level nào trong các file đã chọn':'Không có file .json nào trong lựa chọn');
+  let art=0;
+  arr.forEach(({data:x})=>{if(!isCatedrop(x))return;
+    [...x.board_top_down.flat(),...x.reserve_columns.flat()].forEach(c=>{
+      if(c&&c.type==='card'&&c.art){const key=c.category+'/'+c.variant,f=imgs.get(String(c.art).toLowerCase());
+        if(f&&!PACK_ART[key]){PACK_ART[key]=URL.createObjectURL(f);art++;}}});});
+  try{
+    const parsed=arr.map(({data,handle})=>({level:importLevel(data),handle}));
+    if(replace){store.levels=[];store.cur=0;levelFileHandles=new WeakMap();}
+    const first=store.levels.length;
+    parsed.forEach(({level,handle})=>{store.levels.push(level);if(handle)levelFileHandles.set(level,handle);});
+    store.cur=first;lastSolve=null;save();fullRender();
+    toast(`Đã nhập ${parsed.length} level · đã xóa danh sách cũ`+(art?` · ${art} ảnh từ thư mục Art`:'')+(bad.length?` · ${bad.length} file lỗi`:''));
+  }catch(err){toast('Lỗi nhập: '+err.message);}
+}
 $('#jsonApply').onclick=()=>{try{const d=JSON.parse($('#json').value);const L=importLevel(Array.isArray(d)?d[0]:Array.isArray(d.levels)?d.levels[0]:d);store.levels[store.cur]=L;lastSolve=null;save();$('#json').blur();fullRender();toast('Đã áp dụng JSON');}catch(err){toast('JSON lỗi: '+err.message);}};
 $('#jsonCopy').onclick=()=>copyText($('#json').value);
 $('#json').onblur=renderJSON;
@@ -983,7 +1255,7 @@ $('#btnGen').onclick=()=>{
 $('#btnShuffle').onclick=()=>{const L=cur();const lens=L.cols.map(c=>c.length);const all=shuffle(L.cols.flat());let p=0;L.cols=lens.map(n=>{const a=all.slice(p,p+n);p+=n;return a;});changed();};
 $('#btnClear').onclick=()=>{if(!confirm('Xóa toàn bộ thẻ trên bàn?'))return;cur().cols=[[],[],[],[],[]];changed();};
 
-load();bindSettings();fullRender();
+load();bindSettings();fullRender();if(loadNote)setTimeout(()=>toast(loadNote),300);
 </script>
 </body>
 </html>
