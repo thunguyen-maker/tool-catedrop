@@ -158,14 +158,11 @@ body.playing .canvas-check{display:none}
 .adbar button:disabled{opacity:.4;cursor:not-allowed}
 
 /* Keep the editor stack inside the board width; only its vertical area scrolls. */
-.hzone{width:calc(5*var(--cw) + 4*var(--gap));margin:0 auto 6px;padding:6px 0;grid-template-columns:repeat(5,var(--cw));overflow-x:hidden;overflow-y:auto;max-height:min(52vh,520px)}
+.hzone{width:calc(5*var(--cw) + 4*var(--gap));margin:0 auto 6px;padding:6px 0;grid-template-columns:repeat(5,var(--cw));overflow-x:hidden;overflow-y:auto;max-height:min(30vh,300px)}
 .hzone .cell{width:100%}
 
 /* Keep the vertical scrollbar outside the five card columns. */
 .hzone{width:calc(5*var(--cw) + 4*var(--gap) + 34px);padding:6px 17px 6px 0;box-sizing:border-box;scrollbar-gutter:stable;}
-
-/* Use the vertical space left by the removed editor wait-slot row. */
-.hzone{height:max(180px,calc(100vh - 500px));max-height:52vh;grid-auto-rows:minmax(46px,1fr)}.hzone .hcell{height:100%!important;min-height:46px}
 </style>
 <style>
 /* ---- play ---- */
@@ -1862,6 +1859,11 @@ function renderEditor(){
     grid.append(cardCell(L,c,H+v,false));
   }
   wrap.append(grid);
+  const sr=el('div','slotsrow');sr.style.setProperty('--n',L.waitSlots+L.adSlots);
+  for(let i=0;i<L.waitSlots;i++)sr.append(el('div','cell slot'));
+  for(let i=0;i<L.adSlots;i++){const e=el('div','cell slot locked','<span>▶</span>free');e.title='Ô khóa – mở bằng xem quảng cáo';sr.append(e);}
+  wrap.append(sr);
+
   wrap.addEventListener('click',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;const cell={c:+c.dataset.c,d:+c.dataset.d};if(tool==='select'){if(!e.shiftKey)selectedEditCells.clear();selectedEditCells.add(cell.c+','+cell.d);selectedEditCell=cell;renderEditor();}else{selectedEditCell=cell;paint(cell.c,cell.d);}});
   wrap.addEventListener('contextmenu',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;e.preventDefault();paint(+c.dataset.c,+c.dataset.d,true);});
   wrap.addEventListener('pointerdown',e=>{
