@@ -106,3 +106,6 @@ body.playing .canvas-check{display:none}
 .board.edit.stack-zoom{width:min(92vw,760px);padding-left:22px;padding-right:22px}.board.edit.stack-zoom .hzone{max-height:calc(100vh - 105px);min-height:55vh}.board.edit.stack-zoom .grid,.board.edit.stack-zoom .slotsrow,.board.edit.stack-zoom .adbar{opacity:.22;filter:grayscale(1);pointer-events:none}.board.edit.stack-zoom .stack-tools{right:10px;top:10px}.board.edit.stack-zoom .stack-tools button:last-child{background:#f1a31c;color:#fff;border-color:#d78200}
 
 .check-toggle{position:absolute;z-index:60;left:12px;top:12px;padding:4px 8px;font-size:11px;background:#fff;border-color:#7f91aa;box-shadow:0 2px 8px #1c2a4522}.canvas-check{top:50px}.canvas-check.is-hidden{display:none}
+
+#canvasDrawDock{position:absolute;z-index:55;right:12px;top:12px;width:min(285px,32%);max-height:calc(100% - 24px);overflow:auto;pointer-events:auto}#canvasDrawDock .panel{margin:0;background:#ffffffef;box-shadow:0 5px 18px #1c2a4533}#canvasDrawDock .icons button .aimg{width:39px;height:39px}#canvasDrawDock .icons button{min-width:45px;min-height:45px;padding:3px 5px}#canvasDrawDock .catitem .aimg{width:36px;height:36px}.canvas-draw-dock .aimg{width:39px;height:39px}
+@media (max-width:1050px){#canvasDrawDock{width:255px}.canvas-check{width:270px}}

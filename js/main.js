@@ -7,6 +7,7 @@ function fullRender(){
 }
 $('#tabEdit').onclick=()=>{mode='edit';fullRender();};
 $('#tabPlay').onclick=()=>{mode='play';fullRender();};
+const drawPanel=$('#drawPanel'),drawDock=$('#canvasDrawDock');if(drawPanel&&drawDock)drawDock.append(drawPanel);
 $('#checkToggle').onclick=()=>{const x=$('#canvasCheck');const hidden=x.classList.toggle('is-hidden');$('#checkToggle').textContent=hidden?'☑ Hiện kiểm tra':'☑ Kiểm tra';};
 document.querySelectorAll('#panelTabs [data-panel]').forEach(b=>b.onclick=()=>{const p=b.dataset.panel;document.querySelectorAll('#panelTabs [data-panel]').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.right-panel').forEach(x=>x.hidden=x.dataset.panel!==p);});
 document.querySelectorAll('.right-panel').forEach(x=>x.hidden=x.dataset.panel!=='edit');
