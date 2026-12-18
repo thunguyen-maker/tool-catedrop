@@ -59,7 +59,8 @@ function renderEditor(){
   let dragHot=null,editDragSource=null;
   const clearDragHot=()=>{if(dragHot){dragHot.classList.remove('swap-hot');dragHot=null;}};
   wrap.addEventListener('dragover',e=>{
-    const c=e.target.closest('.cell[data-c]'),data=editDragSource||e.dataTransfer.getData('text/plain');
+    const c=e.target.closest('.cell[data-c]'),topic=e.target.closest('.cell[data-topic-index]'),data=editDragSource||e.dataTransfer.getData('text/plain');
+    if(topic&&data.startsWith('topic:')){e.preventDefault();if(dragHot!==topic){clearDragHot();dragHot=topic;dragHot.classList.add('swap-hot');}return;}
     if(!c){clearDragHot();return;}
     e.preventDefault();if(!data.startsWith('card:')){clearDragHot();return;}
     const [sc,sd]=data.slice(5).split(',').map(Number);if(Number.isNaN(sc)){clearDragHot();return;}if(+c.dataset.c===sc&&+c.dataset.d===sd){clearDragHot();return;}
