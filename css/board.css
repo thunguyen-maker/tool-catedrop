@@ -40,3 +40,6 @@
 /* Keep the editor stack inside the board width; only its vertical area scrolls. */
 .hzone{width:calc(5*var(--cw) + 4*var(--gap));margin:0 auto 6px;padding:6px 0;grid-template-columns:repeat(5,var(--cw));overflow-x:hidden;overflow-y:auto;max-height:min(30vh,300px)}
 .hzone .cell{width:100%}
+
+/* Keep the vertical scrollbar outside the five card columns. */
+.hzone{width:calc(5*var(--cw) + 4*var(--gap) + 34px);padding:6px 17px 6px 0;box-sizing:border-box;scrollbar-gutter:stable;}
