@@ -25,7 +25,7 @@ function renderPlay(){
   /* thanh bài úp: cột thường = số thẻ úp, cột giữa = số chủ đề đang chờ */
   const sk=el('div','stackrow');
   P.cols.forEach((col,c)=>{const hid=c===TCOL?queuedCount(act):Math.max(0,col.length-visOf(c));
-    const b=el('div','stackbar');b.style.visibility=hid?'visible':'hidden';for(let i=0;i<Math.min(hid,6);i++)b.append(el('i'));sk.append(b);});
+    const b=el('div','stackbar');b.style.visibility=hid?'visible':'hidden';if(c!==TCOL&&hid){b.dataset.swapC=c;b.title='Kéo thẻ trên board lên đây để swap với thẻ dưới cùng của cột';}for(let i=0;i<Math.min(hid,6);i++)b.append(el('i'));sk.append(b);});
   ph.append(sk);
   const grid=el('div','pgrid'),newPos=posMap();
   for(let v=0;v<VIS;v++)for(let c=0;c<COLS;c++){
@@ -137,9 +137,10 @@ function cardOf(src){return src.type==='board'?P.cols[src.c][src.j]:P.slots[src.
 function canDrop(src,t){
   const card=cardOf(src);if(!card||!t)return false;
   if(t.dataset.ti!==undefined){const tp=P.L.topics[+t.dataset.ti];return !!tp&&tp.id===card.topic;}
+  if(t.dataset.swapC!==undefined)return src.type==='board'&&+t.dataset.swapC===src.c;
   const i=+t.dataset.i;return src.type==='board'&&P.slots[i]===null&&!P.locked[i];
 }
-function targetAt(x,y){const e=document.elementFromPoint(x,y);return e&&e.closest('.tile[data-ti],.slot[data-i]');}
+function targetAt(x,y){const e=document.elementFromPoint(x,y);return e&&e.closest('.tile[data-ti],.slot[data-i],.stackbar[data-swap-c]');}
 function bindDrag(root){
   root.querySelectorAll('.cell.card[data-src]').forEach(e=>e.addEventListener('pointerdown',ev=>{
     if(P.over||P.ad||ev.button>0)return;ev.preventDefault();
@@ -170,6 +171,7 @@ function swapBoardCard(c,j){
   P.moves--;P.swapMode=false;checkEnd();renderPlay();
 }
 function applyMove(src,t){
+  if(t.dataset.swapC!==undefined)return swapBoardCard(src.c,src.j);
   pushHist();let card;
   const toTopic=t.dataset.ti!==undefined;
   // Element thẻ bí ẩn: kéo đúng 1 thẻ từ bàn vào chủ đề -> mở các thẻ bí ẩn KỀ SÁT nó (tính vị trí trước khi thẻ rơi)

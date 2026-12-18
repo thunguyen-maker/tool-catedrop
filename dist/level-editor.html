@@ -75,6 +75,7 @@ body.playing .editonly{display:none}
 .mgbox{display:flex;flex-direction:column;gap:6px;margin:8px 0;padding:8px;border:1px solid #e6dcc6;border-radius:8px;background:#fffaf0}
 .mgbox label{display:flex;flex-direction:column;gap:2px;font-size:12px;color:#666}.mgbox input{font-size:13px}
 .catitem .ic{width:28px;height:28px;flex:none;display:flex;align-items:center;justify-content:center;font-size:20px}
+.transform-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center;margin:5px 0}.transform-from{font-weight:600}.transform-preview{display:flex;gap:6px;max-height:180px;overflow:auto;margin-top:8px}.transform-col{min-width:54px;padding:4px;border:1px solid var(--line);border-radius:6px}.transform-col>b{font-size:10px}.transform-card{width:34px;height:42px;margin-top:3px;border:1px solid var(--line);border-radius:4px;display:flex;align-items:center;justify-content:center;overflow:hidden}.transform-card .aimg{width:100%;height:100%;object-fit:contain}
 </style>
 <style>
 /* ---- board ---- */
@@ -220,6 +221,7 @@ body.playing .editonly{display:none}
   <aside id="left">
     <div class="row" style="margin-bottom:8px"><button id="lvAdd" class="pri sm">+ Level mới</button><button id="lvDup" class="sm">Nhân bản</button></div>
     <button id="lvOpen" class="pri" title="Chọn thư mục dự án có Levels và Art, hoặc chọn thẳng thư mục Levels">📁 Mở nhanh level</button>
+    <button id="lvTransform" class="sm" style="width:100%;margin-top:6px">🔄 Biến đổi category</button>
     <div id="levels"></div>
     <p class="muted">Tự động lưu vào trình duyệt (localStorage). Nhớ <b>Xuất</b> JSON để lưu thành file.</p>
   </aside>
@@ -261,6 +263,7 @@ body.playing .editonly{display:none}
   </aside>
 </main>
 <div id="toast"></div>
+<dialog id="transformDialog"><h3>🔄 Biến đổi category</h3><p class="muted">Chọn category thay thế cho từng category của level. Vị trí card và element được giữ nguyên; ảnh sẽ được bốc ngẫu nhiên từ category mới.</p><div id="transformRows"></div><div id="transformPreview"></div><div class="row" style="margin-top:8px"><button id="transformBuild" class="pri">Xem bản nháp</button><button id="transformApply" class="pri" disabled>Áp dụng bản nháp</button><button id="transformClose">Đóng</button></div></dialog>
 <script>
 /* ---- js/art-manifest.js ---- */
 /* Generated card-art lookup: category/variant -> Art path. */
@@ -511,6 +514,10 @@ function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className
 const cur=()=>store.levels[store.cur]||(emptyLevel||(emptyLevel=newLevel('Chưa mở level')));
 const catById=id=>store.lib.find(c=>c.id===id);
 const catColor=id=>(catById(id)||{color:'#888'}).color;
+function usedPaletteIds(){const ids=new Set();store.levels.forEach(L=>{L.topics.forEach(t=>ids.add(String(t.id)));L.cols.flat().forEach(k=>ids.add(String(k.topic)));});return ids;}
+function usedPaletteIcons(id){const out=new Set();store.levels.forEach(L=>L.cols.flat().forEach(k=>{if(String(k.topic)===String(id)&&k.icon)out.add(String(k.icon));}));return out;}
+function paletteIcons(cat){if(!cat)return[];const used=usedPaletteIcons(cat.id);return cat.icons.filter(ic=>used.has(ic));}
+function availablePaletteCatalog(){const ids=usedPaletteIds();return (typeof CATALOG==='undefined'?[]:CATALOG).filter(c=>ids.has('c'+c[0]));}
 const clone=o=>JSON.parse(JSON.stringify(o));
 let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2600);}
 function randColor(){return `hsl(${Math.floor(Math.random()*360)} 60% 50%)`;}
@@ -745,6 +752,43 @@ function delLevel(i){
 }
 </script>
 <script>
+/* ---- js/transform.js ---- */
+const transformState={mapping:new Map(),draft:null};
+function transformCategories(){
+  const L=cur(),cats=[...new Set(L.topics.map(t=>t.id))];
+  if(!cats.length)return toast('Level chưa có category để biến đổi');
+  const opts=availablePaletteCatalog().map(c=>({id:'c'+c[0],name:c[1]}));
+  const rows=$('#transformRows');rows.innerHTML='';transformState.mapping=new Map(cats.map(id=>[id,id]));
+  cats.forEach(id=>{
+    const cat=catById(id)||catalogLib(id),row=el('label','transform-row');row.dataset.from=id;
+    row.append(el('span','transform-from',cat?esc(cat.name):esc(id)));
+    const sel=document.createElement('select');opts.forEach(o=>sel.add(new Option(o.name,o.id)));sel.value=id;
+    sel.onchange=()=>transformState.mapping.set(id,sel.value);row.append(sel);rows.append(row);
+  });
+  $('#transformPreview').innerHTML='';$('#transformApply').disabled=true;$('#transformDialog').showModal();
+}
+function transformedLevel(L,mapping){
+  const out=clone(L),pools=new Map();
+  const targetCat=id=>catById(id)||catalogLib(id);
+  const variants=id=>{if(!pools.has(id)){const c=targetCat(id),a=paletteIcons(c);pools.set(id,a.length?a:(c?c.icons:[]));}return pools.get(id)||[];};
+  out.topics.forEach(t=>{const to=mapping.get(t.id)||t.id;if(to!==t.id){const c=targetCat(to);t.id=to;t.name=c?c.name:to;}});
+  out.cols.forEach(col=>col.forEach(card=>{
+    const to=mapping.get(card.topic);if(!to||to===card.topic)return;
+    const pool=variants(to);card.topic=to;
+    if(pool.length){const ic=pool[Math.floor(Math.random()*pool.length)];card.icon=ic;const key=ic.slice(4),art=typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key];if(art)card.art=art;else delete card.art;}
+  }));
+  return out;
+}
+function renderTransformPreview(L){
+  const box=$('#transformPreview');box.innerHTML='<div class="msg ok">Bản nháp đã tạo. Vị trí card, element, hàng úp và moves được giữ nguyên.</div>';
+  const grid=el('div','transform-preview');L.cols.forEach((col,c)=>{const d=el('div','transform-col');d.append(el('b','',`Cột ${c+1}`));col.forEach(card=>{const x=el('div','transform-card');x.innerHTML=iconHtml(card.icon,card.art);x.title=card.topic;d.append(x);});grid.append(d);});box.append(grid);
+}
+$('#lvTransform').onclick=transformCategories;
+$('#transformClose').onclick=()=>$('#transformDialog').close();
+$('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformApply').disabled=false;}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
+$('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;transformState.draft=null;save();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};
+</script>
+<script>
 /* ---- js/settings.js ---- */
 /* ================= settings & topics ================= */
 function renderSettings(){const L=cur();$('#fName').value=L.name;$('#fMoves').value=L.moves;$('#fSlots').value=L.waitSlots;$('#fHidden').value=L.hiddenRows;$('#fAds').value=L.adSlots;}
@@ -802,20 +846,21 @@ function renderPalette(){
   const box=$('#palette');box.innerHTML='';
   let cat=catById(brush.topic)||catalogLib(brush.topic);
   if(!cat){const t=cur().topics[0];cat=t&&(catById(t.id)||catalogLib(t.id))||catalogLib('c1009');}
-  if(brush.topic!==cat.id||!brush.icon){brush.topic=cat.id;brush.icon=cat.icons[0];}
+  const iconsForCat=paletteIcons(cat);
+  if(brush.topic!==cat.id||!brush.icon||!iconsForCat.includes(brush.icon)){brush.topic=cat.id;brush.icon=iconsForCat[0]||cat.icons[0];}
   const eb=brush.element&&ELEMENTS[brush.element];
   $('#brushPrev').innerHTML=iconHtml(brush.icon)+' '+esc(cat?cat.name:'')+(eb?' '+eb.badge+(eb.param?(eb.param.colors?' '+lockName(brushParam()):brushParam()):''):'');
   renderElementPicker();
   $('#toolBrush').className=tool==='brush'?'on':'';$('#toolErase').className=tool==='erase'?'on':'';
   const chips=el('div','chips');
   /* chip = các chủ đề đang có trong level này */
-  cur().topics.map(t=>catById(t.id)||catalogLib(t.id)).filter(Boolean).forEach(c=>{const b=el('button','chip'+(c.id===brush.topic?' on':''),`<i class="dotc" style="background:${c.color}"></i>${esc(c.name)}`);
+  cur().topics.map(t=>catById(t.id)||catalogLib(t.id)).filter(c=>paletteIcons(c).length).forEach(c=>{const b=el('button','chip'+(c.id===brush.topic?' on':''),`<i class="dotc" style="background:${c.color}"></i>${esc(c.name)}`);
     b.onclick=()=>{brush.topic=c.id;brush.icon=c.icons[0]||'❓';tool='brush';renderPalette();};chips.append(b);});
   box.append(chips);
   box.append(catalogSearch());
   const icons=el('div','icons');
   const usedIcons=new Set(cur().cols.flat().map(k=>k.icon));
-  cat.icons.forEach(ic=>{const b=el('button',(ic===brush.icon?'on':'')+(usedIcons.has(ic)?' used':''),iconHtml(ic));b.title=usedIcons.has(ic)?'Ảnh này đã có trên bàn':'';
+  iconsForCat.forEach(ic=>{const b=el('button',(ic===brush.icon?'on':'')+(usedIcons.has(ic)?' used':''),iconHtml(ic));b.title=usedIcons.has(ic)?'Ảnh này đã có trên bàn':'';
     b.onclick=()=>{brush.icon=ic;tool='brush';renderPalette();};
     icons.append(b);});
   box.append(icons);
@@ -831,9 +876,9 @@ function catalogSearch(){
   const res=el('div','catres');
   const fill=()=>{res.innerHTML='';const q=(window._catQ||'').trim().toLowerCase();
     if(!q){res.append(el('div','hint','Gõ tên để tìm. Chọn 1 chủ đề → toàn bộ ảnh của nó hiện bên dưới để vẽ.'));return;}
-    const hit=[...CATALOG.map(c=>['c'+c[0],c[1],c[2].map(v=>'img:'+c[0]+'/'+v)])].filter(c=>c[1].toLowerCase().includes(q));
+    const hit=availablePaletteCatalog().map(c=>['c'+c[0],c[1],paletteIcons(catById('c'+c[0])||catalogLib('c'+c[0]))]).filter(c=>c[2].length&&c[1].toLowerCase().includes(q));
     hit.slice(0,40).forEach(c=>{const b=el('button','catitem',`<span class="ic">${iconHtml(c[2][0])}</span><span>${esc(c[1])}</span><small>${c[2].length}</small>`);
-      b.onclick=()=>{const cat=catById(c[0])||catalogLib(c[0]);brush.topic=cat.id;brush.icon=cat.icons[0];tool='brush';save();renderPalette();};res.append(b);});
+      b.onclick=()=>{const cat=catById(c[0])||catalogLib(c[0]);brush.topic=cat.id;brush.icon=paletteIcons(cat)[0];tool='brush';save();renderPalette();};res.append(b);});
     if(!hit.length)res.append(el('div','hint','Không thấy chủ đề nào.'));
     else if(hit.length>40)res.append(el('div','hint','…còn '+(hit.length-40)+' chủ đề nữa, gõ thêm để lọc.'));};
   inp.oninput=()=>{window._catQ=inp.value;fill();};
@@ -1010,7 +1055,7 @@ function renderPlay(){
   /* thanh bài úp: cột thường = số thẻ úp, cột giữa = số chủ đề đang chờ */
   const sk=el('div','stackrow');
   P.cols.forEach((col,c)=>{const hid=c===TCOL?queuedCount(act):Math.max(0,col.length-visOf(c));
-    const b=el('div','stackbar');b.style.visibility=hid?'visible':'hidden';for(let i=0;i<Math.min(hid,6);i++)b.append(el('i'));sk.append(b);});
+    const b=el('div','stackbar');b.style.visibility=hid?'visible':'hidden';if(c!==TCOL&&hid){b.dataset.swapC=c;b.title='Kéo thẻ trên board lên đây để swap với thẻ dưới cùng của cột';}for(let i=0;i<Math.min(hid,6);i++)b.append(el('i'));sk.append(b);});
   ph.append(sk);
   const grid=el('div','pgrid'),newPos=posMap();
   for(let v=0;v<VIS;v++)for(let c=0;c<COLS;c++){
@@ -1122,9 +1167,10 @@ function cardOf(src){return src.type==='board'?P.cols[src.c][src.j]:P.slots[src.
 function canDrop(src,t){
   const card=cardOf(src);if(!card||!t)return false;
   if(t.dataset.ti!==undefined){const tp=P.L.topics[+t.dataset.ti];return !!tp&&tp.id===card.topic;}
+  if(t.dataset.swapC!==undefined)return src.type==='board'&&+t.dataset.swapC===src.c;
   const i=+t.dataset.i;return src.type==='board'&&P.slots[i]===null&&!P.locked[i];
 }
-function targetAt(x,y){const e=document.elementFromPoint(x,y);return e&&e.closest('.tile[data-ti],.slot[data-i]');}
+function targetAt(x,y){const e=document.elementFromPoint(x,y);return e&&e.closest('.tile[data-ti],.slot[data-i],.stackbar[data-swap-c]');}
 function bindDrag(root){
   root.querySelectorAll('.cell.card[data-src]').forEach(e=>e.addEventListener('pointerdown',ev=>{
     if(P.over||P.ad||ev.button>0)return;ev.preventDefault();
@@ -1155,6 +1201,7 @@ function swapBoardCard(c,j){
   P.moves--;P.swapMode=false;checkEnd();renderPlay();
 }
 function applyMove(src,t){
+  if(t.dataset.swapC!==undefined)return swapBoardCard(src.c,src.j);
   pushHist();let card;
   const toTopic=t.dataset.ti!==undefined;
   // Element thẻ bí ẩn: kéo đúng 1 thẻ từ bàn vào chủ đề -> mở các thẻ bí ẩn KỀ SÁT nó (tính vị trí trước khi thẻ rơi)

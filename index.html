@@ -25,6 +25,7 @@
   <aside id="left">
     <div class="row" style="margin-bottom:8px"><button id="lvAdd" class="pri sm">+ Level mới</button><button id="lvDup" class="sm">Nhân bản</button></div>
     <button id="lvOpen" class="pri" title="Chọn thư mục dự án có Levels và Art, hoặc chọn thẳng thư mục Levels">📁 Mở nhanh level</button>
+    <button id="lvTransform" class="sm" style="width:100%;margin-top:6px">🔄 Biến đổi category</button>
     <div id="levels"></div>
     <p class="muted">Tự động lưu vào trình duyệt (localStorage). Nhớ <b>Xuất</b> JSON để lưu thành file.</p>
   </aside>
@@ -66,6 +67,7 @@
   </aside>
 </main>
 <div id="toast"></div>
+<dialog id="transformDialog"><h3>🔄 Biến đổi category</h3><p class="muted">Chọn category thay thế cho từng category của level. Vị trí card và element được giữ nguyên; ảnh sẽ được bốc ngẫu nhiên từ category mới.</p><div id="transformRows"></div><div id="transformPreview"></div><div class="row" style="margin-top:8px"><button id="transformBuild" class="pri">Xem bản nháp</button><button id="transformApply" class="pri" disabled>Áp dụng bản nháp</button><button id="transformClose">Đóng</button></div></dialog>
 <script src="js/art-manifest.js"></script>
 <script src="js/constants.js"></script>
 <script src="js/elements.js"></script>
@@ -77,6 +79,7 @@
 <script src="js/catedrop.js"></script>
 <script src="js/io.js"></script>
 <script src="js/levels.js"></script>
+<script src="js/transform.js"></script>
 <script src="js/settings.js"></script>
 <script src="js/topics.js"></script>
 <script src="js/palette.js"></script>

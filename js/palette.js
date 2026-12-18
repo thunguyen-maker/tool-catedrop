@@ -3,20 +3,21 @@ function renderPalette(){
   const box=$('#palette');box.innerHTML='';
   let cat=catById(brush.topic)||catalogLib(brush.topic);
   if(!cat){const t=cur().topics[0];cat=t&&(catById(t.id)||catalogLib(t.id))||catalogLib('c1009');}
-  if(brush.topic!==cat.id||!brush.icon){brush.topic=cat.id;brush.icon=cat.icons[0];}
+  const iconsForCat=paletteIcons(cat);
+  if(brush.topic!==cat.id||!brush.icon||!iconsForCat.includes(brush.icon)){brush.topic=cat.id;brush.icon=iconsForCat[0]||cat.icons[0];}
   const eb=brush.element&&ELEMENTS[brush.element];
   $('#brushPrev').innerHTML=iconHtml(brush.icon)+' '+esc(cat?cat.name:'')+(eb?' '+eb.badge+(eb.param?(eb.param.colors?' '+lockName(brushParam()):brushParam()):''):'');
   renderElementPicker();
   $('#toolBrush').className=tool==='brush'?'on':'';$('#toolErase').className=tool==='erase'?'on':'';
   const chips=el('div','chips');
   /* chip = các chủ đề đang có trong level này */
-  cur().topics.map(t=>catById(t.id)||catalogLib(t.id)).filter(Boolean).forEach(c=>{const b=el('button','chip'+(c.id===brush.topic?' on':''),`<i class="dotc" style="background:${c.color}"></i>${esc(c.name)}`);
+  cur().topics.map(t=>catById(t.id)||catalogLib(t.id)).filter(c=>paletteIcons(c).length).forEach(c=>{const b=el('button','chip'+(c.id===brush.topic?' on':''),`<i class="dotc" style="background:${c.color}"></i>${esc(c.name)}`);
     b.onclick=()=>{brush.topic=c.id;brush.icon=c.icons[0]||'❓';tool='brush';renderPalette();};chips.append(b);});
   box.append(chips);
   box.append(catalogSearch());
   const icons=el('div','icons');
   const usedIcons=new Set(cur().cols.flat().map(k=>k.icon));
-  cat.icons.forEach(ic=>{const b=el('button',(ic===brush.icon?'on':'')+(usedIcons.has(ic)?' used':''),iconHtml(ic));b.title=usedIcons.has(ic)?'Ảnh này đã có trên bàn':'';
+  iconsForCat.forEach(ic=>{const b=el('button',(ic===brush.icon?'on':'')+(usedIcons.has(ic)?' used':''),iconHtml(ic));b.title=usedIcons.has(ic)?'Ảnh này đã có trên bàn':'';
     b.onclick=()=>{brush.icon=ic;tool='brush';renderPalette();};
     icons.append(b);});
   box.append(icons);
@@ -32,9 +33,9 @@ function catalogSearch(){
   const res=el('div','catres');
   const fill=()=>{res.innerHTML='';const q=(window._catQ||'').trim().toLowerCase();
     if(!q){res.append(el('div','hint','Gõ tên để tìm. Chọn 1 chủ đề → toàn bộ ảnh của nó hiện bên dưới để vẽ.'));return;}
-    const hit=[...CATALOG.map(c=>['c'+c[0],c[1],c[2].map(v=>'img:'+c[0]+'/'+v)])].filter(c=>c[1].toLowerCase().includes(q));
+    const hit=availablePaletteCatalog().map(c=>['c'+c[0],c[1],paletteIcons(catById('c'+c[0])||catalogLib('c'+c[0]))]).filter(c=>c[2].length&&c[1].toLowerCase().includes(q));
     hit.slice(0,40).forEach(c=>{const b=el('button','catitem',`<span class="ic">${iconHtml(c[2][0])}</span><span>${esc(c[1])}</span><small>${c[2].length}</small>`);
-      b.onclick=()=>{const cat=catById(c[0])||catalogLib(c[0]);brush.topic=cat.id;brush.icon=cat.icons[0];tool='brush';save();renderPalette();};res.append(b);});
+      b.onclick=()=>{const cat=catById(c[0])||catalogLib(c[0]);brush.topic=cat.id;brush.icon=paletteIcons(cat)[0];tool='brush';save();renderPalette();};res.append(b);});
     if(!hit.length)res.append(el('div','hint','Không thấy chủ đề nào.'));
     else if(hit.length>40)res.append(el('div','hint','…còn '+(hit.length-40)+' chủ đề nữa, gõ thêm để lọc.'));};
   inp.oninput=()=>{window._catQ=inp.value;fill();};
