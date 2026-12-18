@@ -101,3 +101,4 @@ body.playing .canvas-check{display:none}
 /* Stack controls sit in the widened blue gutter, not over the hint text. */
 .board.edit .stack-tools{top:38px;right:5px;gap:4px;align-items:center;background:transparent;border:0;padding:0;}
 .board.edit .stack-tools b{display:none}.board.edit .stack-tools .stack-depth{display:inline-block;margin:0;padding:2px 5px;background:#fff;color:var(--blue2);border:1px solid var(--line);border-radius:6px;font-size:11px;white-space:nowrap}
+.cell.swap-hot{outline:4px solid #f08a24!important;box-shadow:0 0 0 5px #f08a2466,0 4px 0 #d96818!important;transform:scale(1.04);z-index:12}
