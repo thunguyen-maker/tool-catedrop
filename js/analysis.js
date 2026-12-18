@@ -18,7 +18,7 @@ function solvedScore(L,r,base){
 function analysisOf(L){return analysisCache.get(L)||heuristicAnalysis(L);}
 let analysisRun=0;
 function scheduleAnalysis(){
-  const run=++analysisRun,list=store.levels.slice(),caps=[2200,12000,50000];let i=0;
+  const run=++analysisRun,list=store.levels.slice(),caps=[5000,50000,250000];let i=0;
   // Hiện điểm nền cho toàn bộ 200 level ngay lập tức; solver sẽ cập nhật dần từng level.
   list.forEach(L=>{if(!analysisCache.has(L))analysisCache.set(L,heuristicAnalysis(L));});
   renderLevels();

@@ -24,28 +24,39 @@ function solve(L,nodeCap){
   function dfs(rem,slots,prog,budget,used){
     if(++nodes>nodeCap){aborted=true;return false;}
     rem=rem.map(r=>r.slice());slots=slots.slice();prog=prog.slice();
-    let again=true;
-    while(again){
-      again=false;const a=act(prog);
-      for(let i=0;i<slots.length;i++)if(a.includes(slots[i])){tickIce(rem);const t=slots[i];slots.splice(i,1);scoreTopic(rem,prog,t);again=true;break;}
-      if(again)continue;
-      for(let c=0;c<COLS&&!again;c++){const r=rem[c];for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++)if(kind(r[j])===0&&a.includes(tp(r[j]))){
-        const t=tp(r[j]);scored(rem,c,j);tickIce(rem);r.splice(j,1);scoreTopic(rem,prog,t);again=true;break;}}
-    }
     if(done(prog)){lastUsed=used;return true;}
-    if(budget<=0)return false;
     const key=rem.map(r=>r.join(',')).join('|')+'#'+slots.slice().sort().join(',')+'#'+prog.join(',');
     const seen=visited.get(key);if(seen!==undefined&&seen>=budget)return false;visited.set(key,budget);
-    for(let c=0;c<COLS;c++){const r=rem[c];
+    const a=act(prog);
+    // Branch every legal scoring move instead of greedily taking the first one.
+    for(let i=0;i<slots.length;i++)if(a.includes(slots[i])){
+      const nr=rem.map(r=>r.slice()),ns=slots.slice(),np=prog.slice(),t=ns.splice(i,1)[0];
+      tickIce(nr);scoreTopic(nr,np,t);
+      if(dfs(nr,ns,np,budget,used+1))return true;
+      if(aborted)return false;
+    }
+    for(let c=0;c<COLS;c++){
+      const r=rem[c];
       for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++){
-        if(kind(r[j])!==0)continue;   // thẻ bí ẩn / băng / khóa: không kéo được
-        if(slots.length>=maxSlots)break;
-        const nr=rem.map(x=>x.slice());tickIce(nr);const t=tp(nr[c].splice(j,1)[0]);
+        if(kind(r[j])!==0||!a.includes(tp(r[j])))continue;
+        const nr=rem.map(x=>x.slice()),ns=slots.slice(),np=prog.slice();
+        scored(nr,c,j);tickIce(nr);const t=tp(nr[c].splice(j,1)[0]);scoreTopic(nr,np,t);
+        if(dfs(nr,ns,np,budget,used+1))return true;
+        if(aborted)return false;
+      }
+    }
+    if(budget<=0)return false;
+    // Move a visible card to a free waiting slot.
+    if(slots.length<maxSlots)for(let c=0;c<COLS;c++){
+      const r=rem[c];
+      for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++){
+        if(kind(r[j])!==0)continue;
+        const nr=rem.map(x=>x.slice()),t=tp(nr[c].splice(j,1)[0]);tickIce(nr);
         if(dfs(nr,slots.concat([t]),prog,budget-1,used+1))return true;
         if(aborted)return false;
-      }}
-    // Luật Swap: đổi một thẻ đang hiện với thẻ dưới cùng của chồng úp cùng cột.
-    // Swap tốn 1 move nhưng không chiếm ô chờ.
+      }
+    }
+    // Swap a visible card with the bottom card of the hidden stack in its column.
     for(let c=0;c<COLS;c++){const r=rem[c],hidden=Math.max(0,r.length-visOf(c));if(!hidden)continue;
       const top=hidden-1;
       for(let j=hidden;j<r.length;j++){
@@ -53,9 +64,11 @@ function solve(L,nodeCap){
         const nr=rem.map(x=>x.slice());tickIce(nr);[nr[c][top],nr[c][j]]=[nr[c][j],nr[c][top]];
         if(dfs(nr,slots,prog,budget-1,used+1))return true;
         if(aborted)return false;
-      }}
+      }
+    }
     return false;
   }
+
   const p0=T.map(()=>0);
   if(!dfs(rem0,[],p0,Infinity,0)) return {status:aborted?'unknown':'unsolvable',nodes};
   let best=lastUsed,exact=true;aborted=false;

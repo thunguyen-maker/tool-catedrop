@@ -33,7 +33,7 @@ function renderStats(){
   $('#btnMovesCards').onclick=()=>{L.moves=Math.max(1,total);markDirty(L);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderSolve(){
-  const L=cur(),b=$('#solveBox');let h='<div class="row" style="margin-top:8px"><button id="btnSolve" class="sm pri">▶ Kiểm tra giải được</button>';
+  const L=cur(),b=$('#solveBox');let h='<div class="row" style="margin-top:8px"><button id="btnSolve" class="sm pri">▶ Check solvable kỹ</button>';
   if(lastSolve&&lastSolve.status==='solved')h+=`<button id="btnSetMoves" class="sm">Đặt moves = ${lastSolve.minMoves} + dư</button>`;
   h+='</div>';
   const s=lastSolve;
@@ -46,7 +46,7 @@ function renderSolve(){
     else h+='<div class="msg warn">Bàn quá phức tạp, solver dừng lại (chưa kết luận được).</div>';
   }
   b.innerHTML=h;
-  $('#btnSolve').onclick=()=>{b.insertAdjacentHTML('beforeend','<div class="msg warn">Đang tính…</div>');setTimeout(()=>{lastSolve=solve(cur(),400000);renderSolve();},20);};
+  $('#btnSolve').onclick=()=>{b.insertAdjacentHTML('beforeend','<div class="msg warn">Đang tính…</div>');setTimeout(()=>{lastSolve=solve(cur(),2000000);renderSolve();},20);};
   const sm=$('#btnSetMoves');if(sm)sm.onclick=()=>{L.moves=lastSolve.minMoves+(+$('#genSlack').value||0);markDirty(L);renderSettings();save();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderJSON(){const ta=$('#json');if(document.activeElement===ta)return;ta.value=JSON.stringify(exportLevel(cur(),store.cur),null,2);}
