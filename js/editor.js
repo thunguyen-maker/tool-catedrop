@@ -53,21 +53,21 @@ function renderEditor(){
     const finish=()=>{removeEventListener('pointermove',update);removeEventListener('pointerup',finish);box.remove();};addEventListener('pointermove',update);addEventListener('pointerup',finish);
   });
   wrap.addEventListener('dragstart',e=>{
-    const topic=e.target.closest('.cell[data-topic-index]');if(topic){e.dataTransfer.setData('text/plain','topic:'+topic.dataset.topicIndex);e.dataTransfer.effectAllowed='move';return;}
-    const c=e.target.closest('.cell[data-c]');if(!c||+c.dataset.i<0){e.preventDefault();return;}e.dataTransfer.setData('text/plain',`card:${c.dataset.c},${c.dataset.d}`);e.dataTransfer.effectAllowed='move';
+    const topic=e.target.closest('.cell[data-topic-index]');if(topic){editDragSource='topic:'+topic.dataset.topicIndex;e.dataTransfer.setData('text/plain',editDragSource);e.dataTransfer.effectAllowed='move';return;}
+    const c=e.target.closest('.cell[data-c]');if(!c||+c.dataset.i<0){e.preventDefault();return;}editDragSource=`card:${c.dataset.c},${c.dataset.d}`;e.dataTransfer.setData('text/plain',editDragSource);e.dataTransfer.effectAllowed='move';
   });
-  let dragHot=null;
+  let dragHot=null,editDragSource=null;
   const clearDragHot=()=>{if(dragHot){dragHot.classList.remove('swap-hot');dragHot=null;}};
   wrap.addEventListener('dragover',e=>{
-    const c=e.target.closest('.cell[data-c]'),data=e.dataTransfer.getData('text/plain');
-    if(!c||!data.startsWith('card:')){clearDragHot();return;}
-    const [sc,sd]=data.slice(5).split(',').map(Number);if(Number.isNaN(sc)){clearDragHot();return;}
-    e.preventDefault();if(+c.dataset.c===sc&&+c.dataset.d===sd){clearDragHot();return;}
+    const c=e.target.closest('.cell[data-c]'),data=editDragSource||e.dataTransfer.getData('text/plain');
+    if(!c){clearDragHot();return;}
+    e.preventDefault();if(!data.startsWith('card:')){clearDragHot();return;}
+    const [sc,sd]=data.slice(5).split(',').map(Number);if(Number.isNaN(sc)){clearDragHot();return;}if(+c.dataset.c===sc&&+c.dataset.d===sd){clearDragHot();return;}
     if(dragHot!==c){clearDragHot();dragHot=c;dragHot.classList.add('swap-hot');}
   });
-  wrap.addEventListener('dragend',clearDragHot);
+  wrap.addEventListener('dragend',()=>{clearDragHot();editDragSource=null;});
   wrap.addEventListener('drop',e=>{const topic=e.target.closest('.cell[data-topic-index]'),c=e.target.closest('.cell[data-c]');e.preventDefault();clearDragHot();
-    const data=e.dataTransfer.getData('text/plain');if(data.startsWith('topic:')&&topic){const a=+data.slice(6),b=+topic.dataset.topicIndex;if(a!==b){const L=cur();[L.topics[a],L.topics[b]]=[L.topics[b],L.topics[a]];changed();renderTopics();}return;}
+    const data=editDragSource||e.dataTransfer.getData('text/plain');if(data.startsWith('topic:')&&topic){const a=+data.slice(6),b=+topic.dataset.topicIndex;if(a!==b){const L=cur();[L.topics[a],L.topics[b]]=[L.topics[b],L.topics[a]];changed();renderTopics();}return;}
     if(!c||!data.startsWith('card:'))return;const [sc,sd]=data.slice(5).split(',').map(Number);if(Number.isNaN(sc))return;moveCard(sc,sd,+c.dataset.c,+c.dataset.d);});
   stage.append(wrap);
 }
