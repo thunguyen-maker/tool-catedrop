@@ -7,6 +7,7 @@ function renderLevels(){
   store.levels.forEach((L,i)=>{
     const d=el('div','lv'+(i===store.cur?' on':'')),info=levelDifficulty(L);
     d.innerHTML=`<span class="n">${i+1}</span><span class="lv-main"><b class="t">${esc(L.name)}</b><small>Điểm ${info.score} · ${info.tier}${info.status==='solved'&&info.solve?` · giải ${info.solve.minMoves} lượt`:''}${info.status==='pending'?' · Đang chấm…':''}${isDirty(L)?' · <em>Chưa lưu</em>':''}</small></span>`;
+    if(L._isNew){const x=el('button','lv-delete','×');x.title='Xóa level mới';x.onclick=e=>{e.stopPropagation();delLevel(i);};d.append(x);}
     d.onclick=()=>switchLevel(i);box.append(d);
   });
 }

@@ -27,6 +27,19 @@ function newLevel(name){return{name:name||'Level',moves:40,waitSlots:3,adSlots:2
   cols:[[],[],[],[],[]]};}
 // localStorage chỉ chứa ~5 MB: nếu ghi lỗi (thường do quá nhiều level) thì báo ra thay vì im lặng mất dữ liệu khi tải lại trang
 let saveWarned=false;
+function ensureEditorSlots(L){
+  if(!L||!Array.isArray(L.cols))return;
+  const ok=Array.isArray(L.editSlots)&&L.editSlots.length===COLS&&L.editSlots.every((a,c)=>Array.isArray(a)&&a.length===capOf(L,c));
+  if(ok)return L.editSlots;
+  L.editSlots=Array.from({length:COLS},(_,c)=>{
+    const cap=capOf(L,c),out=Array(cap).fill(null),src=(L.cols[c]||[]).filter(Boolean),start=Math.max(0,cap-src.length);
+    src.slice(-cap).forEach((card,i)=>{out[start+i]=card;});return out;
+  });
+  return L.editSlots;
+}
+function syncColsFromEditor(L=cur()){
+  if(!L)return;ensureEditorSlots(L);L.cols=L.editSlots.map(a=>a.filter(Boolean));
+}
 function markDirty(L=cur()){if(L&&store.levels.includes(L))dirtyLevels.add(L);}
 function markSaved(L){if(L&&store.levels.includes(L))dirtyLevels.delete(L);}
 function isDirty(L){return !!(L&&dirtyLevels.has(L));}

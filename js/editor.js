@@ -1,11 +1,11 @@
 /* ================= editor board ================= */
-function changed(){markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
+function changed(){syncColsFromEditor();markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
 const hasKey=t=>!!t&&t.key!==undefined&&t.key!==null&&t.key!=='';
 function topicTileHtml(L,t,cnt){const cat=catById(t.id);return (hasKey(t)?`<span class="g-key" title="Chìa ${lockName(t.key)}">${gimg('key','',tint(t.key))}</span>`:'')+`<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
 function cardCell(L,c,d,hidden){
-  const loc=locate(L,c,d),card=loc.i>=0?L.cols[c][loc.i]:null;
+  ensureEditorSlots(L);const card=c===TCOL?null:(L.editSlots[c]||[])[d]||null;
   const e=el('div','cell '+(hidden?'hcell ':'')+(card?'card':'empty'));
-  e.dataset.c=c;e.dataset.d=d;e.dataset.i=loc.i;
+  e.dataset.c=c;e.dataset.d=d;e.dataset.i=d;
   if(card){e.draggable=true;const d=elementOf(card);
     e.innerHTML=`<span class="ic">${iconHtml(card.icon,card.art)}</span>`+(d&&d.overlay&&!hidden?`<span class="g-ov g-${d.id}">${d.overlay(card)}</span>`:'')+`<i class="dot" style="background:${catColor(card.topic)}"></i>`+elementBadgeHtml(card);
     if(d)e.classList.add('el-'+d.id);e.title=card.topic+(d?` · ${d.name}`+(d.param?(d.param.colors?' '+lockName(card.color):' '+card.count):''):'');}
@@ -30,7 +30,7 @@ function renderEditor(){
   const grid=el('div','grid');
   for(let v=0;v<VIS;v++)for(let c=0;c<COLS;c++){
     if(c===TCOL){
-      if(v<TOPIC_ROWS){const t=L.topics[v];grid.append(el('div','cell tile'+(t?'':' empty'),t?topicTileHtml(L,t,0):''));}
+      if(v<TOPIC_ROWS){const t=L.topics[v],tile=el('div','cell tile'+(t?'':' empty'),t?topicTileHtml(L,t,0):'');if(t){tile.draggable=true;tile.dataset.topicIndex=v;}grid.append(tile);}
       else grid.append(el('div','cell free','<span>▶</span>free'));
       continue;
     }
@@ -51,31 +51,32 @@ function renderEditor(){
   wrap.append(ab);
   wrap.addEventListener('click',e=>{const c=e.target.closest('.cell[data-c]');if(c)paint(+c.dataset.c,+c.dataset.d);});
   wrap.addEventListener('contextmenu',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;e.preventDefault();paint(+c.dataset.c,+c.dataset.d,true);});
-  wrap.addEventListener('dragstart',e=>{const c=e.target.closest('.cell[data-c]');if(!c||+c.dataset.i<0){e.preventDefault();return;}e.dataTransfer.setData('text/plain',c.dataset.c+','+c.dataset.i);e.dataTransfer.effectAllowed='move';});
-  wrap.addEventListener('dragover',e=>{if(e.target.closest('.cell[data-c]'))e.preventDefault();});
-  wrap.addEventListener('drop',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;e.preventDefault();
-    const[sc,si]=e.dataTransfer.getData('text/plain').split(',').map(Number);if(isNaN(sc))return;moveCard(sc,si,+c.dataset.c,+c.dataset.d);});
+  wrap.addEventListener('dragstart',e=>{
+    const topic=e.target.closest('.cell[data-topic-index]');if(topic){e.dataTransfer.setData('text/plain','topic:'+topic.dataset.topicIndex);e.dataTransfer.effectAllowed='move';return;}
+    const c=e.target.closest('.cell[data-c]');if(!c||+c.dataset.i<0){e.preventDefault();return;}e.dataTransfer.setData('text/plain',`card:${c.dataset.c},${c.dataset.d}`);e.dataTransfer.effectAllowed='move';
+  });
+  wrap.addEventListener('dragover',e=>{if(e.target.closest('.cell[data-c],.cell[data-topic-index]'))e.preventDefault();});
+  wrap.addEventListener('drop',e=>{const topic=e.target.closest('.cell[data-topic-index]'),c=e.target.closest('.cell[data-c]');e.preventDefault();
+    const data=e.dataTransfer.getData('text/plain');if(data.startsWith('topic:')&&topic){const a=+data.slice(6),b=+topic.dataset.topicIndex;if(a!==b){const L=cur();[L.topics[a],L.topics[b]]=[L.topics[b],L.topics[a]];changed();renderTopics();}return;}
+    if(!c||!data.startsWith('card:'))return;const [sc,sd]=data.slice(5).split(',').map(Number);if(Number.isNaN(sc))return;moveCard(sc,sd,+c.dataset.c,+c.dataset.d);});
   stage.append(wrap);
 }
 function paint(c,d,forceErase){
-  const L=cur(),col=L.cols[c],loc=locate(L,c,d);
-  if(tool==='erase'||forceErase){if(loc.i<0)return;col.splice(loc.i,1);}
-  else if(tool==='mark'){                       // gắn / gỡ element lên thẻ có sẵn
-    if(loc.i<0)return;const k=col[loc.i];
-    const d=ELEMENTS[brush.element],same=k.element===brush.element&&(!d||!d.param||k[d.param.key]===brushParam());
+  const L=cur();ensureEditorSlots(L);if(c===TCOL)return;
+  const col=L.editSlots[c];if(d<0||d>=col.length)return;
+  if(tool==='erase'||forceErase){if(!col[d])return;col[d]=null;}
+  else if(tool==='mark'){
+    if(!col[d])return;const k=col[d],ed=ELEMENTS[brush.element],same=k.element===brush.element&&(!ed||!ed.param||k[ed.param.key]===brushParam());
     if(same||!brush.element)setElement(k,null);else setElement(k,brush.element,brushParam());
-  }
-  else{
-    const dupe=L.cols.some((cl,ci)=>cl.some((x,xi)=>x.icon===brush.icon&&!(ci===c&&xi===loc.i)));
+  }else{
+    const dupe=Object.values(L.editSlots).some((cl,ci)=>cl.some((x,xi)=>x&&x.icon===brush.icon&&!(ci===c&&xi===d)));
     if(dupe)return toast(`Icon ${brush.icon} đã có trên bàn – mỗi icon chỉ được dùng 1 thẻ`);
-    const k={topic:brush.topic,icon:brush.icon};if(brush.element)setElement(k,brush.element,brushParam());if(loc.i>=0)col[loc.i]=k;else if(col.length<capOf(L,c))col.unshift(k);else return;}
+    const k={topic:brush.topic,icon:brush.icon};if(brush.element)setElement(k,brush.element,brushParam());col[d]=k;
+  }
   changed();
 }
-function moveCard(sc,si,tc,td){
-  const L=cur(),t=locate(L,tc,td);if(sc===tc&&t.i===si)return;
-  if(t.i>=0){const a=L.cols[sc][si];L.cols[sc][si]=L.cols[tc][t.i];L.cols[tc][t.i]=a;}
-  else if(sc===tc){L.cols[sc].unshift(L.cols[sc].splice(si,1)[0]);}
-  else if(L.cols[tc].length<capOf(L,tc)){L.cols[tc].unshift(L.cols[sc].splice(si,1)[0]);}
-  else return;
-  changed();
+function moveCard(sc,sd,tc,td){
+  const L=cur();ensureEditorSlots(L);if(sc===TCOL||tc===TCOL)return;
+  const a=L.editSlots[sc],b=L.editSlots[tc];if(!a||!b||sd<0||td<0||sd>=a.length||td>=b.length)return;
+  if(sc===tc&&sd===td)return;[a[sd],b[td]]=[b[td],a[sd]];changed();
 }

@@ -81,6 +81,7 @@ body.playing .editonly{display:none}
 .topic-picker{position:relative;grid-column:2/4;min-width:0}.topic-current{width:100%;justify-content:flex-start;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:4px 7px}.topic-current .aimg{width:24px;height:24px}.topic-picker>input{width:100%;margin-top:3px;display:block}.topic-results{position:absolute;z-index:20;left:0;right:0;top:100%;max-height:190px;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:7px;box-shadow:0 8px 20px #1c2a4533;padding:4px}.topic-result{display:flex;width:100%;align-items:center;gap:7px;text-align:left;padding:4px 6px;border:0;border-radius:5px}.topic-result:hover{background:#e8f0ff}.topic-result .aimg{width:28px;height:28px;object-fit:contain}.transform-editor-preview{max-height:62vh;overflow:auto;background:#dfe7f2;padding:12px;border-radius:10px}.transform-editor-preview .stage{display:block;position:static;overflow:visible}.transform-editor-preview #stage{margin:0 auto}.transform-editor-preview .board{transform:scale(.82);transform-origin:top center;margin-bottom:-70px}
 .transform-picker{position:relative;display:grid;gap:3px;min-width:0}.transform-current{width:100%;justify-content:flex-start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:5px 7px}.transform-current .aimg{width:26px;height:26px}.transform-picker>input{width:100%}.transform-results{position:absolute;z-index:30;top:100%;left:0;right:0;max-height:220px;overflow:auto;padding:4px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 22px #1c2a4533}.transform-result{display:flex;align-items:center;gap:7px;width:100%;text-align:left;border:0;padding:4px 6px;border-radius:5px}.transform-result:hover{background:#e8f0ff}.transform-result .aimg{width:30px;height:30px;object-fit:contain}
 dialog{border:2px solid #7f91aa;border-radius:12px;box-shadow:0 16px 45px #1c2a4555;padding:18px}dialog::backdrop{background:#14233b66}
+.lv-delete{margin-left:auto;width:24px;height:24px;padding:0;border-color:#d77b7b;color:#a52c2c;font-weight:800;line-height:1}.lv-delete:hover{background:#fff0f0;border-color:#b73535}
 </style>
 <style>
 /* ---- board ---- */
@@ -566,6 +567,19 @@ function newLevel(name){return{name:name||'Level',moves:40,waitSlots:3,adSlots:2
   cols:[[],[],[],[],[]]};}
 // localStorage chỉ chứa ~5 MB: nếu ghi lỗi (thường do quá nhiều level) thì báo ra thay vì im lặng mất dữ liệu khi tải lại trang
 let saveWarned=false;
+function ensureEditorSlots(L){
+  if(!L||!Array.isArray(L.cols))return;
+  const ok=Array.isArray(L.editSlots)&&L.editSlots.length===COLS&&L.editSlots.every((a,c)=>Array.isArray(a)&&a.length===capOf(L,c));
+  if(ok)return L.editSlots;
+  L.editSlots=Array.from({length:COLS},(_,c)=>{
+    const cap=capOf(L,c),out=Array(cap).fill(null),src=(L.cols[c]||[]).filter(Boolean),start=Math.max(0,cap-src.length);
+    src.slice(-cap).forEach((card,i)=>{out[start+i]=card;});return out;
+  });
+  return L.editSlots;
+}
+function syncColsFromEditor(L=cur()){
+  if(!L)return;ensureEditorSlots(L);L.cols=L.editSlots.map(a=>a.filter(Boolean));
+}
 function markDirty(L=cur()){if(L&&store.levels.includes(L))dirtyLevels.add(L);}
 function markSaved(L){if(L&&store.levels.includes(L))dirtyLevels.delete(L);}
 function isDirty(L){return !!(L&&dirtyLevels.has(L));}
@@ -1590,6 +1604,7 @@ function renderLevels(){
   store.levels.forEach((L,i)=>{
     const d=el('div','lv'+(i===store.cur?' on':'')),info=levelDifficulty(L);
     d.innerHTML=`<span class="n">${i+1}</span><span class="lv-main"><b class="t">${esc(L.name)}</b><small>Điểm ${info.score} · ${info.tier}${info.status==='solved'&&info.solve?` · giải ${info.solve.minMoves} lượt`:''}${info.status==='pending'?' · Đang chấm…':''}${isDirty(L)?' · <em>Chưa lưu</em>':''}</small></span>`;
+    if(L._isNew){const x=el('button','lv-delete','×');x.title='Xóa level mới';x.onclick=e=>{e.stopPropagation();delLevel(i);};d.append(x);}
     d.onclick=()=>switchLevel(i);box.append(d);
   });
 }
@@ -1747,13 +1762,13 @@ function catalogSearch(){
 <script>
 /* ---- js/editor.js ---- */
 /* ================= editor board ================= */
-function changed(){markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
+function changed(){syncColsFromEditor();markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
 const hasKey=t=>!!t&&t.key!==undefined&&t.key!==null&&t.key!=='';
 function topicTileHtml(L,t,cnt){const cat=catById(t.id);return (hasKey(t)?`<span class="g-key" title="Chìa ${lockName(t.key)}">${gimg('key','',tint(t.key))}</span>`:'')+`<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
 function cardCell(L,c,d,hidden){
-  const loc=locate(L,c,d),card=loc.i>=0?L.cols[c][loc.i]:null;
+  ensureEditorSlots(L);const card=c===TCOL?null:(L.editSlots[c]||[])[d]||null;
   const e=el('div','cell '+(hidden?'hcell ':'')+(card?'card':'empty'));
-  e.dataset.c=c;e.dataset.d=d;e.dataset.i=loc.i;
+  e.dataset.c=c;e.dataset.d=d;e.dataset.i=d;
   if(card){e.draggable=true;const d=elementOf(card);
     e.innerHTML=`<span class="ic">${iconHtml(card.icon,card.art)}</span>`+(d&&d.overlay&&!hidden?`<span class="g-ov g-${d.id}">${d.overlay(card)}</span>`:'')+`<i class="dot" style="background:${catColor(card.topic)}"></i>`+elementBadgeHtml(card);
     if(d)e.classList.add('el-'+d.id);e.title=card.topic+(d?` · ${d.name}`+(d.param?(d.param.colors?' '+lockName(card.color):' '+card.count):''):'');}
@@ -1778,7 +1793,7 @@ function renderEditor(){
   const grid=el('div','grid');
   for(let v=0;v<VIS;v++)for(let c=0;c<COLS;c++){
     if(c===TCOL){
-      if(v<TOPIC_ROWS){const t=L.topics[v];grid.append(el('div','cell tile'+(t?'':' empty'),t?topicTileHtml(L,t,0):''));}
+      if(v<TOPIC_ROWS){const t=L.topics[v],tile=el('div','cell tile'+(t?'':' empty'),t?topicTileHtml(L,t,0):'');if(t){tile.draggable=true;tile.dataset.topicIndex=v;}grid.append(tile);}
       else grid.append(el('div','cell free','<span>▶</span>free'));
       continue;
     }
@@ -1799,33 +1814,34 @@ function renderEditor(){
   wrap.append(ab);
   wrap.addEventListener('click',e=>{const c=e.target.closest('.cell[data-c]');if(c)paint(+c.dataset.c,+c.dataset.d);});
   wrap.addEventListener('contextmenu',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;e.preventDefault();paint(+c.dataset.c,+c.dataset.d,true);});
-  wrap.addEventListener('dragstart',e=>{const c=e.target.closest('.cell[data-c]');if(!c||+c.dataset.i<0){e.preventDefault();return;}e.dataTransfer.setData('text/plain',c.dataset.c+','+c.dataset.i);e.dataTransfer.effectAllowed='move';});
-  wrap.addEventListener('dragover',e=>{if(e.target.closest('.cell[data-c]'))e.preventDefault();});
-  wrap.addEventListener('drop',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;e.preventDefault();
-    const[sc,si]=e.dataTransfer.getData('text/plain').split(',').map(Number);if(isNaN(sc))return;moveCard(sc,si,+c.dataset.c,+c.dataset.d);});
+  wrap.addEventListener('dragstart',e=>{
+    const topic=e.target.closest('.cell[data-topic-index]');if(topic){e.dataTransfer.setData('text/plain','topic:'+topic.dataset.topicIndex);e.dataTransfer.effectAllowed='move';return;}
+    const c=e.target.closest('.cell[data-c]');if(!c||+c.dataset.i<0){e.preventDefault();return;}e.dataTransfer.setData('text/plain',`card:${c.dataset.c},${c.dataset.d}`);e.dataTransfer.effectAllowed='move';
+  });
+  wrap.addEventListener('dragover',e=>{if(e.target.closest('.cell[data-c],.cell[data-topic-index]'))e.preventDefault();});
+  wrap.addEventListener('drop',e=>{const topic=e.target.closest('.cell[data-topic-index]'),c=e.target.closest('.cell[data-c]');e.preventDefault();
+    const data=e.dataTransfer.getData('text/plain');if(data.startsWith('topic:')&&topic){const a=+data.slice(6),b=+topic.dataset.topicIndex;if(a!==b){const L=cur();[L.topics[a],L.topics[b]]=[L.topics[b],L.topics[a]];changed();renderTopics();}return;}
+    if(!c||!data.startsWith('card:'))return;const [sc,sd]=data.slice(5).split(',').map(Number);if(Number.isNaN(sc))return;moveCard(sc,sd,+c.dataset.c,+c.dataset.d);});
   stage.append(wrap);
 }
 function paint(c,d,forceErase){
-  const L=cur(),col=L.cols[c],loc=locate(L,c,d);
-  if(tool==='erase'||forceErase){if(loc.i<0)return;col.splice(loc.i,1);}
-  else if(tool==='mark'){                       // gắn / gỡ element lên thẻ có sẵn
-    if(loc.i<0)return;const k=col[loc.i];
-    const d=ELEMENTS[brush.element],same=k.element===brush.element&&(!d||!d.param||k[d.param.key]===brushParam());
+  const L=cur();ensureEditorSlots(L);if(c===TCOL)return;
+  const col=L.editSlots[c];if(d<0||d>=col.length)return;
+  if(tool==='erase'||forceErase){if(!col[d])return;col[d]=null;}
+  else if(tool==='mark'){
+    if(!col[d])return;const k=col[d],ed=ELEMENTS[brush.element],same=k.element===brush.element&&(!ed||!ed.param||k[ed.param.key]===brushParam());
     if(same||!brush.element)setElement(k,null);else setElement(k,brush.element,brushParam());
-  }
-  else{
-    const dupe=L.cols.some((cl,ci)=>cl.some((x,xi)=>x.icon===brush.icon&&!(ci===c&&xi===loc.i)));
+  }else{
+    const dupe=Object.values(L.editSlots).some((cl,ci)=>cl.some((x,xi)=>x&&x.icon===brush.icon&&!(ci===c&&xi===d)));
     if(dupe)return toast(`Icon ${brush.icon} đã có trên bàn – mỗi icon chỉ được dùng 1 thẻ`);
-    const k={topic:brush.topic,icon:brush.icon};if(brush.element)setElement(k,brush.element,brushParam());if(loc.i>=0)col[loc.i]=k;else if(col.length<capOf(L,c))col.unshift(k);else return;}
+    const k={topic:brush.topic,icon:brush.icon};if(brush.element)setElement(k,brush.element,brushParam());col[d]=k;
+  }
   changed();
 }
-function moveCard(sc,si,tc,td){
-  const L=cur(),t=locate(L,tc,td);if(sc===tc&&t.i===si)return;
-  if(t.i>=0){const a=L.cols[sc][si];L.cols[sc][si]=L.cols[tc][t.i];L.cols[tc][t.i]=a;}
-  else if(sc===tc){L.cols[sc].unshift(L.cols[sc].splice(si,1)[0]);}
-  else if(L.cols[tc].length<capOf(L,tc)){L.cols[tc].unshift(L.cols[sc].splice(si,1)[0]);}
-  else return;
-  changed();
+function moveCard(sc,sd,tc,td){
+  const L=cur();ensureEditorSlots(L);if(sc===TCOL||tc===TCOL)return;
+  const a=L.editSlots[sc],b=L.editSlots[tc];if(!a||!b||sd<0||td<0||sd>=a.length||td>=b.length)return;
+  if(sc===tc&&sd===td)return;[a[sd],b[td]]=[b[td],a[sd]];changed();
 }
 </script>
 <script>
@@ -2161,8 +2177,8 @@ $('#tabEdit').onclick=()=>{mode='edit';fullRender();};
 $('#tabPlay').onclick=()=>{mode='play';fullRender();};
 $('#toolBrush').onclick=()=>{tool='brush';renderPalette();};
 $('#toolErase').onclick=()=>{tool='erase';renderPalette();};
-$('#lvAdd').onclick=()=>{const L=newLevel('Level '+(store.levels.length+1));store.levels.push(L);store.cur=store.levels.length-1;markDirty(L);lastSolve=null;save();fullRender();};
-$('#lvDup').onclick=()=>{const c=clone(cur());c.name+=' (copy)';store.levels.splice(store.cur+1,0,c);store.cur++;markDirty(c);lastSolve=null;save();fullRender();};
+$('#lvAdd').onclick=()=>{const L=newLevel('Level '+(store.levels.length+1));L._isNew=true;store.levels.push(L);store.cur=store.levels.length-1;markDirty(L);lastSolve=null;save();fullRender();};
+$('#lvDup').onclick=()=>{const c=clone(cur());c._isNew=true;c.name+=' (copy)';store.levels.splice(store.cur+1,0,c);store.cur++;markDirty(c);lastSolve=null;save();fullRender();};
 $('#lvOpen').onclick=importLevelFolder;
 $('#btnSaveFile').onclick=saveCurrentFile;
 $('#btnExport').onclick=async()=>{await exportJson(`level_${String(store.cur+1).padStart(4,'0')}.json`,JSON.stringify(exportLevel(cur(),store.cur),null,2));markSaved(cur());renderLevels();};
