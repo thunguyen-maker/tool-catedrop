@@ -7,6 +7,8 @@ function fullRender(){
 }
 $('#tabEdit').onclick=()=>{mode='edit';fullRender();};
 $('#tabPlay').onclick=()=>{mode='play';fullRender();};
+document.querySelectorAll('#panelTabs [data-panel]').forEach(b=>b.onclick=()=>{const p=b.dataset.panel;document.querySelectorAll('#panelTabs [data-panel]').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.right-panel').forEach(x=>x.hidden=x.dataset.panel!==p);});
+document.querySelectorAll('.right-panel').forEach(x=>x.hidden=x.dataset.panel!=='edit');
 $('#toolBrush').onclick=()=>{tool='brush';renderPalette();};
 $('#toolErase').onclick=()=>{tool='erase';renderPalette();};
 $('#toolSelect').onclick=()=>{tool='select';renderPalette();};

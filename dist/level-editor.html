@@ -89,6 +89,12 @@ dialog{border:2px solid #7f91aa;border-radius:12px;box-shadow:0 16px 45px #1c2a4
 
 .stack-tools{display:flex;align-items:center;justify-content:center;gap:7px;margin:-2px 0 7px;padding:6px 8px;background:#eaf1fb;border:1.5px solid var(--line);border-radius:8px}.stack-tools b{color:var(--blue2)}.stack-depth{font-size:11px;color:var(--mute);margin-right:3px}.stack-tools .pri{padding:3px 9px}
 #stats{display:flex;flex-wrap:wrap;align-items:center;gap:6px}#stats table.st{display:flex;flex-wrap:wrap;gap:5px;width:100%}#stats table.st tr{display:grid;grid-template-columns:auto auto auto;gap:5px;align-items:center;padding:4px 7px;border:1px solid var(--line);border-radius:7px;background:#fff;font-size:11px}#stats table.st td{padding:0;border:0}#stats>.muted{width:100%}#stats>.msg{width:100%;margin-top:2px}.hzone{max-height:430px;overflow:auto;align-items:end;padding-right:4px}.hcell{height:46px!important}.hcell.card{font-size:20px}.hcell .aimg{width:34px;height:34px}.hcell.empty{min-height:46px}
+
+[hidden]{display:none!important}
+#center{position:relative;overflow:hidden;min-width:0;align-items:center;justify-content:center;padding:10px}
+#stage{width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#right{overflow:auto;min-width:0}.panel-tabs{position:sticky;top:-10px;z-index:40;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:5px;background:#e5edf8;border:1.5px solid var(--line);border-radius:9px;margin-bottom:8px}.panel-tabs button{padding:6px 4px;font-size:12px}.canvas-check{position:absolute;z-index:50;left:12px;top:12px;width:310px;max-height:48vh;overflow:auto;background:#fff;border:2px solid #7f91aa;border-radius:10px;padding:8px;box-shadow:0 5px 18px #1c2a4533}.canvas-check h3{font-size:13px;margin:0 0 5px}.canvas-check #stats table.st{gap:3px}.canvas-check #stats table.st tr{padding:3px 5px;font-size:10px}.canvas-check #solveBox{font-size:11px}.canvas-check #solveBox .row{margin-top:4px!important}
+.full-slot{margin-top:6px;width:100%;font-weight:700;background:#e8f0ff;border-color:#8eaddc}.full-slot:hover{background:#d6e5fb}
 </style>
 <style>
 /* ---- board ---- */
@@ -250,29 +256,29 @@ dialog{border:2px solid #7f91aa;border-radius:12px;box-shadow:0 16px 45px #1c2a4
     <div id="levels"></div>
     <p class="muted">Tự động lưu vào trình duyệt (localStorage). Nhớ <b>Xuất</b> JSON để lưu thành file.</p>
   </aside>
-  <section id="center"><div id="stage"></div></section>
+  <section id="center"><div id="canvasCheck" class="canvas-check"><h3>Kiểm tra</h3><div id="stats"></div><div id="solveBox"></div></div><div id="stage"></div></section>
   <aside id="right">
-    <section class="panel editonly"><h3>Thiết lập level</h3>
+    <div id="panelTabs" class="panel-tabs"><button data-panel="edit" class="on">✏️ Edit</button><button data-panel="generate">🎲 Generate</button><button data-panel="json">{ } JSON</button></div>
+    <section class="panel editonly right-panel" data-panel="edit"><h3>Thiết lập level</h3>
       <button id="lvTransform" class="pri lv-transform">✦ Chỉnh sửa nhanh</button>
       <div class="form">
         <label>Tên<input id="fName"></label>
         <label>Số lượt (moves)<input id="fMoves" type="number" min="1"></label>
         <label>Ô chờ (1-5)<input id="fSlots" type="number" min="1" max="5"></label>
         <label>Số hàng bài úp<input id="fHidden" type="number" min="0" max="80"></label>
-        <label>Ô khóa (xem QC, 0-3)<input id="fAds" type="number" min="0" max="3"></label>
-      </div>
+
+      </div><button id="btnFullSlots" class="sm full-slot">▣ Full slot (5 ô chờ)</button>
     </section>
-    <section class="panel editonly"><h3>Chủ đề yêu cầu <small>(3 chủ đề đầu hiện lúc bắt đầu, còn lại vào hàng chờ)</small></h3>
+    <section class="panel editonly right-panel" data-panel="edit"><h3>Chủ đề yêu cầu <small>(3 chủ đề đầu hiện lúc bắt đầu, còn lại vào hàng chờ)</small></h3>
       <div id="topicsBox"></div><button id="addTopic" class="sm">+ Thêm chủ đề</button>
     </section>
-    <section class="panel editonly"><h3>Bảng vẽ thẻ <small>(click ô = đặt · chuột phải = xóa · kéo thả = đổi chỗ)</small></h3>
+    <section class="panel editonly right-panel" data-panel="edit"><h3>Bảng vẽ thẻ <small>(click ô = đặt · chuột phải = xóa · kéo thả = đổi chỗ)</small></h3>
       <div class="row"><button id="toolBrush" class="on">🖌 Cọ: <span id="brushPrev"></span></button><button id="toolErase">🧽 Cục tẩy</button><button id="toolSelect">☝ Chọn</button><button id="btnDeleteCard" class="danger sm">🗑 Xóa thẻ</button></div><div class="row" style="margin-top:5px"><button id="btnEditUndo" class="sm">↶ Undo</button><button id="btnEditRedo" class="sm">↷ Redo</button><span class="muted">Click chọn · kéo để swap</span></div>
       <div class="muted" style="margin-top:8px">Element đặc biệt (áp dụng cho thẻ đặt tiếp theo):</div>
       <div class="row" id="elemRow" style="margin-top:4px"></div>
       <div id="palette"></div>
     </section>
-    <section class="panel"><h3>Kiểm tra</h3><div id="stats"></div><div id="solveBox"></div></section>
-    <section class="panel editonly"><h3>Tạo nhanh</h3>
+    <section class="panel editonly right-panel" data-panel="generate"><h3>Tạo nhanh</h3>
       <div class="form">
         <label>Độ khó (dùng ô chờ)<select id="genDiff"><option value="exact" selected>Chuẩn: không cần ô chờ (tối thiểu = số thẻ)</option><option value="easy">Dễ (0-2 lần)</option><option value="normal">Vừa (3-5 lần)</option><option value="hard">Khó (6+ lần)</option></select></label>
         <label>Moves dư thêm<input id="genSlack" type="number" value="0" min="0"></label>
@@ -282,7 +288,7 @@ dialog{border:2px solid #7f91aa;border-radius:12px;box-shadow:0 16px 45px #1c2a4
       <div class="row" style="margin-top:6px"><button id="btnGen" class="pri">🎲 Tạo ngẫu nhiên (đảm bảo giải được)</button></div>
       <div class="row" style="margin-top:6px"><button id="btnShuffle" class="sm">Xáo trộn thẻ</button><button id="btnClear" class="sm">Xóa bàn</button></div>
     </section>
-    <section class="panel"><h3>JSON level</h3>
+    <section class="panel right-panel" data-panel="json"><h3>JSON level</h3>
       <textarea id="json" spellcheck="false"></textarea>
       <div class="row" style="margin-top:6px"><button id="jsonApply" class="sm">Áp dụng JSON vào level</button><button id="jsonCopy" class="sm">Copy</button></div>
     </section>
@@ -1693,12 +1699,13 @@ $('#transformPlay').onclick=()=>{if(!transformState.draft)return;$('#transformDi
 <script>
 /* ---- js/settings.js ---- */
 /* ================= settings & topics ================= */
-function renderSettings(){const L=cur();$('#fName').value=L.name;$('#fMoves').value=L.moves;$('#fSlots').value=L.waitSlots;$('#fHidden').value=L.hiddenRows;$('#fAds').value=L.adSlots;}
+function renderSettings(){const L=cur();$('#fName').value=L.name;$('#fMoves').value=L.moves;$('#fSlots').value=L.waitSlots;$('#fHidden').value=L.hiddenRows;const fa=$('#fAds');if(fa)fa.value=L.adSlots;}
 function bindSettings(){
   $('#fName').oninput=e=>{cur().name=e.target.value;markDirty();save();renderLevels();renderJSON();};
   $('#fMoves').oninput=e=>{cur().moves=Math.max(1,+e.target.value||1);markDirty();save();renderJSON();renderSolve();renderStats();};
   $('#fSlots').onchange=e=>{cur().waitSlots=clamp(+e.target.value||3,1,5);renderSettings();changed();};
-  $('#fAds').onchange=e=>{cur().adSlots=clamp(+e.target.value||0,0,3);renderSettings();changed();};
+  const fa=$('#fAds');if(fa)fa.onchange=e=>{cur().adSlots=clamp(+e.target.value||0,0,3);renderSettings();changed();};
+  $('#btnFullSlots').onclick=()=>{const L=cur();L.waitSlots=5;L.adSlots=0;renderSettings();changed();toast('Đã đặt Full slot: 5 ô chờ');};
   $('#fHidden').onchange=e=>{const L=cur();const min=Math.max(0,...L.cols.map((col,c)=>col.length-visOf(c)));
     L.hiddenRows=clamp(+e.target.value||0,min,80);if(+e.target.value<min)toast(`Có cột đang có ${min} thẻ úp, không thể giảm thấp hơn`);renderSettings();changed();};
 }
@@ -1828,14 +1835,7 @@ function renderEditor(){
   for(let i=0;i<L.waitSlots;i++)sr.append(el('div','cell slot'));
   for(let i=0;i<L.adSlots;i++){const e=el('div','cell slot locked','<span>▶</span>free');e.title='Ô khóa – mở bằng xem quảng cáo';sr.append(e);}
   wrap.append(sr);
-  const ab=el('div','adbar');
-  const addB=el('button','','＋ Thêm ô quảng cáo'),delB=el('button','','－ Bớt');
-  addB.disabled=L.adSlots>=3;delB.disabled=L.adSlots<=0;
-  addB.title='Thêm 1 ô chờ khóa (mở bằng xem quảng cáo), tối đa 3';
-  addB.onclick=()=>{if(L.adSlots<3){L.adSlots++;renderSettings();changed();}};
-  delB.onclick=()=>{if(L.adSlots>0){L.adSlots--;renderSettings();changed();}};
-  ab.append(addB,delB,el('span','',`${L.adSlots}/3 ô quảng cáo`));
-  wrap.append(ab);
+
   wrap.addEventListener('click',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;const cell={c:+c.dataset.c,d:+c.dataset.d};if(tool==='select'){if(!e.shiftKey)selectedEditCells.clear();selectedEditCells.add(cell.c+','+cell.d);selectedEditCell=cell;renderEditor();}else{selectedEditCell=cell;paint(cell.c,cell.d);}});
   wrap.addEventListener('contextmenu',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;e.preventDefault();paint(+c.dataset.c,+c.dataset.d,true);});
   wrap.addEventListener('pointerdown',e=>{
@@ -2217,6 +2217,8 @@ function fullRender(){
 }
 $('#tabEdit').onclick=()=>{mode='edit';fullRender();};
 $('#tabPlay').onclick=()=>{mode='play';fullRender();};
+document.querySelectorAll('#panelTabs [data-panel]').forEach(b=>b.onclick=()=>{const p=b.dataset.panel;document.querySelectorAll('#panelTabs [data-panel]').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.right-panel').forEach(x=>x.hidden=x.dataset.panel!==p);});
+document.querySelectorAll('.right-panel').forEach(x=>x.hidden=x.dataset.panel!=='edit');
 $('#toolBrush').onclick=()=>{tool='brush';renderPalette();};
 $('#toolErase').onclick=()=>{tool='erase';renderPalette();};
 $('#toolSelect').onclick=()=>{tool='select';renderPalette();};

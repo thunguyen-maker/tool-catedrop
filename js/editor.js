@@ -43,14 +43,7 @@ function renderEditor(){
   for(let i=0;i<L.waitSlots;i++)sr.append(el('div','cell slot'));
   for(let i=0;i<L.adSlots;i++){const e=el('div','cell slot locked','<span>▶</span>free');e.title='Ô khóa – mở bằng xem quảng cáo';sr.append(e);}
   wrap.append(sr);
-  const ab=el('div','adbar');
-  const addB=el('button','','＋ Thêm ô quảng cáo'),delB=el('button','','－ Bớt');
-  addB.disabled=L.adSlots>=3;delB.disabled=L.adSlots<=0;
-  addB.title='Thêm 1 ô chờ khóa (mở bằng xem quảng cáo), tối đa 3';
-  addB.onclick=()=>{if(L.adSlots<3){L.adSlots++;renderSettings();changed();}};
-  delB.onclick=()=>{if(L.adSlots>0){L.adSlots--;renderSettings();changed();}};
-  ab.append(addB,delB,el('span','',`${L.adSlots}/3 ô quảng cáo`));
-  wrap.append(ab);
+
   wrap.addEventListener('click',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;const cell={c:+c.dataset.c,d:+c.dataset.d};if(tool==='select'){if(!e.shiftKey)selectedEditCells.clear();selectedEditCells.add(cell.c+','+cell.d);selectedEditCell=cell;renderEditor();}else{selectedEditCell=cell;paint(cell.c,cell.d);}});
   wrap.addEventListener('contextmenu',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;e.preventDefault();paint(+c.dataset.c,+c.dataset.d,true);});
   wrap.addEventListener('pointerdown',e=>{
