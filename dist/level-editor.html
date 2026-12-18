@@ -116,6 +116,23 @@ body.playing .canvas-check{display:none}
 
 #canvasDrawDock{position:absolute;z-index:55;right:12px;top:12px;width:min(285px,32%);max-height:calc(100% - 24px);overflow:auto;pointer-events:auto}#canvasDrawDock .panel{margin:0;background:#ffffffef;box-shadow:0 5px 18px #1c2a4533}#canvasDrawDock .icons button .aimg{width:39px;height:39px}#canvasDrawDock .icons button{min-width:45px;min-height:45px;padding:3px 5px}#canvasDrawDock .catitem .aimg{width:36px;height:36px}.canvas-draw-dock .aimg{width:39px;height:39px}
 @media (max-width:1050px){#canvasDrawDock{width:255px}.canvas-check{width:270px}}
+
+/* Clickable group details in the diagnostics panel. */
+#stats .stats-topic-row{cursor:pointer;transition:background .12s,box-shadow .12s}
+#stats .stats-topic-row:hover,#stats .stats-topic-row:focus{background:#e8f0ff;outline:none;box-shadow:inset 3px 0 0 var(--blue)}
+#stats .stats-topic-row.active{background:#dce9ff;box-shadow:inset 3px 0 0 var(--blue2)}
+.stats-items{margin-top:6px;padding:6px;border:1px solid #8eaddc;border-radius:8px;background:#f4f8ff}
+.stats-items-head{display:flex;align-items:center;gap:6px;margin-bottom:5px;color:var(--blue2)}
+.stats-items-head span{font-size:10px;color:var(--mute);font-weight:400}.stats-items-head b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stats-items-close{padding:0 6px;line-height:18px;font-weight:700;color:#8d2e2e;border-color:#d9a4a4}
+.stats-item-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;max-height:180px;overflow:auto;padding-right:2px}
+.stats-item{position:relative;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px;border:1px solid #c3d2e8;border-radius:6px;background:#fff;text-align:center}
+.stats-item-art{width:38px;height:42px;display:grid;place-items:center}.stats-item-art .aimg{width:100%;height:100%;object-fit:contain}.stats-item-art .noimg{font-size:16px}
+.stats-item-name{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9px;color:var(--ink)}.stats-item small{font-size:8px;color:#a35d00;white-space:nowrap}
+
+/* Keep tall/wide card art fully inside its card frame. */
+.cell .ic{min-width:0;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.cell .ic .aimg{display:block;width:92%;height:92%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
 </style>
 <style>
 /* ---- board ---- */
@@ -1918,10 +1935,10 @@ function deleteSelectedCard(){const L=cur();ensureEditorSlots(L);const cells=sel
 /* ---- js/checks.js ---- */
 /* ================= stats / solver UI ================= */
 function renderStats(){
-  const L=cur(),cnt=counts(L),box=$('#stats');let h='<table class="st">';
+  const L=cur(),cnt=counts(L),box=$('#stats');let h='<table class="st stats-topics">';
   L.topics.forEach(t=>{const n=cnt[t.id]||0,cls=n===t.required?'ok':n<t.required?'bad':'warn';
-    h+=`<tr class="${cls}"><td><i class="dotc" style="background:${catColor(t.id)}"></i> ${esc(t.name)}</td><td>${n} / ${t.required}</td><td>${n===t.required?'✓':n<t.required?'thiếu '+(t.required-n):'dư '+(n-t.required)}</td></tr>`;});
-  h+='</table>';
+    h+=`<tr class="${cls} stats-topic-row" data-topic="${esc(t.id)}" tabindex="0" role="button" title="Bấm để xem vật phẩm trong nhóm"><td><i class="dotc" style="background:${catColor(t.id)}"></i> ${esc(t.name)}</td><td>${n} / ${t.required}</td><td>${n===t.required?'✓':n<t.required?'thiếu '+(t.required-n):'dư '+(n-t.required)}</td></tr>`;});
+  h+='</table><div id="statsItems" class="stats-items" hidden></div>';
   const known=new Set(L.topics.map(t=>t.id)),stray=L.cols.flat().filter(k=>!known.has(k.topic)).length;
   const total=L.cols.flat().length,sum=L.topics.reduce((a,t)=>a+t.required,0);
   h+=`<div class="muted" style="margin-top:6px">Thẻ trên bàn: <b>${total}</b> / sức chứa ${capacity(L)} · Σ yêu cầu: <b>${sum}</b></div>`;
@@ -1948,6 +1965,21 @@ function renderStats(){
   }
   if(stray)h+=`<div class="msg warn">${stray} thẻ thuộc chủ đề không có trong danh sách yêu cầu → không bao giờ xếp được.</div>`;
   box.innerHTML=h;
+  const detail=$('#statsItems');
+  const showTopicItems=id=>{
+    const topic=L.topics.find(t=>String(t.id)===String(id));
+    if(!topic||!detail)return;
+    const items=L.cols.flat().filter(k=>String(k.topic)===String(id));
+    detail.hidden=false;
+    detail.innerHTML=`<div class="stats-items-head"><b>${esc(topic.name)}</b><span>${items.length} vật phẩm</span><button type="button" class="stats-items-close" title="Đóng">×</button></div>`+
+      (items.length?`<div class="stats-item-grid">${items.map((k,i)=>`<div class="stats-item" title="${esc(topic.name)} · thẻ ${i+1}"><span class="stats-item-art">${iconHtml(k.icon,k.art)}</span><span class="stats-item-name">${esc(String(k.icon||'').split('/').pop()||'Thẻ '+(i+1))}</span>${k.element?`<small>${esc(elementOf(k)?.name||k.element)}</small>`:''}</div>`).join('')}</div>`:'<div class="muted">Chưa có vật phẩm của nhóm này trên bàn.</div>');
+    box.querySelectorAll('.stats-topic-row').forEach(row=>row.classList.toggle('active',String(row.dataset.topic)===String(id)));
+    detail.querySelector('.stats-items-close').onclick=()=>{detail.hidden=true;box.querySelectorAll('.stats-topic-row').forEach(row=>row.classList.remove('active'));};
+  };
+  box.querySelectorAll('.stats-topic-row').forEach(row=>{
+    row.addEventListener('click',()=>showTopicItems(row.dataset.topic));
+    row.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showTopicItems(row.dataset.topic);}});
+  });
   $('#btnMovesCards').onclick=()=>{L.moves=Math.max(1,total);markDirty(L);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderSolve(){

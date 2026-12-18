@@ -109,3 +109,20 @@ body.playing .canvas-check{display:none}
 
 #canvasDrawDock{position:absolute;z-index:55;right:12px;top:12px;width:min(285px,32%);max-height:calc(100% - 24px);overflow:auto;pointer-events:auto}#canvasDrawDock .panel{margin:0;background:#ffffffef;box-shadow:0 5px 18px #1c2a4533}#canvasDrawDock .icons button .aimg{width:39px;height:39px}#canvasDrawDock .icons button{min-width:45px;min-height:45px;padding:3px 5px}#canvasDrawDock .catitem .aimg{width:36px;height:36px}.canvas-draw-dock .aimg{width:39px;height:39px}
 @media (max-width:1050px){#canvasDrawDock{width:255px}.canvas-check{width:270px}}
+
+/* Clickable group details in the diagnostics panel. */
+#stats .stats-topic-row{cursor:pointer;transition:background .12s,box-shadow .12s}
+#stats .stats-topic-row:hover,#stats .stats-topic-row:focus{background:#e8f0ff;outline:none;box-shadow:inset 3px 0 0 var(--blue)}
+#stats .stats-topic-row.active{background:#dce9ff;box-shadow:inset 3px 0 0 var(--blue2)}
+.stats-items{margin-top:6px;padding:6px;border:1px solid #8eaddc;border-radius:8px;background:#f4f8ff}
+.stats-items-head{display:flex;align-items:center;gap:6px;margin-bottom:5px;color:var(--blue2)}
+.stats-items-head span{font-size:10px;color:var(--mute);font-weight:400}.stats-items-head b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stats-items-close{padding:0 6px;line-height:18px;font-weight:700;color:#8d2e2e;border-color:#d9a4a4}
+.stats-item-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;max-height:180px;overflow:auto;padding-right:2px}
+.stats-item{position:relative;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px;border:1px solid #c3d2e8;border-radius:6px;background:#fff;text-align:center}
+.stats-item-art{width:38px;height:42px;display:grid;place-items:center}.stats-item-art .aimg{width:100%;height:100%;object-fit:contain}.stats-item-art .noimg{font-size:16px}
+.stats-item-name{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9px;color:var(--ink)}.stats-item small{font-size:8px;color:#a35d00;white-space:nowrap}
+
+/* Keep tall/wide card art fully inside its card frame. */
+.cell .ic{min-width:0;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.cell .ic .aimg{display:block;width:92%;height:92%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}

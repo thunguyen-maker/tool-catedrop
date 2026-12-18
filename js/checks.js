@@ -1,9 +1,9 @@
 /* ================= stats / solver UI ================= */
 function renderStats(){
-  const L=cur(),cnt=counts(L),box=$('#stats');let h='<table class="st">';
+  const L=cur(),cnt=counts(L),box=$('#stats');let h='<table class="st stats-topics">';
   L.topics.forEach(t=>{const n=cnt[t.id]||0,cls=n===t.required?'ok':n<t.required?'bad':'warn';
-    h+=`<tr class="${cls}"><td><i class="dotc" style="background:${catColor(t.id)}"></i> ${esc(t.name)}</td><td>${n} / ${t.required}</td><td>${n===t.required?'✓':n<t.required?'thiếu '+(t.required-n):'dư '+(n-t.required)}</td></tr>`;});
-  h+='</table>';
+    h+=`<tr class="${cls} stats-topic-row" data-topic="${esc(t.id)}" tabindex="0" role="button" title="Bấm để xem vật phẩm trong nhóm"><td><i class="dotc" style="background:${catColor(t.id)}"></i> ${esc(t.name)}</td><td>${n} / ${t.required}</td><td>${n===t.required?'✓':n<t.required?'thiếu '+(t.required-n):'dư '+(n-t.required)}</td></tr>`;});
+  h+='</table><div id="statsItems" class="stats-items" hidden></div>';
   const known=new Set(L.topics.map(t=>t.id)),stray=L.cols.flat().filter(k=>!known.has(k.topic)).length;
   const total=L.cols.flat().length,sum=L.topics.reduce((a,t)=>a+t.required,0);
   h+=`<div class="muted" style="margin-top:6px">Thẻ trên bàn: <b>${total}</b> / sức chứa ${capacity(L)} · Σ yêu cầu: <b>${sum}</b></div>`;
@@ -30,6 +30,21 @@ function renderStats(){
   }
   if(stray)h+=`<div class="msg warn">${stray} thẻ thuộc chủ đề không có trong danh sách yêu cầu → không bao giờ xếp được.</div>`;
   box.innerHTML=h;
+  const detail=$('#statsItems');
+  const showTopicItems=id=>{
+    const topic=L.topics.find(t=>String(t.id)===String(id));
+    if(!topic||!detail)return;
+    const items=L.cols.flat().filter(k=>String(k.topic)===String(id));
+    detail.hidden=false;
+    detail.innerHTML=`<div class="stats-items-head"><b>${esc(topic.name)}</b><span>${items.length} vật phẩm</span><button type="button" class="stats-items-close" title="Đóng">×</button></div>`+
+      (items.length?`<div class="stats-item-grid">${items.map((k,i)=>`<div class="stats-item" title="${esc(topic.name)} · thẻ ${i+1}"><span class="stats-item-art">${iconHtml(k.icon,k.art)}</span><span class="stats-item-name">${esc(String(k.icon||'').split('/').pop()||'Thẻ '+(i+1))}</span>${k.element?`<small>${esc(elementOf(k)?.name||k.element)}</small>`:''}</div>`).join('')}</div>`:'<div class="muted">Chưa có vật phẩm của nhóm này trên bàn.</div>');
+    box.querySelectorAll('.stats-topic-row').forEach(row=>row.classList.toggle('active',String(row.dataset.topic)===String(id)));
+    detail.querySelector('.stats-items-close').onclick=()=>{detail.hidden=true;box.querySelectorAll('.stats-topic-row').forEach(row=>row.classList.remove('active'));};
+  };
+  box.querySelectorAll('.stats-topic-row').forEach(row=>{
+    row.addEventListener('click',()=>showTopicItems(row.dataset.topic));
+    row.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showTopicItems(row.dataset.topic);}});
+  });
   $('#btnMovesCards').onclick=()=>{L.moves=Math.max(1,total);markDirty(L);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderSolve(){
