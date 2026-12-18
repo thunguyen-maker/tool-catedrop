@@ -163,6 +163,9 @@ body.playing .canvas-check{display:none}
 
 /* Keep the vertical scrollbar outside the five card columns. */
 .hzone{width:calc(5*var(--cw) + 4*var(--gap) + 34px);padding:6px 17px 6px 0;box-sizing:border-box;scrollbar-gutter:stable;}
+
+/* Use the vertical space left by the removed editor wait-slot row. */
+.hzone{height:max(180px,calc(100vh - 500px));max-height:52vh;grid-auto-rows:minmax(46px,1fr)}.hzone .hcell{height:100%!important;min-height:46px}
 </style>
 <style>
 /* ---- play ---- */
