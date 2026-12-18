@@ -580,7 +580,7 @@ function ensureEditorSlots(L){
 function syncColsFromEditor(L=cur()){
   if(!L)return;ensureEditorSlots(L);L.cols=L.editSlots.map(a=>a.filter(Boolean));
 }
-function markDirty(L=cur()){if(L&&store.levels.includes(L))dirtyLevels.add(L);}
+function markDirty(L=cur()){if(L&&store.levels.includes(L)){dirtyLevels.add(L);invalidateAnalysis(L);}}
 function markSaved(L){if(L&&store.levels.includes(L))dirtyLevels.delete(L);}
 function isDirty(L){return !!(L&&dirtyLevels.has(L));}
 function save(){try{localStorage.setItem(LS,JSON.stringify(store));saveWarned=false;}
@@ -1603,7 +1603,7 @@ function renderLevels(){
   if(!store.levels.length){box.append(el('div','muted','Chưa mở level nào. Bấm “Mở nhanh level” để nạp bộ level.'));return;}
   store.levels.forEach((L,i)=>{
     const d=el('div','lv'+(i===store.cur?' on':'')),info=levelDifficulty(L);
-    d.innerHTML=`<span class="n">${i+1}</span><span class="lv-main"><b class="t">${esc(L.name)}</b><small>Điểm ${info.score} · ${info.tier}${info.status==='solved'&&info.solve?` · giải ${info.solve.minMoves} lượt`:''}${info.status==='pending'?' · Đang chấm…':''}${isDirty(L)?' · <em>Chưa lưu</em>':''}</small></span>`;
+    d.innerHTML=`<span class="n">${i+1}</span><span class="lv-main"><b class="t">${esc(L.name)}</b><small>Điểm ${info.score} · ${info.tier}${info.status==='solved'&&info.solve?` · giải ${info.solve.minMoves} lượt`:''}${info.status==='pending'?' · Đang chấm…':info.status==='estimated'?' · Ước tính':''}${isDirty(L)?' · <em>Chưa lưu</em>':''}</small></span>`;
     if(L._isNew){const x=el('button','lv-delete','×');x.title='Xóa level mới';x.onclick=e=>{e.stopPropagation();delLevel(i);};d.append(x);}
     d.onclick=()=>switchLevel(i);box.append(d);
   });
@@ -1762,7 +1762,7 @@ function catalogSearch(){
 <script>
 /* ---- js/editor.js ---- */
 /* ================= editor board ================= */
-function changed(){syncColsFromEditor();markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
+function changed(){syncColsFromEditor();markDirty();lastSolve=null;save();scheduleAnalysis();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
 const hasKey=t=>!!t&&t.key!==undefined&&t.key!==null&&t.key!=='';
 function topicTileHtml(L,t,cnt){const cat=catById(t.id);return (hasKey(t)?`<span class="g-key" title="Chìa ${lockName(t.key)}">${gimg('key','',tint(t.key))}</span>`:'')+`<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
 function cardCell(L,c,d,hidden){
@@ -1891,6 +1891,7 @@ function renderSolve(){
       else h+=`<div class="msg ok" style="background:#f0f6ff;color:#1c2a45">Moves hiện tại ${L.moves} (dư ${L.moves-s.minMoves} so với đường đi tối ưu).</div>`;}
     else if(s.status==='unsolvable')h+='<div class="msg bad">✗ Không có cách giải với bố cục này.</div>';
     else if(s.status==='invalid')h+='<div class="msg bad">Thiếu thẻ cho một số chủ đề – chưa thể giải.</div>';
+    else if(s.status==='estimated')h+='<div class="msg warn">Đã chấm điểm tham khảo; chưa kết luận chắc chắn đường giải trong giới hạn tìm kiếm.</div>';
     else h+='<div class="msg warn">Bàn quá phức tạp, solver dừng lại (chưa kết luận được).</div>';
   }
   b.innerHTML=h;
@@ -1902,6 +1903,14 @@ function renderJSON(){const ta=$('#json');if(document.activeElement===ta)return;
 <script>
 /* ---- js/analysis.js ---- */
 const analysisCache=new WeakMap();
+const ANALYSIS_LS='catedrop-level-analysis-v1';
+function analysisFingerprint(L){return JSON.stringify({moves:L.moves,waitSlots:L.waitSlots,adSlots:L.adSlots,hiddenRows:L.hiddenRows,topics:L.topics,cols:L.cols});}
+function readAnalysisStore(){try{return JSON.parse(localStorage.getItem(ANALYSIS_LS)||'{}');}catch(e){return {};}}
+function writeAnalysisStore(x){try{localStorage.setItem(ANALYSIS_LS,JSON.stringify(x));}catch(e){}}
+function hydrateAnalysis(L){const fp=analysisFingerprint(L);if(L._analysis&&L._analysis.fingerprint===fp)return L._analysis;const a=readAnalysisStore()[fp];if(a){L._analysis=a;return a;}return null;}
+function persistAnalysis(L,a){const fp=analysisFingerprint(L),out={...a,fingerprint:fp};L._analysis=out;const all=readAnalysisStore();all[fp]=out;writeAnalysisStore(all);return out;}
+function invalidateAnalysis(L=cur()){if(!L)return;delete L._analysis;if(typeof analysisCache!=='undefined')analysisCache.delete(L);}
+
 function analysisBounds(){
   const vals=store.levels.map(L=>({cards:L.cols.flat().length,hidden:L.cols.reduce((n,c,i)=>n+(i===TCOL?0:Math.max(0,c.length-visOf(i))),0)}));
   const range=k=>{const a=vals.map(x=>x[k]);return [Math.min(...a,0),Math.max(...a,1)];};return {cards:range('cards'),hidden:range('hidden')};
@@ -1918,7 +1927,7 @@ function solvedScore(L,r,base){
   const cards=Math.max(1,L.cols.flat().length),pathRatio=Math.max(0,r.minMoves/cards-1),solutionPart=Math.min(18,pathRatio*55),searchPart=Math.min(16,Math.log10(Math.max(1,r.nodes||0))*4);
   return Math.max(1,Math.min(100,Math.round(base.score+solutionPart+searchPart)));
 }
-function analysisOf(L){return analysisCache.get(L)||heuristicAnalysis(L);}
+function analysisOf(L){const saved=hydrateAnalysis(L);return saved||analysisCache.get(L)||heuristicAnalysis(L);}
 
 function engineCell(k){
   const x={t:'card',c:k.topic,v:((k.icon||'').split('/')[1]|0)};
@@ -1942,14 +1951,15 @@ let analysisRun=0;
 function scheduleAnalysis(){
   const run=++analysisRun,list=store.levels.slice(),caps=[5000,50000,250000];let i=0;
   // Hiện điểm nền cho toàn bộ 200 level ngay lập tức; solver sẽ cập nhật dần từng level.
-  list.forEach(L=>{if(!analysisCache.has(L))analysisCache.set(L,heuristicAnalysis(L));});
+  list.forEach(L=>{const saved=hydrateAnalysis(L);if(saved)analysisCache.set(L,saved);else if(!analysisCache.has(L))analysisCache.set(L,heuristicAnalysis(L));});
   renderLevels();
   const step=()=>{
     if(run!==analysisRun)return;
     if(i>=list.length)return;
-    const L=list[i++];let r={status:'unknown',nodes:0};for(const cap of caps){try{r=solve(L,cap);}catch(e){r={status:'unknown',nodes:0};}if(r.status!=='unknown')break;}if(r.status==='unknown'){const er=fallbackEngineSolve(L);if(er)r=er;}
+    const L=list[i++],cached=analysisCache.get(L);if(cached&&cached.status!=='pending'){setTimeout(step,0);return;}let r={status:'unknown',nodes:0};for(const cap of caps){try{r=solve(L,cap);}catch(e){r={status:'unknown',nodes:0};}if(r.status!=='unknown')break;}if(r.status==='unknown'){const er=fallbackEngineSolve(L);if(er)r=er;}
     const base=analysisCache.get(L)||heuristicAnalysis(L),score=solvedScore(L,r,base);
-    analysisCache.set(L,{score,tier:tierFor(score),status:r.status,solve:r});
+    const status=r.status==='unknown'?'estimated':r.status, result={score,tier:tierFor(score),status,solve:r};
+    analysisCache.set(L,persistAnalysis(L,result));
     if(cur()===L){lastSolve=r;renderSolve();}
     renderLevels();
     setTimeout(step,35);

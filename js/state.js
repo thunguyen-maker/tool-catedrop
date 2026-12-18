@@ -40,7 +40,7 @@ function ensureEditorSlots(L){
 function syncColsFromEditor(L=cur()){
   if(!L)return;ensureEditorSlots(L);L.cols=L.editSlots.map(a=>a.filter(Boolean));
 }
-function markDirty(L=cur()){if(L&&store.levels.includes(L))dirtyLevels.add(L);}
+function markDirty(L=cur()){if(L&&store.levels.includes(L)){dirtyLevels.add(L);invalidateAnalysis(L);}}
 function markSaved(L){if(L&&store.levels.includes(L))dirtyLevels.delete(L);}
 function isDirty(L){return !!(L&&dirtyLevels.has(L));}
 function save(){try{localStorage.setItem(LS,JSON.stringify(store));saveWarned=false;}

@@ -43,6 +43,7 @@ function renderSolve(){
       else h+=`<div class="msg ok" style="background:#f0f6ff;color:#1c2a45">Moves hiện tại ${L.moves} (dư ${L.moves-s.minMoves} so với đường đi tối ưu).</div>`;}
     else if(s.status==='unsolvable')h+='<div class="msg bad">✗ Không có cách giải với bố cục này.</div>';
     else if(s.status==='invalid')h+='<div class="msg bad">Thiếu thẻ cho một số chủ đề – chưa thể giải.</div>';
+    else if(s.status==='estimated')h+='<div class="msg warn">Đã chấm điểm tham khảo; chưa kết luận chắc chắn đường giải trong giới hạn tìm kiếm.</div>';
     else h+='<div class="msg warn">Bàn quá phức tạp, solver dừng lại (chưa kết luận được).</div>';
   }
   b.innerHTML=h;
