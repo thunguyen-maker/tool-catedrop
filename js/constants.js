@@ -8,6 +8,6 @@ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 // Ảnh thẻ chỉ được nạp từ thư mục Art khi nhập bộ level.
 const PACK_ART={};
 function iconHtml(ic,art){ic=String(ic==null?'':ic);
-  if(ic.startsWith('img:')){const key=ic.slice(4),raw=PACK_ART[key]||art,src=raw&&String(raw).startsWith('Art/')?((location.pathname.includes('/dist/')?'../':'')+raw):raw;
+  if(ic.startsWith('img:')){const key=ic.slice(4),raw=PACK_ART[key]||art||(typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key]),src=raw&&String(raw).startsWith('Art/')?((location.pathname.includes('/dist/')?'../':'')+raw):raw;
     return src?'<img class="aimg" draggable="false" alt="" src="'+src+'">':'<b class="noimg">'+esc(key.split('/')[1]||'?')+'</b>';}
   return esc(ic);}
