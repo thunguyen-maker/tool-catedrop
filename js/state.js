@@ -34,6 +34,10 @@ function ensureEditorSlots(L){
   if(!L||!Array.isArray(L.cols))return;
   const ok=Array.isArray(L.editSlots)&&L.editSlots.length===COLS&&L.editSlots.every((a,c)=>Array.isArray(a)&&a.length===capOf(L,c));
   if(ok)return L.editSlots;
+  if(Array.isArray(L.editSlots)&&L.editSlots.length===COLS){
+    L.editSlots=L.editSlots.map((old,c)=>{const cap=capOf(L,c);if(old.length<cap)return Array(cap-old.length).fill(null).concat(old);return old.slice(old.length-cap);});
+    return L.editSlots;
+  }
   L.editSlots=Array.from({length:COLS},(_,c)=>{
     const cap=capOf(L,c),out=Array(cap).fill(null),src=(L.cols[c]||[]).filter(Boolean),start=Math.max(0,cap-src.length);
     src.slice(-cap).forEach((card,i)=>{out[start+i]=card;});return out;
