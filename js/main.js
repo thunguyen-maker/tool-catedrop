@@ -9,6 +9,8 @@ $('#tabEdit').onclick=()=>{mode='edit';fullRender();};
 $('#tabPlay').onclick=()=>{mode='play';fullRender();};
 $('#toolBrush').onclick=()=>{tool='brush';renderPalette();};
 $('#toolErase').onclick=()=>{tool='erase';renderPalette();};
+$('#btnDeleteCard').onclick=deleteSelectedCard;
+$('#btnEditUndo').onclick=editUndo;$('#btnEditRedo').onclick=editRedo;
 $('#lvAdd').onclick=()=>{const L=newLevel('Level '+(store.levels.length+1));L._isNew=true;store.levels.push(L);store.cur=store.levels.length-1;markDirty(L);lastSolve=null;save();fullRender();};
 $('#lvDup').onclick=()=>{const c=clone(cur());c._isNew=true;c.name+=' (copy)';store.levels.splice(store.cur+1,0,c);store.cur++;markDirty(c);lastSolve=null;save();fullRender();};
 $('#lvOpen').onclick=importLevelFolder;
@@ -71,3 +73,11 @@ $('#btnShuffle').onclick=()=>{const L=cur();const lens=L.cols.map(c=>c.length);c
 $('#btnClear').onclick=()=>{if(!confirm('Xóa toàn bộ thẻ trên bàn?'))return;cur().cols=[[],[],[],[],[]];changed();};
 
 load();bindSettings();fullRender();if(loadNote)setTimeout(()=>toast(loadNote),300);
+
+window.addEventListener('keydown',e=>{
+  if(e.target.matches('input,textarea,select')||document.querySelector('dialog[open]'))return;
+  const k=e.key.toLowerCase(),ctrl=e.ctrlKey||e.metaKey;
+  if(ctrl&&k==='z'){e.preventDefault();e.shiftKey?editRedo():editUndo();}
+  else if(ctrl&&k==='y'){e.preventDefault();editRedo();}
+  else if((e.key==='Delete'||e.key==='Backspace')&&mode==='edit'){e.preventDefault();deleteSelectedCard();}
+});

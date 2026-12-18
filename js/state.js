@@ -6,6 +6,8 @@ let loadNote='';
 let store={levels:[],cur:0,lib:[]};
 let emptyLevel=null;
 let dirtyLevels=new WeakSet();
+const editLast=new WeakMap(),editUndoStack=new WeakMap(),editRedoStack=new WeakMap();
+let selectedEditCell=null;
 let mode='edit', tool='brush', brush={topic:'c1009',icon:'img:1009/0'}, lastSolve=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
@@ -40,6 +42,14 @@ function ensureEditorSlots(L){
 function syncColsFromEditor(L=cur()){
   if(!L)return;ensureEditorSlots(L);L.cols=L.editSlots.map(a=>a.filter(Boolean));
 }
+
+function editSnapshot(L=cur()){if(!L)return '';return JSON.stringify({name:L.name,moves:L.moves,waitSlots:L.waitSlots,adSlots:L.adSlots,hiddenRows:L.hiddenRows,topics:L.topics,cols:L.cols,editSlots:L.editSlots||null});}
+function editRemember(L=cur()){if(L&&!editLast.has(L))editLast.set(L,editSnapshot(L));}
+function editRecordChange(L=cur()){if(!L)return;editRemember(L);const now=editSnapshot(L),old=editLast.get(L);if(old!==now){const a=editUndoStack.get(L)||[];a.push(old);if(a.length>100)a.shift();editUndoStack.set(L,a);editRedoStack.set(L,[]);editLast.set(L,now);}}
+function editRestore(L,text){const x=JSON.parse(text);L.name=x.name;L.moves=x.moves;L.waitSlots=x.waitSlots;L.adSlots=x.adSlots;L.hiddenRows=x.hiddenRows;L.topics=x.topics;L.cols=x.cols;L.editSlots=x.editSlots||null;ensureEditorSlots(L);}
+function editUndo(){const L=cur(),a=editUndoStack.get(L)||[];if(!a.length)return;const now=editSnapshot(L),prev=a.pop();(editRedoStack.get(L)||[]).push(now);editRestore(L,prev);editLast.set(L,editSnapshot(L));selectedEditCell=null;changed(false);}
+function editRedo(){const L=cur(),a=editRedoStack.get(L)||[];if(!a.length)return;const now=editSnapshot(L),next=a.pop();(editUndoStack.get(L)||[]).push(now);editRestore(L,next);editLast.set(L,editSnapshot(L));selectedEditCell=null;changed(false);}
+
 function markDirty(L=cur()){if(L&&store.levels.includes(L)){dirtyLevels.add(L);invalidateAnalysis(L);}}
 function markSaved(L){if(L&&store.levels.includes(L))dirtyLevels.delete(L);}
 function isDirty(L){return !!(L&&dirtyLevels.has(L));}

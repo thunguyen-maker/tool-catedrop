@@ -1,10 +1,10 @@
 /* ================= editor board ================= */
-function changed(){syncColsFromEditor();markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
+function changed(record=true){syncColsFromEditor();if(record)editRecordChange();markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
 const hasKey=t=>!!t&&t.key!==undefined&&t.key!==null&&t.key!=='';
 function topicTileHtml(L,t,cnt){const cat=catById(t.id);return (hasKey(t)?`<span class="g-key" title="Chìa ${lockName(t.key)}">${gimg('key','',tint(t.key))}</span>`:'')+`<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
 function cardCell(L,c,d,hidden){
   ensureEditorSlots(L);const card=c===TCOL?null:(L.editSlots[c]||[])[d]||null;
-  const e=el('div','cell '+(hidden?'hcell ':'')+(card?'card':'empty'));
+  const e=el('div','cell '+(hidden?'hcell ':'')+(card?'card':'empty')+(selectedEditCell&&selectedEditCell.c===c&&selectedEditCell.d===d?' selected':''));
   e.dataset.c=c;e.dataset.d=d;e.dataset.i=d;
   if(card){e.draggable=true;const d=elementOf(card);
     e.innerHTML=`<span class="ic">${iconHtml(card.icon,card.art)}</span>`+(d&&d.overlay&&!hidden?`<span class="g-ov g-${d.id}">${d.overlay(card)}</span>`:'')+`<i class="dot" style="background:${catColor(card.topic)}"></i>`+elementBadgeHtml(card);
@@ -23,7 +23,7 @@ function queueCell(L,r,H){
   return e;
 }
 function renderEditor(){
-  const L=cur(),H=L.hiddenRows;const stage=$('#stage');stage.innerHTML='';
+  const L=cur();editRemember(L);const H=L.hiddenRows;const stage=$('#stage');stage.innerHTML='';
   const wrap=el('div','board edit');
   wrap.append(el('div','hint','Khối xanh = <b>bài úp</b> (người chơi không thấy). Cột giữa = <b>các chủ đề kế tiếp</b> (#4, #5…) sẽ xuất hiện khi hoàn thành chủ đề phía dưới.'));
   if(H>0){const hz=el('div','hzone');for(let r=0;r<H;r++)for(let c=0;c<COLS;c++)hz.append(c===TCOL?queueCell(L,r,H):cardCell(L,c,r,true));wrap.append(hz);}
@@ -49,7 +49,7 @@ function renderEditor(){
   delB.onclick=()=>{if(L.adSlots>0){L.adSlots--;renderSettings();changed();}};
   ab.append(addB,delB,el('span','',`${L.adSlots}/3 ô quảng cáo`));
   wrap.append(ab);
-  wrap.addEventListener('click',e=>{const c=e.target.closest('.cell[data-c]');if(c)paint(+c.dataset.c,+c.dataset.d);});
+  wrap.addEventListener('click',e=>{const c=e.target.closest('.cell[data-c]');if(c){selectedEditCell={c:+c.dataset.c,d:+c.dataset.d};paint(+c.dataset.c,+c.dataset.d);}});
   wrap.addEventListener('contextmenu',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;e.preventDefault();paint(+c.dataset.c,+c.dataset.d,true);});
   wrap.addEventListener('dragstart',e=>{
     const topic=e.target.closest('.cell[data-topic-index]');if(topic){e.dataTransfer.setData('text/plain','topic:'+topic.dataset.topicIndex);e.dataTransfer.effectAllowed='move';return;}
@@ -62,7 +62,7 @@ function renderEditor(){
   stage.append(wrap);
 }
 function paint(c,d,forceErase){
-  const L=cur();ensureEditorSlots(L);if(c===TCOL)return;
+  selectedEditCell={c,d};const L=cur();ensureEditorSlots(L);if(c===TCOL)return;
   const col=L.editSlots[c];if(d<0||d>=col.length)return;
   if(tool==='erase'||forceErase){if(!col[d])return;col[d]=null;}
   else if(tool==='mark'){
@@ -80,3 +80,5 @@ function moveCard(sc,sd,tc,td){
   const a=L.editSlots[sc],b=L.editSlots[tc];if(!a||!b||sd<0||td<0||sd>=a.length||td>=b.length)return;
   if(sc===tc&&sd===td)return;[a[sd],b[td]]=[b[td],a[sd]];changed();
 }
+
+function deleteSelectedCard(){const s=selectedEditCell;if(!s||s.c===TCOL)return toast('Chưa chọn thẻ để xóa');const L=cur();ensureEditorSlots(L);if(!L.editSlots[s.c]||!L.editSlots[s.c][s.d])return toast('Ô đang trống');L.editSlots[s.c][s.d]=null;selectedEditCell=null;changed();}

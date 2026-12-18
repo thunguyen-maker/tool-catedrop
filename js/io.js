@@ -66,7 +66,7 @@ async function exportJson(name,text){
   download(name,text);
 }
 function exportLevel(L,i){
-  return{level:i+1,name:L.name,moves:L.moves,waitSlots:L.waitSlots,adSlots:L.adSlots,
+  return{schema:'card-sort-level/1',level:i+1,name:L.name,moves:L.moves,waitSlots:L.waitSlots,adSlots:L.adSlots,
     layout:{columns:COLS,visibleRows:VIS,hiddenRows:L.hiddenRows,topicColumn:TCOL,topicRows:TOPIC_ROWS,cardOrder:'top-to-bottom'},
     topics:L.topics.map(t=>{const o={id:t.id,name:t.name,required:t.required};if(hasKey(t))o.key=lockIdx(t.key);return o;}),
     columns:L.cols.map((cards,c)=>({column:c,faceDown:Math.max(0,cards.length-visOf(c)),cards:cards.map(cardOut)}))};
