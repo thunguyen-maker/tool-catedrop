@@ -16,6 +16,25 @@ function solvedScore(L,r,base){
   return Math.max(1,Math.min(100,Math.round(base.score+solutionPart+searchPart)));
 }
 function analysisOf(L){return analysisCache.get(L)||heuristicAnalysis(L);}
+
+function engineCell(k){
+  const x={t:'card',c:k.topic,v:((k.icon||'').split('/')[1]|0)};
+  if(k.element==='mystery')x.g={type:'question'};
+  else if(k.element==='ice')x.g={type:'ice',n:iceLeft(k)};
+  else if(k.element==='lock')x.g={type:'lock',color:lockIdx(k.color)};
+  return x;
+}
+function engineLevel(L){
+  const rows=VIS,board=Array.from({length:COLS},()=>Array.from({length:rows},()=>({t:'empty'}))),reserve=Array.from({length:COLS},()=>[]),cats=[];
+  L.topics.forEach((t,i)=>{cats.push({key:t.id,name:t.name,cap:t.required});const x={t:'cat',c:t.id,n:0};if(hasKey(t))x.g={type:'key',color:lockIdx(t.key)};if(i<TOPIC_ROWS)board[TCOL][i]=x;else reserve[TCOL].push(x);});
+  for(let c=0;c<COLS;c++)if(c!==TCOL){const col=L.cols[c],hidden=Math.max(0,col.length-visOf(c)),visible=col.slice(hidden);reserve[c]=col.slice(0,hidden).map(engineCell);for(let r=0;r<rows;r++)if(visible[r])board[c][r]=engineCell(visible[r]);}
+  return {schema:'catdrop-level/1',cols:COLS,rows,board,reserve,dams:Array(COLS).fill(0),moves:L.moves,moveWarn:10,holding:{slots:L.waitSlots+L.adSlots,locked:L.adSlots},rules:{moveLimit:true,autoGather:true},categories:cats};
+}
+function fallbackEngineSolve(L){
+  if(typeof CD==='undefined'||!CD.solve||!CD.createState)return null;
+  try{const r=CD.solve(CD.createState(engineLevel(L)),{nodes:200000,ms:2500});return r.solvable?{status:'solved',minMoves:r.length||0,slotMoves:0,nodes:r.nodes||0,exact:!r.aborted,approximateEngine:true}:{status:r.aborted?'unknown':'unsolvable',nodes:r.nodes||0};}catch(e){return null;}
+}
+
 let analysisRun=0;
 function scheduleAnalysis(){
   const run=++analysisRun,list=store.levels.slice(),caps=[5000,50000,250000];let i=0;
@@ -25,7 +44,7 @@ function scheduleAnalysis(){
   const step=()=>{
     if(run!==analysisRun)return;
     if(i>=list.length)return;
-    const L=list[i++];let r={status:'unknown',nodes:0};for(const cap of caps){try{r=solve(L,cap);}catch(e){r={status:'unknown',nodes:0};}if(r.status!=='unknown')break;}
+    const L=list[i++];let r={status:'unknown',nodes:0};for(const cap of caps){try{r=solve(L,cap);}catch(e){r={status:'unknown',nodes:0};}if(r.status!=='unknown')break;}if(r.status==='unknown'){const er=fallbackEngineSolve(L);if(er)r=er;}
     const base=analysisCache.get(L)||heuristicAnalysis(L),score=solvedScore(L,r,base);
     analysisCache.set(L,{score,tier:tierFor(score),status:r.status,solve:r});
     if(cur()===L){lastSolve=r;renderSolve();}

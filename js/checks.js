@@ -38,7 +38,7 @@ function renderSolve(){
   h+='</div>';
   const s=lastSolve;
   if(s){
-    if(s.status==='solved'){h+=`<div class="msg ok">✓ Giải được. Tối thiểu ${s.exact?'':'≈ '}<b>${s.minMoves}</b> lượt (dùng ô chờ ${s.slotMoves} lần).</div>`;
+    if(s.status==='solved'){h+=`<div class="msg ok">✓ ${s.approximateEngine?'Có đường giải tham chiếu. ':'Giải được. '}Tối thiểu ${s.approximateEngine?'≈ ':s.exact?'':'≈ '}<b>${s.minMoves}</b> lượt (dùng ô chờ ${s.slotMoves||0} lần).</div>`;
       if(L.moves<s.minMoves)h+=`<div class="msg bad">Moves hiện tại (${L.moves}) &lt; tối thiểu (${s.minMoves}) → không thể thắng.</div>`;
       else h+=`<div class="msg ok" style="background:#f0f6ff;color:#1c2a45">Moves hiện tại ${L.moves} (dư ${L.moves-s.minMoves} so với đường đi tối ưu).</div>`;}
     else if(s.status==='unsolvable')h+='<div class="msg bad">✗ Không có cách giải với bố cục này.</div>';
