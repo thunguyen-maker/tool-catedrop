@@ -60,7 +60,7 @@ function markDirty(L=cur()){if(L&&store.levels.includes(L)){dirtyLevels.add(L);i
 function markSaved(L){if(L&&store.levels.includes(L))dirtyLevels.delete(L);}
 function isDirty(L){return !!(L&&dirtyLevels.has(L));}
 function save(){try{localStorage.setItem(LS,JSON.stringify(store));saveWarned=false;}
-  catch(e){console.warn('save',e);saveWarned=true;}
+  catch(e){console.warn('save',e);saveWarned=true;}}
 // Dữ liệu cũ có thể còn thẻ trong cột chủ đề -> chuyển sang các cột khác còn chỗ.
 function migrateLevel(L){
   if(L.adSlots===undefined)L.adSlots=2;
