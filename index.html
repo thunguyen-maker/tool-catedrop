@@ -32,7 +32,6 @@
   <aside id="right">
     <div id="panelTabs" class="panel-tabs"><button data-panel="edit" class="on">✏️ Edit</button><button data-panel="generate">🎲 Generate</button><button data-panel="json">{ } JSON</button></div>
     <section class="panel editonly right-panel" data-panel="edit"><h3>Thiết lập level</h3>
-      <button id="lvTransform" class="pri lv-transform">✦ Chỉnh sửa nhanh</button>
       <div class="form">
         <label>Tên<input id="fName"></label>
         <label>Số lượt (moves)<input id="fMoves" type="number" min="1"></label>
@@ -50,7 +49,7 @@
       <div class="row" id="elemRow" style="margin-top:4px"></div>
       <div id="palette"></div>
     </section>
-    <section class="panel editonly right-panel" data-panel="generate"><h3>Tạo nhanh</h3>
+    <section class="panel editonly right-panel" data-panel="generate"><h3>Tạo nhanh</h3><button id="lvTransform" class="pri lv-transform">✦ Chỉnh sửa nhanh</button>
       <div class="form">
         <label>Độ khó (dùng ô chờ)<select id="genDiff"><option value="exact" selected>Chuẩn: không cần ô chờ (tối thiểu = số thẻ)</option><option value="easy">Dễ (0-2 lần)</option><option value="normal">Vừa (3-5 lần)</option><option value="hard">Khó (6+ lần)</option></select></label>
         <label>Moves dư thêm<input id="genSlack" type="number" value="0" min="0"></label>
