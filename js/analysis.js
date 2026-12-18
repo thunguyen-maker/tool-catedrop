@@ -16,17 +16,21 @@ function solvedScore(L,r,base){
   return Math.max(1,Math.min(100,Math.round(base.score+solutionPart+searchPart)));
 }
 function analysisOf(L){return analysisCache.get(L)||heuristicAnalysis(L);}
+let analysisRun=0;
 function scheduleAnalysis(){
-  const list=store.levels.slice(),cap=7000;let i=0;
+  const run=++analysisRun,list=store.levels.slice(),cap=2200;let i=0;
+  // Hiện điểm nền cho toàn bộ 200 level ngay lập tức; solver sẽ cập nhật dần từng level.
+  list.forEach(L=>{if(!analysisCache.has(L))analysisCache.set(L,heuristicAnalysis(L));});
+  renderLevels();
   const step=()=>{
-    const batch=Math.min(2,list.length-i);
-    for(let n=0;n<batch;n++){const L=list[i++];if(analysisCache.has(L))continue;const base=heuristicAnalysis(L);let r;try{r=solve(L,cap);}catch(e){r={status:'unknown',nodes:0};}
-      const score=solvedScore(L,r,base),tier=tierFor(score);
-      analysisCache.set(L,{score,tier,status:r.status,solve:r});
-      if(cur()===L){lastSolve=r;renderSolve();}
-    }
+    if(run!==analysisRun)return;
+    if(i>=list.length)return;
+    const L=list[i++];let r;try{r=solve(L,cap);}catch(e){r={status:'unknown',nodes:0};}
+    const base=analysisCache.get(L)||heuristicAnalysis(L),score=solvedScore(L,r,base);
+    analysisCache.set(L,{score,tier:tierFor(score),status:r.status,solve:r});
+    if(cur()===L){lastSolve=r;renderSolve();}
     renderLevels();
-    if(i<list.length)setTimeout(step,30);
+    setTimeout(step,35);
   };
-  setTimeout(step,20);
+  setTimeout(step,30);
 }
