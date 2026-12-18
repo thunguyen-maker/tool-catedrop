@@ -10,7 +10,7 @@ const editLast=new WeakMap(),editUndoStack=new WeakMap(),editRedoStack=new WeakM
 let selectedEditCell=null;
 let stackZoom=false;
 let selectedEditCells=new Set();
-let mode='edit', tool='brush', brush={topic:'c1009',icon:'img:1009/0'}, lastSolve=null;
+let mode='edit', tool='select', brush={topic:'c1009',icon:'img:1009/0'}, lastSolve=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
@@ -60,7 +60,7 @@ function markDirty(L=cur()){if(L&&store.levels.includes(L)){dirtyLevels.add(L);i
 function markSaved(L){if(L&&store.levels.includes(L))dirtyLevels.delete(L);}
 function isDirty(L){return !!(L&&dirtyLevels.has(L));}
 function save(){try{localStorage.setItem(LS,JSON.stringify(store));saveWarned=false;}
-  catch(e){console.warn('save',e);if(!saveWarned){saveWarned=true;toast('⚠ Không lưu được vào trình duyệt ('+(e.name||'lỗi')+') – level sẽ mất khi tải lại trang. Hãy Xuất ra file hoặc bớt level.');}}}
+  catch(e){console.warn('save',e);saveWarned=true;}
 // Dữ liệu cũ có thể còn thẻ trong cột chủ đề -> chuyển sang các cột khác còn chỗ.
 function migrateLevel(L){
   if(L.adSlots===undefined)L.adSlots=2;

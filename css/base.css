@@ -104,3 +104,5 @@ body.playing .canvas-check{display:none}
 .cell.swap-hot{outline:4px solid #f08a24!important;box-shadow:0 0 0 5px #f08a2466,0 4px 0 #d96818!important;transform:scale(1.04);z-index:12}
 
 .board.edit.stack-zoom{width:min(92vw,760px);padding-left:22px;padding-right:22px}.board.edit.stack-zoom .hzone{max-height:calc(100vh - 105px);min-height:55vh}.board.edit.stack-zoom .grid,.board.edit.stack-zoom .slotsrow,.board.edit.stack-zoom .adbar{opacity:.22;filter:grayscale(1);pointer-events:none}.board.edit.stack-zoom .stack-tools{right:10px;top:10px}.board.edit.stack-zoom .stack-tools button:last-child{background:#f1a31c;color:#fff;border-color:#d78200}
+
+.check-toggle{position:absolute;z-index:60;left:12px;top:12px;padding:4px 8px;font-size:11px;background:#fff;border-color:#7f91aa;box-shadow:0 2px 8px #1c2a4522}.canvas-check{top:50px}.canvas-check.is-hidden{display:none}

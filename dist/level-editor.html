@@ -111,6 +111,8 @@ body.playing .canvas-check{display:none}
 .cell.swap-hot{outline:4px solid #f08a24!important;box-shadow:0 0 0 5px #f08a2466,0 4px 0 #d96818!important;transform:scale(1.04);z-index:12}
 
 .board.edit.stack-zoom{width:min(92vw,760px);padding-left:22px;padding-right:22px}.board.edit.stack-zoom .hzone{max-height:calc(100vh - 105px);min-height:55vh}.board.edit.stack-zoom .grid,.board.edit.stack-zoom .slotsrow,.board.edit.stack-zoom .adbar{opacity:.22;filter:grayscale(1);pointer-events:none}.board.edit.stack-zoom .stack-tools{right:10px;top:10px}.board.edit.stack-zoom .stack-tools button:last-child{background:#f1a31c;color:#fff;border-color:#d78200}
+
+.check-toggle{position:absolute;z-index:60;left:12px;top:12px;padding:4px 8px;font-size:11px;background:#fff;border-color:#7f91aa;box-shadow:0 2px 8px #1c2a4522}.canvas-check{top:50px}.canvas-check.is-hidden{display:none}
 </style>
 <style>
 /* ---- board ---- */
@@ -279,7 +281,7 @@ body.playing .canvas-check{display:none}
     <div id="levels"></div>
     <p class="muted">Tự động lưu vào trình duyệt (localStorage). Nhớ <b>Xuất</b> JSON để lưu thành file.</p>
   </aside>
-  <section id="center"><div id="canvasCheck" class="canvas-check"><h3>Kiểm tra</h3><div id="stats"></div><div id="solveBox"></div></div><div id="stage"></div></section>
+  <section id="center"><button id="checkToggle" class="check-toggle">☑ Kiểm tra</button><div id="canvasCheck" class="canvas-check"><h3>Kiểm tra</h3><div id="stats"></div><div id="solveBox"></div></div><div id="stage"></div></section>
   <aside id="right">
     <div id="panelTabs" class="panel-tabs"><button data-panel="edit" class="on">✏️ Edit</button><button data-panel="generate">🎲 Generate</button><button data-panel="json">{ } JSON</button></div>
     <section class="panel editonly right-panel" data-panel="edit"><h3>Thiết lập level</h3>
@@ -585,7 +587,7 @@ const editLast=new WeakMap(),editUndoStack=new WeakMap(),editRedoStack=new WeakM
 let selectedEditCell=null;
 let stackZoom=false;
 let selectedEditCells=new Set();
-let mode='edit', tool='brush', brush={topic:'c1009',icon:'img:1009/0'}, lastSolve=null;
+let mode='edit', tool='select', brush={topic:'c1009',icon:'img:1009/0'}, lastSolve=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
@@ -635,7 +637,7 @@ function markDirty(L=cur()){if(L&&store.levels.includes(L)){dirtyLevels.add(L);i
 function markSaved(L){if(L&&store.levels.includes(L))dirtyLevels.delete(L);}
 function isDirty(L){return !!(L&&dirtyLevels.has(L));}
 function save(){try{localStorage.setItem(LS,JSON.stringify(store));saveWarned=false;}
-  catch(e){console.warn('save',e);if(!saveWarned){saveWarned=true;toast('⚠ Không lưu được vào trình duyệt ('+(e.name||'lỗi')+') – level sẽ mất khi tải lại trang. Hãy Xuất ra file hoặc bớt level.');}}}
+  catch(e){console.warn('save',e);saveWarned=true;}
 // Dữ liệu cũ có thể còn thẻ trong cột chủ đề -> chuyển sang các cột khác còn chỗ.
 function migrateLevel(L){
   if(L.adSlots===undefined)L.adSlots=2;
@@ -2250,6 +2252,7 @@ function fullRender(){
 }
 $('#tabEdit').onclick=()=>{mode='edit';fullRender();};
 $('#tabPlay').onclick=()=>{mode='play';fullRender();};
+$('#checkToggle').onclick=()=>{const x=$('#canvasCheck');const hidden=x.classList.toggle('is-hidden');$('#checkToggle').textContent=hidden?'☑ Hiện kiểm tra':'☑ Kiểm tra';};
 document.querySelectorAll('#panelTabs [data-panel]').forEach(b=>b.onclick=()=>{const p=b.dataset.panel;document.querySelectorAll('#panelTabs [data-panel]').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.right-panel').forEach(x=>x.hidden=x.dataset.panel!==p);});
 document.querySelectorAll('.right-panel').forEach(x=>x.hidden=x.dataset.panel!=='edit');
 $('#toolBrush').onclick=()=>{tool='brush';renderPalette();};
