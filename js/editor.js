@@ -39,11 +39,6 @@ function renderEditor(){
     grid.append(cardCell(L,c,H+v,false));
   }
   wrap.append(grid);
-  const sr=el('div','slotsrow');sr.style.setProperty('--n',L.waitSlots+L.adSlots);
-  for(let i=0;i<L.waitSlots;i++)sr.append(el('div','cell slot'));
-  for(let i=0;i<L.adSlots;i++){const e=el('div','cell slot locked','<span>▶</span>free');e.title='Ô khóa – mở bằng xem quảng cáo';sr.append(e);}
-  wrap.append(sr);
-
   wrap.addEventListener('click',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;const cell={c:+c.dataset.c,d:+c.dataset.d};if(tool==='select'){if(!e.shiftKey)selectedEditCells.clear();selectedEditCells.add(cell.c+','+cell.d);selectedEditCell=cell;renderEditor();}else{selectedEditCell=cell;paint(cell.c,cell.d);}});
   wrap.addEventListener('contextmenu',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;e.preventDefault();paint(+c.dataset.c,+c.dataset.d,true);});
   wrap.addEventListener('pointerdown',e=>{
