@@ -8,7 +8,7 @@ function renderPalette(){
   const eb=brush.element&&ELEMENTS[brush.element];
   $('#brushPrev').innerHTML=iconHtml(brush.icon)+' '+esc(cat?cat.name:'')+(eb?' '+eb.badge+(eb.param?(eb.param.colors?' '+lockName(brushParam()):brushParam()):''):'');
   renderElementPicker();
-  $('#toolBrush').className=tool==='brush'?'on':'';$('#toolErase').className=tool==='erase'?'on':'';
+  $('#toolBrush').className=tool==='brush'?'on':'';$('#toolErase').className=tool==='erase'?'on':'';$('#toolSelect').className=tool==='select'?'on':'';
   const chips=el('div','chips');
   /* chip = các chủ đề đang có trong level này */
   cur().topics.map(t=>catById(t.id)||catalogLib(t.id)).filter(c=>paletteIcons(c).length).forEach(c=>{const b=el('button','chip'+(c.id===brush.topic?' on':''),`<i class="dotc" style="background:${c.color}"></i>${esc(c.name)}`);

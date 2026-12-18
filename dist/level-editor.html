@@ -84,6 +84,8 @@ dialog{border:2px solid #7f91aa;border-radius:12px;box-shadow:0 16px 45px #1c2a4
 .lv-delete{margin-left:auto;width:24px;height:24px;padding:0;border-color:#d77b7b;color:#a52c2c;font-weight:800;line-height:1}.lv-delete:hover{background:#fff0f0;border-color:#b73535}
 
 .cell.selected{outline:3px solid #f08a24!important;outline-offset:2px;z-index:5}.danger{color:#a52c2c!important;border-color:#d77b7b!important}.danger:hover{background:#fff0f0!important}
+
+.board.edit{position:relative}.selection-marquee{position:absolute;z-index:20;border:2px dashed #f08a24;background:#f08a2433;pointer-events:none}
 </style>
 <style>
 /* ---- board ---- */
@@ -261,7 +263,7 @@ dialog{border:2px solid #7f91aa;border-radius:12px;box-shadow:0 16px 45px #1c2a4
       <div id="topicsBox"></div><button id="addTopic" class="sm">+ Thêm chủ đề</button>
     </section>
     <section class="panel editonly"><h3>Bảng vẽ thẻ <small>(click ô = đặt · chuột phải = xóa · kéo thả = đổi chỗ)</small></h3>
-      <div class="row"><button id="toolBrush" class="on">🖌 Cọ: <span id="brushPrev"></span></button><button id="toolErase">🧽 Cục tẩy</button><button id="btnDeleteCard" class="danger sm">🗑 Xóa thẻ</button></div><div class="row" style="margin-top:5px"><button id="btnEditUndo" class="sm">↶ Undo</button><button id="btnEditRedo" class="sm">↷ Redo</button><span class="muted">Click chọn · kéo để swap</span></div>
+      <div class="row"><button id="toolBrush" class="on">🖌 Cọ: <span id="brushPrev"></span></button><button id="toolErase">🧽 Cục tẩy</button><button id="toolSelect">☝ Chọn</button><button id="btnDeleteCard" class="danger sm">🗑 Xóa thẻ</button></div><div class="row" style="margin-top:5px"><button id="btnEditUndo" class="sm">↶ Undo</button><button id="btnEditRedo" class="sm">↷ Redo</button><span class="muted">Click chọn · kéo để swap</span></div>
       <div class="muted" style="margin-top:8px">Element đặc biệt (áp dụng cho thẻ đặt tiếp theo):</div>
       <div class="row" id="elemRow" style="margin-top:4px"></div>
       <div id="palette"></div>
@@ -550,6 +552,7 @@ let emptyLevel=null;
 let dirtyLevels=new WeakSet();
 const editLast=new WeakMap(),editUndoStack=new WeakMap(),editRedoStack=new WeakMap();
 let selectedEditCell=null;
+let selectedEditCells=new Set();
 let mode='edit', tool='brush', brush={topic:'c1009',icon:'img:1009/0'}, lastSolve=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
@@ -1735,7 +1738,7 @@ function renderPalette(){
   const eb=brush.element&&ELEMENTS[brush.element];
   $('#brushPrev').innerHTML=iconHtml(brush.icon)+' '+esc(cat?cat.name:'')+(eb?' '+eb.badge+(eb.param?(eb.param.colors?' '+lockName(brushParam()):brushParam()):''):'');
   renderElementPicker();
-  $('#toolBrush').className=tool==='brush'?'on':'';$('#toolErase').className=tool==='erase'?'on':'';
+  $('#toolBrush').className=tool==='brush'?'on':'';$('#toolErase').className=tool==='erase'?'on':'';$('#toolSelect').className=tool==='select'?'on':'';
   const chips=el('div','chips');
   /* chip = các chủ đề đang có trong level này */
   cur().topics.map(t=>catById(t.id)||catalogLib(t.id)).filter(c=>paletteIcons(c).length).forEach(c=>{const b=el('button','chip'+(c.id===brush.topic?' on':''),`<i class="dotc" style="background:${c.color}"></i>${esc(c.name)}`);
@@ -1779,7 +1782,7 @@ const hasKey=t=>!!t&&t.key!==undefined&&t.key!==null&&t.key!=='';
 function topicTileHtml(L,t,cnt){const cat=catById(t.id);return (hasKey(t)?`<span class="g-key" title="Chìa ${lockName(t.key)}">${gimg('key','',tint(t.key))}</span>`:'')+`<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
 function cardCell(L,c,d,hidden){
   ensureEditorSlots(L);const card=c===TCOL?null:(L.editSlots[c]||[])[d]||null;
-  const e=el('div','cell '+(hidden?'hcell ':'')+(card?'card':'empty')+(selectedEditCell&&selectedEditCell.c===c&&selectedEditCell.d===d?' selected':''));
+  const e=el('div','cell '+(hidden?'hcell ':'')+(card?'card':'empty')+((selectedEditCell&&selectedEditCell.c===c&&selectedEditCell.d===d)||selectedEditCells.has(c+','+d)?' selected':''));
   e.dataset.c=c;e.dataset.d=d;e.dataset.i=d;
   if(card){e.draggable=true;const d=elementOf(card);
     e.innerHTML=`<span class="ic">${iconHtml(card.icon,card.art)}</span>`+(d&&d.overlay&&!hidden?`<span class="g-ov g-${d.id}">${d.overlay(card)}</span>`:'')+`<i class="dot" style="background:${catColor(card.topic)}"></i>`+elementBadgeHtml(card);
@@ -1791,7 +1794,7 @@ function queueCell(L,r,H){
   const q=L.topics.slice(MAX_ACTIVE),k=H-1-r,t=q[k];
   if(!t)return el('div','hgap');
   const cat=catById(t.id);
-  const e=el('div','cell hcell qtile',`<span>${iconHtml(cat&&cat.icons[0]||'❓')}</span><b>${esc(t.name)}</b><i class="qn">#${MAX_ACTIVE+k+1}</i>`);
+  const e=el('div','cell hcell qtile',`<span>${iconHtml(cat&&cat.icons[0]||'❓')}</span><b>${esc(t.name)}</b><i class="qn">#${MAX_ACTIVE+k+1}</i>`);e.draggable=true;e.dataset.topicIndex=MAX_ACTIVE+k;
   e.title=`Chủ đề #${MAX_ACTIVE+k+1}: ${t.name} (${t.required} thẻ)`;
   if(hasKey(t))e.insertAdjacentHTML('beforeend',`<span class="g-key qk">${gimg('key','',tint(t.key))}</span>`);
   if(r===0&&q.length>H)e.insertAdjacentHTML('beforeend',`<em class="more" title="Còn ${q.length-H} chủ đề nữa trong hàng chờ">+${q.length-H}</em>`);
@@ -1824,8 +1827,14 @@ function renderEditor(){
   delB.onclick=()=>{if(L.adSlots>0){L.adSlots--;renderSettings();changed();}};
   ab.append(addB,delB,el('span','',`${L.adSlots}/3 ô quảng cáo`));
   wrap.append(ab);
-  wrap.addEventListener('click',e=>{const c=e.target.closest('.cell[data-c]');if(c){selectedEditCell={c:+c.dataset.c,d:+c.dataset.d};paint(+c.dataset.c,+c.dataset.d);}});
+  wrap.addEventListener('click',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;const cell={c:+c.dataset.c,d:+c.dataset.d};if(tool==='select'){if(!e.shiftKey)selectedEditCells.clear();selectedEditCells.add(cell.c+','+cell.d);selectedEditCell=cell;renderEditor();}else{selectedEditCell=cell;paint(cell.c,cell.d);}});
   wrap.addEventListener('contextmenu',e=>{const c=e.target.closest('.cell[data-c]');if(!c)return;e.preventDefault();paint(+c.dataset.c,+c.dataset.d,true);});
+  wrap.addEventListener('pointerdown',e=>{
+    if(tool!=='select'||e.button!==0||e.target.closest('.cell'))return;
+    e.preventDefault();const rr=wrap.getBoundingClientRect(),sx=e.clientX-rr.left,sy=e.clientY-rr.top,box=el('div','selection-marquee');box.style.left=sx+'px';box.style.top=sy+'px';wrap.append(box);
+    const update=ev=>{const x=Math.min(sx,ev.clientX-rr.left),y=Math.min(sy,ev.clientY-rr.top),w=Math.abs(ev.clientX-rr.left-sx),h=Math.abs(ev.clientY-rr.top-sy);box.style.left=x+'px';box.style.top=y+'px';box.style.width=w+'px';box.style.height=h+'px';selectedEditCells.clear();wrap.querySelectorAll('.cell[data-c]').forEach(cell=>{const r=cell.getBoundingClientRect(),cx=r.left-rr.left,cy=r.top-rr.top;if(cx<x+w&&cx+r.width>x&&cy<y+h&&cy+r.height>y&&+cell.dataset.c!==TCOL)selectedEditCells.add(cell.dataset.c+','+cell.dataset.d);});wrap.querySelectorAll('.cell[data-c]').forEach(cell=>cell.classList.toggle('selected',selectedEditCells.has(cell.dataset.c+','+cell.dataset.d)));};
+    const finish=()=>{removeEventListener('pointermove',update);removeEventListener('pointerup',finish);box.remove();};addEventListener('pointermove',update);addEventListener('pointerup',finish);
+  });
   wrap.addEventListener('dragstart',e=>{
     const topic=e.target.closest('.cell[data-topic-index]');if(topic){e.dataTransfer.setData('text/plain','topic:'+topic.dataset.topicIndex);e.dataTransfer.effectAllowed='move';return;}
     const c=e.target.closest('.cell[data-c]');if(!c||+c.dataset.i<0){e.preventDefault();return;}e.dataTransfer.setData('text/plain',`card:${c.dataset.c},${c.dataset.d}`);e.dataTransfer.effectAllowed='move';
@@ -1846,7 +1855,7 @@ function paint(c,d,forceErase){
   }else{
     const dupe=Object.values(L.editSlots).some((cl,ci)=>cl.some((x,xi)=>x&&x.icon===brush.icon&&!(ci===c&&xi===d)));
     if(dupe)return toast(`Icon ${brush.icon} đã có trên bàn – mỗi icon chỉ được dùng 1 thẻ`);
-    const k={topic:brush.topic,icon:brush.icon};if(brush.element)setElement(k,brush.element,brushParam());col[d]=k;
+    const k={topic:brush.topic,icon:brush.icon};if(brush.element)setElement(k,brush.element,brushParam());col[d]=k;tool='select';selectedEditCells.clear();selectedEditCells.add(c+','+d);
   }
   changed();
 }
@@ -1856,7 +1865,7 @@ function moveCard(sc,sd,tc,td){
   if(sc===tc&&sd===td)return;[a[sd],b[td]]=[b[td],a[sd]];changed();
 }
 
-function deleteSelectedCard(){const s=selectedEditCell;if(!s||s.c===TCOL)return toast('Chưa chọn thẻ để xóa');const L=cur();ensureEditorSlots(L);if(!L.editSlots[s.c]||!L.editSlots[s.c][s.d])return toast('Ô đang trống');L.editSlots[s.c][s.d]=null;selectedEditCell=null;changed();}
+function deleteSelectedCard(){const L=cur();ensureEditorSlots(L);const cells=selectedEditCells.size?[...selectedEditCells].map(x=>x.split(',').map(Number)):(selectedEditCell?[selectedEditCell.c,selectedEditCell.d]:null);if(!cells||!cells.length)return toast('Chưa chọn thẻ để xóa');let n=0;cells.forEach(([c,d])=>{if(c!==TCOL&&L.editSlots[c]&&L.editSlots[c][d]){L.editSlots[c][d]=null;n++;}});if(!n)return toast('Ô đang trống');selectedEditCell=null;selectedEditCells.clear();changed();}
 </script>
 <script>
 /* ---- js/checks.js ---- */
@@ -2201,6 +2210,7 @@ $('#tabEdit').onclick=()=>{mode='edit';fullRender();};
 $('#tabPlay').onclick=()=>{mode='play';fullRender();};
 $('#toolBrush').onclick=()=>{tool='brush';renderPalette();};
 $('#toolErase').onclick=()=>{tool='erase';renderPalette();};
+$('#toolSelect').onclick=()=>{tool='select';renderPalette();};
 $('#btnDeleteCard').onclick=deleteSelectedCard;
 $('#btnEditUndo').onclick=editUndo;$('#btnEditRedo').onclick=editRedo;
 $('#lvAdd').onclick=()=>{const L=newLevel('Level '+(store.levels.length+1));L._isNew=true;store.levels.push(L);store.cur=store.levels.length-1;markDirty(L);lastSolve=null;save();fullRender();};

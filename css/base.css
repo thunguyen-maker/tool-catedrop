@@ -77,3 +77,5 @@ dialog{border:2px solid #7f91aa;border-radius:12px;box-shadow:0 16px 45px #1c2a4
 .lv-delete{margin-left:auto;width:24px;height:24px;padding:0;border-color:#d77b7b;color:#a52c2c;font-weight:800;line-height:1}.lv-delete:hover{background:#fff0f0;border-color:#b73535}
 
 .cell.selected{outline:3px solid #f08a24!important;outline-offset:2px;z-index:5}.danger{color:#a52c2c!important;border-color:#d77b7b!important}.danger:hover{background:#fff0f0!important}
+
+.board.edit{position:relative}.selection-marquee{position:absolute;z-index:20;border:2px dashed #f08a24;background:#f08a2433;pointer-events:none}

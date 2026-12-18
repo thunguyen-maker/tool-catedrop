@@ -9,6 +9,7 @@ $('#tabEdit').onclick=()=>{mode='edit';fullRender();};
 $('#tabPlay').onclick=()=>{mode='play';fullRender();};
 $('#toolBrush').onclick=()=>{tool='brush';renderPalette();};
 $('#toolErase').onclick=()=>{tool='erase';renderPalette();};
+$('#toolSelect').onclick=()=>{tool='select';renderPalette();};
 $('#btnDeleteCard').onclick=deleteSelectedCard;
 $('#btnEditUndo').onclick=editUndo;$('#btnEditRedo').onclick=editRedo;
 $('#lvAdd').onclick=()=>{const L=newLevel('Level '+(store.levels.length+1));L._isNew=true;store.levels.push(L);store.cur=store.levels.length-1;markDirty(L);lastSolve=null;save();fullRender();};
