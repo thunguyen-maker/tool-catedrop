@@ -1,4 +1,14 @@
 const transformState={mapping:new Map(),draft:null};
+function makeTransformPicker(currentId,opts,onChange){
+  const wrap=el('div','transform-picker'),input=el('input'),current=el('button','transform-current'),results=el('div','transform-results');
+  input.placeholder='🔎 Nhập tên nhóm...';
+  const catFor=id=>catById(id)||catalogLib(id);
+  const drawCurrent=id=>{const c=catFor(id),ic=c&&((paletteIcons(c)[0])||c.icons[0]);current.innerHTML=(ic?iconHtml(ic):'🖼️')+' '+esc(c?c.name:id);};
+  const fill=()=>{results.innerHTML='';const q=input.value.trim().toLowerCase();opts.filter(o=>!q||o.name.toLowerCase().includes(q)).slice(0,60).forEach(o=>{
+    const c=catFor(o.id),ic=c&&((paletteIcons(c)[0])||c.icons[0]),b=el('button','transform-result');b.innerHTML=(ic?iconHtml(ic):'🖼️')+'<span>'+esc(o.name)+'</span>';b.onclick=()=>{drawCurrent(o.id);onChange(o.id);results.hidden=true;input.value='';};results.append(b);
+  });if(!results.children.length)results.append(el('div','muted','Không tìm thấy nhóm.'));};
+  drawCurrent(currentId);current.onclick=()=>{results.hidden=!results.hidden;if(!results.hidden){input.focus();fill();}};input.onfocus=()=>{results.hidden=false;fill();};input.oninput=fill;results.hidden=true;wrap.append(current,input,results);return wrap;
+}
 function transformCategories(){
   const L=cur(),cats=[...new Set(L.topics.map(t=>t.id))];
   if(!cats.length)return toast('Level chưa có category để biến đổi');
@@ -6,9 +16,8 @@ function transformCategories(){
   const rows=$('#transformRows');rows.innerHTML='';transformState.mapping=new Map(cats.map(id=>[id,id]));
   cats.forEach(id=>{
     const cat=catById(id)||catalogLib(id),row=el('label','transform-row');row.dataset.from=id;
-    row.append(el('span','transform-from',cat?esc(cat.name):esc(id)));
-    const sel=document.createElement('select');opts.forEach(o=>sel.add(new Option(o.name,o.id)));sel.value=id;
-    sel.onchange=()=>transformState.mapping.set(id,sel.value);row.append(sel);rows.append(row);
+    const oldIcon=cat&&((paletteIcons(cat)[0])||cat.icons[0]);row.append(el('span','transform-from',`${oldIcon?iconHtml(oldIcon):'🖼️'} ${esc(cat?cat.name:id)}`));
+    row.append(makeTransformPicker(id,opts,to=>transformState.mapping.set(id,to)));rows.append(row);
   });
   $('#transformPreview').innerHTML='';$('#transformApply').disabled=true;$('#transformDialog').showModal();
 }

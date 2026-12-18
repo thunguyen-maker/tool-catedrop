@@ -79,6 +79,7 @@ body.playing .editonly{display:none}
 
 .lv-transform{width:100%;margin:0 0 10px;padding:11px 8px;font-weight:800;font-size:13px;box-shadow:0 3px 8px rgba(31,94,216,.18)}
 .topic-picker{position:relative;grid-column:2/4;min-width:0}.topic-current{width:100%;justify-content:flex-start;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:4px 7px}.topic-current .aimg{width:24px;height:24px}.topic-picker>input{width:100%;margin-top:3px;display:block}.topic-results{position:absolute;z-index:20;left:0;right:0;top:100%;max-height:190px;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:7px;box-shadow:0 8px 20px #1c2a4533;padding:4px}.topic-result{display:flex;width:100%;align-items:center;gap:7px;text-align:left;padding:4px 6px;border:0;border-radius:5px}.topic-result:hover{background:#e8f0ff}.topic-result .aimg{width:28px;height:28px;object-fit:contain}.transform-editor-preview{max-height:62vh;overflow:auto;background:#dfe7f2;padding:12px;border-radius:10px}.transform-editor-preview .stage{display:block;position:static;overflow:visible}.transform-editor-preview #stage{margin:0 auto}.transform-editor-preview .board{transform:scale(.82);transform-origin:top center;margin-bottom:-70px}
+.transform-picker{position:relative;display:grid;gap:3px;min-width:0}.transform-current{width:100%;justify-content:flex-start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:5px 7px}.transform-current .aimg{width:26px;height:26px}.transform-picker>input{width:100%}.transform-results{position:absolute;z-index:30;top:100%;left:0;right:0;max-height:220px;overflow:auto;padding:4px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 22px #1c2a4533}.transform-result{display:flex;align-items:center;gap:7px;width:100%;text-align:left;border:0;padding:4px 6px;border-radius:5px}.transform-result:hover{background:#e8f0ff}.transform-result .aimg{width:30px;height:30px;object-fit:contain}
 </style>
 <style>
 /* ---- board ---- */
@@ -782,6 +783,16 @@ function delLevel(i){
 <script>
 /* ---- js/transform.js ---- */
 const transformState={mapping:new Map(),draft:null};
+function makeTransformPicker(currentId,opts,onChange){
+  const wrap=el('div','transform-picker'),input=el('input'),current=el('button','transform-current'),results=el('div','transform-results');
+  input.placeholder='🔎 Nhập tên nhóm...';
+  const catFor=id=>catById(id)||catalogLib(id);
+  const drawCurrent=id=>{const c=catFor(id),ic=c&&((paletteIcons(c)[0])||c.icons[0]);current.innerHTML=(ic?iconHtml(ic):'🖼️')+' '+esc(c?c.name:id);};
+  const fill=()=>{results.innerHTML='';const q=input.value.trim().toLowerCase();opts.filter(o=>!q||o.name.toLowerCase().includes(q)).slice(0,60).forEach(o=>{
+    const c=catFor(o.id),ic=c&&((paletteIcons(c)[0])||c.icons[0]),b=el('button','transform-result');b.innerHTML=(ic?iconHtml(ic):'🖼️')+'<span>'+esc(o.name)+'</span>';b.onclick=()=>{drawCurrent(o.id);onChange(o.id);results.hidden=true;input.value='';};results.append(b);
+  });if(!results.children.length)results.append(el('div','muted','Không tìm thấy nhóm.'));};
+  drawCurrent(currentId);current.onclick=()=>{results.hidden=!results.hidden;if(!results.hidden){input.focus();fill();}};input.onfocus=()=>{results.hidden=false;fill();};input.oninput=fill;results.hidden=true;wrap.append(current,input,results);return wrap;
+}
 function transformCategories(){
   const L=cur(),cats=[...new Set(L.topics.map(t=>t.id))];
   if(!cats.length)return toast('Level chưa có category để biến đổi');
@@ -789,9 +800,8 @@ function transformCategories(){
   const rows=$('#transformRows');rows.innerHTML='';transformState.mapping=new Map(cats.map(id=>[id,id]));
   cats.forEach(id=>{
     const cat=catById(id)||catalogLib(id),row=el('label','transform-row');row.dataset.from=id;
-    row.append(el('span','transform-from',cat?esc(cat.name):esc(id)));
-    const sel=document.createElement('select');opts.forEach(o=>sel.add(new Option(o.name,o.id)));sel.value=id;
-    sel.onchange=()=>transformState.mapping.set(id,sel.value);row.append(sel);rows.append(row);
+    const oldIcon=cat&&((paletteIcons(cat)[0])||cat.icons[0]);row.append(el('span','transform-from',`${oldIcon?iconHtml(oldIcon):'🖼️'} ${esc(cat?cat.name:id)}`));
+    row.append(makeTransformPicker(id,opts,to=>transformState.mapping.set(id,to)));rows.append(row);
   });
   $('#transformPreview').innerHTML='';$('#transformApply').disabled=true;$('#transformDialog').showModal();
 }
