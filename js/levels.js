@@ -1,12 +1,12 @@
 /* ================= level list ================= */
-function levelDifficulty(L){const a=analysisOf(L);return {score:a.score,tier:a.tier,status:a.status};}
+function levelDifficulty(L){const a=analysisOf(L);return {score:a.score,tier:a.tier,status:a.status,solve:a.solve};}
 
 function renderLevels(){
   const box=$('#levels');box.innerHTML='';
   if(!store.levels.length){box.append(el('div','muted','Chưa mở level nào. Bấm “Mở nhanh level” để nạp bộ level.'));return;}
   store.levels.forEach((L,i)=>{
     const d=el('div','lv'+(i===store.cur?' on':'')),info=levelDifficulty(L);
-    d.innerHTML=`<span class="n">${i+1}</span><span class="lv-main"><b class="t">${esc(L.name)}</b><small>Điểm ${info.score} · ${info.tier}${info.status==='pending'?' · Đang chấm…':''}${isDirty(L)?' · <em>Chưa lưu</em>':''}</small></span>`;
+    d.innerHTML=`<span class="n">${i+1}</span><span class="lv-main"><b class="t">${esc(L.name)}</b><small>Điểm ${info.score} · ${info.tier}${info.status==='solved'&&info.solve?` · giải ${info.solve.minMoves} lượt`:''}${info.status==='pending'?' · Đang chấm…':''}${isDirty(L)?' · <em>Chưa lưu</em>':''}</small></span>`;
     d.onclick=()=>switchLevel(i);box.append(d);
   });
 }

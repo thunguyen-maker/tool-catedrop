@@ -12,8 +12,8 @@ function heuristicAnalysis(L){
 }
 function solvedScore(L,r,base){
   if(!r||r.status!=='solved')return base.score;
-  const cards=Math.max(1,L.cols.flat().length),extra=Math.max(0,r.minMoves-cards);
-  return Math.max(1,Math.min(100,Math.round(base.score+Math.min(12,extra/cards*30))));
+  const cards=Math.max(1,L.cols.flat().length),pathRatio=Math.max(0,r.minMoves/cards-1),solutionPart=Math.min(18,pathRatio*55),searchPart=Math.min(16,Math.log10(Math.max(1,r.nodes||0))*4);
+  return Math.max(1,Math.min(100,Math.round(base.score+solutionPart+searchPart)));
 }
 function analysisOf(L){return analysisCache.get(L)||heuristicAnalysis(L);}
 function scheduleAnalysis(){

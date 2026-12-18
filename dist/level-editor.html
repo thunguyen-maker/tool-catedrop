@@ -280,7 +280,7 @@ body.playing .editonly{display:none}
   </aside>
 </main>
 <div id="toast"></div>
-<dialog id="transformDialog"><h3>🔄 Biến đổi category</h3><p class="muted">Chọn category thay thế cho từng category của level. Vị trí card và element được giữ nguyên; ảnh sẽ được bốc ngẫu nhiên từ category mới.</p><div id="transformRows"></div><div id="transformPreview"></div><div class="row" style="margin-top:8px"><button id="transformBuild" class="pri">Xem bản nháp</button><button id="transformApply" class="pri" disabled>Áp dụng bản nháp</button><button id="transformClose">Đóng</button></div></dialog>
+<dialog id="transformDialog"><h3>🔄 Biến đổi category</h3><p class="muted">Chọn category thay thế cho từng category của level. Vị trí card và element được giữ nguyên; ảnh sẽ được bốc ngẫu nhiên từ category mới.</p><div id="transformRows"></div><div id="transformPreview"></div><div class="row" style="margin-top:8px"><button id="transformBuild" class="pri">Xem bản nháp</button><button id="transformPlay" class="pri" disabled>▶ Chơi thử bản nháp</button><button id="transformApply" class="pri" disabled>Áp dụng bản nháp</button><button id="transformClose">Đóng</button></div></dialog>
 <script>
 /* ---- js/art-manifest.js ---- */
 /* Generated card-art lookup: category/variant -> Art path. */
@@ -759,14 +759,14 @@ function fallbackCopy(t){const x=el('textarea');x.value=t;document.body.append(x
 <script>
 /* ---- js/levels.js ---- */
 /* ================= level list ================= */
-function levelDifficulty(L){const a=analysisOf(L);return {score:a.score,tier:a.tier,status:a.status};}
+function levelDifficulty(L){const a=analysisOf(L);return {score:a.score,tier:a.tier,status:a.status,solve:a.solve};}
 
 function renderLevels(){
   const box=$('#levels');box.innerHTML='';
   if(!store.levels.length){box.append(el('div','muted','Chưa mở level nào. Bấm “Mở nhanh level” để nạp bộ level.'));return;}
   store.levels.forEach((L,i)=>{
     const d=el('div','lv'+(i===store.cur?' on':'')),info=levelDifficulty(L);
-    d.innerHTML=`<span class="n">${i+1}</span><span class="lv-main"><b class="t">${esc(L.name)}</b><small>Điểm ${info.score} · ${info.tier}${info.status==='pending'?' · Đang chấm…':''}${isDirty(L)?' · <em>Chưa lưu</em>':''}</small></span>`;
+    d.innerHTML=`<span class="n">${i+1}</span><span class="lv-main"><b class="t">${esc(L.name)}</b><small>Điểm ${info.score} · ${info.tier}${info.status==='solved'&&info.solve?` · giải ${info.solve.minMoves} lượt`:''}${info.status==='pending'?' · Đang chấm…':''}${isDirty(L)?' · <em>Chưa lưu</em>':''}</small></span>`;
     d.onclick=()=>switchLevel(i);box.append(d);
   });
 }
@@ -803,7 +803,7 @@ function transformCategories(){
     const oldIcon=cat&&((paletteIcons(cat)[0])||cat.icons[0]);row.append(el('span','transform-from',`${oldIcon?iconHtml(oldIcon):'🖼️'} ${esc(cat?cat.name:id)}`));
     row.append(makeTransformPicker(id,opts,to=>transformState.mapping.set(id,to)));rows.append(row);
   });
-  $('#transformPreview').innerHTML='';$('#transformApply').disabled=true;$('#transformDialog').showModal();
+  $('#transformPreview').innerHTML='';$('#transformApply').disabled=true;$('#transformPlay').disabled=true;$('#transformDialog').showModal();
 }
 function transformedLevel(L,mapping){
   const out=clone(L),pools=new Map();
@@ -824,8 +824,10 @@ function renderTransformPreview(L){
 }
 $('#lvTransform').onclick=transformCategories;
 $('#transformClose').onclick=()=>$('#transformDialog').close();
-$('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformApply').disabled=false;}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
+$('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformApply').disabled=false;$('#transformPlay').disabled=false;}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
 $('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();scheduleAnalysis();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};
+
+$('#transformPlay').onclick=()=>{if(!transformState.draft)return;$('#transformDialog').close();mode='play';$('#tabEdit').className='';$('#tabPlay').className='on';startPlay(transformState.draft);};
 </script>
 <script>
 /* ---- js/settings.js ---- */
@@ -1073,8 +1075,8 @@ function heuristicAnalysis(L){
 }
 function solvedScore(L,r,base){
   if(!r||r.status!=='solved')return base.score;
-  const cards=Math.max(1,L.cols.flat().length),extra=Math.max(0,r.minMoves-cards);
-  return Math.max(1,Math.min(100,Math.round(base.score+Math.min(12,extra/cards*30))));
+  const cards=Math.max(1,L.cols.flat().length),pathRatio=Math.max(0,r.minMoves/cards-1),solutionPart=Math.min(18,pathRatio*55),searchPart=Math.min(16,Math.log10(Math.max(1,r.nodes||0))*4);
+  return Math.max(1,Math.min(100,Math.round(base.score+solutionPart+searchPart)));
 }
 function analysisOf(L){return analysisCache.get(L)||heuristicAnalysis(L);}
 function scheduleAnalysis(){
@@ -1096,8 +1098,8 @@ function scheduleAnalysis(){
 /* ---- js/play.js ---- */
 /* ================= play mode ================= */
 let P=null,uidc=0,adTimer=null;
-function startPlay(){
-  const L=cur(),total=L.waitSlots+L.adSlots;
+function startPlay(levelOverride){
+  const L=levelOverride||cur(),total=L.waitSlots+L.adSlots;
   clearInterval(adTimer);
   P={L:clone(L),cols:L.cols.map(col=>col.map(k=>{const o=Object.assign({},k,{revealed:false,uid:++uidc});if(k.element==='ice')o.n=iceLeft(k);if(k.element==='lock')o.open=false;return o;})),
      slots:Array(total).fill(null),locked:Array.from({length:total},(_,i)=>i>=L.waitSlots),ad:null,

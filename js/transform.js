@@ -19,7 +19,7 @@ function transformCategories(){
     const oldIcon=cat&&((paletteIcons(cat)[0])||cat.icons[0]);row.append(el('span','transform-from',`${oldIcon?iconHtml(oldIcon):'🖼️'} ${esc(cat?cat.name:id)}`));
     row.append(makeTransformPicker(id,opts,to=>transformState.mapping.set(id,to)));rows.append(row);
   });
-  $('#transformPreview').innerHTML='';$('#transformApply').disabled=true;$('#transformDialog').showModal();
+  $('#transformPreview').innerHTML='';$('#transformApply').disabled=true;$('#transformPlay').disabled=true;$('#transformDialog').showModal();
 }
 function transformedLevel(L,mapping){
   const out=clone(L),pools=new Map();
@@ -40,5 +40,7 @@ function renderTransformPreview(L){
 }
 $('#lvTransform').onclick=transformCategories;
 $('#transformClose').onclick=()=>$('#transformDialog').close();
-$('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformApply').disabled=false;}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
+$('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformApply').disabled=false;$('#transformPlay').disabled=false;}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
 $('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();scheduleAnalysis();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};
+
+$('#transformPlay').onclick=()=>{if(!transformState.draft)return;$('#transformDialog').close();mode='play';$('#tabEdit').className='';$('#tabPlay').className='on';startPlay(transformState.draft);};

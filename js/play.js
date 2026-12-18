@@ -1,7 +1,7 @@
 /* ================= play mode ================= */
 let P=null,uidc=0,adTimer=null;
-function startPlay(){
-  const L=cur(),total=L.waitSlots+L.adSlots;
+function startPlay(levelOverride){
+  const L=levelOverride||cur(),total=L.waitSlots+L.adSlots;
   clearInterval(adTimer);
   P={L:clone(L),cols:L.cols.map(col=>col.map(k=>{const o=Object.assign({},k,{revealed:false,uid:++uidc});if(k.element==='ice')o.n=iceLeft(k);if(k.element==='lock')o.open=false;return o;})),
      slots:Array(total).fill(null),locked:Array.from({length:total},(_,i)=>i>=L.waitSlots),ad:null,
