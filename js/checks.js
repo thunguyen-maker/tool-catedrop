@@ -1,6 +1,6 @@
 /* ================= stats / solver UI ================= */
-function renderStats(){
-  const L=cur(),cnt=counts(L),box=$('#stats');let h='<table class="st stats-topics">';
+function renderStats(level=cur()){
+  const L=level||cur(),cnt=counts(L),box=$('#stats');let h='<table class="st stats-topics">';
   L.topics.forEach(t=>{const n=cnt[t.id]||0,cls=n===t.required?'ok':n<t.required?'bad':'warn';
     h+=`<tr class="${cls} stats-topic-row" data-topic="${esc(t.id)}" tabindex="0" role="button" title="Bấm để xem vật phẩm trong nhóm"><td><i class="dotc" style="background:${catColor(t.id)}"></i> ${esc(t.name)}</td><td>${n} / ${t.required}</td><td>${n===t.required?'✓':n<t.required?'thiếu '+(t.required-n):'dư '+(n-t.required)}</td></tr>`;});
   h+='</table><div id="statsItems" class="stats-items" hidden></div>';
@@ -9,7 +9,7 @@ function renderStats(){
   h+=`<div class="muted" style="margin-top:6px">Thẻ trên bàn: <b>${total}</b> / sức chứa ${capacity(L)} · Σ yêu cầu: <b>${sum}</b></div>`;
   h+=`<div class="msg ${L.moves<total?'bad':'ok'}" style="background:#f0f6ff;color:#1c2a45">Lượt tối thiểu lý tưởng = số thẻ = <b>${total}</b> (mỗi thẻ 1 lượt).
     Moves hiện tại: <b>${L.moves}</b>${L.moves<total?' ⚠ ít hơn số thẻ → không thể thắng':` (dư ${L.moves-total})`}
-    <div class="row" style="margin-top:5px"><button id="btnMovesCards" class="sm">Đặt moves = ${total} (số thẻ)</button></div></div>`;
+    ${L===cur()?`<div class="row" style="margin-top:5px"><button id="btnMovesCards" class="sm">Đặt moves = ${total} (số thẻ)</button></div>`:``}</div>`;
   const seen={},dup=new Set();L.cols.flat().forEach(k=>{if(seen[k.icon])dup.add(k.icon);seen[k.icon]=1;});
   if(dup.size)h+=`<div class="msg bad">Icon bị trùng: ${[...dup].map(esc).join(' ')} – mỗi icon chỉ được dùng 1 thẻ.</div>`;
   const mys=L.cols.flat().filter(k=>k.element==='mystery').length;
@@ -45,7 +45,8 @@ function renderStats(){
     row.addEventListener('click',()=>showTopicItems(row.dataset.topic));
     row.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showTopicItems(row.dataset.topic);}});
   });
-  $('#btnMovesCards').onclick=()=>{L.moves=Math.max(1,total);markDirty(L);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
+  const moveBtn=$('#btnMovesCards');
+  if(moveBtn)moveBtn.onclick=()=>{L.moves=Math.max(1,total);markDirty(L);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderSolve(){
   const L=cur(),b=$('#solveBox');let h='<div class="row" style="margin-top:8px"><button id="btnSolve" class="sm pri">▶ Check solvable kỹ</button>';

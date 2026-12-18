@@ -133,6 +133,12 @@ body.playing .canvas-check{display:none}
 /* Keep tall/wide card art fully inside its card frame. */
 .cell .ic{min-width:0;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .cell .ic .aimg{display:block;width:92%;height:92%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+
+.transform-preview-check{margin-top:8px;padding:8px;background:#f4f8ff;border:1.5px solid #8eaddc;border-radius:9px}.transform-preview-check h4{margin:0 0 5px;color:var(--blue2);font-size:12px}.transform-preview-check-body #stats{display:block}.transform-preview-check-body .stats-items{display:none}.transform-preview-check-body table.st{margin:0}.transform-preview-check-body table.st tr{cursor:default}.transform-preview-check-body table.st tr:hover{background:inherit;box-shadow:none}
+
+body.playing.preview-playing .canvas-check{display:block}
+body.playing.preview-playing #checkToggle{display:block}
+.ptools button{white-space:nowrap}
 </style>
 <style>
 /* ---- board ---- */
@@ -1720,19 +1726,72 @@ function transformCategories(){
 function transformedLevel(L,mapping){
   const out=clone(L),pools=new Map();
   const targetCat=id=>catById(id)||catalogLib(id);
-  const variants=id=>{if(!pools.has(id)){const c=targetCat(id),a=paletteIcons(c);pools.set(id,a.length?a:(c?c.icons:[]));}return pools.get(id)||[];};
-  out.topics.forEach(t=>{const to=mapping.get(t.id)||t.id;if(to!==t.id){const c=targetCat(to);t.id=to;t.name=c?c.name:to;}});
-  out.cols.forEach(col=>col.forEach(card=>{
-    const to=mapping.get(card.topic);if(!to||to===card.topic)return;
-    const pool=variants(to);card.topic=to;
-    if(pool.length){const ic=pool[Math.floor(Math.random()*pool.length)];card.icon=ic;const key=ic.slice(4),art=typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key];if(art)card.art=art;else delete card.art;}
-  }));
+  const variants=id=>{
+    if(!pools.has(id)){
+      const c=targetCat(id),a=paletteIcons(c);
+      pools.set(id,a.length?a:(c?c.icons:[]));
+    }
+    return pools.get(id)||[];
+  };
+
+  // Nếu nhiều category cùng đổi về một nhóm, gộp chúng lại thay vì để
+  // topics trùng ID. Required được cộng để khớp tổng số card sau biến đổi.
+  const mergedTopics=new Map();
+  out.topics.forEach(t=>{
+    const to=mapping.get(t.id)||t.id,c=targetCat(to),prev=mergedTopics.get(to);
+    if(prev)prev.required+=(+t.required||0);
+    else mergedTopics.set(to,{...t,id:to,name:c?c.name:(t.name||to)});
+  });
+  out.topics=[...mergedTopics.values()];
+
+  const columns=Array.isArray(out.editSlots)?out.editSlots:out.cols;
+  const cards=columns.flat().filter(Boolean);
+  const usedIcons=new Set();
+  const setArt=(card,ic)=>{
+    card.icon=ic;
+    if(String(ic).startsWith('img:')){
+      const key=String(ic).slice(4),art=typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key];
+      if(art)card.art=art;else delete card.art;
+    }
+  };
+
+  // Bốc ảnh không lặp trên toàn level. Nếu ảnh cũ bị trùng hoặc category mới
+  // được đổi, chọn một ảnh khác còn trống trong pool của category đích.
+  cards.forEach(card=>{
+    const oldTopic=card.topic,to=mapping.get(oldTopic)||oldTopic,pool=variants(to);
+    const canKeep=card.icon&&pool.includes(card.icon)&&!usedIcons.has(card.icon);
+    let chosen=canKeep?card.icon:null;
+    if(!chosen)chosen=pool.find(ic=>!usedIcons.has(ic))||card.icon;
+    if(chosen&&chosen!==card.icon)setArt(card,chosen);
+    card.topic=to;
+    if(chosen)usedIcons.add(chosen);
+  });
+
+  if(Array.isArray(out.editSlots))out.cols=out.editSlots.map(col=>col.filter(Boolean));
+
+  // Không để card mồ côi: các card còn lại ngoài danh sách topics được thêm
+  // thành một nhóm hợp lệ với số lượng đúng bằng số card đang có.
+  const countsByTopic={};out.cols.flat().forEach(card=>{countsByTopic[card.topic]=(countsByTopic[card.topic]||0)+1;});
+  const known=new Set(out.topics.map(t=>t.id));
+  Object.entries(countsByTopic).forEach(([id,n])=>{
+    if(known.has(id))return;
+    const c=targetCat(id);
+    out.topics.push({id,name:c?c.name:id,required:n});
+  });
   return out;
 }
 function renderTransformPreview(L){
-  const old=store.levels[store.cur];store.levels[store.cur]=L;renderEditor();const markup=$('#stage').innerHTML;store.levels[store.cur]=old;renderEditor();
-  const box=$('#transformPreview');box.innerHTML='<div class="msg ok">Bản nháp đầy đủ của level: giữ nguyên vị trí card, hàng úp, element và moves.</div><div class="transform-editor-preview"></div>';
+  const old=store.levels[store.cur];store.levels[store.cur]=L;
+  let markup='',statsMarkup='';
+  try{
+    ensureEditorSlots(L);renderEditor();renderStats();
+    markup=$('#stage').innerHTML;statsMarkup=$('#stats').innerHTML;
+  }finally{
+    store.levels[store.cur]=old;renderEditor();renderStats();
+  }
+  const box=$('#transformPreview');box.innerHTML='<div class="msg ok">Bản nháp đầy đủ của level: giữ nguyên vị trí card, hàng úp, element và moves.</div><div class="transform-preview-check"><h4>Kiểm tra bản nháp</h4><div class="transform-preview-check-body"></div></div><div class="transform-editor-preview"></div>';
   box.querySelector('.transform-editor-preview').innerHTML=markup;
+  box.querySelector('.transform-preview-check-body').innerHTML=statsMarkup;
 }
 $('#lvTransform').onclick=transformCategories;
 $('#transformClose').onclick=()=>$('#transformDialog').close();
@@ -1740,6 +1799,18 @@ $('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(
 $('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};
 
 $('#transformPlay').onclick=()=>{if(!transformState.draft)return;$('#transformDialog').close();mode='play';$('#tabEdit').className='';$('#tabPlay').className='on';startPlay(transformState.draft);};
+function returnToTransformDraft(){
+  if(!transformState.draft)return;
+  clearInterval(adTimer);
+  P=null;
+  mode='edit';
+  document.body.classList.remove('playing','preview-playing');
+  fullRender();
+  $('#transformApply').disabled=false;
+  $('#transformPlay').disabled=false;
+  $('#transformDialog').showModal();
+  renderTransformPreview(transformState.draft);
+}
 </script>
 <script>
 /* ---- js/settings.js ---- */
@@ -1934,8 +2005,8 @@ function deleteSelectedCard(){const L=cur();ensureEditorSlots(L);const cells=sel
 <script>
 /* ---- js/checks.js ---- */
 /* ================= stats / solver UI ================= */
-function renderStats(){
-  const L=cur(),cnt=counts(L),box=$('#stats');let h='<table class="st stats-topics">';
+function renderStats(level=cur()){
+  const L=level||cur(),cnt=counts(L),box=$('#stats');let h='<table class="st stats-topics">';
   L.topics.forEach(t=>{const n=cnt[t.id]||0,cls=n===t.required?'ok':n<t.required?'bad':'warn';
     h+=`<tr class="${cls} stats-topic-row" data-topic="${esc(t.id)}" tabindex="0" role="button" title="Bấm để xem vật phẩm trong nhóm"><td><i class="dotc" style="background:${catColor(t.id)}"></i> ${esc(t.name)}</td><td>${n} / ${t.required}</td><td>${n===t.required?'✓':n<t.required?'thiếu '+(t.required-n):'dư '+(n-t.required)}</td></tr>`;});
   h+='</table><div id="statsItems" class="stats-items" hidden></div>';
@@ -1944,7 +2015,7 @@ function renderStats(){
   h+=`<div class="muted" style="margin-top:6px">Thẻ trên bàn: <b>${total}</b> / sức chứa ${capacity(L)} · Σ yêu cầu: <b>${sum}</b></div>`;
   h+=`<div class="msg ${L.moves<total?'bad':'ok'}" style="background:#f0f6ff;color:#1c2a45">Lượt tối thiểu lý tưởng = số thẻ = <b>${total}</b> (mỗi thẻ 1 lượt).
     Moves hiện tại: <b>${L.moves}</b>${L.moves<total?' ⚠ ít hơn số thẻ → không thể thắng':` (dư ${L.moves-total})`}
-    <div class="row" style="margin-top:5px"><button id="btnMovesCards" class="sm">Đặt moves = ${total} (số thẻ)</button></div></div>`;
+    ${L===cur()?`<div class="row" style="margin-top:5px"><button id="btnMovesCards" class="sm">Đặt moves = ${total} (số thẻ)</button></div>`:``}</div>`;
   const seen={},dup=new Set();L.cols.flat().forEach(k=>{if(seen[k.icon])dup.add(k.icon);seen[k.icon]=1;});
   if(dup.size)h+=`<div class="msg bad">Icon bị trùng: ${[...dup].map(esc).join(' ')} – mỗi icon chỉ được dùng 1 thẻ.</div>`;
   const mys=L.cols.flat().filter(k=>k.element==='mystery').length;
@@ -1980,7 +2051,8 @@ function renderStats(){
     row.addEventListener('click',()=>showTopicItems(row.dataset.topic));
     row.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showTopicItems(row.dataset.topic);}});
   });
-  $('#btnMovesCards').onclick=()=>{L.moves=Math.max(1,total);markDirty(L);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
+  const moveBtn=$('#btnMovesCards');
+  if(moveBtn)moveBtn.onclick=()=>{L.moves=Math.max(1,total);markDirty(L);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderSolve(){
   const L=cur(),b=$('#solveBox');let h='<div class="row" style="margin-top:8px"><button id="btnSolve" class="sm pri">▶ Check solvable kỹ</button>';
@@ -2076,10 +2148,13 @@ let P=null,uidc=0,adTimer=null;
 function startPlay(levelOverride){
   const L=levelOverride||cur(),total=L.waitSlots+L.adSlots;
   clearInterval(adTimer);
-  P={L:clone(L),cols:L.cols.map(col=>col.map(k=>{const o=Object.assign({},k,{revealed:false,uid:++uidc});if(k.element==='ice')o.n=iceLeft(k);if(k.element==='lock')o.open=false;return o;})),
+  P={L:clone(L),previewDraft:!!levelOverride,cols:L.cols.map(col=>col.map(k=>{const o=Object.assign({},k,{revealed:false,uid:++uidc});if(k.element==='ice')o.n=iceLeft(k);if(k.element==='lock')o.open=false;return o;})),
      slots:Array(total).fill(null),locked:Array.from({length:total},(_,i)=>i>=L.waitSlots),ad:null,
      prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set(),topicExtra:0,
      iceTick:new Set(),iceBreak:new Set(),unlockFx:[],keyFrom:null,swapMode:false};
+  document.body.classList.toggle('playing',true);
+  document.body.classList.toggle('preview-playing',P.previewDraft);
+  if(P.previewDraft){renderStats(P.L);const solveBox=$('#solveBox');if(solveBox)solveBox.innerHTML='<div class="muted">Đang chơi bản nháp – kiểm tra đang dùng dữ liệu bản nháp.</div>';}
   P.pos=posMap();P.prevAct=activeIdx();renderPlay();
 }
 function posMap(){const m=new Map();P.cols.forEach((col,c)=>{const n=col.length;for(let j=Math.max(0,n-visOf(c));j<n;j++)m.set(col[j].uid,VIS-1-(n-1-j));});return m;}
@@ -2139,10 +2214,11 @@ function renderPlay(){
   }else if(P.over){
     const o=el('div','overlay');
     o.innerHTML=P.over==='win'?'🎉 Thắng!<small>Còn dư '+Math.max(0,P.moves)+' lượt</small>':P.over==='lose'?'😵 Hết lượt!':'😵 Hết nước đi!<small>Ô chờ đã đầy và không còn thẻ nào xếp được</small>';
-    const r=el('div','row');const b1=el('button','pri','Chơi lại'),b2=el('button','','↶ Undo');b1.onclick=startPlay;b2.onclick=undo;r.append(b1,b2);o.append(r);ph.append(o);
+    const r=el('div','row');const b1=el('button','pri','Chơi lại'),b2=el('button','','↶ Undo');b1.onclick=()=>startPlay(P.previewDraft?P.L:null);b2.onclick=undo;r.append(b1,b2);o.append(r);ph.append(o);
   }
   const wrap=el('div');wrap.append(ph);
-  const tools=el('div','ptools');const u=el('button','','↶ Undo'),r=el('button','','⟲ Chơi lại'),sw=el('button',P.swapMode?'pri':'','↔ Swap');u.onclick=undo;r.onclick=startPlay;sw.title='Bật Swap, sau đó bấm một thẻ đang hiện trên board để đổi với thẻ dưới cùng của cột úp cùng cột';sw.onclick=()=>{P.swapMode=!P.swapMode;renderPlay();};tools.append(u,r,sw);wrap.append(tools);
+  const tools=el('div','ptools');const u=el('button','','↶ Undo'),r=el('button','','⟲ Chơi lại'),sw=el('button',P.swapMode?'pri':'','↔ Swap');u.onclick=undo;r.onclick=()=>startPlay(P.previewDraft?P.L:null);sw.title='Bật Swap, sau đó bấm một thẻ đang hiện trên board để đổi với thẻ dưới cùng của cột úp cùng cột';sw.onclick=()=>{P.swapMode=!P.swapMode;renderPlay();};tools.append(u,r,sw);
+  if(P.previewDraft){const back=el('button','','↩ Về bản nháp');back.title='Quay lại bản nháp để chỉnh sửa trước khi áp dụng';back.onclick=returnToTransformDraft;tools.append(back);}wrap.append(tools);
   stage.append(wrap);
   ph.querySelectorAll('[data-ad]').forEach(e=>e.onclick=()=>startAd(e.dataset.ad));
   if(P.shakeSrc){const s=P.shakeSrc,q=s.type==='board'?`[data-src=board][data-c="${s.c}"][data-j="${s.j}"]`:`[data-src=slot][data-i="${s.i}"]`;

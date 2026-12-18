@@ -25,19 +25,72 @@ function transformCategories(){
 function transformedLevel(L,mapping){
   const out=clone(L),pools=new Map();
   const targetCat=id=>catById(id)||catalogLib(id);
-  const variants=id=>{if(!pools.has(id)){const c=targetCat(id),a=paletteIcons(c);pools.set(id,a.length?a:(c?c.icons:[]));}return pools.get(id)||[];};
-  out.topics.forEach(t=>{const to=mapping.get(t.id)||t.id;if(to!==t.id){const c=targetCat(to);t.id=to;t.name=c?c.name:to;}});
-  out.cols.forEach(col=>col.forEach(card=>{
-    const to=mapping.get(card.topic);if(!to||to===card.topic)return;
-    const pool=variants(to);card.topic=to;
-    if(pool.length){const ic=pool[Math.floor(Math.random()*pool.length)];card.icon=ic;const key=ic.slice(4),art=typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key];if(art)card.art=art;else delete card.art;}
-  }));
+  const variants=id=>{
+    if(!pools.has(id)){
+      const c=targetCat(id),a=paletteIcons(c);
+      pools.set(id,a.length?a:(c?c.icons:[]));
+    }
+    return pools.get(id)||[];
+  };
+
+  // Nếu nhiều category cùng đổi về một nhóm, gộp chúng lại thay vì để
+  // topics trùng ID. Required được cộng để khớp tổng số card sau biến đổi.
+  const mergedTopics=new Map();
+  out.topics.forEach(t=>{
+    const to=mapping.get(t.id)||t.id,c=targetCat(to),prev=mergedTopics.get(to);
+    if(prev)prev.required+=(+t.required||0);
+    else mergedTopics.set(to,{...t,id:to,name:c?c.name:(t.name||to)});
+  });
+  out.topics=[...mergedTopics.values()];
+
+  const columns=Array.isArray(out.editSlots)?out.editSlots:out.cols;
+  const cards=columns.flat().filter(Boolean);
+  const usedIcons=new Set();
+  const setArt=(card,ic)=>{
+    card.icon=ic;
+    if(String(ic).startsWith('img:')){
+      const key=String(ic).slice(4),art=typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key];
+      if(art)card.art=art;else delete card.art;
+    }
+  };
+
+  // Bốc ảnh không lặp trên toàn level. Nếu ảnh cũ bị trùng hoặc category mới
+  // được đổi, chọn một ảnh khác còn trống trong pool của category đích.
+  cards.forEach(card=>{
+    const oldTopic=card.topic,to=mapping.get(oldTopic)||oldTopic,pool=variants(to);
+    const canKeep=card.icon&&pool.includes(card.icon)&&!usedIcons.has(card.icon);
+    let chosen=canKeep?card.icon:null;
+    if(!chosen)chosen=pool.find(ic=>!usedIcons.has(ic))||card.icon;
+    if(chosen&&chosen!==card.icon)setArt(card,chosen);
+    card.topic=to;
+    if(chosen)usedIcons.add(chosen);
+  });
+
+  if(Array.isArray(out.editSlots))out.cols=out.editSlots.map(col=>col.filter(Boolean));
+
+  // Không để card mồ côi: các card còn lại ngoài danh sách topics được thêm
+  // thành một nhóm hợp lệ với số lượng đúng bằng số card đang có.
+  const countsByTopic={};out.cols.flat().forEach(card=>{countsByTopic[card.topic]=(countsByTopic[card.topic]||0)+1;});
+  const known=new Set(out.topics.map(t=>t.id));
+  Object.entries(countsByTopic).forEach(([id,n])=>{
+    if(known.has(id))return;
+    const c=targetCat(id);
+    out.topics.push({id,name:c?c.name:id,required:n});
+  });
   return out;
 }
 function renderTransformPreview(L){
-  const old=store.levels[store.cur];store.levels[store.cur]=L;renderEditor();const markup=$('#stage').innerHTML;store.levels[store.cur]=old;renderEditor();
-  const box=$('#transformPreview');box.innerHTML='<div class="msg ok">Bản nháp đầy đủ của level: giữ nguyên vị trí card, hàng úp, element và moves.</div><div class="transform-editor-preview"></div>';
+  const old=store.levels[store.cur];store.levels[store.cur]=L;
+  let markup='',statsMarkup='';
+  try{
+    ensureEditorSlots(L);renderEditor();renderStats();
+    markup=$('#stage').innerHTML;statsMarkup=$('#stats').innerHTML;
+  }finally{
+    store.levels[store.cur]=old;renderEditor();renderStats();
+  }
+  const box=$('#transformPreview');box.innerHTML='<div class="msg ok">Bản nháp đầy đủ của level: giữ nguyên vị trí card, hàng úp, element và moves.</div><div class="transform-preview-check"><h4>Kiểm tra bản nháp</h4><div class="transform-preview-check-body"></div></div><div class="transform-editor-preview"></div>';
   box.querySelector('.transform-editor-preview').innerHTML=markup;
+  box.querySelector('.transform-preview-check-body').innerHTML=statsMarkup;
 }
 $('#lvTransform').onclick=transformCategories;
 $('#transformClose').onclick=()=>$('#transformDialog').close();
@@ -45,3 +98,15 @@ $('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(
 $('#transformApply').onclick=()=>{if(!transformState.draft)return;store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();fullRender();$('#transformDialog').close();toast('Đã áp dụng bản biến đổi');};
 
 $('#transformPlay').onclick=()=>{if(!transformState.draft)return;$('#transformDialog').close();mode='play';$('#tabEdit').className='';$('#tabPlay').className='on';startPlay(transformState.draft);};
+function returnToTransformDraft(){
+  if(!transformState.draft)return;
+  clearInterval(adTimer);
+  P=null;
+  mode='edit';
+  document.body.classList.remove('playing','preview-playing');
+  fullRender();
+  $('#transformApply').disabled=false;
+  $('#transformPlay').disabled=false;
+  $('#transformDialog').showModal();
+  renderTransformPreview(transformState.draft);
+}

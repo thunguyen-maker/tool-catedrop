@@ -126,3 +126,9 @@ body.playing .canvas-check{display:none}
 /* Keep tall/wide card art fully inside its card frame. */
 .cell .ic{min-width:0;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .cell .ic .aimg{display:block;width:92%;height:92%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+
+.transform-preview-check{margin-top:8px;padding:8px;background:#f4f8ff;border:1.5px solid #8eaddc;border-radius:9px}.transform-preview-check h4{margin:0 0 5px;color:var(--blue2);font-size:12px}.transform-preview-check-body #stats{display:block}.transform-preview-check-body .stats-items{display:none}.transform-preview-check-body table.st{margin:0}.transform-preview-check-body table.st tr{cursor:default}.transform-preview-check-body table.st tr:hover{background:inherit;box-shadow:none}
+
+body.playing.preview-playing .canvas-check{display:block}
+body.playing.preview-playing #checkToggle{display:block}
+.ptools button{white-space:nowrap}
