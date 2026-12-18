@@ -25,7 +25,20 @@ for (let n = from; n <= to && n <= files.length; n++) {
   const collectors = [];
   j.board_top_down.forEach(r => { const x = r[2]; if (x && x.type === 'collector') collectors.push(x); });
   (j.reserve_columns[2] || []).forEach(x => { if (x.type === 'collector') collectors.push(x); });
-  const topics = collectors.filter(c => c.need > 0).map(c => { const t = { id: 'c' + c.category, name: c.name, required: c.need }; if (+c.flag === 4) t.key = +c.extra || 0; return t; });
+  const cardCounts = new Map(), cardNames = new Map();
+  for (let c = 0; c < 5; c++) if (c !== 2) {
+    const raw = [...(j.reserve_columns[c] || []), ...j.board_top_down.map(r => r[c])];
+    raw.forEach(x => { if (x && x.type === 'card') { cardCounts.set(+x.category, (cardCounts.get(+x.category) || 0) + 1); if (!cardNames.has(+x.category)) cardNames.set(+x.category, x.name); } });
+  }
+  const seenTopics = new Set();
+  const topics = collectors.map(c => {
+    const n = cardCounts.get(+c.category) || 0;
+    if (!n && !c.need) return null;
+    const t = { id: 'c' + c.category, name: c.name, required: Math.max(1, +c.need || n) };
+    if (+c.flag === 4) t.key = +c.extra || 0;
+    seenTopics.add(+c.category); return t;
+  }).filter(Boolean);
+  cardCounts.forEach((n, category) => { if (!seenTopics.has(category)) topics.push({ id: 'c' + category, name: cardNames.get(category) || ('Category ' + category), required: n }); });
   const columns = [];
   let total = 0;
   for (let c = 0; c < 5; c++) {

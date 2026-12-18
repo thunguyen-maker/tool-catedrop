@@ -753,8 +753,26 @@ const isCatedrop=o=>!!(o&&typeof o==='object'&&Array.isArray(o.board_top_down));
 function catedropToLevel(j){
   const col=[];(j.board_top_down||[]).forEach(r=>{const x=r[TCOL];if(x&&x.type==='collector')col.push(x);});
   ((j.reserve_columns||[])[TCOL]||[]).forEach(x=>{if(x&&x.type==='collector')col.push(x);});
+  // Đếm card theo category trước. Một số level gốc có collector need=0
+  // nhưng vẫn chứa card của category đó (ví dụ Vegetable ở level 1). Nếu
+  // bỏ collector này, các card trở thành card mồ côi và level vẫn được chơi.
+  const cardCounts=new Map(),cardNames=new Map();
+  for(let c=0;c<COLS;c++)if(c!==TCOL){
+    const raw=[...((j.reserve_columns||[])[c]||[]),...(j.board_top_down||[]).map(r=>r[c])];
+    raw.forEach(x=>{if(x&&x.type==='card'){cardCounts.set(+x.category,(cardCounts.get(+x.category)||0)+1);if(!cardNames.has(+x.category))cardNames.set(+x.category,x.name);}});
+  }
   // collector flag=4 (GimmickType.Key) -> chủ đề mang chìa, extra = màu
-  const topics=col.filter(c=>c.need>0).map(c=>{const t={id:'c'+c.category,name:c.name,required:c.need};if(+c.flag===4)t.key=lockIdx(+c.extra||0);return t;});
+  const seenTopics=new Set();
+  const topics=col.map(c=>{
+    const id='c'+c.category,n=cardCounts.get(+c.category)||0;
+    if(!n&&!c.need)return null;
+    const t={id,name:c.name,required:Math.max(1,+c.need||n)};
+    if(+c.flag===4)t.key=lockIdx(+c.extra||0);
+    seenTopics.add(+c.category);return t;
+  }).filter(Boolean);
+  // Nếu dữ liệu thiếu hẳn collector nhưng có card, vẫn tạo topic để không
+  // biến card thành card không thể xếp được.
+  cardCounts.forEach((n,category)=>{if(!seenTopics.has(category))topics.push({id:'c'+category,name:cardNames.get(category)||('Category '+category),required:n});});
   const columns=[];let total=0;
   for(let c=0;c<COLS;c++){
     const cards=c===TCOL?[]:[...((j.reserve_columns||[])[c]||[]),...(j.board_top_down||[]).map(r=>r[c])]
