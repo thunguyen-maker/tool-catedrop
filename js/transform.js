@@ -1,4 +1,4 @@
-const transformState={mapping:new Map(),draft:null,canvasPreview:null,options:{shuffleBoard:false,shuffleColumns:false,filterEnough:true}};
+const transformState={mapping:new Map(),draft:null,canvasPreview:null,options:{shuffleBoard:false,shuffleColumns:false,filterEnough:true,theme:'',themeChild:''}};
 function makeTransformPicker(currentId,opts,onChange){
   const wrap=el('div','transform-picker'),input=el('input'),current=el('button','transform-current'),results=el('div','transform-results');
   const pageSize=20;let filtered=[],cursor=0,query='';
@@ -44,6 +44,10 @@ function openTransformSettings(reset=true){
   const L=cur(),cats=[...new Set(L.topics.map(t=>t.id))];
   if(!cats.length)return toast('Level chưa có category để biến đổi');
   const usedIds=usedPaletteIds();
+  const themeSelect=$('#transformThemeFilter');
+  const childSelect=$('#transformThemeChild');
+  if(themeSelect){themeSelect.innerHTML='<option value="">Tất cả theme</option>'+(typeof CATEGORY_THEME_GROUPS!=='undefined'?CATEGORY_THEME_GROUPS.map(r=>`<option value="${r.id}">${esc(r.name)}</option>`).join(''):'');themeSelect.value=transformState.options.theme||'';}
+  if(childSelect){const children=typeof categoryThemeChildren==='function'?categoryThemeChildren(transformState.options.theme):[];childSelect.innerHTML='<option value="">Tất cả</option>'+children.map(r=>`<option value="${r.id}">${esc(r.name)}</option>`).join('');childSelect.value=transformState.options.themeChild||'';}
   const baseOpts=(typeof CATALOG!=='undefined'?CATALOG:[])
     .filter(c=>usedIds.has('c'+c[0])&&transformArtCount('c'+c[0])>0)
     .map(c=>({id:'c'+c[0],name:c[1],artCount:transformArtCount('c'+c[0])}));
@@ -55,7 +59,7 @@ function openTransformSettings(reset=true){
     const need=transformSourceNeed(L,id);
     row.append(el('span','transform-from',`${oldIcon?iconHtml(oldIcon):'🖼️'} ${esc(cat?cat.name:id)}<small class="transform-need">Cần ${need} ảnh</small>`));
     const selected=transformState.mapping.get(id)||id;
-    const opts=transformState.options.filterEnough?baseOpts.filter(o=>o.artCount>=need):baseOpts;
+    const opts=baseOpts.filter(o=>(!transformState.options.filterEnough||o.artCount>=need)&&(!transformState.options.theme||categoryThemeTags(o.name).parents.includes(transformState.options.theme))&&(!transformState.options.themeChild||((categoryThemeTags(o.name).children[transformState.options.theme]||[]).includes(transformState.options.themeChild))));
     row.append(makeTransformPicker(selected,opts,to=>transformState.mapping.set(id,to)));rows.append(row);
   });
   const sb=$('#transformShuffleBoard'),sc=$('#transformShuffleColumns'),fe=$('#transformFilterEnough');
@@ -65,7 +69,7 @@ function openTransformSettings(reset=true){
   if(!$('#transformDialog').open)$('#transformDialog').showModal();
 }
 function transformCategories(){
-  transformState.options={shuffleBoard:false,shuffleColumns:false,filterEnough:true};
+  transformState.options={shuffleBoard:false,shuffleColumns:false,filterEnough:true,theme:'',themeChild:''};
   openTransformSettings(true);
 }
 
@@ -172,6 +176,8 @@ function applyLayoutTransforms(out,options){
       const board=cardsCols[c].slice(start,end),shuffled=shuffleArray(board.slice());
       for(let i=0;i<shuffled.length;i++)cardsCols[c][start+i]=shuffled[i];
     });
+    const active=boardTopicIndices(out).map(i=>out.topics[i].id);
+    out.boardTopicOrder=shuffleArray(active.slice());
   }
   if(options.shuffleColumns){
     const order=shuffleArray(cardCols.slice());
@@ -199,6 +205,8 @@ $('#transformClose').onclick=()=>$('#transformDialog').close();
 $('#transformShuffleBoard').onchange=e=>{transformState.options.shuffleBoard=e.target.checked;};
 $('#transformShuffleColumns').onchange=e=>{transformState.options.shuffleColumns=e.target.checked;};
 $('#transformFilterEnough').onchange=e=>{transformState.options.filterEnough=e.target.checked;openTransformSettings(false);};
+$('#transformThemeFilter').onchange=e=>{transformState.options.theme=e.target.value;transformState.options.themeChild='';openTransformSettings(false);};
+$('#transformThemeChild').onchange=e=>{transformState.options.themeChild=e.target.value;openTransformSettings(false);};
 $('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);showCanvasDraftPreview();}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
 function applyTransformDraft(){
   if(!transformState.draft)return;
@@ -209,6 +217,7 @@ $('#transformPreviewPlay').onclick=()=>{if(!transformState.draft)return;$('#tran
 $('#transformPreviewEdit').onclick=()=>{$('#transformPreviewDialog').close();openTransformSettings(false);};
 $('#transformPreviewClose').onclick=()=>$('#transformPreviewDialog').close();
 $('#canvasPreviewToggle').onclick=()=>{if(!transformState.draft)return;transformState.canvasPreview=transformState.canvasPreview==='draft'?'original':'draft';refreshCanvasPreview();};
+$('#canvasPreviewPlay').onclick=()=>{if(!transformState.draft)return;mode='play';$('#tabEdit').className='';$('#tabPlay').className='on';startPlay(transformState.draft);};
 $('#canvasPreviewApply').onclick=applyTransformDraft;
 $('#canvasPreviewEdit').onclick=()=>{if(!transformState.draft)return;transformState.canvasPreview=null;document.body.classList.remove('canvas-previewing');$('#canvasPreviewBar').hidden=true;openTransformSettings(false);};
 $('#canvasPreviewClose').onclick=()=>clearCanvasPreview(true);

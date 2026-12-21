@@ -30,15 +30,17 @@ function renderPalette(){
 /* ---- tìm chủ đề trong danh mục Catedrop ---- */
 function catalogSearch(){
   const wrap=el('div','catsearch'),inp=el('input');inp.placeholder='🔎 Tìm chủ đề Catedrop ('+CATALOG.length+') – vd: flower, sushi…';inp.value=window._catQ||'';
+  const themeRow=el('div','cat-theme-filters'),theme=el('select'),child=el('select');themeRow.append(theme,child);wrap.append(themeRow);
   const res=el('div','catres');
-  const fill=()=>{res.innerHTML='';const q=(window._catQ||'').trim().toLowerCase();
-    if(!q){res.append(el('div','hint','Gõ tên để tìm. Chọn 1 chủ đề → toàn bộ ảnh của nó hiện bên dưới để vẽ.'));return;}
-    const hit=availablePaletteCatalog().map(c=>['c'+c[0],c[1],paletteIcons(catById('c'+c[0])||catalogLib('c'+c[0]))]).filter(c=>c[2].length&&c[1].toLowerCase().includes(q));
+  const fill=()=>{res.innerHTML='';const q=(window._catQ||'').trim().toLowerCase(),pt=theme.value,ct=child.value;
+    if(!q&&!pt){res.append(el('div','hint','Gõ tên hoặc chọn theme. Chọn 1 chủ đề → toàn bộ ảnh của nó hiện bên dưới để vẽ.'));return;}
+    const hit=availablePaletteCatalog().map(c=>['c'+c[0],c[1],paletteIcons(catById('c'+c[0])||catalogLib('c'+c[0]))]).filter(c=>c[2].length&&(!q||c[1].toLowerCase().includes(q))&&(!pt||categoryThemeTags(c[1]).parents.includes(pt))&&(!ct||(categoryThemeTags(c[1]).children[pt]||[]).includes(ct)));
     hit.slice(0,40).forEach(c=>{const b=el('button','catitem',`<span class="ic">${iconHtml(c[2][0])}</span><span>${esc(c[1])}</span><small>${c[2].length}</small>`);
       b.onclick=()=>{const cat=catById(c[0])||catalogLib(c[0]);brush.topic=cat.id;brush.icon=paletteIcons(cat)[0];tool='brush';save();renderPalette();};res.append(b);});
     if(!hit.length)res.append(el('div','hint','Không thấy chủ đề nào.'));
     else if(hit.length>40)res.append(el('div','hint','…còn '+(hit.length-40)+' chủ đề nữa, gõ thêm để lọc.'));};
   inp.oninput=()=>{window._catQ=inp.value;fill();};
+  setupThemeFilters(theme,child,window._catTheme||'',window._catThemeChild||'',(a,b)=>{window._catTheme=a;window._catThemeChild=b;fill();});
   fill();wrap.append(inp,res);return wrap;
 }
 

@@ -1,12 +1,12 @@
 /* ================= play mode ================= */
-let P=null,uidc=0,adTimer=null;
+let P=null,uidc=0,adTimer=null,botTimer=null;
 function startPlay(levelOverride){
   const L=levelOverride||cur(),total=L.waitSlots+L.adSlots;
-  clearInterval(adTimer);
+  clearInterval(adTimer);clearTimeout(botTimer);
   P={L:clone(L),previewDraft:!!levelOverride,cols:L.cols.map(col=>col.map(k=>{const o=Object.assign({},k,{revealed:false,uid:++uidc});if(k.element==='ice')o.n=iceLeft(k);if(k.element==='lock')o.open=false;return o;})),
      slots:Array(total).fill(null),locked:Array.from({length:total},(_,i)=>i>=L.waitSlots),ad:null,
-     prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set(),topicExtra:0,activeOrder:Array.from({length:Math.min(MAX_ACTIVE,L.topics.length)},(_,i)=>i),nextTopic:Math.min(MAX_ACTIVE,L.topics.length),
-     iceTick:new Set(),iceBreak:new Set(),unlockFx:[],keyFrom:null,swapMode:false};
+     prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set(),topicExtra:0,activeOrder:boardTopicIndices(L),nextTopic:Math.min(MAX_ACTIVE,L.topics.length),
+     iceTick:new Set(),iceBreak:new Set(),unlockFx:[],keyFrom:null,swapMode:false,botActive:false};
   document.body.classList.toggle('playing',true);
   document.body.classList.toggle('preview-playing',P.previewDraft);
   if(P.previewDraft){renderStats(P.L);const solveBox=$('#solveBox');if(solveBox)solveBox.innerHTML='<div class="muted">Đang chơi bản nháp – kiểm tra đang dùng dữ liệu bản nháp.</div>';}
@@ -76,7 +76,7 @@ function renderPlay(){
     const r=el('div','row');const b1=el('button','pri','Chơi lại'),b2=el('button','','↶ Undo');b1.onclick=()=>startPlay(P.previewDraft?P.L:null);b2.onclick=undo;r.append(b1,b2);o.append(r);ph.append(o);
   }
   const wrap=el('div');wrap.append(ph);
-  const tools=el('div','ptools');const u=el('button','','↶ Undo'),r=el('button','','⟲ Chơi lại'),sw=el('button',P.swapMode?'pri':'','↔ Swap');u.onclick=undo;r.onclick=()=>startPlay(P.previewDraft?P.L:null);sw.title='Bật Swap, sau đó bấm một thẻ đang hiện trên board để đổi với thẻ dưới cùng của cột úp cùng cột';sw.onclick=()=>{P.swapMode=!P.swapMode;renderPlay();};tools.append(u,r,sw);
+  const tools=el('div','ptools');const u=el('button','','↶ Undo'),r=el('button','','⟲ Chơi lại'),sw=el('button',P.swapMode?'pri':'','↔ Swap'),bot=el('button',P.botActive?'pri':'','🤖 Bot tự chơi');u.onclick=undo;r.onclick=()=>startPlay(P.previewDraft?P.L:null);sw.title='Bật Swap, sau đó bấm một thẻ đang hiện trên board để đổi với thẻ dưới cùng của cột úp cùng cột';sw.onclick=()=>{P.swapMode=!P.swapMode;renderPlay();};bot.title='Bot tự chọn và thực hiện các nước đi hợp lệ';bot.onclick=toggleBot;tools.append(u,r,sw,bot);
   if(P.previewDraft){const back=el('button','','↩ Về bản nháp');back.title='Quay lại bản nháp để chỉnh sửa trước khi áp dụng';back.onclick=returnToTransformDraft;tools.append(back);}wrap.append(tools);
   stage.append(wrap);
   ph.querySelectorAll('[data-ad]').forEach(e=>e.onclick=()=>startAd(e.dataset.ad));
@@ -86,6 +86,38 @@ function renderPlay(){
   const ufx=P.unlockFx,kf=P.keyFrom;P.unlockFx=[];P.keyFrom=null;P.iceTick=new Set();P.iceBreak=new Set();
   bindDrag(ph);
   playUnlockFx(ph,ufx,kf);
+}
+
+function botSources(){
+  const out=[];
+  for(let c=0;c<COLS;c++)if(c!==TCOL){const col=P.cols[c],n=col.length;for(let j=Math.max(0,n-visOf(c));j<n;j++)if(!isLocked(col[j]))out.push({type:'board',c,j});}
+  for(let i=0;i<P.slots.length;i++)if(P.slots[i])out.push({type:'slot',i});
+  return out;
+}
+function botTryMove(){
+  if(!P||P.over||P.ad)return false;
+  const root=$('#stage'),act=activeIdx(),sources=botSources();
+  // Ưu tiên đưa thẻ đang hiện vào đúng category, giống người chơi tối ưu cơ bản.
+  for(const src of sources){
+    const card=cardOf(src);if(!card)continue;
+    for(const ti of act){if(card.topic!==P.L.topics[ti].id)continue;const t=root.querySelector(`.tile[data-ti="${ti}"]`);if(t&&canDrop(src,t)){applyMove(src,t);return true;}}
+  }
+  // Sau đó đưa thẻ vào ô chờ trống.
+  for(const src of sources){if(src.type!=='board')continue;for(let i=0;i<P.slots.length;i++){const t=root.querySelector(`.slot[data-i="${i}"]`);if(t&&canDrop(src,t)){applyMove(src,t);return true;}}}
+  // Cuối cùng thử swap một thẻ board với stack cùng cột nếu cần mở đường.
+  for(const src of sources)if(src.type==='board'){const col=P.cols[src.c],hidden=Math.max(0,col.length-visOf(src.c));if(hidden>0){swapBoardCard(src.c,src.j);return true;}}
+  return false;
+}
+function botStep(){
+  if(!P||!P.botActive){return;}
+  if(P.over||P.ad){P.botActive=false;renderPlay();return;}
+  if(!botTryMove()){P.botActive=false;renderPlay();return;}
+  botTimer=setTimeout(botStep,520);
+}
+function toggleBot(){
+  if(!P)return;
+  P.botActive=!P.botActive;clearTimeout(botTimer);renderPlay();
+  if(P.botActive)botTimer=setTimeout(botStep,260);
 }
 
 /* ---- Gimmick: Băng (Ice) + Khóa/Chìa (Lock & Key) ---- */
@@ -140,7 +172,7 @@ function startAd(target){
 function cancelAd(){clearInterval(adTimer);if(P){P.ad=null;renderPlay();}}
 
 function pushHist(){P.hist.push(JSON.stringify({cols:P.cols,slots:P.slots,prog:P.prog,moves:P.moves,topicExtra:P.topicExtra,activeOrder:P.activeOrder,nextTopic:P.nextTopic}));}
-function undo(){if(!P||!P.hist.length||P.ad)return;const s=JSON.parse(P.hist.pop());P.cols=s.cols;P.slots=s.slots;P.prog=s.prog;P.moves=s.moves;P.topicExtra=s.topicExtra||0;P.activeOrder=s.activeOrder||Array.from({length:Math.min(MAX_ACTIVE,P.L.topics.length)},(_,i)=>i);P.nextTopic=s.nextTopic==null?P.activeOrder.length:s.nextTopic;P.over=null;P.pos=posMap();P.prevAct=activeIdx();renderPlay();}
+function undo(){if(!P||!P.hist.length||P.ad)return;const s=JSON.parse(P.hist.pop());P.cols=s.cols;P.slots=s.slots;P.prog=s.prog;P.moves=s.moves;P.topicExtra=s.topicExtra||0;P.activeOrder=s.activeOrder||boardTopicIndices(P.L);P.nextTopic=s.nextTopic==null?P.activeOrder.length:s.nextTopic;P.over=null;P.pos=posMap();P.prevAct=activeIdx();renderPlay();}
 function cardOf(src){return src.type==='board'?P.cols[src.c][src.j]:P.slots[src.i];}
 function canDrop(src,t){
   const card=cardOf(src);if(!card||!t)return false;

@@ -176,3 +176,11 @@ body.canvas-previewing #stage .board.edit{pointer-events:none}
 .transform-settings-dialog:not([open]),.transform-preview-dialog:not([open]){display:none}
 .transform-settings-dialog[open]{display:flex}
 .transform-preview-dialog[open]{display:block}
+
+.transform-theme-filter{display:flex;align-items:center;gap:8px;margin:8px 0;color:var(--blue2);font-weight:600}.transform-theme-filter select{flex:1;max-width:320px}
+
+.transform-theme-filter{display:flex;gap:8px;align-items:end;margin:8px 0}.transform-theme-filter label{display:flex;flex-direction:column;gap:3px;flex:1;color:var(--blue2);font-weight:600}.transform-theme-filter select{width:100%;min-width:0}
+
+.cat-theme-filters,.topic-theme-filters{display:flex;gap:4px;margin:4px 0}.cat-theme-filters select,.topic-theme-filters select{flex:1;min-width:0;font-size:10px;padding:3px}.topic-theme-filters{grid-column:1/-1}.topic-theme-filters select{font-size:10px}
+
+.canvas-preview-bar #canvasPreviewPlay{background:var(--blue);color:#fff;border-color:var(--blue)}

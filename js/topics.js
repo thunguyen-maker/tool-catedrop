@@ -1,12 +1,13 @@
 /* ================= topics panel ================= */
 function makeTopicPicker(t,i,L){
-  const wrap=el('div','topic-picker'),input=el('input');input.placeholder='🔎 Tìm nhóm...';
+  const wrap=el('div','topic-picker'),input=el('input');input.placeholder='🔎 Tìm nhóm...';const themeRow=el('div','topic-theme-filters'),theme=el('select'),child=el('select');themeRow.append(theme,child);wrap.append(themeRow);
   const current=el('button','topic-current'),results=el('div','topic-results');
   const setCurrent=()=>{const c=catById(t.id)||catalogLib(t.id),icons=paletteIcons(c),ic=icons[0]||c&&c.icons[0]||'';current.innerHTML=(ic?iconHtml(ic):'🖼️')+' '+esc(c?c.name:t.name);current.title='Bấm để chọn category khác';};
-  const fill=()=>{results.innerHTML='';const q=input.value.trim().toLowerCase();
-    const rows=availablePaletteCatalog().filter(c=>!q||c[1].toLowerCase().includes(q)).slice(0,50);
+  const fill=()=>{results.innerHTML='';const q=input.value.trim().toLowerCase(),pt=theme.value,ct=child.value;
+    const rows=availablePaletteCatalog().filter(c=>(!q||c[1].toLowerCase().includes(q))&&(!pt||categoryThemeTags(c[1]).parents.includes(pt))&&(!ct||(categoryThemeTags(c[1]).children[pt]||[]).includes(ct))).slice(0,50);
     rows.forEach(c=>{const id='c'+c[0];if(L.topics.some((x,k)=>k!==i&&x.id===id))return;const cat=catById(id)||catalogLib(id),ic=paletteIcons(cat)[0]||cat.icons[0],b=el('button','topic-result');b.innerHTML=(ic?iconHtml(ic):'🖼️')+'<span>'+esc(c[1])+'</span>';b.onclick=()=>{const old=catById(t.id),nw=catalogLib(id)||catById(id);if(old&&t.name===old.name)t.name=nw.name;t.id=id;markDirty(L);changed();renderTopics();};results.append(b);});
     if(!results.children.length)results.append(el('div','muted','Không thấy category đang dùng trong bộ level.'));};
+  setupThemeFilters(theme,child,'','',()=>fill());
   setCurrent();current.onclick=()=>{results.hidden=!results.hidden;if(!results.hidden){input.focus();fill();}};input.oninput=fill;input.onfocus=()=>{results.hidden=false;fill();};
   results.hidden=true;wrap.append(current,input,results);return wrap;
 }
