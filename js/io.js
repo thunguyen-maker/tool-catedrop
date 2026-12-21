@@ -50,7 +50,8 @@ async function writeLevelsFile(name,text){
 }
 async function saveCurrentFile(){
   const L=cur(),h=levelFileHandles.get(L);
-  if(!h){toast('Level này chưa có file gốc để ghi đè. Hãy dùng Xuất level này.');return;}
+  if(!h){toast('Level này chưa có file gốc để ghi đè. Hãy mở file bằng "Nhập JSON" / "Mở nhanh level" (Chrome/Edge) hoặc dùng Xuất level này.');return;}
+  if(!confirm(`Ghi đè file "${h.name||'level'}" bằng nội dung level "${L.name}"?\n\nNội dung cũ của file sẽ bị thay thế và không thể hoàn tác.`))return;
   try{
     const perm=h.queryPermission?await h.queryPermission({mode:'readwrite'}):'granted';
     if(perm!=='granted'){
