@@ -28,7 +28,15 @@ $('#btnExportAll').onclick=async()=>{
     if(ok===levels.length)toast(`Đã xuất ${ok} level vào thư mục Levels`);
   }else exportJson('levels.json',JSON.stringify({game:'card-sort',version:1,levels},null,2));
 };
-$('#btnImport').onclick=()=>$('#file').click();
+/* Mở file bằng File System Access API (Chrome/Edge) để giữ handle -> nút "💾 Lưu file" ghi đè được đúng file đã mở. Trình duyệt khác: dùng ô chọn file thường (không ghi đè được). */
+$('#btnImport').onclick=async()=>{
+  if(!window.showOpenFilePicker)return $('#file').click();
+  try{
+    const hs=await window.showOpenFilePicker({multiple:true,id:'catedrop-level-files',types:[{description:'Level JSON',accept:{'application/json':['.json']}}]});
+    const fl=[];for(const h of hs){const f=await h.getFile();Object.defineProperty(f,'__levelHandle',{value:h});fl.push(f);}
+    importFiles(fl,true);
+  }catch(err){if(err.name!=='AbortError')$('#file').click();}
+};
 $('#file').onchange=e=>{const fl=[...e.target.files];e.target.value='';importFiles(fl,true);};
 $('#dir').onchange=e=>{const fl=[...e.target.files];e.target.value='';importFiles(fl,true);};
 /* Nhập danh sách file (chọn file lẻ hoặc cả thư mục). File .json không phải level (index.json, card_manifest.json…) bị bỏ qua.

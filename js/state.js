@@ -19,8 +19,11 @@ const catById=id=>store.lib.find(c=>c.id===id);
 const catColor=id=>(catById(id)||{color:'#888'}).color;
 function usedPaletteIds(){const ids=new Set();store.levels.forEach(L=>{L.topics.forEach(t=>ids.add(String(t.id)));L.cols.flat().forEach(k=>ids.add(String(k.topic)));});return ids;}
 function usedPaletteIcons(id){const out=new Set();store.levels.forEach(L=>L.cols.flat().forEach(k=>{if(String(k.topic)===String(id)&&k.icon)out.add(String(k.icon));}));return out;}
-function paletteIcons(cat){if(!cat)return[];const used=usedPaletteIcons(cat.id);return cat.icons.filter(ic=>used.has(ic));}
-function availablePaletteCatalog(){const ids=usedPaletteIds();return (typeof CATALOG==='undefined'?[]:CATALOG).filter(c=>ids.has('c'+c[0]));}
+/* Ảnh dùng được trong bảng vẽ = ảnh có file trong Art (art-manifest.js / thư mục Art đã mở) hoặc đang được level nào đó dùng.
+ * Nhờ vậy chủ đề mới (thêm bằng tools/build_art_manifest.js) tìm được và có đủ icon để vẽ, không cần level nào dùng nó trước. */
+const hasArt=ic=>{const s=String(ic);if(!s.startsWith('img:'))return false;const k=s.slice(4);return !!(PACK_ART[k]||(typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[k]));};
+function paletteIcons(cat){if(!cat)return[];const used=usedPaletteIcons(cat.id);return cat.icons.filter(ic=>used.has(ic)||hasArt(ic));}
+function availablePaletteCatalog(){const ids=usedPaletteIds();return (typeof CATALOG==='undefined'?[]:CATALOG).filter(c=>ids.has('c'+c[0])||c[2].some(v=>hasArt('img:'+c[0]+'/'+v)));}
 const clone=o=>JSON.parse(JSON.stringify(o));
 let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2600);}
 function randColor(){return `hsl(${Math.floor(Math.random()*360)} 60% 50%)`;}

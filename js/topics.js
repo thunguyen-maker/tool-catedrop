@@ -10,6 +10,20 @@ function makeTopicPicker(t,i,L){
   setCurrent();current.onclick=()=>{results.hidden=!results.hidden;if(!results.hidden){input.focus();fill();}};input.oninput=fill;input.onfocus=()=>{results.hidden=false;fill();};
   results.hidden=true;wrap.append(current,input,results);return wrap;
 }
+/* Xóa chủ đề khỏi level + xóa luôn mọi thẻ của chủ đề đó (cả board lẫn stack bài úp).
+ * Thẻ được gỡ khỏi editSlots (nguồn chính của editor); changed() tự đồng bộ lại L.cols và ghi vào lịch sử Undo (Ctrl+Z khôi phục). */
+function removeTopic(L,i){
+  const t=L.topics[i];if(!t)return;
+  ensureEditorSlots(L);
+  L.topics.splice(i,1);
+  let n=0;
+  if(!L.topics.some(x=>String(x.id)===String(t.id))){   // còn chủ đề khác cùng id thì giữ thẻ lại
+    L.editSlots.forEach(col=>col.forEach((k,j)=>{if(k&&String(k.topic)===String(t.id)){col[j]=null;n++;}}));
+  }
+  selectedEditCell=null;selectedEditCells.clear();
+  changed();renderTopics();
+  toast(n?`Đã xóa chủ đề "${t.name}" và ${n} thẻ của chủ đề (Ctrl+Z để hoàn tác)`:`Đã xóa chủ đề "${t.name}"`);
+}
 function renderTopics(){
   const L=cur(),box=$('#topicsBox');box.innerHTML='';
   L.topics.forEach((t,i)=>{
@@ -18,7 +32,7 @@ function renderTopics(){
     const picker=makeTopicPicker(t,i,L);
     const rq=el('input');rq.type='number';rq.min=1;rq.value=t.required;rq.title='Số thẻ yêu cầu';rq.oninput=()=>{t.required=Math.max(1,+rq.value||1);markDirty(L);changed();};
     const ops=el('span','row');const b=(txt,fn,dis)=>{const x=el('button','sm',txt);x.disabled=!!dis;x.onclick=fn;return x;};
-    ops.append(b('↑',()=>{[L.topics[i-1],L.topics[i]]=[L.topics[i],L.topics[i-1]];changed();renderTopics();},i===0),b('↓',()=>{[L.topics[i+1],L.topics[i]]=[L.topics[i],L.topics[i+1]];changed();renderTopics();},i===L.topics.length-1),b('✕',()=>{L.topics.splice(i,1);changed();renderTopics();}));
+    ops.append(b('↑',()=>{[L.topics[i-1],L.topics[i]]=[L.topics[i],L.topics[i-1]];changed();renderTopics();},i===0),b('↓',()=>{[L.topics[i+1],L.topics[i]]=[L.topics[i],L.topics[i+1]];changed();renderTopics();},i===L.topics.length-1),b('✕',()=>removeTopic(L,i)));
     const nm=el('input');nm.value=t.name;nm.title='Tên hiển thị';nm.oninput=()=>{t.name=nm.value;markDirty(L);changed();};
     const ks=document.createElement('select');ks.title='Chìa khóa: hoàn thành chủ đề này sẽ mở mọi ổ khóa cùng màu';ks.className='keysel';ks.add(new Option('🔑 —',''));LOCK_COLORS.forEach((c,k)=>ks.add(new Option('🔑 '+c[0],k)));ks.value=hasKey(t)?String(lockIdx(t.key)):'';const paintKs=()=>{ks.style.borderColor=hasKey(t)?lockHex(t.key):'';ks.style.borderWidth=hasKey(t)?'2px':'';};paintKs();ks.onchange=()=>{if(ks.value==='')delete t.key;else t.key=+ks.value;paintKs();changed();};
     const badge=el('span','badge',i<MAX_ACTIVE?`#${i+1} · hiện từ đầu`:`#${i+1} · hàng chờ`);row.append(badge,dot,picker,rq);const r2=el('div');r2.style.cssText='grid-column:1/-1;display:flex;gap:6px';nm.style.flex='1';r2.append(nm,ks,ops);row.append(r2);box.append(row);
