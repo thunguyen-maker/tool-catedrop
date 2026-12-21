@@ -148,3 +148,31 @@ body.playing.preview-playing #checkToggle{display:block}
 
 .transform-filter-toggle{display:block;margin:10px 0;padding:9px 11px;border:1.5px solid #8eaddc;border-radius:9px;background:#f2f7ff;color:var(--blue2);font-weight:600}.transform-filter-toggle input{accent-color:var(--blue);margin-right:6px}
 .transform-need{display:block;margin-top:4px;color:var(--mute);font-size:10px;font-weight:400}
+
+/* Keep quick-edit controls inside the dialog and show draft comparison on the main canvas. */
+.transform-settings-dialog{box-sizing:border-box;width:min(96vw,1000px);max-width:calc(100vw - 24px);overflow-x:hidden}
+.transform-settings-dialog #transformRows{min-width:0;overflow-x:hidden}
+.transform-settings-dialog .transform-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-width:0}
+.transform-settings-dialog .transform-from,.transform-settings-dialog .transform-picker{min-width:0;max-width:100%}
+.transform-settings-dialog .transform-from{overflow:hidden;text-overflow:ellipsis}
+.transform-picker{width:100%;min-width:0}.transform-current,.transform-picker>input{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+.transform-results{left:0;right:0;max-width:100%;box-sizing:border-box;overflow-x:hidden}
+.canvas-preview-bar{position:absolute;z-index:70;left:50%;top:10px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;max-width:calc(100% - 24px);padding:6px 9px;background:#fff;border:2px solid var(--blue);border-radius:10px;box-shadow:0 5px 18px #1c2a4533;white-space:nowrap}
+.canvas-preview-bar b{color:var(--blue2)}.canvas-preview-bar span{font-size:10px;color:var(--mute)}.canvas-preview-bar button{padding:3px 7px;font-size:11px}
+body.canvas-previewing #stage .board.edit{outline:2px solid var(--blue);outline-offset:3px}
+@media(max-width:800px){.canvas-preview-bar{left:8px;right:8px;transform:none;max-width:none;white-space:normal;flex-wrap:wrap}.canvas-preview-bar span{flex:1 1 100%}}
+
+body.canvas-previewing #stage .board.edit{pointer-events:none}
+
+/* Keep the quick-edit action row visible while only the category list scrolls. */
+.transform-settings-dialog{height:min(90vh,820px);max-height:calc(100vh - 24px);overflow:hidden;display:flex;flex-direction:column}
+.transform-settings-dialog>h3,.transform-settings-dialog>p,.transform-settings-dialog>.transform-filter-toggle{flex:0 0 auto}
+.transform-settings-dialog #transformRows{flex:1 1 auto;min-height:120px;max-height:none;overflow-y:auto;overflow-x:hidden;align-content:start}
+.transform-settings-dialog .transform-layout-options{flex:0 0 auto;max-height:150px;overflow:auto}
+.transform-settings-actions{flex:0 0 auto;justify-content:flex-end;margin-top:10px;padding-top:10px;border-top:1px solid #d5e0ef;background:#fff;position:relative;z-index:3}
+@media(max-width:800px){.transform-settings-dialog{height:calc(100vh - 24px);max-height:calc(100vh - 24px)}.transform-settings-dialog .transform-layout-options{max-height:130px}}
+
+/* Native dialog must disappear after .close(); flex is only for an open dialog. */
+.transform-settings-dialog:not([open]),.transform-preview-dialog:not([open]){display:none}
+.transform-settings-dialog[open]{display:flex}
+.transform-preview-dialog[open]{display:block}

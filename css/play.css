@@ -43,3 +43,15 @@
 .pgrid .cell.card{box-shadow:0 4px 0 rgba(0,0,0,.2);border-color:#d4cdbd}.pfoot{padding:10px 0 12px}.pfoot .slotsrow{background:#f5f1e6;border-radius:14px;padding:10px 8px;margin-top:10px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
 .ptools{margin-top:12px}.ptools button{background:#edf5ef;border-color:#b4cdbb;color:#193b2b;font-weight:700}.ptools button:hover{background:#fff}
 @media (max-width:620px){.phone{width:calc(100vw - 18px);padding-left:6px;padding-right:6px}.phead{margin-left:-6px;margin-right:-6px}.stackrow{gap:var(--gap);padding-left:0;padding-right:0}.stackbar{padding-left:6px;padding-right:6px}.pgrid{padding-left:4px;padding-right:4px}}
+
+/* A newly unlocked category enters from above and pushes the active cards down. */
+@keyframes topicDrop{from{transform:translateY(calc(var(--topic-fall)*-1*(var(--ch) + var(--gap)))}to{transform:none}}
+.topic-enter{animation:topicDrop .3s cubic-bezier(.3,1.2,.5,1)}
+
+/* Category cards enter from one slot above, matching the normal card drop. */
+@keyframes topicDrop{0%{transform:translateY(-112%);opacity:.2}70%{transform:translateY(8%);opacity:1}100%{transform:translateY(0);opacity:1}}
+.topic-enter{animation:topicDrop .34s cubic-bezier(.3,1.2,.5,1);will-change:transform,opacity}
+
+/* FLIP-style category movement: new category and pushed categories travel together. */
+@keyframes topicDrop{0%{transform:translateY(var(--topic-dy,-100px));opacity:.25}62%{transform:translateY(7px);opacity:1}100%{transform:translateY(0);opacity:1}}
+.topic-enter{animation:topicDrop .62s cubic-bezier(.24,.86,.35,1.08);will-change:transform,opacity}

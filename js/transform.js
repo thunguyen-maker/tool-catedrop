@@ -1,4 +1,4 @@
-const transformState={mapping:new Map(),draft:null,options:{shuffleBoard:false,shuffleColumns:false,filterEnough:true}};
+const transformState={mapping:new Map(),draft:null,canvasPreview:null,options:{shuffleBoard:false,shuffleColumns:false,filterEnough:true}};
 function makeTransformPicker(currentId,opts,onChange){
   const wrap=el('div','transform-picker'),input=el('input'),current=el('button','transform-current'),results=el('div','transform-results');
   const pageSize=20;let filtered=[],cursor=0,query='';
@@ -69,6 +69,35 @@ function transformCategories(){
   openTransformSettings(true);
 }
 
+function canvasPreviewLevel(){
+  return transformState.canvasPreview==='draft'&&transformState.draft?transformState.draft:cur();
+}
+function refreshCanvasPreview(){
+  const bar=$('#canvasPreviewBar');
+  if(!transformState.canvasPreview||!transformState.draft){if(bar)bar.hidden=true;return;}
+  if(bar)bar.hidden=false;
+  document.body.classList.add('canvas-previewing');
+  const draft=transformState.canvasPreview==='draft';
+  const title=$('#canvasPreviewTitle'),status=$('#canvasPreviewStatus'),toggle=$('#canvasPreviewToggle');
+  if(title)title.textContent=draft?'Bản nháp':'Bản gốc';
+  if(status)status.textContent=draft?'Đang xem bản nháp – có thể so sánh với bản gốc':'Đang xem bản gốc – bấm để quay lại bản nháp';
+  if(toggle)toggle.textContent=draft?'↔ Xem bản gốc':'↔ Xem bản nháp';
+  renderEditor();renderStats(canvasPreviewLevel());renderSolve();
+}
+function showCanvasDraftPreview(){
+  if(!transformState.draft)return;
+  mode='edit';transformState.canvasPreview='draft';
+  document.body.classList.remove('playing','preview-playing');
+  $('#transformDialog').close();
+  refreshCanvasPreview();
+}
+function clearCanvasPreview(discard=true){
+  transformState.canvasPreview=null;
+  document.body.classList.remove('canvas-previewing');
+  if(discard)transformState.draft=null;
+  const bar=$('#canvasPreviewBar');if(bar)bar.hidden=true;
+  fullRender();
+}
 function transformedLevel(L,mapping){
   const out=clone(L),pools=new Map();
   const targetCat=id=>catById(id)||catalogLib(id);
@@ -170,18 +199,22 @@ $('#transformClose').onclick=()=>$('#transformDialog').close();
 $('#transformShuffleBoard').onchange=e=>{transformState.options.shuffleBoard=e.target.checked;};
 $('#transformShuffleColumns').onchange=e=>{transformState.options.shuffleColumns=e.target.checked;};
 $('#transformFilterEnough').onchange=e=>{transformState.options.filterEnough=e.target.checked;openTransformSettings(false);};
-$('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformDialog').close();$('#transformPreviewDialog').showModal();}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
+$('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);showCanvasDraftPreview();}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
 function applyTransformDraft(){
   if(!transformState.draft)return;
-  store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;save();fullRender();$('#transformPreviewDialog').close();toast('Đã áp dụng bản biến đổi');
+  store.levels[store.cur]=transformState.draft;markDirty(store.levels[store.cur]);transformState.draft=null;transformState.canvasPreview=null;document.body.classList.remove('canvas-previewing');save();fullRender();toast('Đã áp dụng bản biến đổi');
 }
 $('#transformPreviewApply').onclick=applyTransformDraft;
 $('#transformPreviewPlay').onclick=()=>{if(!transformState.draft)return;$('#transformPreviewDialog').close();mode='play';$('#tabEdit').className='';$('#tabPlay').className='on';startPlay(transformState.draft);};
 $('#transformPreviewEdit').onclick=()=>{$('#transformPreviewDialog').close();openTransformSettings(false);};
 $('#transformPreviewClose').onclick=()=>$('#transformPreviewDialog').close();
+$('#canvasPreviewToggle').onclick=()=>{if(!transformState.draft)return;transformState.canvasPreview=transformState.canvasPreview==='draft'?'original':'draft';refreshCanvasPreview();};
+$('#canvasPreviewApply').onclick=applyTransformDraft;
+$('#canvasPreviewEdit').onclick=()=>{if(!transformState.draft)return;transformState.canvasPreview=null;document.body.classList.remove('canvas-previewing');$('#canvasPreviewBar').hidden=true;openTransformSettings(false);};
+$('#canvasPreviewClose').onclick=()=>clearCanvasPreview(true);
 function returnToTransformDraft(){
   if(!transformState.draft)return;
   clearInterval(adTimer);P=null;mode='edit';
-  document.body.classList.remove('playing','preview-playing');fullRender();
-  $('#transformPreviewDialog').showModal();renderTransformPreview(transformState.draft);
+  document.body.classList.remove('playing','preview-playing');
+  showCanvasDraftPreview();
 }

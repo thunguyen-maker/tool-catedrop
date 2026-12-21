@@ -7,7 +7,12 @@ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 /* Icon dạng ảnh: "img:<nhóm>/<số>" -> ảnh tương ứng trong thư mục Art của bộ level. */
 // Ảnh thẻ chỉ được nạp từ thư mục Art khi nhập bộ level.
 const PACK_ART={};
-function iconHtml(ic,art){ic=String(ic==null?'':ic);
-  if(ic.startsWith('img:')){const key=ic.slice(4),raw=PACK_ART[key]||art||(typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key]),src=raw&&String(raw).startsWith('Art/')?((location.pathname.includes('/dist/')?'../':'')+raw):raw;
-    return src?'<img class="aimg" draggable="false" alt="" src="'+src+'">':'<b class="noimg">'+esc(key.split('/')[1]||'?')+'</b>';}
-  return esc(ic);}
+function iconHtml(ic,art){
+  ic=String(ic==null?'':ic);
+  const key=ic.startsWith('img:')?ic.slice(4):'';
+  const raw=key?(PACK_ART[key]||art||(typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key])):art;
+  const src=raw&&String(raw).startsWith('Art/')?((location.pathname.includes('/dist/')?'../':'')+raw):raw;
+  if(src)return '<img class="aimg" draggable="false" alt="" src="'+src+'">';
+  if(key)return '<b class="noimg">'+esc(key.split('/')[1]||'?')+'</b>';
+  return esc(ic);
+}

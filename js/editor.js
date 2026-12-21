@@ -1,7 +1,12 @@
 /* ================= editor board ================= */
 function changed(record=true){syncColsFromEditor();if(record)editRecordChange();markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
 const hasKey=t=>!!t&&t.key!==undefined&&t.key!==null&&t.key!=='';
-function topicTileHtml(L,t,cnt){const cat=catById(t.id);return (hasKey(t)?`<span class="g-key" title="Chìa ${lockName(t.key)}">${gimg('key','',tint(t.key))}</span>`:'')+`<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(cat&&cat.icons[0]||'❓')}</span><span class="nm">${esc(t.name)}</span>`;}
+function topicRepresentative(L,t){
+  const sample=(L&&L.cols||[]).flat().find(k=>k&&String(k.topic)===String(t.id)&&k.icon);
+  const cat=catById(t.id)||catalogLib(t.id);
+  return {icon:sample&&sample.icon||cat&&cat.icons[0]||'❓',art:sample&&sample.art||t.art};
+}
+function topicTileHtml(L,t,cnt){const rep=topicRepresentative(L,t);return (hasKey(t)?`<span class="g-key" title="Chìa ${lockName(t.key)}">${gimg('key','',tint(t.key))}</span>`:'')+`<span class="cnt">${cnt}/${t.required}</span><span class="ico">${iconHtml(rep.icon,rep.art)}</span><span class="nm">${esc(t.name)}</span>`;}
 function cardCell(L,c,d,hidden){
   ensureEditorSlots(L);const card=c===TCOL?null:(L.editSlots[c]||[])[d]||null;
   const e=el('div','cell '+(hidden?'hcell ':'')+(card?'card':'empty')+((selectedEditCell&&selectedEditCell.c===c&&selectedEditCell.d===d)||selectedEditCells.has(c+','+d)?' selected':''));
@@ -15,15 +20,15 @@ function cardCell(L,c,d,hidden){
 function queueCell(L,r,H){
   const q=L.topics.slice(MAX_ACTIVE),k=H-1-r,t=q[k];
   if(!t)return el('div','hgap');
-  const cat=catById(t.id);
-  const e=el('div','cell hcell qtile',`<span>${iconHtml(cat&&cat.icons[0]||'❓')}</span><b>${esc(t.name)}</b><i class="qn">#${MAX_ACTIVE+k+1}</i>`);e.draggable=true;e.dataset.topicIndex=MAX_ACTIVE+k;
+  const rep=topicRepresentative(L,t);
+  const e=el('div','cell hcell qtile',`<span>${iconHtml(rep.icon,rep.art)}</span><b>${esc(t.name)}</b><i class="qn">#${MAX_ACTIVE+k+1}</i>`);e.draggable=true;e.dataset.topicIndex=MAX_ACTIVE+k;
   e.title=`Chủ đề #${MAX_ACTIVE+k+1}: ${t.name} (${t.required} thẻ)`;
   if(hasKey(t))e.insertAdjacentHTML('beforeend',`<span class="g-key qk">${gimg('key','',tint(t.key))}</span>`);
   if(r===0&&q.length>H)e.insertAdjacentHTML('beforeend',`<em class="more" title="Còn ${q.length-H} chủ đề nữa trong hàng chờ">+${q.length-H}</em>`);
   return e;
 }
 function renderEditor(){
-  const L=cur();editRemember(L);const H=L.hiddenRows;const stage=$('#stage');stage.innerHTML='';
+  const L=typeof canvasPreviewLevel==='function'?canvasPreviewLevel():cur();editRemember(L);const H=L.hiddenRows;const stage=$('#stage');stage.innerHTML='';
   const wrap=el('div','board edit'+(stackZoom?' stack-zoom':''));
   wrap.append(el('div','hint','Khối xanh = <b>bài úp</b>. Bấm ô để đặt đúng vị trí; kéo thả để đổi chỗ.'));
   const stackTools=el('div','stack-tools');stackTools.innerHTML=`<b>Stack bài úp</b><span class="stack-depth">${H} hàng</span>`;

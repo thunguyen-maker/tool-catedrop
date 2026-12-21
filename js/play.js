@@ -5,7 +5,7 @@ function startPlay(levelOverride){
   clearInterval(adTimer);
   P={L:clone(L),previewDraft:!!levelOverride,cols:L.cols.map(col=>col.map(k=>{const o=Object.assign({},k,{revealed:false,uid:++uidc});if(k.element==='ice')o.n=iceLeft(k);if(k.element==='lock')o.open=false;return o;})),
      slots:Array(total).fill(null),locked:Array.from({length:total},(_,i)=>i>=L.waitSlots),ad:null,
-     prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set(),topicExtra:0,
+     prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set(),topicExtra:0,activeOrder:Array.from({length:Math.min(MAX_ACTIVE,L.topics.length)},(_,i)=>i),nextTopic:Math.min(MAX_ACTIVE,L.topics.length),
      iceTick:new Set(),iceBreak:new Set(),unlockFx:[],keyFrom:null,swapMode:false};
   document.body.classList.toggle('playing',true);
   document.body.classList.toggle('preview-playing',P.previewDraft);
@@ -13,7 +13,9 @@ function startPlay(levelOverride){
   P.pos=posMap();P.prevAct=activeIdx();renderPlay();
 }
 function posMap(){const m=new Map();P.cols.forEach((col,c)=>{const n=col.length;for(let j=Math.max(0,n-visOf(c));j<n;j++)m.set(col[j].uid,VIS-1-(n-1-j));});return m;}
-function activeIdx(){const a=[];P.L.topics.forEach((t,i)=>{if(a.length<MAX_ACTIVE+P.topicExtra&&P.prog[i]<t.required)a.push(i);});return a;}
+function activeIdx(){const limit=MAX_ACTIVE+P.topicExtra;return P.activeOrder.filter(i=>P.L.topics[i]&&P.prog[i]<P.L.topics[i].required).slice(0,limit);}
+function fillActiveFromQueue(){const limit=MAX_ACTIVE+P.topicExtra;while(P.activeOrder.length<limit&&P.nextTopic<P.L.topics.length){P.activeOrder.unshift(P.nextTopic++);}}
+function advanceCompletedTopic(ti){const at=P.activeOrder.indexOf(ti);if(at>=0)P.activeOrder.splice(at,1);fillActiveFromQueue();}
 function queuedCount(act){return P.L.topics.filter((t,i)=>P.prog[i]<t.required&&!act.includes(i)).length;}
 function renderPlay(){
   const L=P.L,act=activeIdx(),stage=$('#stage');stage.innerHTML='';
@@ -39,7 +41,9 @@ function renderPlay(){
     if(c===TCOL){
       const ti=act[v];
       if(ti===undefined){grid.append(el('div','cell tile empty'));continue;}
-      const t=L.topics[ti],e=el('div','cell tile'+(P.prevAct.includes(ti)?'':' pop')+(P.bump===ti?' bump':'')+(P.wrongTi===ti?' wrong':''),topicTileHtml(L,t,P.prog[ti]));e.dataset.ti=ti;grid.append(e);continue;
+      const t=L.topics[ti],oldV=P.prevAct.indexOf(ti),shift=oldV<0?1:v-oldV,isMoving=P.prevAct.length&&shift>0,e=el('div','cell tile'+(isMoving?' topic-enter':'')+(P.bump===ti?' bump':'')+(P.wrongTi===ti?' wrong':''),topicTileHtml(L,t,P.prog[ti]));
+      if(isMoving){const root=getComputedStyle(document.documentElement),ch=parseFloat(root.getPropertyValue('--ch'))||92,gap=parseFloat(root.getPropertyValue('--gap'))||8;e.style.setProperty('--topic-dy',`${-shift*(ch+gap)}px`);}
+      e.dataset.ti=ti;grid.append(e);continue;
     }
     const col=P.cols[c],n=col.length,j=n-1-(VIS-1-v),card=(j>=0&&j<n&&j>=n-visOf(c))?col[j]:null;
     if(!card){grid.append(el('div','cell empty'));continue;}
@@ -126,7 +130,7 @@ function startAd(target){
   adTimer=setInterval(()=>{
     if(!P||!P.ad){clearInterval(adTimer);return;}
     if(--P.ad.left<=0){
-      if(P.ad.topic){P.topicExtra++;toast('Đã mở thêm 1 chủ đề');}
+      if(P.ad.topic){P.topicExtra++;fillActiveFromQueue();toast('Đã mở thêm 1 chủ đề');}
       else{P.locked[P.ad.i]=false;P.unlocked=P.ad.i;toast('Đã mở khóa 1 ô chờ');}
       P.ad=null;clearInterval(adTimer);
     }
@@ -135,8 +139,8 @@ function startAd(target){
 }
 function cancelAd(){clearInterval(adTimer);if(P){P.ad=null;renderPlay();}}
 
-function pushHist(){P.hist.push(JSON.stringify({cols:P.cols,slots:P.slots,prog:P.prog,moves:P.moves}));}
-function undo(){if(!P||!P.hist.length||P.ad)return;const s=JSON.parse(P.hist.pop());P.cols=s.cols;P.slots=s.slots;P.prog=s.prog;P.moves=s.moves;P.over=null;P.pos=posMap();P.prevAct=activeIdx();renderPlay();}
+function pushHist(){P.hist.push(JSON.stringify({cols:P.cols,slots:P.slots,prog:P.prog,moves:P.moves,topicExtra:P.topicExtra,activeOrder:P.activeOrder,nextTopic:P.nextTopic}));}
+function undo(){if(!P||!P.hist.length||P.ad)return;const s=JSON.parse(P.hist.pop());P.cols=s.cols;P.slots=s.slots;P.prog=s.prog;P.moves=s.moves;P.topicExtra=s.topicExtra||0;P.activeOrder=s.activeOrder||Array.from({length:Math.min(MAX_ACTIVE,P.L.topics.length)},(_,i)=>i);P.nextTopic=s.nextTopic==null?P.activeOrder.length:s.nextTopic;P.over=null;P.pos=posMap();P.prevAct=activeIdx();renderPlay();}
 function cardOf(src){return src.type==='board'?P.cols[src.c][src.j]:P.slots[src.i];}
 function canDrop(src,t){
   const card=cardOf(src);if(!card||!t)return false;
@@ -186,6 +190,7 @@ function applyMove(src,t){
   tickIce();             // băng giảm theo lượt (tính trên các thẻ đang có trên bàn lúc di chuyển)
   if(src.type==='board')card=P.cols[src.c].splice(src.j,1)[0];else{card=P.slots[src.i];P.slots[src.i]=null;}
   if(toTopic){const ti=+t.dataset.ti,tp=P.L.topics[ti];P.prog[ti]++;P.bump=ti;
+    if(P.prog[ti]>=tp.required)advanceCompletedTopic(ti);
     if(hasKey(tp)&&P.prog[ti]===tp.required){P.keyFrom=t.getBoundingClientRect();openLocks(lockIdx(tp.key),true);}}   // chủ đề mang chìa hoàn thành
   else P.slots[+t.dataset.i]=card;
   P.moves--;checkEnd();renderPlay();

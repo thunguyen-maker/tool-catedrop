@@ -1,5 +1,5 @@
 /* ================= stats / solver UI ================= */
-function renderStats(level=cur()){
+function renderStats(level=typeof canvasPreviewLevel==='function'?canvasPreviewLevel():cur()){
   const L=level||cur(),cnt=counts(L),box=$('#stats');let h='<table class="st stats-topics">';
   L.topics.forEach(t=>{const n=cnt[t.id]||0,cls=n===t.required?'ok':n<t.required?'bad':'warn';
     h+=`<tr class="${cls} stats-topic-row" data-topic="${esc(t.id)}" tabindex="0" role="button" title="Bấm để xem vật phẩm trong nhóm"><td><i class="dotc" style="background:${catColor(t.id)}"></i> ${esc(t.name)}</td><td>${n} / ${t.required}</td><td>${n===t.required?'✓':n<t.required?'thiếu '+(t.required-n):'dư '+(n-t.required)}</td></tr>`;});
@@ -49,7 +49,9 @@ function renderStats(level=cur()){
   if(moveBtn)moveBtn.onclick=()=>{L.moves=Math.max(1,total);markDirty(L);save();renderSettings();renderStats();renderSolve();renderJSON();toast('Đã đặt moves = '+L.moves);};
 }
 function renderSolve(){
-  const L=cur(),b=$('#solveBox');let h='<div class="row" style="margin-top:8px"><button id="btnSolve" class="sm pri">▶ Check solvable kỹ</button>';
+  const L=typeof canvasPreviewLevel==='function'?canvasPreviewLevel():cur(),b=$('#solveBox');
+  if(typeof transformState!=='undefined'&&transformState.canvasPreview){b.innerHTML='<div class="muted">Đang xem '+(transformState.canvasPreview==='draft'?'bản nháp':'bản gốc')+' – kiểm tra đã đổi theo bản đang hiển thị.</div>';return;}
+  let h='<div class="row" style="margin-top:8px"><button id="btnSolve" class="sm pri">▶ Check solvable kỹ</button>';
   if(lastSolve&&lastSolve.status==='solved')h+=`<button id="btnSetMoves" class="sm">Đặt moves = ${lastSolve.minMoves} + dư</button>`;
   h+='</div>';
   const s=lastSolve;
