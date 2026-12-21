@@ -29,7 +29,11 @@ function catedropToLevel(j){
   cardCounts.forEach((n,category)=>{if(!seenTopics.has(category))topics.push({id:'c'+category,name:cardNames.get(category)||('Category '+category),required:n});});
   const columns=[];let total=0;
   for(let c=0;c<COLS;c++){
-    const cards=c===TCOL?[]:[...((j.reserve_columns||[])[c]||[]),...(j.board_top_down||[]).map(r=>r[c])]
+    // Dữ liệu gốc lưu reserve theo hướng trên -> dưới. Trong game, thẻ
+    // gần board (đáy stack) rơi ra trước, nên đảo reserve trước khi nối
+    // với board; engine refill cũng lấy reserve[0] làm thẻ kế tiếp.
+    const reserveTopDown=c===TCOL?[]:[...((j.reserve_columns||[])[c]||[])].reverse();
+    const cards=c===TCOL?[]:[...reserveTopDown,...(j.board_top_down||[]).map(r=>r[c])]
       .filter(x=>x&&x.type==='card').map(x=>{const o={topic:'c'+x.category,icon:`img:${x.category}/${x.variant}`};if(x.art)o.art=x.art;const f=+x.flag;
         // flag = GimmickType: 1 Question · 2 Ice (extra = số đếm) · 3 Lock (extra = màu)
         if(f===1)o.element='mystery';else if(f===2)setElement(o,'ice',clamp(+x.extra||3,1,30));else if(f===3)setElement(o,'lock',lockIdx(+x.extra||0));return o;});

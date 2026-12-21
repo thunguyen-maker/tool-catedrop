@@ -1,4 +1,4 @@
-const transformState={mapping:new Map(),draft:null,options:{shuffleBoard:false,shuffleColumns:false}};
+const transformState={mapping:new Map(),draft:null,options:{shuffleBoard:false,shuffleColumns:false,filterEnough:true}};
 function makeTransformPicker(currentId,opts,onChange){
   const wrap=el('div','transform-picker'),input=el('input'),current=el('button','transform-current'),results=el('div','transform-results');
   const pageSize=20;let filtered=[],cursor=0,query='';
@@ -27,31 +27,45 @@ function makeTransformPicker(currentId,opts,onChange){
   drawCurrent(currentId);current.onclick=()=>{closeOthers();results.hidden=!results.hidden;if(!results.hidden){input.focus();fill();}};input.onfocus=()=>{closeOthers();results.hidden=false;if(query!==input.value.trim().toLowerCase()||!results.children.length)fill();};input.oninput=fill;results.hidden=true;wrap.append(current,input,results);return wrap;
 }
 
+function transformArtCount(id){
+  const c=catById(id)||catalogLib(id),icons=c&&c.icons||[],seen=new Set();
+  icons.forEach(ic=>{
+    const key=String(ic).startsWith('img:')?String(ic).slice(4):'';
+    if(key&&((typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key])||(typeof PACK_ART!=='undefined'&&PACK_ART[key])))seen.add(ic);
+  });
+  return seen.size;
+}
+function transformSourceNeed(L,id){
+  const topic=L.topics.find(t=>String(t.id)===String(id));
+  const cards=L.cols.flat().filter(k=>String(k.topic)===String(id)).length;
+  return Math.max(Number(topic&&topic.required)||0,cards);
+}
 function openTransformSettings(reset=true){
   const L=cur(),cats=[...new Set(L.topics.map(t=>t.id))];
   if(!cats.length)return toast('Level chưa có category để biến đổi');
   const usedIds=usedPaletteIds();
-  const hasArt=id=>{const prefix=String(id)+'/';return (typeof ART_MANIFEST!=='undefined'&&Object.keys(ART_MANIFEST).some(k=>k.startsWith(prefix)))||(typeof PACK_ART!=='undefined'&&Object.keys(PACK_ART).some(k=>k.startsWith(prefix)));};
-  // Chỉ hiện các category thật sự đang dùng trong bộ level hiện tại (mặc định
-  // là 200 level) và có art trong manifest, tránh hiện nhóm chỉ có mã số.
-  const opts=(typeof CATALOG!=='undefined'?CATALOG:[])
-    .filter(c=>usedIds.has('c'+c[0])&&hasArt(c[0]))
-    .map(c=>({id:'c'+c[0],name:c[1]}));
+  const baseOpts=(typeof CATALOG!=='undefined'?CATALOG:[])
+    .filter(c=>usedIds.has('c'+c[0])&&transformArtCount('c'+c[0])>0)
+    .map(c=>({id:'c'+c[0],name:c[1],artCount:transformArtCount('c'+c[0])}));
   const rows=$('#transformRows');rows.innerHTML='';
   if(reset)transformState.mapping=new Map(cats.map(id=>[id,id]));
   cats.forEach(id=>{
     const cat=catById(id)||catalogLib(id),row=el('label','transform-row');row.dataset.from=id;
-    const oldIcon=cat&&((paletteIcons(cat)[0])||cat.icons[0]);row.append(el('span','transform-from',`${oldIcon?iconHtml(oldIcon):'🖼️'} ${esc(cat?cat.name:id)}`));
+    const oldIcon=cat&&((paletteIcons(cat)[0])||cat.icons[0]);
+    const need=transformSourceNeed(L,id);
+    row.append(el('span','transform-from',`${oldIcon?iconHtml(oldIcon):'🖼️'} ${esc(cat?cat.name:id)}<small class="transform-need">Cần ${need} ảnh</small>`));
     const selected=transformState.mapping.get(id)||id;
+    const opts=transformState.options.filterEnough?baseOpts.filter(o=>o.artCount>=need):baseOpts;
     row.append(makeTransformPicker(selected,opts,to=>transformState.mapping.set(id,to)));rows.append(row);
   });
-  const sb=$('#transformShuffleBoard'),sc=$('#transformShuffleColumns');
+  const sb=$('#transformShuffleBoard'),sc=$('#transformShuffleColumns'),fe=$('#transformFilterEnough');
   if(sb)sb.checked=!!transformState.options.shuffleBoard;
   if(sc)sc.checked=!!transformState.options.shuffleColumns;
-  $('#transformDialog').showModal();
+  if(fe)fe.checked=!!transformState.options.filterEnough;
+  if(!$('#transformDialog').open)$('#transformDialog').showModal();
 }
 function transformCategories(){
-  transformState.options={shuffleBoard:false,shuffleColumns:false};
+  transformState.options={shuffleBoard:false,shuffleColumns:false,filterEnough:true};
   openTransformSettings(true);
 }
 
@@ -155,6 +169,7 @@ $('#lvTransform').onclick=transformCategories;
 $('#transformClose').onclick=()=>$('#transformDialog').close();
 $('#transformShuffleBoard').onchange=e=>{transformState.options.shuffleBoard=e.target.checked;};
 $('#transformShuffleColumns').onchange=e=>{transformState.options.shuffleColumns=e.target.checked;};
+$('#transformFilterEnough').onchange=e=>{transformState.options.filterEnough=e.target.checked;openTransformSettings(false);};
 $('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformDialog').close();$('#transformPreviewDialog').showModal();}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
 function applyTransformDraft(){
   if(!transformState.draft)return;

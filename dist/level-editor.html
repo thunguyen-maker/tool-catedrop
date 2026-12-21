@@ -152,6 +152,9 @@ body.playing.preview-playing #checkToggle{display:block}
 @media(max-width:800px){.transform-settings-dialog #transformRows{grid-template-columns:1fr}.transform-settings-dialog .transform-row{grid-template-columns:1fr}.transform-settings-dialog{width:95vw}.transform-preview-dialog{width:95vw}}
 
 .transform-more{padding:6px;text-align:center;color:var(--mute);font-size:10px;border-top:1px solid #dbe5f2;pointer-events:none}
+
+.transform-filter-toggle{display:block;margin:10px 0;padding:9px 11px;border:1.5px solid #8eaddc;border-radius:9px;background:#f2f7ff;color:var(--blue2);font-weight:600}.transform-filter-toggle input{accent-color:var(--blue);margin-right:6px}
+.transform-need{display:block;margin-top:4px;color:var(--mute);font-size:10px;font-weight:400}
 </style>
 <style>
 /* ---- board ---- */
@@ -358,7 +361,7 @@ body.playing.preview-playing #checkToggle{display:block}
   </aside>
 </main>
 <div id="toast"></div>
-<dialog id="transformDialog" class="transform-settings-dialog"><h3>🔄 Chỉnh sửa nhanh</h3><p class="muted">Đổi category hoặc tráo layout mà không thay đổi core puzzle và độ khó. Các thay đổi chỉ nằm trong bản nháp cho đến khi áp dụng.</p><div id="transformRows"></div><section class="transform-layout-options"><h4>Tráo layout giữ nguyên độ khó</h4><label><input type="checkbox" id="transformShuffleBoard"> Đảo vị trí các thẻ đang ở board trong từng cột <small>(không đảo stack)</small></label><label><input type="checkbox" id="transformShuffleColumns"> Đảo các cột thẻ hình <small>(đảo nguyên cột: board + stack vẫn đi cùng nhau)</small></label></section><div class="row" style="margin-top:10px"><button id="transformBuild" class="pri">Xem bản nháp</button><button id="transformClose">Đóng</button></div></dialog>
+<dialog id="transformDialog" class="transform-settings-dialog"><h3>🔄 Chỉnh sửa nhanh</h3><p class="muted">Đổi category hoặc tráo layout mà không thay đổi core puzzle và độ khó. Các thay đổi chỉ nằm trong bản nháp cho đến khi áp dụng.</p><label class="transform-filter-toggle"><input type="checkbox" id="transformFilterEnough" checked> Chỉ hiện nhóm có đủ ảnh để thay thế category đang chọn</label><div id="transformRows"></div><section class="transform-layout-options"><h4>Tráo layout giữ nguyên độ khó</h4><label><input type="checkbox" id="transformShuffleBoard"> Đảo vị trí các thẻ đang ở board trong từng cột <small>(không đảo stack)</small></label><label><input type="checkbox" id="transformShuffleColumns"> Đảo các cột thẻ hình <small>(đảo nguyên cột: board + stack vẫn đi cùng nhau)</small></label></section><div class="row" style="margin-top:10px"><button id="transformBuild" class="pri">Xem bản nháp</button><button id="transformClose">Đóng</button></div></dialog>
 <dialog id="transformPreviewDialog" class="transform-preview-dialog"><h3>👁 Bản nháp chỉnh sửa nhanh</h3><div id="transformPreview"></div><div class="row transform-preview-actions"><button id="transformPreviewEdit">← Chỉnh lại</button><button id="transformPreviewPlay" class="pri">▶ Chơi thử bản nháp</button><button id="transformPreviewApply" class="pri">Áp dụng bản nháp</button><button id="transformPreviewClose">Đóng</button></div></dialog>
 <script>
 /* ---- js/art-manifest.js ---- */
@@ -533,38 +536,44 @@ function solve(L,nodeCap){
   const scoreTopic=(rem,prog,i)=>{prog[i]++;if(keyOf[i]>=0&&prog[i]===need[i])openColor(rem,keyOf[i]);};
   for(let i=0;i<T.length;i++) if(cnt[i]<need[i]) return {status:'invalid',nodes:0};
   const sumNeed=need.reduce((a,b)=>a+b,0), maxSlots=L.waitSlots;
-  let nodes=0,aborted=false,visited=new Map(),lastUsed=0;
+  let nodes=0,aborted=false,visited=new Map(),lastUsed=0,lastSlotMoves=0,lastSwapMoves=0;
   const act=p=>{const a=[];for(let i=0;i<T.length&&a.length<MAX_ACTIVE;i++)if(p[i]<need[i])a.push(i);return a;};
   const done=p=>p.every((v,i)=>v>=need[i]);
-  function dfs(rem,slots,prog,budget,used){
+  function dfs(rem,slots,prog,budget,used,slotMoves,swapMoves){
     if(++nodes>nodeCap){aborted=true;return false;}
     rem=rem.map(r=>r.slice());slots=slots.slice();prog=prog.slice();
-    if(done(prog)){lastUsed=used;return true;}
+    if(done(prog)){lastUsed=used;lastSlotMoves=slotMoves;lastSwapMoves=swapMoves;return true;}
     if(budget<=0)return false;
     const key=rem.map(r=>r.join(',')).join('|')+'#'+slots.slice().sort().join(',')+'#'+prog.join(',');
     const seen=visited.get(key);if(seen!==undefined&&seen>=budget)return false;visited.set(key,budget);
     const a=act(prog);
-    // Score actions are mostly commutative. Keep only a few candidates per topic
-    // so the search does not spend the whole budget exploring permutations of the
-    // same safe move; still keep alternatives that can reveal mystery cards.
-    const slotChoices=new Map(),boardChoices=new Map();
-    for(let i=0;i<slots.length;i++)if(a.includes(slots[i])&&!slotChoices.has(slots[i]))slotChoices.set(slots[i],i);
+    // Score actions can look commutative, but card effects make their identity
+    // important. The search below keeps every distinct legal action.
+    // Do not prune legal choices by topic. Different cards in the same topic
+    // can reveal mystery cards, tick ice, or unlock different locks, so every
+    // distinct visible/slot card must remain searchable for correctness.
+    const slotChoices=[];const seenSlots=new Set();
+    for(let i=0;i<slots.length;i++)if(a.includes(slots[i])){
+      const key=String(slots[i]);if(seenSlots.has(key))continue;seenSlots.add(key);slotChoices.push([slots[i],i]);
+    }
+    const boardChoices=[];
     for(let c=0;c<COLS;c++){
       const r=rem[c];
       for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++){
         const t=tp(r[j]);if(kind(r[j])!==0||!a.includes(t))continue;
         const score=neighborCells(c,j,cc=>rem[cc].length).filter(([cc,jj])=>kind(rem[cc][jj])===1).length;
-        const list=boardChoices.get(t)||[];list.push({c,j,score});list.sort((x,y)=>y.score-x.score);if(list.length>2)list.pop();boardChoices.set(t,list);
+        boardChoices.push({c,j,score});
       }
     }
+    boardChoices.sort((x,y)=>y.score-x.score);
     for(const [t,i] of slotChoices){
       const nr=rem.map(r=>r.slice()),ns=slots.slice(),np=prog.slice();ns.splice(i,1);tickIce(nr);scoreTopic(nr,np,t);
-      if(dfs(nr,ns,np,budget-1,used+1))return true;
+      if(dfs(nr,ns,np,budget-1,used+1,slotMoves,swapMoves))return true;
       if(aborted)return false;
     }
-    for(const list of boardChoices.values())for(const pick of list){
+    for(const pick of boardChoices){
       const nr=rem.map(x=>x.slice()),ns=slots.slice(),np=prog.slice();scored(nr,pick.c,pick.j);tickIce(nr);const t=tp(nr[pick.c].splice(pick.j,1)[0]);scoreTopic(nr,np,t);
-      if(dfs(nr,ns,np,budget-1,used+1))return true;
+      if(dfs(nr,ns,np,budget-1,used+1,slotMoves,swapMoves))return true;
       if(aborted)return false;
     }
     // Move a visible card to a free waiting slot.
@@ -573,7 +582,7 @@ function solve(L,nodeCap){
       for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++){
         if(kind(r[j])!==0)continue;
         const nr=rem.map(x=>x.slice()),t=tp(nr[c].splice(j,1)[0]);tickIce(nr);
-        if(dfs(nr,slots.concat([t]),prog,budget-1,used+1))return true;
+        if(dfs(nr,slots.concat([t]),prog,budget-1,used+1,slotMoves+1,swapMoves))return true;
         if(aborted)return false;
       }
     }
@@ -583,7 +592,7 @@ function solve(L,nodeCap){
       for(let j=hidden;j<r.length;j++){
         if(kind(r[j])!==0)continue;
         const nr=rem.map(x=>x.slice());tickIce(nr);[nr[c][top],nr[c][j]]=[nr[c][j],nr[c][top]];
-        if(dfs(nr,slots,prog,budget-1,used+1))return true;
+        if(dfs(nr,slots,prog,budget-1,used+1,slotMoves,swapMoves+1))return true;
         if(aborted)return false;
       }
     }
@@ -591,14 +600,14 @@ function solve(L,nodeCap){
   }
 
   const p0=T.map(()=>0);
-  if(!dfs(rem0,[],p0,Math.max(64,sumNeed*3+maxSlots),0)) return {status:aborted?'unknown':'unsolvable',nodes};
+  if(!dfs(rem0,[],p0,Math.max(64,sumNeed*3+maxSlots),0,0,0)) return {status:aborted?'unknown':'unsolvable',nodes};
   let best=lastUsed,exact=true;aborted=false;
   for(let k=0;k<best;k++){
     visited=new Map();
-    if(dfs(rem0,[],p0,k,0)){best=lastUsed;break;}
+    if(dfs(rem0,[],p0,k,0,0,0)){best=lastUsed;break;}
     if(aborted){exact=false;break;}
   }
-  return {status:'solved',slotMoves:best,minMoves:sumNeed+best,exact,nodes};
+  return {status:'solved',slotMoves:lastSlotMoves,swapMoves:lastSwapMoves,minMoves:best,exact,nodes};
 }
 function distribute(pool,L){
   const caps=[...Array(COLS)].map((_,c)=>capOf(L,c)),total=caps.reduce((a,b)=>a+b,0),N=pool.length;
@@ -775,7 +784,11 @@ function catedropToLevel(j){
   cardCounts.forEach((n,category)=>{if(!seenTopics.has(category))topics.push({id:'c'+category,name:cardNames.get(category)||('Category '+category),required:n});});
   const columns=[];let total=0;
   for(let c=0;c<COLS;c++){
-    const cards=c===TCOL?[]:[...((j.reserve_columns||[])[c]||[]),...(j.board_top_down||[]).map(r=>r[c])]
+    // Dữ liệu gốc lưu reserve theo hướng trên -> dưới. Trong game, thẻ
+    // gần board (đáy stack) rơi ra trước, nên đảo reserve trước khi nối
+    // với board; engine refill cũng lấy reserve[0] làm thẻ kế tiếp.
+    const reserveTopDown=c===TCOL?[]:[...((j.reserve_columns||[])[c]||[])].reverse();
+    const cards=c===TCOL?[]:[...reserveTopDown,...(j.board_top_down||[]).map(r=>r[c])]
       .filter(x=>x&&x.type==='card').map(x=>{const o={topic:'c'+x.category,icon:`img:${x.category}/${x.variant}`};if(x.art)o.art=x.art;const f=+x.flag;
         // flag = GimmickType: 1 Question · 2 Ice (extra = số đếm) · 3 Lock (extra = màu)
         if(f===1)o.element='mystery';else if(f===2)setElement(o,'ice',clamp(+x.extra||3,1,30));else if(f===3)setElement(o,'lock',lockIdx(+x.extra||0));return o;});
@@ -1731,7 +1744,7 @@ function delLevel(i){
 </script>
 <script>
 /* ---- js/transform.js ---- */
-const transformState={mapping:new Map(),draft:null,options:{shuffleBoard:false,shuffleColumns:false}};
+const transformState={mapping:new Map(),draft:null,options:{shuffleBoard:false,shuffleColumns:false,filterEnough:true}};
 function makeTransformPicker(currentId,opts,onChange){
   const wrap=el('div','transform-picker'),input=el('input'),current=el('button','transform-current'),results=el('div','transform-results');
   const pageSize=20;let filtered=[],cursor=0,query='';
@@ -1760,31 +1773,45 @@ function makeTransformPicker(currentId,opts,onChange){
   drawCurrent(currentId);current.onclick=()=>{closeOthers();results.hidden=!results.hidden;if(!results.hidden){input.focus();fill();}};input.onfocus=()=>{closeOthers();results.hidden=false;if(query!==input.value.trim().toLowerCase()||!results.children.length)fill();};input.oninput=fill;results.hidden=true;wrap.append(current,input,results);return wrap;
 }
 
+function transformArtCount(id){
+  const c=catById(id)||catalogLib(id),icons=c&&c.icons||[],seen=new Set();
+  icons.forEach(ic=>{
+    const key=String(ic).startsWith('img:')?String(ic).slice(4):'';
+    if(key&&((typeof ART_MANIFEST!=='undefined'&&ART_MANIFEST[key])||(typeof PACK_ART!=='undefined'&&PACK_ART[key])))seen.add(ic);
+  });
+  return seen.size;
+}
+function transformSourceNeed(L,id){
+  const topic=L.topics.find(t=>String(t.id)===String(id));
+  const cards=L.cols.flat().filter(k=>String(k.topic)===String(id)).length;
+  return Math.max(Number(topic&&topic.required)||0,cards);
+}
 function openTransformSettings(reset=true){
   const L=cur(),cats=[...new Set(L.topics.map(t=>t.id))];
   if(!cats.length)return toast('Level chưa có category để biến đổi');
   const usedIds=usedPaletteIds();
-  const hasArt=id=>{const prefix=String(id)+'/';return (typeof ART_MANIFEST!=='undefined'&&Object.keys(ART_MANIFEST).some(k=>k.startsWith(prefix)))||(typeof PACK_ART!=='undefined'&&Object.keys(PACK_ART).some(k=>k.startsWith(prefix)));};
-  // Chỉ hiện các category thật sự đang dùng trong bộ level hiện tại (mặc định
-  // là 200 level) và có art trong manifest, tránh hiện nhóm chỉ có mã số.
-  const opts=(typeof CATALOG!=='undefined'?CATALOG:[])
-    .filter(c=>usedIds.has('c'+c[0])&&hasArt(c[0]))
-    .map(c=>({id:'c'+c[0],name:c[1]}));
+  const baseOpts=(typeof CATALOG!=='undefined'?CATALOG:[])
+    .filter(c=>usedIds.has('c'+c[0])&&transformArtCount('c'+c[0])>0)
+    .map(c=>({id:'c'+c[0],name:c[1],artCount:transformArtCount('c'+c[0])}));
   const rows=$('#transformRows');rows.innerHTML='';
   if(reset)transformState.mapping=new Map(cats.map(id=>[id,id]));
   cats.forEach(id=>{
     const cat=catById(id)||catalogLib(id),row=el('label','transform-row');row.dataset.from=id;
-    const oldIcon=cat&&((paletteIcons(cat)[0])||cat.icons[0]);row.append(el('span','transform-from',`${oldIcon?iconHtml(oldIcon):'🖼️'} ${esc(cat?cat.name:id)}`));
+    const oldIcon=cat&&((paletteIcons(cat)[0])||cat.icons[0]);
+    const need=transformSourceNeed(L,id);
+    row.append(el('span','transform-from',`${oldIcon?iconHtml(oldIcon):'🖼️'} ${esc(cat?cat.name:id)}<small class="transform-need">Cần ${need} ảnh</small>`));
     const selected=transformState.mapping.get(id)||id;
+    const opts=transformState.options.filterEnough?baseOpts.filter(o=>o.artCount>=need):baseOpts;
     row.append(makeTransformPicker(selected,opts,to=>transformState.mapping.set(id,to)));rows.append(row);
   });
-  const sb=$('#transformShuffleBoard'),sc=$('#transformShuffleColumns');
+  const sb=$('#transformShuffleBoard'),sc=$('#transformShuffleColumns'),fe=$('#transformFilterEnough');
   if(sb)sb.checked=!!transformState.options.shuffleBoard;
   if(sc)sc.checked=!!transformState.options.shuffleColumns;
-  $('#transformDialog').showModal();
+  if(fe)fe.checked=!!transformState.options.filterEnough;
+  if(!$('#transformDialog').open)$('#transformDialog').showModal();
 }
 function transformCategories(){
-  transformState.options={shuffleBoard:false,shuffleColumns:false};
+  transformState.options={shuffleBoard:false,shuffleColumns:false,filterEnough:true};
   openTransformSettings(true);
 }
 
@@ -1888,6 +1915,7 @@ $('#lvTransform').onclick=transformCategories;
 $('#transformClose').onclick=()=>$('#transformDialog').close();
 $('#transformShuffleBoard').onchange=e=>{transformState.options.shuffleBoard=e.target.checked;};
 $('#transformShuffleColumns').onchange=e=>{transformState.options.shuffleColumns=e.target.checked;};
+$('#transformFilterEnough').onchange=e=>{transformState.options.filterEnough=e.target.checked;openTransformSettings(false);};
 $('#transformBuild').onclick=()=>{try{transformState.draft=transformedLevel(cur(),transformState.mapping);renderTransformPreview(transformState.draft);$('#transformDialog').close();$('#transformPreviewDialog').showModal();}catch(e){toast('Không tạo được bản nháp: '+e.message);}};
 function applyTransformDraft(){
   if(!transformState.draft)return;

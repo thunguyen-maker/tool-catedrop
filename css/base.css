@@ -145,3 +145,6 @@ body.playing.preview-playing #checkToggle{display:block}
 @media(max-width:800px){.transform-settings-dialog #transformRows{grid-template-columns:1fr}.transform-settings-dialog .transform-row{grid-template-columns:1fr}.transform-settings-dialog{width:95vw}.transform-preview-dialog{width:95vw}}
 
 .transform-more{padding:6px;text-align:center;color:var(--mute);font-size:10px;border-top:1px solid #dbe5f2;pointer-events:none}
+
+.transform-filter-toggle{display:block;margin:10px 0;padding:9px 11px;border:1.5px solid #8eaddc;border-radius:9px;background:#f2f7ff;color:var(--blue2);font-weight:600}.transform-filter-toggle input{accent-color:var(--blue);margin-right:6px}
+.transform-need{display:block;margin-top:4px;color:var(--mute);font-size:10px;font-weight:400}

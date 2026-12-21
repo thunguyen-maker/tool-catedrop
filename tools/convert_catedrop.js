@@ -42,7 +42,9 @@ for (let n = from; n <= to && n <= files.length; n++) {
   const columns = [];
   let total = 0;
   for (let c = 0; c < 5; c++) {
-    const cards = c === 2 ? [] : [...(j.reserve_columns[c] || []), ...j.board_top_down.map(r => r[c])].filter(x => x && x.type === 'card').map(card);
+    // Source JSON stores reserve top -> bottom; the bottom card is dealt first.
+    const reserveTopDown = c === 2 ? [] : [...(j.reserve_columns[c] || [])].reverse();
+    const cards = c === 2 ? [] : [...reserveTopDown, ...j.board_top_down.map(r => r[c])].filter(x => x && x.type === 'card').map(card);
     total += cards.length;
     columns.push({ column: c, faceDown: Math.max(0, cards.length - 4), cards });
   }

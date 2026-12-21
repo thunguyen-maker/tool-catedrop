@@ -18,38 +18,44 @@ function solve(L,nodeCap){
   const scoreTopic=(rem,prog,i)=>{prog[i]++;if(keyOf[i]>=0&&prog[i]===need[i])openColor(rem,keyOf[i]);};
   for(let i=0;i<T.length;i++) if(cnt[i]<need[i]) return {status:'invalid',nodes:0};
   const sumNeed=need.reduce((a,b)=>a+b,0), maxSlots=L.waitSlots;
-  let nodes=0,aborted=false,visited=new Map(),lastUsed=0;
+  let nodes=0,aborted=false,visited=new Map(),lastUsed=0,lastSlotMoves=0,lastSwapMoves=0;
   const act=p=>{const a=[];for(let i=0;i<T.length&&a.length<MAX_ACTIVE;i++)if(p[i]<need[i])a.push(i);return a;};
   const done=p=>p.every((v,i)=>v>=need[i]);
-  function dfs(rem,slots,prog,budget,used){
+  function dfs(rem,slots,prog,budget,used,slotMoves,swapMoves){
     if(++nodes>nodeCap){aborted=true;return false;}
     rem=rem.map(r=>r.slice());slots=slots.slice();prog=prog.slice();
-    if(done(prog)){lastUsed=used;return true;}
+    if(done(prog)){lastUsed=used;lastSlotMoves=slotMoves;lastSwapMoves=swapMoves;return true;}
     if(budget<=0)return false;
     const key=rem.map(r=>r.join(',')).join('|')+'#'+slots.slice().sort().join(',')+'#'+prog.join(',');
     const seen=visited.get(key);if(seen!==undefined&&seen>=budget)return false;visited.set(key,budget);
     const a=act(prog);
-    // Score actions are mostly commutative. Keep only a few candidates per topic
-    // so the search does not spend the whole budget exploring permutations of the
-    // same safe move; still keep alternatives that can reveal mystery cards.
-    const slotChoices=new Map(),boardChoices=new Map();
-    for(let i=0;i<slots.length;i++)if(a.includes(slots[i])&&!slotChoices.has(slots[i]))slotChoices.set(slots[i],i);
+    // Score actions can look commutative, but card effects make their identity
+    // important. The search below keeps every distinct legal action.
+    // Do not prune legal choices by topic. Different cards in the same topic
+    // can reveal mystery cards, tick ice, or unlock different locks, so every
+    // distinct visible/slot card must remain searchable for correctness.
+    const slotChoices=[];const seenSlots=new Set();
+    for(let i=0;i<slots.length;i++)if(a.includes(slots[i])){
+      const key=String(slots[i]);if(seenSlots.has(key))continue;seenSlots.add(key);slotChoices.push([slots[i],i]);
+    }
+    const boardChoices=[];
     for(let c=0;c<COLS;c++){
       const r=rem[c];
       for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++){
         const t=tp(r[j]);if(kind(r[j])!==0||!a.includes(t))continue;
         const score=neighborCells(c,j,cc=>rem[cc].length).filter(([cc,jj])=>kind(rem[cc][jj])===1).length;
-        const list=boardChoices.get(t)||[];list.push({c,j,score});list.sort((x,y)=>y.score-x.score);if(list.length>2)list.pop();boardChoices.set(t,list);
+        boardChoices.push({c,j,score});
       }
     }
+    boardChoices.sort((x,y)=>y.score-x.score);
     for(const [t,i] of slotChoices){
       const nr=rem.map(r=>r.slice()),ns=slots.slice(),np=prog.slice();ns.splice(i,1);tickIce(nr);scoreTopic(nr,np,t);
-      if(dfs(nr,ns,np,budget-1,used+1))return true;
+      if(dfs(nr,ns,np,budget-1,used+1,slotMoves,swapMoves))return true;
       if(aborted)return false;
     }
-    for(const list of boardChoices.values())for(const pick of list){
+    for(const pick of boardChoices){
       const nr=rem.map(x=>x.slice()),ns=slots.slice(),np=prog.slice();scored(nr,pick.c,pick.j);tickIce(nr);const t=tp(nr[pick.c].splice(pick.j,1)[0]);scoreTopic(nr,np,t);
-      if(dfs(nr,ns,np,budget-1,used+1))return true;
+      if(dfs(nr,ns,np,budget-1,used+1,slotMoves,swapMoves))return true;
       if(aborted)return false;
     }
     // Move a visible card to a free waiting slot.
@@ -58,7 +64,7 @@ function solve(L,nodeCap){
       for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++){
         if(kind(r[j])!==0)continue;
         const nr=rem.map(x=>x.slice()),t=tp(nr[c].splice(j,1)[0]);tickIce(nr);
-        if(dfs(nr,slots.concat([t]),prog,budget-1,used+1))return true;
+        if(dfs(nr,slots.concat([t]),prog,budget-1,used+1,slotMoves+1,swapMoves))return true;
         if(aborted)return false;
       }
     }
@@ -68,7 +74,7 @@ function solve(L,nodeCap){
       for(let j=hidden;j<r.length;j++){
         if(kind(r[j])!==0)continue;
         const nr=rem.map(x=>x.slice());tickIce(nr);[nr[c][top],nr[c][j]]=[nr[c][j],nr[c][top]];
-        if(dfs(nr,slots,prog,budget-1,used+1))return true;
+        if(dfs(nr,slots,prog,budget-1,used+1,slotMoves,swapMoves+1))return true;
         if(aborted)return false;
       }
     }
@@ -76,14 +82,14 @@ function solve(L,nodeCap){
   }
 
   const p0=T.map(()=>0);
-  if(!dfs(rem0,[],p0,Math.max(64,sumNeed*3+maxSlots),0)) return {status:aborted?'unknown':'unsolvable',nodes};
+  if(!dfs(rem0,[],p0,Math.max(64,sumNeed*3+maxSlots),0,0,0)) return {status:aborted?'unknown':'unsolvable',nodes};
   let best=lastUsed,exact=true;aborted=false;
   for(let k=0;k<best;k++){
     visited=new Map();
-    if(dfs(rem0,[],p0,k,0)){best=lastUsed;break;}
+    if(dfs(rem0,[],p0,k,0,0,0)){best=lastUsed;break;}
     if(aborted){exact=false;break;}
   }
-  return {status:'solved',slotMoves:best,minMoves:sumNeed+best,exact,nodes};
+  return {status:'solved',slotMoves:lastSlotMoves,swapMoves:lastSwapMoves,minMoves:best,exact,nodes};
 }
 function distribute(pool,L){
   const caps=[...Array(COLS)].map((_,c)=>capOf(L,c)),total=caps.reduce((a,b)=>a+b,0),N=pool.length;
