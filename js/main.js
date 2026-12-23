@@ -19,6 +19,8 @@ $('#btnEditUndo').onclick=editUndo;$('#btnEditRedo').onclick=editRedo;
 $('#lvAdd').onclick=()=>{const L=newLevel('Level '+(store.levels.length+1));L._isNew=true;store.levels.push(L);store.cur=store.levels.length-1;markDirty(L);lastSolve=null;save();fullRender();};
 $('#lvDup').onclick=()=>{const c=clone(cur());c._isNew=true;c.name+=' (copy)';store.levels.splice(store.cur+1,0,c);store.cur++;markDirty(c);lastSolve=null;save();fullRender();};
 $('#lvOpen').onclick=importLevelFolder;
+$('#btnLevelProgress').onclick=async()=>{const b=$('#btnLevelProgress');if(b)b.disabled=true;$('#levelProgressDialog').showModal();await loadAnalysisDb();renderLevelProgress();scheduleAnalysis();if(b)b.disabled=false;};
+$('#levelProgressClose').onclick=()=>$('#levelProgressDialog').close();
 $('#btnSaveFile').onclick=saveCurrentFile;
 $('#btnExport').onclick=async()=>{await exportJson(`level_${String(store.cur+1).padStart(4,'0')}.json`,JSON.stringify(exportLevel(cur(),store.cur),null,2));markSaved(cur());renderLevels();};
 $('#btnExportAll').onclick=async()=>{
@@ -59,12 +61,13 @@ async function importFiles(fl,replace=true){
     [...x.board_top_down.flat(),...x.reserve_columns.flat()].forEach(c=>{
       if(c&&c.type==='card'&&c.art){const key=c.category+'/'+c.variant,f=imgs.get(String(c.art).toLowerCase());
         if(f&&!PACK_ART[key]){PACK_ART[key]=URL.createObjectURL(f);art++;}}});});
+  if(art&&typeof invalidateTransformCaches==='function')invalidateTransformCaches();
   try{
     const parsed=arr.map(({data,handle})=>({level:importLevel(data),handle}));
     if(replace){store.levels=[];store.cur=0;levelFileHandles=new WeakMap();}
     const first=store.levels.length;
     parsed.forEach(({level,handle})=>{store.levels.push(level);if(handle)levelFileHandles.set(level,handle);});
-    store.cur=first;lastSolve=null;save();fullRender();
+    store.cur=first;lastSolve=null;save();fullRender();if($('#levelProgressDialog')?.open){renderLevelProgress();scheduleAnalysis();}
     toast(`Đã nhập ${parsed.length} level · đã xóa danh sách cũ`+(art?` · ${art} ảnh từ thư mục Art`:'')+(bad.length?` · ${bad.length} file lỗi`:''));
   }catch(err){toast('Lỗi nhập: '+err.message);}
 }
@@ -85,7 +88,7 @@ $('#btnGen').onclick=()=>{
 $('#btnShuffle').onclick=()=>{const L=cur();const lens=L.cols.map(c=>c.length);const all=shuffle(L.cols.flat());let p=0;L.cols=lens.map(n=>{const a=all.slice(p,p+n);p+=n;return a;});changed();};
 $('#btnClear').onclick=()=>{if(!confirm('Xóa toàn bộ thẻ trên bàn?'))return;cur().cols=[[],[],[],[],[]];changed();};
 
-load();bindSettings();fullRender();if(loadNote)setTimeout(()=>toast(loadNote),300);
+load();bindSettings();fullRender();loadAnalysisDb().then(()=>{renderLevels();if(mode==='edit')renderSolve();});if(loadNote)setTimeout(()=>toast(loadNote),300);
 
 window.addEventListener('keydown',e=>{
   if(e.target.matches('input,textarea,select')||document.querySelector('dialog[open]'))return;

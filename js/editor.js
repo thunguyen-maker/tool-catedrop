@@ -1,5 +1,5 @@
 /* ================= editor board ================= */
-function changed(record=true){syncColsFromEditor();if(record)editRecordChange();markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();}
+function changed(record=true){syncColsFromEditor();if(record)editRecordChange();markDirty();lastSolve=null;save();if(mode==='edit')renderEditor();renderPalette();renderStats();renderSolve();renderJSON();renderLevels();if($('#levelProgressDialog')?.open){renderLevelProgress();scheduleAnalysis();}}
 const hasKey=t=>!!t&&t.key!==undefined&&t.key!==null&&t.key!=='';
 function boardTopicIndices(L){
   const out=[],seen=new Set(),ids=Array.isArray(L.boardTopicOrder)?L.boardTopicOrder:[];

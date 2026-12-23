@@ -17,8 +17,9 @@ function generateLevel(L,diff,mysteryCount){
     const cols=distribute(shuffle(pool.map(k=>({...k}))),L);fallback=cols;
     // rải thẻ bí ẩn ngẫu nhiên (ưu tiên ra nhiều vị trí khác nhau); solver sẽ loại bố cục không giải được
     shuffle(cols.flat()).slice(0,Math.min(mysteryCount,pool.length)).forEach(k=>k.element='mystery');
-    const r=solve({...L,cols},15000);
-    if(r.status!=='solved')continue;
+    const quick=solve({...L,cols},{nodes:15000,improve:false});   // sàng lọc nhanh, bố cục nào giải được mới rút ngắn lời giải
+    if(quick.status!=='solved')continue;
+    const r=quick.exact?quick:solve({...L,cols},{nodes:15000,beam:10});
     const d=r.slotMoves<lo?lo-r.slotMoves:r.slotMoves>hi?r.slotMoves-hi:0;
     if(d<bestD){bestD=d;best={cols,solve:r};}
     if(d===0)break;
