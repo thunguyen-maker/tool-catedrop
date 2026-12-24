@@ -58,7 +58,7 @@ async function saveCurrentFile(){
       const requested=await h.requestPermission({mode:'readwrite'});
       if(requested!=='granted')throw new Error('chưa cấp quyền ghi');
     }
-    const w=await h.createWritable();await w.write(JSON.stringify(exportLevel(L,store.cur),null,2));await w.close();
+    const w=await h.createWritable();await w.write(catedropText(L,store.cur));await w.close();
     markSaved(L);renderLevels();toast('Đã lưu đè file gốc của level');
   }catch(err){toast('Không lưu được file: '+err.message);}
 }
@@ -98,12 +98,12 @@ async function exportJson(name,text){
 }
 async function exportAllLevels(levels){
   const nameOf=i=>`level_${String(i+1).padStart(4,'0')}.json`;
-  if(!window.showDirectoryPicker){exportJson('levels.json',JSON.stringify({game:'card-sort',version:1,levels},null,2));return true;}
+  if(!window.showDirectoryPicker){levels.forEach((t,i)=>exportJson(nameOf(i),typeof t==='string'?t:JSON.stringify(t,null,1)+'\n'));return true;}
   const dir=await ensureExportDir();if(!dir)return false;
   try{
     let exist=0;for(let i=0;i<levels.length;i++)if(await fileExists(dir,nameOf(i)))exist++;
     if(exist&&!confirm(`Thư mục "${dir.name}" đã có ${exist}/${levels.length} file trùng tên (level_XXXX.json).\n\nGhi đè các file đó?`))return false;
-    for(let i=0;i<levels.length;i++)await writeInto(dir,nameOf(i),JSON.stringify(levels[i],null,2));
+    for(let i=0;i<levels.length;i++)await writeInto(dir,nameOf(i),typeof levels[i]==='string'?levels[i]:JSON.stringify(levels[i],null,1)+'\n');
     toast(`Đã xuất ${levels.length} level vào thư mục "${dir.name}"`);return true;
   }catch(err){toast('Không xuất được: '+err.message);return false;}
 }
@@ -123,7 +123,7 @@ function importLevel(o){
   if(isCatedrop(o))o=catedropToLevel(o);
   if(!o||typeof o!=='object'||!(Array.isArray(o.topics)||Array.isArray(o.columns)))throw new Error('JSON không đúng định dạng level (cần topics/columns hoặc board_top_down)');
   const hid=o.layout&&Number.isInteger(o.layout.hiddenRows)?o.layout.hiddenRows:3;
-  const L={name:o.name||('Level '+(o.level||'')),moves:Math.max(1,+o.moves||30),waitSlots:clamp(+o.waitSlots||3,1,5),adSlots:clamp(+o.adSlots||0,0,3),hiddenRows:clamp(hid,0,80),boardTopicOrder:Array.isArray(o.layout&&o.layout.boardTopicOrder)?o.layout.boardTopicOrder.map(String):null,topics:[],cols:Array.from({length:COLS},()=>[])};
+  const L={meta:o.meta,name:o.name||('Level '+(o.level||'')),moves:Math.max(1,+o.moves||30),waitSlots:clamp(+o.waitSlots||3,1,5),adSlots:clamp(+o.adSlots||0,0,3),hiddenRows:clamp(hid,0,80),boardTopicOrder:Array.isArray(o.layout&&o.layout.boardTopicOrder)?o.layout.boardTopicOrder.map(String):null,topics:[],cols:Array.from({length:COLS},()=>[])};
   (o.topics||[]).forEach(t=>{if(t&&t.id!=null){const x={id:String(t.id),name:String(t.name!=null?t.name:t.id),required:Math.max(1,+t.required||1)};if(t.art)x.art=t.art;
     if(t.key!==undefined&&t.key!==null&&t.key!=='')x.key=lockIdx(+t.key);L.topics.push(x);}});
   (o.columns||[]).forEach((cc,k)=>{const c=Number.isInteger(cc.column)?cc.column:k;if(c<0||c>=COLS)return;
