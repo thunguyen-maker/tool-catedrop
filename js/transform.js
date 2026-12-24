@@ -24,7 +24,20 @@ function makeTransformPicker(currentId,opts,onChange){
     addMore();
   };
   results.addEventListener('scroll',()=>{if(results.scrollTop+results.clientHeight>=results.scrollHeight-40)addMore();});
-  drawCurrent(currentId);current.onclick=()=>{closeOthers();results.hidden=!results.hidden;if(!results.hidden){input.focus();fill();}};input.onfocus=()=>{closeOthers();results.hidden=false;if(query!==input.value.trim().toLowerCase()||!results.children.length)fill();};input.oninput=fill;results.hidden=true;wrap.append(current,input,results);return wrap;
+  /* Danh sách kết quả dùng position:fixed bám theo ô nhập để KHÔNG bị khung cuộn #transformRows cắt mất
+   * (trước đây hàng ở cuối khung / theme đã lọc ít kết quả thì danh sách bị che, không bấm chọn được). Hết chỗ phía dưới thì mở lên phía trên. */
+  const place=()=>{
+    if(results.hidden)return;
+    const r=input.getBoundingClientRect(),vh=innerHeight,below=vh-r.bottom-12,above=r.top-12,up=below<220&&above>below,space=Math.max(120,up?above:below);
+    Object.assign(results.style,{position:'fixed',left:r.left+'px',width:r.width+'px',right:'auto',maxHeight:Math.min(330,space)+'px',zIndex:'1000'});
+    if(up){results.style.top='auto';results.style.bottom=(vh-r.top+4)+'px';}else{results.style.bottom='auto';results.style.top=(r.bottom+4)+'px';}
+  };
+  results._place=place;
+  const show=()=>{closeOthers();results.hidden=false;place();};
+  drawCurrent(currentId);current.onclick=()=>{if(results.hidden){show();input.focus();fill();place();}else results.hidden=true;};
+  input.onfocus=()=>{show();if(query!==input.value.trim().toLowerCase()||!results.children.length)fill();place();};
+  input.oninput=()=>{if(results.hidden)show();fill();place();};
+  results.hidden=true;wrap.append(current,input,results);return wrap;
 }
 
 function transformArtCount(id){
@@ -49,7 +62,7 @@ function openTransformSettings(reset=true){
   if(themeSelect){themeSelect.innerHTML='<option value="">Tất cả theme</option>'+(typeof CATEGORY_THEME_GROUPS!=='undefined'?CATEGORY_THEME_GROUPS.map(r=>`<option value="${r.id}">${esc(r.name)}</option>`).join(''):'');themeSelect.value=transformState.options.theme||'';}
   if(childSelect){const children=typeof categoryThemeChildren==='function'?categoryThemeChildren(transformState.options.theme):[];childSelect.innerHTML='<option value="">Tất cả</option>'+children.map(r=>`<option value="${r.id}">${esc(r.name)}</option>`).join('');childSelect.value=transformState.options.themeChild||'';}
   const baseOpts=(typeof CATALOG!=='undefined'?CATALOG:[])
-    .filter(c=>usedIds.has('c'+c[0])&&transformArtCount('c'+c[0])>0)
+    .filter(c=>transformArtCount('c'+c[0])>0)
     .map(c=>({id:'c'+c[0],name:c[1],artCount:transformArtCount('c'+c[0])}));
   const rows=$('#transformRows');rows.innerHTML='';
   if(reset)transformState.mapping=new Map(cats.map(id=>[id,id]));
@@ -227,3 +240,11 @@ function returnToTransformDraft(){
   document.body.classList.remove('playing','preview-playing');
   showCanvasDraftPreview();
 }
+
+/* Danh sách chọn nhóm (fixed): đặt lại vị trí khi cuộn / đổi cỡ cửa sổ, đóng khi bấm ra ngoài. */
+(function(){
+  const reflow=()=>document.querySelectorAll('#transformRows .transform-results:not([hidden])').forEach(x=>x._place&&x._place());
+  const rows=$('#transformRows');if(rows)rows.addEventListener('scroll',reflow,{passive:true});
+  addEventListener('resize',reflow);
+  document.addEventListener('pointerdown',e=>{if(e.target.closest&&e.target.closest('.transform-picker'))return;document.querySelectorAll('#transformRows .transform-results').forEach(x=>{x.hidden=true;});},true);
+})();

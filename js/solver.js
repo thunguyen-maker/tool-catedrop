@@ -63,9 +63,21 @@ function solve(L,nodeCap){
       const r=rem[c];
       for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++){
         if(kind(r[j])!==0)continue;
-        const nr=rem.map(x=>x.slice()),t=tp(nr[c].splice(j,1)[0]);tickIce(nr);
+        const nr=rem.map(x=>x.slice());scored(nr,c,j);const t=tp(nr[c].splice(j,1)[0]);tickIce(nr);
         if(dfs(nr,slots.concat([t]),prog,budget-1,used+1,slotMoves+1,swapMoves))return true;
         if(aborted)return false;
+      }
+    }
+    // Move a visible card onto an empty cell of ANOTHER column (cột đích có < VIS thẻ): thẻ vào ô trống thấp nhất của cột đích,
+    // thẻ úp của cột nguồn rơi xuống. Để giới hạn số nhánh chỉ xét cột nguồn còn thẻ úp (mục đích của nước đi này).
+    for(let c=0;c<COLS;c++){const r=rem[c];if(c===TCOL||r.length<=visOf(c))continue;
+      for(let c2=0;c2<COLS;c2++){if(c2===c||c2===TCOL||rem[c2].length>=visOf(c2))continue;
+        for(let j=r.length-visOf(c);j<r.length;j++){
+          if(kind(r[j])!==0)continue;
+          const nr=rem.map(x=>x.slice());scored(nr,c,j);tickIce(nr);const card=nr[c].splice(j,1)[0];nr[c2].unshift(card);
+          if(dfs(nr,slots,prog,budget-1,used+1,slotMoves,swapMoves))return true;
+          if(aborted)return false;
+        }
       }
     }
     // Swap a visible card with the bottom card of the hidden stack in its column.

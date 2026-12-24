@@ -795,6 +795,6 @@
   function unlockHold(S, i) { if (S.hold[i] !== 'L') return false; S.hold[i] = null; settle(S, []); return true; }
   function openAd(S, c, r) { const x = S.grid[c][r]; if (!x || x.t !== 'ad') return false; S.grid[c][r] = null; settle(S, []); return true; }
 
-  const API = { generateProfile, difficulty, minHolding, stateToLevel, makeVariant, tierOf, TIERS, PROFILES, unlockHold, openAd, settle, createState, cloneState, legalMoves, applyMove, status, remaining, magnet, shuffleBoard, solve, estimateDifficulty, validate, generate, landingCell, catAccepts, getSource, isShutter, shutClosed, stateKey, rng, DEFAULT_RULES };
+  const API = { botPlay, generateProfile, difficulty, minHolding, stateToLevel, makeVariant, tierOf, TIERS, PROFILES, unlockHold, openAd, settle, createState, cloneState, legalMoves, applyMove, status, remaining, magnet, shuffleBoard, solve, estimateDifficulty, validate, generate, landingCell, catAccepts, getSource, isShutter, shutClosed, stateKey, rng, DEFAULT_RULES };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else G.CD = API;
 })(typeof window !== 'undefined' ? window : globalThis);

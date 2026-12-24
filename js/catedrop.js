@@ -39,7 +39,7 @@ function catedropToLevel(j){
         if(f===1)o.element='mystery';else if(f===2)setElement(o,'ice',clamp(+x.extra||3,1,30));else if(f===3)setElement(o,'lock',lockIdx(+x.extra||0));return o;});
     total+=cards.length;columns.push({column:c,faceDown:Math.max(0,cards.length-VIS),cards});
   }
-  return{level:j.order||j.stage_id,name:'Catedrop '+(j.order||j.stage_id||''),moves:Math.max(30,total*2),waitSlots:3,adSlots:2,
+  return{level:j.order||j.stage_id,name:'Catedrop '+(j.order||j.stage_id||''),moves:(+j.move_count>0?+j.move_count:Math.max(30,total*2)),waitSlots:3,adSlots:2,
     layout:{hiddenRows:Math.max(0,...columns.map(c=>c.faceDown))},topics,columns};
 }
 

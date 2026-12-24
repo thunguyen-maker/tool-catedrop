@@ -46,7 +46,7 @@ function renderPlay(){
       e.dataset.ti=ti;grid.append(e);continue;
     }
     const col=P.cols[c],n=col.length,j=n-1-(VIS-1-v),card=(j>=0&&j<n&&j>=n-visOf(c))?col[j]:null;
-    if(!card){grid.append(el('div','cell empty'));continue;}
+    if(!card){const em=el('div','cell empty');em.dataset.ec=c;em.title='Ô trống: kéo thẻ từ cột khác sang đây (thẻ úp của cột đó sẽ rơi xuống)';grid.append(em);continue;}
     const prev=P.pos.get(card.uid),locked=isLocked(card),fxU=P.unlockFx.some(f=>f.uid===card.uid);
     let cls='cell card'+(locked?(card.element==='mystery'?' mystery':' gl'):'');
     const e=el('div','');e.dataset.uid=card.uid;
@@ -100,12 +100,36 @@ function botTryMove(){
   // Ưu tiên đưa thẻ đang hiện vào đúng category, giống người chơi tối ưu cơ bản.
   for(const src of sources){
     const card=cardOf(src);if(!card)continue;
-    for(const ti of act){if(card.topic!==P.L.topics[ti].id)continue;const t=root.querySelector(`.tile[data-ti="${ti}"]`);if(t&&canDrop(src,t)){applyMove(src,t);return true;}}
+    for(const ti of act){if(card.topic!==P.L.topics[ti].id)continue;const t=root.querySelector(`.tile[data-ti="${ti}"]`);if(t&&canDrop(src,t)){P.botSwapped=null;applyMove(src,t);return true;}}
   }
-  // Sau đó đưa thẻ vào ô chờ trống.
-  for(const src of sources){if(src.type!=='board')continue;for(let i=0;i<P.slots.length;i++){const t=root.querySelector(`.slot[data-i="${i}"]`);if(t&&canDrop(src,t)){applyMove(src,t);return true;}}}
-  // Cuối cùng thử swap một thẻ board với stack cùng cột nếu cần mở đường.
-  for(const src of sources)if(src.type==='board'){const col=P.cols[src.c],hidden=Math.max(0,col.length-visOf(src.c));if(hidden>0){swapBoardCard(src.c,src.j);return true;}}
+  // Còn ô trống trên bàn: kéo 1 thẻ của cột còn thẻ úp (nhiều thẻ úp nhất trước) sang ô trống của cột khác để thẻ úp rơi xuống.
+  // Luôn làm giảm số thẻ úp nên không bao giờ lặp vô hạn, và không tốn ô chờ.
+  {const hid=c=>Math.max(0,P.cols[c].length-visOf(c)),emptyCols=[0,1,3,4].filter(c=>P.cols[c].length<visOf(c));
+   if(emptyCols.length){
+     const cands=sources.filter(s=>s.type==='board'&&hid(s.c)>0&&emptyCols.some(e=>e!==s.c)).sort((a,b)=>hid(b.c)-hid(a.c));
+     for(const src of cands){const ec=emptyCols.find(e=>e!==src.c),t=root.querySelector(`.cell.empty[data-ec="${ec}"]`);
+       if(t&&canDrop(src,t)){P.botSwapped=null;applyMove(src,t);return true;}}
+   }}
+  // Không có thẻ nào xếp được -> đưa thẻ xuống ô chờ. Xoay vòng giữa các cột: mỗi cột đỗ tối đa 2 thẻ liên tiếp rồi sang cột kế
+  // (trước đây bot cứ đỗ hết thẻ của cột đầu tiên cho tới khi đầy ô chờ).
+  const cols=[0,1,3,4],bp=P.botPark||(P.botPark={c:-1,n:0});
+  const startAt=bp.n>=2?cols.indexOf(bp.c)+1:Math.max(0,cols.indexOf(bp.c));
+  for(let k=0;k<cols.length;k++){
+    const c=cols[(startAt+k)%cols.length];
+    for(const src of sources){if(src.type!=='board'||src.c!==c)continue;
+      for(let i=0;i<P.slots.length;i++){const t=root.querySelector(`.slot[data-i="${i}"]`);
+        if(t&&canDrop(src,t)){if(bp.c===c)bp.n++;else{bp.c=c;bp.n=1;}P.botSwapped=null;applyMove(src,t);return true;}}
+      break;   // ô chờ đã đầy: thử cột khác cũng vô ích với ô chờ -> xuống bước swap
+    }
+  }
+  // Ô chờ đầy / không đỗ được: thử đổi 1 thẻ board với đáy stack cùng cột để mở đường. Mỗi cột chỉ swap 1 lần cho tới khi có nước đi khác
+  // (tránh swap đi swap lại cùng 1 thẻ vô hạn).
+  const sw=P.botSwapped||(P.botSwapped=new Set());
+  for(const c of cols){
+    if(sw.has(c))continue;const col=P.cols[c],hidden=Math.max(0,col.length-visOf(c));if(hidden<=0)continue;
+    const src=sources.find(s=>s.type==='board'&&s.c===c);if(!src)continue;
+    sw.add(c);swapBoardCard(c,src.j);return true;
+  }
   return false;
 }
 function botStep(){
@@ -178,9 +202,11 @@ function canDrop(src,t){
   const card=cardOf(src);if(!card||!t)return false;
   if(t.dataset.ti!==undefined){const tp=P.L.topics[+t.dataset.ti];return !!tp&&tp.id===card.topic;}
   if(t.dataset.swapC!==undefined)return src.type==='board'&&+t.dataset.swapC===src.c;
+  // Ô trống trên bàn: chỉ thẻ trên board (không phải ô chờ) của CỘT KHÁC, và cột đích còn ô trống (chưa đủ VIS thẻ)
+  if(t.dataset.ec!==undefined){const ec=+t.dataset.ec;return src.type==='board'&&ec!==src.c&&ec!==TCOL&&P.cols[ec].length<visOf(ec);}
   const i=+t.dataset.i;return src.type==='board'&&P.slots[i]===null&&!P.locked[i];
 }
-function targetAt(x,y){const e=document.elementFromPoint(x,y);return e&&e.closest('.tile[data-ti],.slot[data-i],.stackbar[data-swap-c]');}
+function targetAt(x,y){const e=document.elementFromPoint(x,y);return e&&e.closest('.tile[data-ti],.slot[data-i],.stackbar[data-swap-c],.cell.empty[data-ec]');}
 function bindDrag(root){
   root.querySelectorAll('.cell.card[data-src]').forEach(e=>e.addEventListener('pointerdown',ev=>{
     if(P.over||P.ad||ev.button>0)return;ev.preventDefault();
@@ -210,15 +236,23 @@ function swapBoardCard(c,j){
   const top=hidden-1;[col[top],col[j]]=[col[j],col[top]];
   P.moves--;P.swapMode=false;checkEnd();renderPlay();
 }
-function applyMove(src,t){
-  if(t.dataset.swapC!==undefined)return swapBoardCard(src.c,src.j);
-  pushHist();let card;
-  const toTopic=t.dataset.ti!==undefined;
-  // Element thẻ bí ẩn: kéo đúng 1 thẻ từ bàn vào chủ đề -> mở các thẻ bí ẩn KỀ SÁT nó (tính vị trí trước khi thẻ rơi)
-  if(toTopic&&src.type==='board')neighborCells(src.c,src.j,c=>P.cols[c].length).forEach(([c,j])=>{
+function revealAround(c0,j0){
+  neighborCells(c0,j0,c=>P.cols[c].length).forEach(([c,j])=>{
     const k=P.cols[c][j];const d=elementOf(k);
     if(d&&d.revealOnNeighborScored&&isLocked(k)){k.revealed=true;P.revealed.add(k.uid);}
   });
+}
+function applyMove(src,t){
+  if(t.dataset.swapC!==undefined)return swapBoardCard(src.c,src.j);
+  if(t.dataset.ec!==undefined){   // thẻ board -> ô trống của cột khác: thẻ vào ô trống thấp nhất của cột đích, thẻ úp của cột nguồn rơi xuống
+    pushHist();revealAround(src.c,src.j);tickIce();
+    const card=P.cols[src.c].splice(src.j,1)[0];P.cols[+t.dataset.ec].unshift(card);
+    P.moves--;checkEnd();renderPlay();return;
+  }
+  pushHist();let card;
+  const toTopic=t.dataset.ti!==undefined;
+  // Element thẻ bí ẩn: lấy 1 thẻ từ bàn đi (vào chủ đề, ô chờ hoặc ô trống cột khác) -> mở các thẻ bí ẩn KỀ SÁT nó (tính vị trí trước khi thẻ rơi)
+  if(src.type==='board')revealAround(src.c,src.j);
   tickIce();             // băng giảm theo lượt (tính trên các thẻ đang có trên bàn lúc di chuyển)
   if(src.type==='board')card=P.cols[src.c].splice(src.j,1)[0];else{card=P.slots[src.i];P.slots[src.i]=null;}
   if(toTopic){const ti=+t.dataset.ti,tp=P.L.topics[ti];P.prog[ti]++;P.bump=ti;
@@ -236,6 +270,9 @@ function hasMove(){
   if(P.slots.some(k=>k&&act.includes(k.topic)))return true;
   for(let c=0;c<COLS;c++){const col=P.cols[c];for(let j=Math.max(0,col.length-visOf(c));j<col.length;j++){if(isLocked(col[j]))continue;if(free||act.includes(col[j].topic))return true;}}
   for(let c=0;c<COLS;c++){const col=P.cols[c],hidden=Math.max(0,col.length-visOf(c));if(hidden>0){for(let j=hidden;j<col.length;j++)if(!isLocked(col[j]))return true;}}
+  // thẻ board -> ô trống của cột khác
+  for(let c=0;c<COLS;c++){if(c===TCOL)continue;const col=P.cols[c];if(!col.slice(Math.max(0,col.length-visOf(c))).some(k=>!isLocked(k)))continue;
+    for(let c2=0;c2<COLS;c2++)if(c2!==c&&c2!==TCOL&&P.cols[c2].length<visOf(c2))return true;}
   return false;
 }
 function checkEnd(){

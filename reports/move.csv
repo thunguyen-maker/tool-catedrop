@@ -1,0 +1,201 @@
+﻿Level,Tên,Số thẻ,Thẻ úp,Số chủ đề,Số thẻ gimmick,Ô chờ,minMoves,Nguồn minMoves,Bot thắng (%),Moves hiện tại (2×thẻ),Thường,Khó,Rất khó,Cách tính,Ghi chú,minMoves cũ
+1,Catedrop 1,32,16,6,0,3,32,solver (≈) + ô trống,100,64,40,37,35,phân vị bot (P90/P65/P40),Bot chơi mù thắng ≥10% ván → dùng phân vị số lượt của bot,32
+2,Catedrop 2,78,62,14,0,3,83,solver (≈) + ô trống,0,156,133,111,94,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),89
+3,Catedrop 3,89,73,14,0,3,,không tính được (dùng số thẻ),0,178,145,121,101,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+4,Catedrop 4,65,49,12,0,3,,không tính được (dùng số thẻ),0,130,105,87,74,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+5,Catedrop 5,62,46,12,0,3,74,solver (≈) + ô trống,0,124,115,97,83,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+6,Catedrop 6,52,36,9,0,3,57,solver (≈) + ô trống,100,104,62,58,56,phân vị bot (P90/P65/P40),Bot chơi mù thắng ≥10% ván → dùng phân vị số lượt của bot,53
+7,Catedrop 7,94,78,16,0,3,102,solver (≈) + ô trống,0,188,164,137,115,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),102
+8,Catedrop 8,92,76,13,0,3,100,solver (≈) + ô trống,0,184,161,134,113,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),102
+9,Catedrop 9,73,57,12,0,3,80,solver (≈) + ô trống,0,146,127,107,90,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+10,Catedrop 10,92,76,14,0,3,,không tính được (dùng số thẻ),0,184,150,125,105,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+11,Catedrop 11,104,88,16,0,3,,không tính được (dùng số thẻ),0,208,171,142,118,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+12,Catedrop 12,78,62,14,6,3,,không tính được (dùng số thẻ),0,156,127,106,89,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+13,Catedrop 13,107,91,16,4,3,134,solver (≈) + ô trống,0,214,211,177,150,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+14,Catedrop 14,89,73,15,0,3,98,solver (≈) + ô trống,0,178,157,131,111,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+15,Catedrop 15,105,89,14,6,3,,không tính được (dùng số thẻ),0,210,173,143,120,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+16,Catedrop 16,102,86,15,18,3,,không tính được (dùng số thẻ),0,204,167,139,116,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+17,Catedrop 17,103,87,15,16,3,,không tính được (dùng số thẻ),0,206,169,141,117,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+18,Catedrop 18,96,80,15,6,3,105,solver (≈) + ô trống,0,192,169,141,119,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+19,Catedrop 19,87,71,14,8,3,,không tính được (dùng số thẻ),0,174,142,118,99,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+20,Catedrop 20,108,92,14,19,3,,không tính được (dùng số thẻ),0,216,178,148,123,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+21,Catedrop 21,106,90,12,8,3,118,solver (≈) + ô trống,0,212,190,159,133,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+22,Catedrop 22,115,99,16,0,3,117,solver (≈) + ô trống,0,230,192,160,133,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),117
+23,Catedrop 23,98,82,16,5,3,,không tính được (dùng số thẻ),0,196,161,134,112,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+24,Catedrop 24,90,74,11,12,3,,không tính được (dùng số thẻ),0,180,147,122,102,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+25,Catedrop 25,84,68,14,9,3,,không tính được (dùng số thẻ),0,168,137,114,95,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+26,Catedrop 26,144,128,18,8,3,172,solver (≈) + ô trống,0,288,275,230,194,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",229
+27,Catedrop 27,107,91,16,8,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+28,Catedrop 28,145,129,17,6,3,260,solver (≈) + ô trống,0,290,390,332,286,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",260
+29,Catedrop 29,140,124,16,6,3,,không tính được (dùng số thẻ),0,280,232,192,160,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+30,Catedrop 30,139,123,16,4,3,,không tính được (dùng số thẻ),0,278,230,191,159,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+31,Catedrop 31,107,91,17,13,3,109,solver (≈) + ô trống,0,214,179,149,124,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),109
+32,Catedrop 32,107,91,15,12,3,109,solver (≈) + ô trống,0,214,179,149,124,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),109
+33,Catedrop 33,193,177,22,4,3,501,solver (≈) + ô trống,0,386,723,621,544,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",539
+34,Catedrop 34,162,146,18,6,3,167,solver (≈) + ô trống,0,324,276,229,190,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+35,Catedrop 35,184,168,20,4,3,189,solver (≈) + ô trống,0,368,313,260,216,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),189
+36,Catedrop 36,175,159,18,7,3,188,solver (≈) + ô trống,0,350,308,256,214,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+37,Catedrop 37,130,114,16,2,3,135,solver (≈) + ô trống,0,260,222,184,154,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),135
+38,Catedrop 38,183,167,16,2,3,185,solver (≈) + ô trống,0,366,308,255,211,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),185
+39,Catedrop 39,159,143,15,8,3,191,solver (≈) + ô trống,0,318,306,256,215,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+40,Catedrop 40,148,132,18,9,3,,không tính được (dùng số thẻ),0,296,246,204,169,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+41,Catedrop 41,191,175,19,2,3,219,solver (≈) + ô trống,0,382,355,296,248,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),219
+42,Catedrop 42,152,136,16,4,3,204,solver (≈) + ô trống,0,304,320,269,228,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),204
+43,Catedrop 43,109,93,14,23,3,,không tính được (dùng số thẻ),0,218,179,149,124,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+44,Catedrop 44,173,157,17,9,3,,không tính được (dùng số thẻ),0,346,288,239,198,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+45,Catedrop 45,142,126,17,2,3,147,solver (≈) + ô trống,0,284,242,201,167,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),147
+46,Catedrop 46,157,141,19,9,3,172,solver (≈) + ô trống,0,314,280,234,195,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),172
+47,Catedrop 47,208,192,19,16,3,262,solver (≈) + ô trống,0,416,418,350,295,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),270
+48,Catedrop 48,139,123,15,22,3,,không tính được (dùng số thẻ),0,278,230,191,159,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+49,Catedrop 49,107,91,16,8,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+50,Catedrop 50,145,129,17,6,3,260,solver (≈) + ô trống,0,290,390,332,286,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",260
+51,Catedrop 51,140,124,16,6,3,,không tính được (dùng số thẻ),0,280,232,192,160,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+52,Catedrop 52,139,123,16,4,3,,không tính được (dùng số thẻ),0,278,230,191,159,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+53,Catedrop 53,107,91,17,13,3,109,solver (≈) + ô trống,0,214,179,149,124,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),109
+54,Catedrop 54,107,91,15,12,3,109,solver (≈) + ô trống,0,214,179,149,124,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),109
+55,Catedrop 55,61,45,13,0,3,66,solver (≈) + ô trống,0,122,104,88,74,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),66
+56,Catedrop 56,78,62,14,6,3,,không tính được (dùng số thẻ),0,156,127,106,89,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+57,Catedrop 57,94,78,14,4,3,96,solver (≈) + ô trống,0,188,156,130,109,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),96
+58,Catedrop 58,89,73,15,6,3,99,solver (≈) + ô trống,0,178,158,133,112,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),99
+59,Catedrop 59,107,91,16,11,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+60,Catedrop 60,102,86,15,8,3,103,solver (≈) + ô trống,0,204,169,140,117,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),103
+61,Catedrop 61,103,87,15,8,3,160,solver (≈) + ô trống,0,206,243,206,177,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",171
+62,Catedrop 62,94,78,14,8,3,,không tính được (dùng số thẻ),0,188,154,128,107,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+63,Catedrop 63,86,70,14,8,3,90,solver (≈) + ô trống,0,172,145,121,102,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),91
+64,Catedrop 64,95,79,15,8,3,97,solver (≈) + ô trống,0,190,158,132,110,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),97
+65,Catedrop 65,106,90,12,8,3,113,solver (≈) + ô trống,0,212,183,153,128,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+66,Catedrop 66,115,99,16,0,3,117,solver (≈) + ô trống,0,230,192,160,133,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),117
+67,Catedrop 67,98,82,16,5,3,,không tính được (dùng số thẻ),0,196,161,134,112,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+68,Catedrop 68,90,74,11,12,3,,không tính được (dùng số thẻ),0,180,147,122,102,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+69,Catedrop 69,96,80,13,9,3,,không tính được (dùng số thẻ),0,192,157,131,109,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+70,Catedrop 70,144,128,18,8,3,172,solver (≈) + ô trống,0,288,275,230,194,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",229
+71,Catedrop 71,107,91,16,8,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+72,Catedrop 72,139,123,16,4,3,,không tính được (dùng số thẻ),0,278,230,191,159,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+73,Catedrop 73,140,124,16,6,3,,không tính được (dùng số thẻ),0,280,232,192,160,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+74,Catedrop 74,145,129,17,6,3,260,solver (≈) + ô trống,0,290,390,332,286,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",260
+75,Catedrop 75,107,91,17,13,3,109,solver (≈) + ô trống,0,214,179,149,124,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),109
+76,Catedrop 76,107,91,15,12,3,109,solver (≈) + ô trống,0,214,179,149,124,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),109
+77,Catedrop 77,61,45,13,0,3,66,solver (≈) + ô trống,0,122,104,88,74,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),66
+78,Catedrop 78,78,62,14,6,3,,không tính được (dùng số thẻ),0,156,127,106,89,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+79,Catedrop 79,94,78,14,4,3,96,solver (≈) + ô trống,0,188,156,130,109,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),96
+80,Catedrop 80,89,73,15,6,3,99,solver (≈) + ô trống,0,178,158,133,112,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),99
+81,Catedrop 81,107,91,16,11,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+82,Catedrop 82,102,86,15,8,3,103,solver (≈) + ô trống,0,204,169,140,117,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),103
+83,Catedrop 83,103,87,15,8,3,160,solver (≈) + ô trống,0,206,243,206,177,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",171
+84,Catedrop 84,94,78,14,8,3,,không tính được (dùng số thẻ),0,188,154,128,107,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+85,Catedrop 85,87,71,14,8,3,91,solver (≈) + ô trống,0,174,147,123,103,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),92
+86,Catedrop 86,95,79,15,8,3,97,solver (≈) + ô trống,0,190,158,132,110,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),97
+87,Catedrop 87,106,90,12,8,3,113,solver (≈) + ô trống,0,212,183,153,128,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+88,Catedrop 88,115,99,16,0,3,117,solver (≈) + ô trống,0,230,192,160,133,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),117
+89,Catedrop 89,98,82,16,5,3,,không tính được (dùng số thẻ),0,196,161,134,112,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+90,Catedrop 90,90,74,11,12,3,,không tính được (dùng số thẻ),0,180,147,122,102,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+91,Catedrop 91,96,80,13,9,3,,không tính được (dùng số thẻ),0,192,157,131,109,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+92,Catedrop 92,144,128,18,8,3,172,solver (≈) + ô trống,0,288,275,230,194,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",229
+93,Catedrop 93,107,91,16,8,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+94,Catedrop 94,145,129,17,6,3,260,solver (≈) + ô trống,0,290,390,332,286,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",260
+95,Catedrop 95,140,124,16,6,3,,không tính được (dùng số thẻ),0,280,232,192,160,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+96,Catedrop 96,139,123,16,4,3,,không tính được (dùng số thẻ),0,278,230,191,159,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+97,Catedrop 97,107,91,17,13,3,109,solver (≈) + ô trống,0,214,179,149,124,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),109
+98,Catedrop 98,107,91,15,12,3,109,solver (≈) + ô trống,0,214,179,149,124,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),109
+99,Catedrop 99,61,45,13,0,3,66,solver (≈) + ô trống,0,122,104,88,74,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),66
+100,Catedrop 100,78,62,14,6,3,,không tính được (dùng số thẻ),0,156,127,106,89,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+101,Catedrop 101,94,78,14,4,3,96,solver (≈) + ô trống,0,188,156,130,109,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),96
+102,Catedrop 102,107,91,16,11,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+103,Catedrop 103,102,86,15,8,3,103,solver (≈) + ô trống,0,204,169,140,117,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),103
+104,Catedrop 104,103,87,15,8,3,160,solver (≈) + ô trống,0,206,243,206,177,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",171
+105,Catedrop 105,94,78,14,8,3,,không tính được (dùng số thẻ),0,188,154,128,107,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+106,Catedrop 106,87,71,14,8,3,91,solver (≈) + ô trống,0,174,147,123,103,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),92
+107,Catedrop 107,95,79,15,8,3,97,solver (≈) + ô trống,0,190,158,132,110,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),97
+108,Catedrop 108,115,99,16,0,3,117,solver (≈) + ô trống,0,230,192,160,133,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),117
+109,Catedrop 109,90,74,11,12,3,,không tính được (dùng số thẻ),0,180,147,122,102,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+110,Catedrop 110,96,80,13,9,3,,không tính được (dùng số thẻ),0,192,157,131,109,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+111,Catedrop 111,144,128,18,8,3,172,solver (≈) + ô trống,0,288,275,230,194,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",229
+112,Catedrop 112,107,91,16,8,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+113,Catedrop 113,145,129,17,6,3,260,solver (≈) + ô trống,0,290,390,332,286,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",260
+114,Catedrop 114,140,124,16,6,3,,không tính được (dùng số thẻ),0,280,232,192,160,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+115,Catedrop 115,193,177,22,4,3,501,solver (≈) + ô trống,0,386,723,621,544,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",539
+116,Catedrop 116,162,146,18,6,3,167,solver (≈) + ô trống,0,324,276,229,190,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+117,Catedrop 117,175,159,18,7,3,188,solver (≈) + ô trống,0,350,308,256,214,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+118,Catedrop 118,130,114,16,2,3,135,solver (≈) + ô trống,0,260,222,184,154,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),135
+119,Catedrop 119,183,167,16,2,3,185,solver (≈) + ô trống,0,366,308,255,211,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),185
+120,Catedrop 120,159,143,15,8,3,191,solver (≈) + ô trống,0,318,306,256,215,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+121,Catedrop 121,148,132,18,9,3,,không tính được (dùng số thẻ),0,296,246,204,169,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+122,Catedrop 122,191,175,19,2,3,219,solver (≈) + ô trống,0,382,355,296,248,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),219
+123,Catedrop 123,173,157,17,9,3,,không tính được (dùng số thẻ),0,346,288,239,198,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+124,Catedrop 124,142,126,17,2,3,147,solver (≈) + ô trống,0,284,242,201,167,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),147
+125,Catedrop 125,157,141,19,9,3,172,solver (≈) + ô trống,0,314,280,234,195,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),172
+126,Catedrop 126,139,123,15,22,3,,không tính được (dùng số thẻ),0,278,230,191,159,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+127,Catedrop 127,61,45,13,0,3,66,solver (≈) + ô trống,0,122,104,88,74,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),66
+128,Catedrop 128,78,62,14,6,3,,không tính được (dùng số thẻ),0,156,127,106,89,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+129,Catedrop 129,94,78,14,4,3,96,solver (≈) + ô trống,0,188,156,130,109,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),96
+130,Catedrop 130,107,91,16,11,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+131,Catedrop 131,102,86,15,8,3,103,solver (≈) + ô trống,0,204,169,140,117,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),103
+132,Catedrop 132,87,71,14,8,3,91,solver (≈) + ô trống,0,174,147,123,103,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),92
+133,Catedrop 133,95,79,15,8,3,97,solver (≈) + ô trống,0,190,158,132,110,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),97
+134,Catedrop 134,106,90,12,8,3,113,solver (≈) + ô trống,0,212,183,153,128,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+135,Catedrop 135,98,82,16,5,3,,không tính được (dùng số thẻ),0,196,161,134,112,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+136,Catedrop 136,90,74,11,12,3,,không tính được (dùng số thẻ),0,180,147,122,102,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+137,Catedrop 137,96,80,13,9,3,,không tính được (dùng số thẻ),0,192,157,131,109,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+138,Catedrop 138,144,128,18,8,3,172,solver (≈) + ô trống,0,288,275,230,194,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",229
+139,Catedrop 139,107,91,16,8,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+140,Catedrop 140,145,129,17,6,3,260,solver (≈) + ô trống,0,290,390,332,286,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",260
+141,Catedrop 141,140,124,16,6,3,,không tính được (dùng số thẻ),0,280,232,192,160,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+142,Catedrop 142,139,123,16,4,3,,không tính được (dùng số thẻ),0,278,230,191,159,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+143,Catedrop 143,107,91,17,13,3,109,solver (≈) + ô trống,0,214,179,149,124,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),109
+144,Catedrop 144,107,91,15,12,3,109,solver (≈) + ô trống,0,214,179,149,124,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),109
+145,Catedrop 145,162,146,18,6,3,167,solver (≈) + ô trống,0,324,276,229,190,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+146,Catedrop 146,175,159,18,7,3,188,solver (≈) + ô trống,0,350,308,256,214,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+147,Catedrop 147,130,114,16,2,3,135,solver (≈) + ô trống,0,260,222,184,154,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),135
+148,Catedrop 148,183,167,16,2,3,185,solver (≈) + ô trống,0,366,308,255,211,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),185
+149,Catedrop 149,159,143,15,8,3,191,solver (≈) + ô trống,0,318,306,256,215,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+150,Catedrop 150,148,132,18,9,3,,không tính được (dùng số thẻ),0,296,246,204,169,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+151,Catedrop 151,191,175,19,2,3,219,solver (≈) + ô trống,0,382,355,296,248,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),219
+152,Catedrop 152,152,136,16,4,3,204,solver (≈) + ô trống,0,304,320,269,228,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),204
+153,Catedrop 153,109,93,14,23,3,,không tính được (dùng số thẻ),0,218,179,149,124,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+154,Catedrop 154,173,157,17,9,3,,không tính được (dùng số thẻ),0,346,288,239,198,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+155,Catedrop 155,142,126,17,2,3,147,solver (≈) + ô trống,0,284,242,201,167,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),147
+156,Catedrop 156,157,141,19,9,3,172,solver (≈) + ô trống,0,314,280,234,195,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),172
+157,Catedrop 157,208,192,19,16,3,262,solver (≈) + ô trống,0,416,418,350,295,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),270
+158,Catedrop 158,139,123,15,22,3,,không tính được (dùng số thẻ),0,278,230,191,159,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+159,Catedrop 159,78,62,14,6,3,,không tính được (dùng số thẻ),0,156,127,106,89,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+160,Catedrop 160,94,78,14,4,3,96,solver (≈) + ô trống,0,188,156,130,109,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),96
+161,Catedrop 161,89,73,15,6,3,99,solver (≈) + ô trống,0,178,158,133,112,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),99
+162,Catedrop 162,107,91,16,11,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+163,Catedrop 163,102,86,15,8,3,103,solver (≈) + ô trống,0,204,169,140,117,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),103
+164,Catedrop 164,103,87,15,8,3,160,solver (≈) + ô trống,0,206,243,206,177,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",171
+165,Catedrop 165,94,78,14,8,3,,không tính được (dùng số thẻ),0,188,154,128,107,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+166,Catedrop 166,87,71,14,8,3,91,solver (≈) + ô trống,0,174,147,123,103,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),92
+167,Catedrop 167,95,79,15,8,3,97,solver (≈) + ô trống,0,190,158,132,110,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),97
+168,Catedrop 168,98,82,16,5,3,,không tính được (dùng số thẻ),0,196,161,134,112,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+169,Catedrop 169,90,74,11,12,3,,không tính được (dùng số thẻ),0,180,147,122,102,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+170,Catedrop 170,96,80,13,9,3,,không tính được (dùng số thẻ),0,192,157,131,109,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+171,Catedrop 171,144,128,18,8,3,172,solver (≈) + ô trống,0,288,275,230,194,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",229
+172,Catedrop 172,107,91,16,8,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+173,Catedrop 173,145,129,17,6,3,260,solver (≈) + ô trống,0,290,390,332,286,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",260
+174,Catedrop 174,139,123,16,4,3,,không tính được (dùng số thẻ),0,278,230,191,159,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+175,Catedrop 175,107,91,15,12,3,109,solver (≈) + ô trống,0,214,179,149,124,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),109
+176,Catedrop 176,193,177,22,4,3,501,solver (≈) + ô trống,0,386,723,621,544,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",539
+177,Catedrop 177,162,146,18,6,3,167,solver (≈) + ô trống,0,324,276,229,190,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+178,Catedrop 178,184,168,20,4,3,189,solver (≈) + ô trống,0,368,313,260,216,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),189
+179,Catedrop 179,130,114,16,2,3,135,solver (≈) + ô trống,0,260,222,184,154,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),135
+180,Catedrop 180,159,143,15,8,3,191,solver (≈) + ô trống,0,318,306,256,215,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+181,Catedrop 181,148,132,18,9,3,,không tính được (dùng số thẻ),0,296,246,204,169,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+182,Catedrop 182,191,175,19,2,3,219,solver (≈) + ô trống,0,382,355,296,248,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),219
+183,Catedrop 183,152,136,16,4,3,204,solver (≈) + ô trống,0,304,320,269,228,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),204
+184,Catedrop 184,109,93,14,23,3,,không tính được (dùng số thẻ),0,218,179,149,124,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+185,Catedrop 185,173,157,17,9,3,,không tính được (dùng số thẻ),0,346,288,239,198,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+186,Catedrop 186,142,126,17,2,3,147,solver (≈) + ô trống,0,284,242,201,167,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),147
+187,Catedrop 187,157,141,19,9,3,172,solver (≈) + ô trống,0,314,280,234,195,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),172
+188,Catedrop 188,208,192,19,16,3,262,solver (≈) + ô trống,0,416,418,350,295,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),270
+189,Catedrop 189,139,123,15,22,3,,không tính được (dùng số thẻ),0,278,230,191,159,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+190,Catedrop 190,61,45,13,0,3,66,solver (≈) + ô trống,0,122,104,88,74,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),66
+191,Catedrop 191,78,62,14,6,3,,không tính được (dùng số thẻ),0,156,127,106,89,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+192,Catedrop 192,94,78,14,4,3,96,solver (≈) + ô trống,0,188,156,130,109,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),96
+193,Catedrop 193,89,73,15,6,3,99,solver (≈) + ô trống,0,178,158,133,112,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),99
+194,Catedrop 194,107,91,16,11,3,,không tính được (dùng số thẻ),0,214,176,146,122,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+195,Catedrop 195,102,86,15,8,3,103,solver (≈) + ô trống,0,204,169,140,117,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),103
+196,Catedrop 196,103,87,15,8,3,160,solver (≈) + ô trống,0,206,243,206,177,công thức dự phòng,"minMoves ≈ có thể quá lỏng (chỉ là 1 lời giải tìm được, chưa tối ưu) → 3 mức có thể cao hơn thực tế",171
+197,Catedrop 197,94,78,14,8,3,,không tính được (dùng số thẻ),0,188,154,128,107,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),
+198,Catedrop 198,87,71,14,8,3,91,solver (≈) + ô trống,0,174,147,123,103,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),92
+199,Catedrop 199,95,79,15,8,3,97,solver (≈) + ô trống,0,190,158,132,110,công thức dự phòng,Bot thắng <10% ván → dùng công thức dự phòng (minMoves + thẻ úp),97
+200,Catedrop 200,106,90,12,8,3,113,solver (≈) + ô trống,0,212,183,153,128,công thức dự phòng,Chưa tính được minMoves → dùng số thẻ làm nền (có thể thấp hơn thực tế),

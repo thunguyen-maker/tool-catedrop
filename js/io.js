@@ -62,9 +62,50 @@ async function saveCurrentFile(){
     markSaved(L);renderLevels();toast('Đã lưu đè file gốc của level');
   }catch(err){toast('Không lưu được file: '+err.message);}
 }
+/* XUẤT (khác với "💾 Lưu file" – nút đó ghi đè file gốc của level).
+ * Lần xuất đầu: chọn 1 thư mục. Thư mục được NHỚ (cả sau khi tải lại trang, lưu handle trong IndexedDB) nên các lần sau
+ * "Xuất level này" / "Xuất tất cả" ghi thẳng vào đó, không hỏi lại đường dẫn. Đổi thư mục bằng nút "📁 …" cạnh nút xuất.
+ * File đã tồn tại trong thư mục thì hỏi trước khi ghi đè. Trình duyệt không có File System Access API -> tải file xuống như cũ. */
+let exportDirHandle=null;
+const idb=(mode,fn)=>new Promise((ok,no)=>{const r=indexedDB.open('catedrop-tool',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');
+  r.onsuccess=()=>{const tx=r.result.transaction('kv',mode),q=fn(tx.objectStore('kv'));tx.oncomplete=()=>ok(q&&q.result);tx.onerror=()=>no(tx.error);};r.onerror=()=>no(r.error);});
+async function loadExportDir(){try{exportDirHandle=(await idb('readonly',s=>s.get('exportDir')))||null;}catch(e){exportDirHandle=null;}updateExportDirButton();}
+function updateExportDirButton(){const b=$('#btnExportDir');if(!b)return;b.textContent=exportDirHandle?'📁 '+exportDirHandle.name:'📁 Chọn thư mục xuất';b.title=exportDirHandle?'Đang xuất vào thư mục "'+exportDirHandle.name+'". Bấm để đổi thư mục.':'Chọn thư mục để xuất level (được nhớ cho các lần sau)';}
+async function pickExportDir(){
+  const opts={mode:'readwrite',id:'catedrop-export-dir'};const start=exportDirHandle||levelsDirHandle;if(start)opts.startIn=start;
+  const h=await window.showDirectoryPicker(opts);exportDirHandle=h;idb('readwrite',s=>s.put(h,'exportDir')).catch(()=>{});updateExportDirButton();return h;
+}
+/* Trả về thư mục xuất: dùng lại thư mục đã nhớ (xin lại quyền nếu cần), chưa có / bị từ chối thì cho chọn. null = hủy hoặc lỗi. */
+async function ensureExportDir(){
+  try{
+    if(exportDirHandle){
+      let p=await exportDirHandle.queryPermission({mode:'readwrite'});
+      if(p!=='granted')p=await exportDirHandle.requestPermission({mode:'readwrite'});
+      if(p==='granted')return exportDirHandle;
+    }
+    return await pickExportDir();
+  }catch(err){if(err.name!=='AbortError')toast('Không mở được thư mục xuất: '+err.message);return null;}
+}
+const fileExists=async(dir,name)=>{try{await dir.getFileHandle(name);return true;}catch(e){return false;}};
+async function writeInto(dir,name,text){const h=await dir.getFileHandle(name,{create:true}),w=await h.createWritable();await w.write(text);await w.close();}
 async function exportJson(name,text){
-  if(await writeLevelsFile(name,text)){toast('Đã xuất '+name+' vào thư mục Levels');return;}
-  download(name,text);
+  if(!window.showDirectoryPicker){download(name,text);return true;}
+  const dir=await ensureExportDir();if(!dir)return false;
+  try{
+    if(await fileExists(dir,name)&&!confirm(`File "${name}" đã có trong thư mục "${dir.name}".\n\nGhi đè?`))return false;
+    await writeInto(dir,name,text);toast(`Đã xuất ${name} → ${dir.name}`);return true;
+  }catch(err){toast('Không xuất được '+name+': '+err.message);return false;}
+}
+async function exportAllLevels(levels){
+  const nameOf=i=>`level_${String(i+1).padStart(4,'0')}.json`;
+  if(!window.showDirectoryPicker){exportJson('levels.json',JSON.stringify({game:'card-sort',version:1,levels},null,2));return true;}
+  const dir=await ensureExportDir();if(!dir)return false;
+  try{
+    let exist=0;for(let i=0;i<levels.length;i++)if(await fileExists(dir,nameOf(i)))exist++;
+    if(exist&&!confirm(`Thư mục "${dir.name}" đã có ${exist}/${levels.length} file trùng tên (level_XXXX.json).\n\nGhi đè các file đó?`))return false;
+    for(let i=0;i<levels.length;i++)await writeInto(dir,nameOf(i),JSON.stringify(levels[i],null,2));
+    toast(`Đã xuất ${levels.length} level vào thư mục "${dir.name}"`);return true;
+  }catch(err){toast('Không xuất được: '+err.message);return false;}
 }
 function exportLevel(L,i){
   return{schema:'card-sort-level/1',level:i+1,name:L.name,moves:L.moves,waitSlots:L.waitSlots,adSlots:L.adSlots,

@@ -15,9 +15,10 @@
   <div class="tabs"><button id="tabEdit" class="on">✏️ Chỉnh sửa</button><button id="tabPlay">▶ Chơi thử</button></div>
   <div class="spacer"></div>
   <button id="btnImport" title="Chọn 1 hoặc nhiều file .json">📂 Nhập JSON</button>
-  <button id="btnSaveFile" title="Ghi đè file gốc của level đang chọn" >💾 Lưu file</button>
-  <button id="btnExport" class="pri">⬇ Xuất level này</button>
-  <button id="btnExportAll">⬇ Xuất tất cả</button>
+  <button id="btnSaveFile" title="Ghi đè file gốc của level đang chọn (có hỏi lại)">💾 Lưu file</button>
+  <button id="btnExport" class="pri" title="Chọn thư mục + tên file để lưu level này">⬇ Xuất level này</button>
+  <button id="btnExportAll" title="Chọn thư mục để lưu tất cả level (mỗi level 1 file)">⬇ Xuất tất cả</button>
+  <button id="btnExportDir" title="Chọn thư mục để xuất level">📁 Chọn thư mục xuất</button>
   <input type="file" id="file" accept=".json,application/json" multiple hidden>
   <input type="file" id="dir" webkitdirectory multiple hidden>
 </header>
