@@ -57,4 +57,3 @@
 .topic-enter{animation:topicDrop .62s cubic-bezier(.24,.86,.35,1.08);will-change:transform,opacity}
 
 /* kéo thẻ board sang ô trống của cột khác */
-.cell.empty[data-ec].hot{background:#e6f5dc;border:2px dashed #4caf50;box-shadow:0 0 0 3px rgba(76,175,80,.25)}

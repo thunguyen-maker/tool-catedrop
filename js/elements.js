@@ -4,8 +4,8 @@
  * (rồi nếu luật của nó ảnh hưởng tới việc giải level thì sửa solver.js cho khớp).
  *
  * Luật lấy theo game gốc (GDD sheet Element + metadata GimmickType/BoardVM + video hướng dẫn):
- *   mystery – Thẻ bí ẩn "?" (flag=1): thẻ đen, không kéo được. Lật khi kéo ĐÚNG 1 thẻ KỀ SÁT
- *             (trên/dưới/trái/phải) vào chủ đề.
+ *   mystery – Thẻ bí ẩn "?" (flag=1): thẻ đen, không kéo được. Lật khi một thẻ KỀ SÁT (trên/dưới/trái/phải)
+ *             rời khỏi chỗ: vào chủ đề, xuống ô chờ hoặc sang cột khác. Swap với bài úp không tính.
  *   ice     – Băng (flag=2, extra = số đếm): thẻ phủ băng có số, không kéo được. Mỗi lượt di chuyển
  *             (thẻ vào chủ đề hoặc xuống ô chờ) giảm 1 trên MỌI thẻ băng đang nằm trên bàn;
  *             về 0 băng vỡ thành 4 mảnh và thẻ dùng được.        JSON: { "element":"ice", "count":3 }
@@ -37,10 +37,10 @@ const iceLeft=k=>k.n!==undefined?k.n:Math.max(1,k.count|0||3);
 const ELEMENTS={
   mystery:{
     id:'mystery',name:'Thẻ bí ẩn',badge:'❓',flag:1,
-    desc:'Thẻ đen "?" – chỉ lật khi kéo đúng 1 lá kề sát (trên/dưới/trái/phải) vào chủ đề.',
+    desc:'Thẻ đen "?" – không kéo được, tự lật khi một lá kề sát (trên/dưới/trái/phải) được di chuyển đi.',
     locked:k=>!k.revealed,
     face:(k,locked)=>locked?'<span class="qmark">?</span>':null,
-    revealOnNeighborScored:true
+    revealOnNeighborMoved:true
   },
   ice:{
     id:'ice',name:'Băng',badge:'🧊',flag:2,
