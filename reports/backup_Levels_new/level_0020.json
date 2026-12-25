@@ -1,0 +1,1284 @@
+{
+ "order": 20,
+ "stage_id": 20,
+ "content_id": 347020,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 130,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_08.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 628,
+    "name": "Police Officers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_09.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 46,
+    "name": "Passenger Cars",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/46_Passenger_Cars/Passenger_Cars_10.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 333,
+    "name": "Detective",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_03.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 46,
+    "name": "Passenger Cars",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/46_Passenger_Cars/Passenger_Cars_15.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 46,
+    "name": "Passenger Cars",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/46_Passenger_Cars/Passenger_Cars_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 46,
+    "name": "Passenger Cars",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/46_Passenger_Cars/Passenger_Cars_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_10.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_12.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_04.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 46,
+    "name": "Passenger Cars",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/46_Passenger_Cars/Passenger_Cars_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_12.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_07.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 46,
+    "name": "Passenger Cars",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/46_Passenger_Cars/Passenger_Cars_11.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_00.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_02.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_09.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_00.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_01.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_00.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_11.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_14.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_01.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_04.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_10.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_13.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_09.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_08.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_07.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_02.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_07.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_06.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_05.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_01.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_02.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_03.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_05.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_10.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_08.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_00.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_08.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_04.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_06.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_15.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_00.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 784,
+    "name": "Formal Wear",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 854,
+    "name": "Block Heads",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 340,
+    "name": "Public Transit",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 748,
+    "name": "Prisoner",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 48,
+    "name": "Movies",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 831,
+    "name": "Crying",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 205,
+    "name": "Angry",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1136,
+    "name": "Auto Racing",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 907,
+    "name": "Construction Worker",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_00.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 715,
+    "name": "Ferryman",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_00.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 46,
+    "name": "Passenger Cars",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/46_Passenger_Cars/Passenger_Cars_08.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 46,
+    "name": "Passenger Cars",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/46_Passenger_Cars/Passenger_Cars_06.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_03.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 46,
+    "name": "Passenger Cars",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/46_Passenger_Cars/Passenger_Cars_00.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_01.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_15.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_10.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_01.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_04.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_03.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_04.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_13.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_04.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_09.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_02.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_05.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_03.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_10.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_06.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_08.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_05.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_00.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_03.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_15.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_04.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_01.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_13.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_00.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_05.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_08.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_00.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_07.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_09.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_06.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_08.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_01.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_08.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_00.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_07.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_05.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_02.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_13.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_07.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_08.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_11.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_15.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 103,
+  "collectors": [
+   {
+    "category": 46,
+    "name": "Passenger Cars",
+    "need": 8
+   },
+   {
+    "category": 333,
+    "name": "Detective",
+    "need": 6
+   },
+   {
+    "category": 628,
+    "name": "Police Officers",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

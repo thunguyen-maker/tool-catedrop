@@ -1,0 +1,901 @@
+{
+ "order": 128,
+ "stage_id": 128,
+ "content_id": 340128,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_07.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 317,
+    "name": "Vehicles",
+    "need": 5,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_00.png",
+    "extra": 1
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 613,
+    "name": "Thief",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/613_Thief/Thief_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_06.png",
+    "extra": 3
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 229,
+    "name": "Classic Cars",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/229_Classic_Cars/Classic_Cars_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 613,
+    "name": "Thief",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/613_Thief/Thief_00.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 613,
+    "name": "Thief",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/613_Thief/Thief_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1327,
+    "name": "Swords",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1327_Swords/Swords_04.png",
+    "extra": 1
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_04.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 613,
+    "name": "Thief",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/613_Thief/Thief_11.png",
+    "extra": 3
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_01.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 229,
+    "name": "Classic Cars",
+    "need": 4,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/229_Classic_Cars/Classic_Cars_02.png",
+    "extra": 3
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 229,
+    "name": "Classic Cars",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/229_Classic_Cars/Classic_Cars_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_01.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 229,
+    "name": "Classic Cars",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/229_Classic_Cars/Classic_Cars_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_04.png",
+    "extra": 1
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_13.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 700,
+    "name": "Mail Carriers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/700_Mail_Carriers/Mail_Carriers_13.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 229,
+    "name": "Classic Cars",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/229_Classic_Cars/Classic_Cars_07.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 700,
+    "name": "Mail Carriers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/700_Mail_Carriers/Mail_Carriers_05.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_15.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_08.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_15.png",
+    "extra": 1
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_11.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1327,
+    "name": "Swords",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1327_Swords/Swords_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_13.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1399,
+    "name": "Watch Types",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_08.png"
+   }
+  ],
+  [
+   {
+    "id": 17,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_00.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_11.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1399,
+    "name": "Watch Types",
+    "variant": 0,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_00.png",
+    "extra": 3
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_15.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1134,
+    "name": "Military Tanks",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1134_Military_Tanks/Military_Tanks_13.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_03.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_00.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_13.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_14.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1327,
+    "name": "Swords",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1327_Swords/Swords_01.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1327,
+    "name": "Swords",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1327_Swords/Swords_08.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1134,
+    "name": "Military Tanks",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1134_Military_Tanks/Military_Tanks_08.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_04.png"
+   }
+  ],
+  [
+   {
+    "id": 33,
+    "type": "collector",
+    "category": 6,
+    "name": "Drinks",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_00.png"
+   },
+   {
+    "id": 34,
+    "type": "collector",
+    "category": 700,
+    "name": "Mail Carriers",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/700_Mail_Carriers/Mail_Carriers_05.png"
+   },
+   {
+    "id": 35,
+    "type": "collector",
+    "category": 479,
+    "name": "White Dogs",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_00.png"
+   },
+   {
+    "id": 36,
+    "type": "collector",
+    "category": 188,
+    "name": "Water Sports",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_00.png"
+   },
+   {
+    "id": 37,
+    "type": "collector",
+    "category": 861,
+    "name": "Sheikh",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_00.png"
+   },
+   {
+    "id": 38,
+    "type": "collector",
+    "category": 1327,
+    "name": "Swords",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1327_Swords/Swords_00.png"
+   },
+   {
+    "id": 39,
+    "type": "collector",
+    "category": 350,
+    "name": "Fish",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_00.png"
+   },
+   {
+    "id": 40,
+    "type": "collector",
+    "category": 133,
+    "name": "Biohazard",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_00.png"
+   },
+   {
+    "id": 41,
+    "type": "collector",
+    "category": 1134,
+    "name": "Military Tanks",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1134_Military_Tanks/Military_Tanks_00.png"
+   },
+   {
+    "id": 42,
+    "type": "collector",
+    "category": 1337,
+    "name": "People At The Beach",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_00.png"
+   },
+   {
+    "id": 43,
+    "type": "collector",
+    "category": 1399,
+    "name": "Watch Types",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_00.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 613,
+    "name": "Thief",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/613_Thief/Thief_10.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 700,
+    "name": "Mail Carriers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/700_Mail_Carriers/Mail_Carriers_06.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 613,
+    "name": "Thief",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/613_Thief/Thief_05.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_01.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_03.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_00.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_01.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 700,
+    "name": "Mail Carriers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/700_Mail_Carriers/Mail_Carriers_11.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_00.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_05.png",
+    "extra": 1
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1327,
+    "name": "Swords",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1327_Swords/Swords_00.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_09.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_10.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1399,
+    "name": "Watch Types",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_02.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1327,
+    "name": "Swords",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1327_Swords/Swords_13.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1134,
+    "name": "Military Tanks",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1134_Military_Tanks/Military_Tanks_11.png"
+   }
+  ],
+  [
+   {
+    "id": 65,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_09.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 613,
+    "name": "Thief",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/613_Thief/Thief_04.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_05.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_03.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_07.png",
+    "extra": 3
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_10.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_04.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1134,
+    "name": "Military Tanks",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1134_Military_Tanks/Military_Tanks_06.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1134,
+    "name": "Military Tanks",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1134_Military_Tanks/Military_Tanks_07.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_00.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1134,
+    "name": "Military Tanks",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1134_Military_Tanks/Military_Tanks_00.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_10.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_04.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_14.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1399,
+    "name": "Watch Types",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_15.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1399,
+    "name": "Watch Types",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_07.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 73,
+  "collectors": [
+   {
+    "category": 229,
+    "name": "Classic Cars",
+    "need": 4
+   },
+   {
+    "category": 613,
+    "name": "Thief",
+    "need": 6
+   },
+   {
+    "category": 317,
+    "name": "Vehicles",
+    "need": 5
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

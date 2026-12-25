@@ -1,0 +1,1994 @@
+{
+ "order": 36,
+ "stage_id": 36,
+ "content_id": 10183,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_13.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 13,
+    "name": "Jewelry",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_14.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_12.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_09.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 476,
+    "name": "Pigs",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_06.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 3,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 195,
+    "name": "Babies",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_00.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 4,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_09.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_07.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_06.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_11.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_15.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_15.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_13.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_00.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_15.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_07.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_09.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 821,
+    "name": "Exhausted",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/821_Exhausted/Exhausted_09.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_14.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 821,
+    "name": "Exhausted",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/821_Exhausted/Exhausted_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 10,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_10.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_13.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_03.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_08.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_14.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_01.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_05.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 296,
+    "name": "Jam Jars",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/296_Jam_Jars/Jam_Jars_06.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_09.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_15.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_01.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_04.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_05.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 296,
+    "name": "Jam Jars",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/296_Jam_Jars/Jam_Jars_03.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_05.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_07.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_11.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_01.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_07.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_13.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_11.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_08.png"
+   }
+  ],
+  [
+   {
+    "id": 52,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_02.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 821,
+    "name": "Exhausted",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/821_Exhausted/Exhausted_07.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_10.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_09.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 821,
+    "name": "Exhausted",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/821_Exhausted/Exhausted_03.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_05.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_03.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_06.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_02.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_15.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_07.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_15.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_00.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_06.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_15.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_10.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_11.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 11,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_11.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_06.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_00.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_13.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_00.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_04.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_00.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 296,
+    "name": "Jam Jars",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/296_Jam_Jars/Jam_Jars_00.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_04.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_07.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_11.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_02.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 5,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_05.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_13.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_08.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_15.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 296,
+    "name": "Jam Jars",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/296_Jam_Jars/Jam_Jars_01.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_14.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_15.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_06.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_09.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_03.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 296,
+    "name": "Jam Jars",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/296_Jam_Jars/Jam_Jars_13.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_14.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_04.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_13.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 124,
+    "name": "Vase",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_01.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 821,
+    "name": "Exhausted",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/821_Exhausted/Exhausted_02.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_00.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 283,
+    "name": "Alien",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_00.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 882,
+    "name": "Bandana",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_00.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 418,
+    "name": "Holed Items",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_00.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 790,
+    "name": "Frisbee",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_00.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 256,
+    "name": "Norigae",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_00.png"
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 6,
+    "name": "Drinks",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_00.png"
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 245,
+    "name": "People With Necklaces",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_00.png"
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 296,
+    "name": "Jam Jars",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/296_Jam_Jars/Jam_Jars_00.png"
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_00.png"
+   },
+   {
+    "id": 115,
+    "type": "collector",
+    "category": 1027,
+    "name": "Gym Kids",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_00.png"
+   },
+   {
+    "id": 116,
+    "type": "collector",
+    "category": 811,
+    "name": "Karate",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_00.png"
+   },
+   {
+    "id": 117,
+    "type": "collector",
+    "category": 414,
+    "name": "Lamps",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_00.png"
+   }
+  ],
+  [
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_10.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_04.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_04.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_06.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_01.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 821,
+    "name": "Exhausted",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/821_Exhausted/Exhausted_02.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_09.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 821,
+    "name": "Exhausted",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/821_Exhausted/Exhausted_13.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_15.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_05.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_09.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_01.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 821,
+    "name": "Exhausted",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/821_Exhausted/Exhausted_04.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_10.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_04.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_10.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_07.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_14.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_01.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_09.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_09.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_11.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_13.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_05.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_07.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_02.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_15.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_08.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_05.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 296,
+    "name": "Jam Jars",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/296_Jam_Jars/Jam_Jars_04.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_14.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_02.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_08.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 296,
+    "name": "Jam Jars",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/296_Jam_Jars/Jam_Jars_09.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_00.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 11,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_11.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_02.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_15.png"
+   }
+  ],
+  [
+   {
+    "id": 205,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_10.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 4,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_04.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_04.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 821,
+    "name": "Exhausted",
+    "variant": 14,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/821_Exhausted/Exhausted_14.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_00.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_00.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 11,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_11.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 14,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_14.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_13.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_06.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_15.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_01.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_06.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_10.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_10.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_03.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_03.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_12.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_12.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_02.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 296,
+    "name": "Jam Jars",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/296_Jam_Jars/Jam_Jars_15.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_06.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_13.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_14.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_02.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_14.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_05.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_10.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_05.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_06.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_10.png"
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_07.png"
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_11.png"
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_04.png"
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_00.png"
+   },
+   {
+    "id": 240,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_00.png"
+   },
+   {
+    "id": 241,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 174,
+  "collectors": [
+   {
+    "category": 13,
+    "name": "Jewelry",
+    "need": 9
+   },
+   {
+    "category": 195,
+    "name": "Babies",
+    "need": 5
+   },
+   {
+    "category": 476,
+    "name": "Pigs",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

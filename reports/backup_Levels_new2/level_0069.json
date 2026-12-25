@@ -1,0 +1,1153 @@
+{
+ "order": 69,
+ "stage_id": 69,
+ "content_id": 10216,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_05.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_02.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 67,
+    "name": "Raincoat",
+    "need": 7,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_12.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_12.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_09.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_07.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1172,
+    "name": "Angels",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_07.png",
+    "extra": 1
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_13.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_05.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1235,
+    "name": "Money",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_09.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_13.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_05.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_06.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_09.png",
+    "extra": 3
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_05.png",
+    "extra": 1
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_12.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_14.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_08.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_07.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_12.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_02.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_01.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_12.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_14.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_01.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_03.png",
+    "extra": 1
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_13.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_14.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_08.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_08.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_12.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_10.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 26,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_26.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_03.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_07.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 24,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_07.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_11.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_10.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_04.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_07.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_11.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_10.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_14.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_02.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_05.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_13.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 16,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_16.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_15.png",
+    "extra": 1
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_01.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_04.png",
+    "extra": 3
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_07.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_04.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_02.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_01.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_02.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 129,
+    "name": "Broken",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_01.png",
+    "extra": 1
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 291,
+    "name": "Aliens",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_01.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 845,
+    "name": "Drinker",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_01.png",
+    "extra": 3
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 732,
+    "name": "Spotboys",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_01.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 910,
+    "name": "Striped Animals",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_02.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 611,
+    "name": "Keychain",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_01.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 620,
+    "name": "Orcs",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_01.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 934,
+    "name": "Manuscript",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_01.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 310,
+    "name": "Cold Drinks",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_14.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_11.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 30,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_30.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_14.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_05.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_01.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_08.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_10.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_13.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_08.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_08.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_12.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_12.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 20,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_20.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_14.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_03.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_11.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_11.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_15.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_14.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_15.png",
+    "extra": 0
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_05.png",
+    "extra": 0
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_04.png",
+    "extra": 0
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_04.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_15.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_10.png",
+    "extra": 3
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_11.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_14.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_06.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_04.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_13.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_09.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_03.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_02.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_01.png",
+    "extra": 3
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_15.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 22,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_22.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_06.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_08.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 90,
+  "collectors": [
+   {
+    "category": 1172,
+    "name": "Angels",
+    "need": 6
+   },
+   {
+    "category": 1235,
+    "name": "Money",
+    "need": 9
+   },
+   {
+    "category": 67,
+    "name": "Raincoat",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 13,
+  "collector_balanced": true
+ }
+}

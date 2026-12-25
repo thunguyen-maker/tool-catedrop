@@ -1,0 +1,1153 @@
+{
+ "order": 137,
+ "stage_id": 137,
+ "content_id": 137,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_09.png",
+    "extra": 8
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_01.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 992,
+    "name": "Hand Stand",
+    "need": 7,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_01.png",
+    "extra": 4
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_08.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_07.png",
+    "extra": 3
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_15.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_01.png",
+    "extra": 8
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 788,
+    "name": "Hippo",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_01.png",
+    "extra": 3
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_14.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 277,
+    "name": "School",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/277_School/School_08.png",
+    "extra": 11
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 82,
+    "name": "Snowman",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_13.png",
+    "extra": 4
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_11.png",
+    "extra": 4
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_13.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_06.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_11.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_06.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_12.png",
+    "extra": 8
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_14.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_11.png",
+    "extra": 3
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_12.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_01.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_12.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 277,
+    "name": "School",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/277_School/School_07.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 277,
+    "name": "School",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/277_School/School_14.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_03.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_02.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_07.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1520,
+    "name": "Cats With Sunglasses",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1520_Cats_With_Sunglasses/Cats_With_Sunglasses_08.png",
+    "extra": 9
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_06.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_04.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_12.png",
+    "extra": 3
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_07.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_02.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_04.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_02.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_11.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 24,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_08.png",
+    "extra": 3
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_03.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_02.png",
+    "extra": 11
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_14.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_11.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_02.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_11.png",
+    "extra": 3
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_13.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_05.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_11.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_10.png",
+    "extra": 4
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_06.png",
+    "extra": 4
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_12.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_03.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_12.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_02.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1520,
+    "name": "Cats With Sunglasses",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1520_Cats_With_Sunglasses/Cats_With_Sunglasses_02.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_05.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_13.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 1000,
+    "name": "Circus",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_01.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 277,
+    "name": "School",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/277_School/School_01.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 645,
+    "name": "Robbers",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_01.png",
+    "extra": 3
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_01.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1520,
+    "name": "Cats With Sunglasses",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1520_Cats_With_Sunglasses/Cats_With_Sunglasses_02.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 285,
+    "name": "Green Clothes",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_01.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 824,
+    "name": "Horned",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_01.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 414,
+    "name": "Lamps",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_01.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 159,
+    "name": "Hot Drinks",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 70,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_06.png",
+    "extra": 5
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_09.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_02.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_13.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 277,
+    "name": "School",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/277_School/School_01.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1520,
+    "name": "Cats With Sunglasses",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1520_Cats_With_Sunglasses/Cats_With_Sunglasses_03.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1520,
+    "name": "Cats With Sunglasses",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1520_Cats_With_Sunglasses/Cats_With_Sunglasses_05.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_10.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1520,
+    "name": "Cats With Sunglasses",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1520_Cats_With_Sunglasses/Cats_With_Sunglasses_09.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_02.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_06.png",
+    "extra": 3
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_03.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_13.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_10.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_08.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1520,
+    "name": "Cats With Sunglasses",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1520_Cats_With_Sunglasses/Cats_With_Sunglasses_13.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_06.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_13.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_13.png",
+    "extra": 9
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_03.png",
+    "extra": 11
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1520,
+    "name": "Cats With Sunglasses",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1520_Cats_With_Sunglasses/Cats_With_Sunglasses_10.png",
+    "extra": 0
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_07.png",
+    "extra": 0
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_01.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 277,
+    "name": "School",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/277_School/School_04.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 277,
+    "name": "School",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/277_School/School_09.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_13.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_12.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_11.png",
+    "extra": 4
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_10.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_10.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_09.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1520,
+    "name": "Cats With Sunglasses",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1520_Cats_With_Sunglasses/Cats_With_Sunglasses_12.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_01.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_14.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_15.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_14.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_08.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_05.png",
+    "extra": 7
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 90,
+  "collectors": [
+   {
+    "category": 82,
+    "name": "Snowman",
+    "need": 6
+   },
+   {
+    "category": 788,
+    "name": "Hippo",
+    "need": 9
+   },
+   {
+    "category": 992,
+    "name": "Hand Stand",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 13,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1603 @@
+{
+ "order": 150,
+ "stage_id": 150,
+ "content_id": 340150,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_15.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_09.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 890,
+    "name": "Crowns",
+    "need": 8,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_00.png",
+    "extra": 1
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_05.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_03.png",
+    "extra": 2
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 5,
+    "name": "Chess",
+    "need": 10,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_00.png",
+    "extra": 4
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 411,
+    "name": "Slides",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/411_Slides/Slides_10.png",
+    "extra": 2
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "need": 8,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_00.png",
+    "extra": 2
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_13.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_15.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_03.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_01.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_11.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_05.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_00.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_12.png",
+    "extra": 6
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_03.png",
+    "extra": 6
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_10.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_10.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_06.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_13.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 411,
+    "name": "Slides",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/411_Slides/Slides_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 411,
+    "name": "Slides",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/411_Slides/Slides_11.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_10.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 411,
+    "name": "Slides",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/411_Slides/Slides_07.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_14.png",
+    "extra": 4
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_12.png",
+    "extra": 6
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_04.png",
+    "extra": 2
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_06.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_15.png",
+    "extra": 1
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 0,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_00.png",
+    "extra": 9
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_02.png",
+    "extra": 4
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_06.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 0,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_00.png",
+    "extra": 12
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_14.png"
+   }
+  ],
+  [
+   {
+    "id": 39,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_08.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_15.png",
+    "extra": 10
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_15.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 411,
+    "name": "Slides",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/411_Slides/Slides_12.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_07.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_01.png",
+    "extra": 4
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_07.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_06.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_01.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_01.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_03.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_07.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_02.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_00.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_12.png",
+    "extra": 8
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_05.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_05.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_06.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_10.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_07.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_04.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_04.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_15.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_14.png",
+    "extra": 12
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_12.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_06.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_03.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_11.png",
+    "extra": 9
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_08.png",
+    "extra": 12
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_10.png",
+    "extra": 2
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_03.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_05.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_04.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_01.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_01.png",
+    "extra": 11
+   }
+  ],
+  [
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 153,
+    "name": "Aquatic",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_01.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 492,
+    "name": "Snowmen",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 497,
+    "name": "White Horses",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 411,
+    "name": "Slides",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/411_Slides/Slides_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 531,
+    "name": "Game Controller",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_01.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 1176,
+    "name": "Green Fruits",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 850,
+    "name": "Judge",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_00.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_00.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 327,
+    "name": "Retro Items",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_00.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 997,
+    "name": "Zombie Chef",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_00.png"
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 1022,
+    "name": "Tasters",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_00.png"
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 100,
+    "name": "Redheads",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_00.png"
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 4,
+    "name": "Jacket",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_00.png"
+   }
+  ],
+  [
+   {
+    "id": 115,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_01.png",
+    "extra": 7
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_15.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_05.png",
+    "extra": 4
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_08.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_00.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_10.png",
+    "extra": 4
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_01.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_12.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_00.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_01.png",
+    "extra": 1
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_06.png",
+    "extra": 2
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_05.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_02.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_13.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_02.png",
+    "extra": 3
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 411,
+    "name": "Slides",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/411_Slides/Slides_02.png",
+    "extra": 4
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_04.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_04.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_02.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_03.png",
+    "extra": 4
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_02.png",
+    "extra": 11
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_11.png",
+    "extra": 9
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_11.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_13.png",
+    "extra": 2
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_00.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_05.png",
+    "extra": 2
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_06.png",
+    "extra": 4
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_15.png",
+    "extra": 9
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_05.png",
+    "extra": 9
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_11.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_09.png"
+   }
+  ],
+  [
+   {
+    "id": 153,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_03.png",
+    "extra": 9
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_13.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_09.png",
+    "extra": 1
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_07.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_11.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 411,
+    "name": "Slides",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/411_Slides/Slides_08.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_04.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_13.png",
+    "extra": 1
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_11.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_08.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_02.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_01.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_05.png",
+    "extra": 1
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_08.png",
+    "extra": 4
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_06.png",
+    "extra": 2
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_01.png",
+    "extra": 9
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_10.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_14.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_10.png",
+    "extra": 2
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_13.png",
+    "extra": 1
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_09.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_03.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_14.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_10.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_05.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_00.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_00.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_10.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_03.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_08.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_02.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_12.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_11.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 100,
+    "name": "Redheads",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/100_Redheads/Redheads_09.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_08.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 147,
+  "collectors": [
+   {
+    "category": 890,
+    "name": "Crowns",
+    "need": 8
+   },
+   {
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "need": 8
+   },
+   {
+    "category": 5,
+    "name": "Chess",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

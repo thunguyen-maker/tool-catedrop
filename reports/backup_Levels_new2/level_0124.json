@@ -1,0 +1,1654 @@
+{
+ "order": 124,
+ "stage_id": 124,
+ "content_id": 340124,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_11.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 737,
+    "name": "Marching Band",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 2,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_01.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_12.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1031,
+    "name": "Lips",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_04.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 9,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_06.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 14,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_14.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_14.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_10.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_05.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_03.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_11.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_07.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_05.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_01.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_04.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_09.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_04.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_02.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_04.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_01.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_14.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_07.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_01.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_02.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_08.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_04.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_10.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_11.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_13.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_02.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_01.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_08.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_09.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_10.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_06.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_15.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_14.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_14.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_12.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_07.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_07.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 11,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_11.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_04.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_06.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_08.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_15.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_03.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_15.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_10.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_01.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_03.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_12.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_11.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_07.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 13,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_13.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_09.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_05.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_14.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_02.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_13.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 265,
+    "name": "Fastfood",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_01.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 562,
+    "name": "Robots",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_01.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 728,
+    "name": "Antlered",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_01.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 583,
+    "name": "Graduation",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_01.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 725,
+    "name": "Kite",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_01.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_01.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_03.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 129,
+    "name": "Broken",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_01.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 839,
+    "name": "Truck",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_03.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1018,
+    "name": "Joker",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_01.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 1114,
+    "name": "Shellfish",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_01.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 969,
+    "name": "Construction Worker",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_01.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_03.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_08.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_14.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_01.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 2,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_02.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_15.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_04.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_04.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_14.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_03.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_06.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_14.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_05.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_10.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_09.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_04.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_06.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_13.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_02.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_03.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_12.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_11.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_13.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 12,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_12.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_07.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 13,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_13.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 4,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_04.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_13.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_09.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_03.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_09.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_07.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_07.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_03.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_03.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_06.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_04.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 5,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_05.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_13.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_04.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_09.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_11.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_05.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_10.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_03.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_10.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_07.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_14.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_08.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_10.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_08.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_13.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_01.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_12.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_11.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_10.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_08.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_04.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 140,
+  "collectors": [
+   {
+    "category": 1031,
+    "name": "Lips",
+    "need": 8
+   },
+   {
+    "category": 737,
+    "name": "Marching Band",
+    "need": 12
+   },
+   {
+    "category": 388,
+    "name": "Hats And Glasses",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

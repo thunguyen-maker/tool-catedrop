@@ -1,0 +1,983 @@
+{
+ "order": 128,
+ "stage_id": 128,
+ "content_id": 340128,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_12.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_03.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1301,
+    "name": "Sports Players",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_14.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_02.png",
+    "extra": 4
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_06.png",
+    "extra": 2
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_12.png",
+    "extra": 3
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_02.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_06.png",
+    "extra": 5
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_02.png",
+    "extra": 4
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 994,
+    "name": "Junk Food",
+    "need": 4,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_01.png",
+    "extra": 4
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_04.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_14.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_05.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_09.png",
+    "extra": 4
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_13.png",
+    "extra": 12
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 445,
+    "name": "Shopping Carts",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_02.png",
+    "extra": 9
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_03.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 445,
+    "name": "Shopping Carts",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_13.png",
+    "extra": 5
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_15.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_07.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_04.png",
+    "extra": 11
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_15.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_03.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_03.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_02.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_06.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_05.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_09.png",
+    "extra": 8
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 420,
+    "name": "Green-skinned Characters",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/420_Green_skinned_Characters/Green_skinned_Characters_11.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_06.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_06.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_14.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_04.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 420,
+    "name": "Green-skinned Characters",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/420_Green_skinned_Characters/Green_skinned_Characters_04.png",
+    "extra": 4
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_13.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 487,
+    "name": "Fire And Water Icons",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/487_Fire_And_Water_Icons/Fire_And_Water_Icons_07.png",
+    "extra": 9
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_15.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_08.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_01.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_03.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_13.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_03.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 487,
+    "name": "Fire And Water Icons",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/487_Fire_And_Water_Icons/Fire_And_Water_Icons_01.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_06.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 33,
+    "type": "collector",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_01.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "collector",
+    "category": 445,
+    "name": "Shopping Carts",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_02.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "collector",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_01.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "collector",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_01.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "collector",
+    "category": 858,
+    "name": "Coughing",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_01.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "collector",
+    "category": 1096,
+    "name": "Construction",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_02.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "collector",
+    "category": 324,
+    "name": "Magic Tools",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_03.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "collector",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_02.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "collector",
+    "category": 487,
+    "name": "Fire And Water Icons",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/487_Fire_And_Water_Icons/Fire_And_Water_Icons_01.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "collector",
+    "category": 123,
+    "name": "Camera Crew",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_03.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "collector",
+    "category": 420,
+    "name": "Green-skinned Characters",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/420_Green_skinned_Characters/Green_skinned_Characters_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_03.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 445,
+    "name": "Shopping Carts",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_07.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_01.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_10.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_02.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_11.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_10.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 445,
+    "name": "Shopping Carts",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_04.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 17,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_17.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_10.png",
+    "extra": 4
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_08.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_10.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_11.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 420,
+    "name": "Green-skinned Characters",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/420_Green_skinned_Characters/Green_skinned_Characters_01.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_05.png",
+    "extra": 8
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 487,
+    "name": "Fire And Water Icons",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/487_Fire_And_Water_Icons/Fire_And_Water_Icons_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 65,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_04.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_07.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_01.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_12.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_07.png",
+    "extra": 4
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_13.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_09.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 487,
+    "name": "Fire And Water Icons",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/487_Fire_And_Water_Icons/Fire_And_Water_Icons_13.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 487,
+    "name": "Fire And Water Icons",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/487_Fire_And_Water_Icons/Fire_And_Water_Icons_02.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_13.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 487,
+    "name": "Fire And Water Icons",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/487_Fire_And_Water_Icons/Fire_And_Water_Icons_12.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_06.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_08.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1240,
+    "name": "Bowtie Wearers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1240_Bowtie_Wearers/Bowtie_Wearers_11.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 420,
+    "name": "Green-skinned Characters",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/420_Green_skinned_Characters/Green_skinned_Characters_13.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 420,
+    "name": "Green-skinned Characters",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/420_Green_skinned_Characters/Green_skinned_Characters_12.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 73,
+  "collectors": [
+   {
+    "category": 994,
+    "name": "Junk Food",
+    "need": 4
+   },
+   {
+    "category": 1119,
+    "name": "Tarot Cards",
+    "need": 6
+   },
+   {
+    "category": 1301,
+    "name": "Sports Players",
+    "need": 5
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

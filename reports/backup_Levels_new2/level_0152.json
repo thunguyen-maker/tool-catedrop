@@ -1,0 +1,1743 @@
+{
+ "order": 152,
+ "stage_id": 152,
+ "content_id": 340152,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_05.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_05.png",
+    "extra": 6
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 418,
+    "name": "Holed Items",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_05.png",
+    "extra": 8
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_12.png",
+    "extra": 9
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_05.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_08.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 40,
+    "name": "Yoga",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_06.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_14.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_06.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_04.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 924,
+    "name": "Star Maps",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_12.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_05.png",
+    "extra": 9
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/293_Church/Church_14.png",
+    "extra": 8
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_03.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_09.png",
+    "extra": 9
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_12.png",
+    "extra": 11
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_02.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_05.png",
+    "extra": 11
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_03.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_12.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_13.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_12.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_13.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_14.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_04.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_01.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_01.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_07.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_08.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_04.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_13.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_12.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_15.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_05.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_12.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_05.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_02.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_09.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_12.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_09.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_09.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_09.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_06.png",
+    "extra": 5
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_06.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_12.png",
+    "extra": 5
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_08.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_09.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_10.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 39,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_09.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_07.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_13.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_02.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_10.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_14.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_06.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_10.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_07.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_04.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_14.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_07.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_11.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_13.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_08.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_02.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_04.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_03.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_06.png",
+    "extra": 3
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_07.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_01.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_02.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_06.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_03.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_06.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_08.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_03.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_06.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_14.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_13.png",
+    "extra": 0
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_10.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_03.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_14.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_13.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_07.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_10.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_14.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 375,
+    "name": "Painters",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_01.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 21,
+    "name": "Poisonous",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_01.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 465,
+    "name": "Nail Polish",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_01.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 1097,
+    "name": "North Africa",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_01.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 293,
+    "name": "Church",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_01.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_01.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 333,
+    "name": "Detective",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_01.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 6,
+    "name": "Drinks",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 710,
+    "name": "Paparazzi",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_01.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 3,
+    "name": "Zombie",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_01.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 191,
+    "name": "Animals",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 560,
+    "name": "Armored Men",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 115,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_11.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_01.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_01.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_05.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_08.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_11.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_03.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_06.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_01.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_13.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_08.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_03.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_08.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_07.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_15.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_14.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_02.png",
+    "extra": 0
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_03.png",
+    "extra": 0
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_04.png",
+    "extra": 0
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_12.png",
+    "extra": 0
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_12.png",
+    "extra": 0
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_04.png",
+    "extra": 0
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_07.png",
+    "extra": 10
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_14.png",
+    "extra": 3
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_04.png",
+    "extra": 0
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_04.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_04.png",
+    "extra": 0
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_11.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_01.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_04.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_04.png",
+    "extra": 0
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 153,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_01.png",
+    "extra": 0
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_15.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_04.png",
+    "extra": 0
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_15.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_11.png",
+    "extra": 3
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_01.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_08.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_15.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_07.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_05.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_05.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_05.png",
+    "extra": 2
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_06.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_03.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_11.png",
+    "extra": 0
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1003,
+    "name": "Tea Lovers",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1003_Tea_Lovers/Tea_Lovers_09.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_01.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_08.png",
+    "extra": 0
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_06.png",
+    "extra": 0
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/293_Church/Church_12.png",
+    "extra": 2
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_08.png",
+    "extra": 4
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_11.png",
+    "extra": 0
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 333,
+    "name": "Detective",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/333_Detective/Detective_15.png",
+    "extra": 0
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_11.png",
+    "extra": 12
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_01.png",
+    "extra": 0
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_04.png",
+    "extra": 0
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_15.png",
+    "extra": 0
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_08.png",
+    "extra": 0
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_01.png",
+    "extra": 0
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_06.png",
+    "extra": 0
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_08.png",
+    "extra": 0
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_15.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 149,
+  "collectors": [
+   {
+    "category": 418,
+    "name": "Holed Items",
+    "need": 10
+   },
+   {
+    "category": 40,
+    "name": "Yoga",
+    "need": 12
+   },
+   {
+    "category": 924,
+    "name": "Star Maps",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

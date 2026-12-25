@@ -1,0 +1,1164 @@
+{
+ "order": 86,
+ "stage_id": 86,
+ "content_id": 10233,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_06.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_13.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 13,
+    "name": "Jewelry",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_13.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_05.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_12.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1248,
+    "name": "Tool Vests Wearers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1248_Tool_Vests_Wearers/Tool_Vests_Wearers_09.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 3,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_03.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1248,
+    "name": "Tool Vests Wearers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1248_Tool_Vests_Wearers/Tool_Vests_Wearers_04.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_15.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_09.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_09.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1248,
+    "name": "Tool Vests Wearers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1248_Tool_Vests_Wearers/Tool_Vests_Wearers_01.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_09.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_06.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_13.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 11,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_11.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_03.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_02.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_02.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_01.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_02.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_14.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_06.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_11.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_15.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_12.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_14.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_14.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_02.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_10.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_01.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_05.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_02.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1464,
+    "name": "Movie Set",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_01.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 630,
+    "name": "Flower Crowns",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 206,
+    "name": "Pirates",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1248,
+    "name": "Tool Vests Wearers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1248_Tool_Vests_Wearers/Tool_Vests_Wearers_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 570,
+    "name": "Space ships",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 419,
+    "name": "Glass Items",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 992,
+    "name": "Hand Stand",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_02.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1375,
+    "name": "Device Users",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 357,
+    "name": "Groceries",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 182,
+    "name": "Shield",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_01.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_11.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_05.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_07.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_01.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_10.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 10,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_10.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_07.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_09.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_04.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_09.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_02.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_08.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_08.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_04.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_01.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_09.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_08.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_05.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_02.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_04.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 2,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_02.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1248,
+    "name": "Tool Vests Wearers",
+    "variant": 14,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1248_Tool_Vests_Wearers/Tool_Vests_Wearers_14.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_05.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_03.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_01.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_11.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_03.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_11.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_06.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_02.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_01.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_08.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_01.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_05.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_15.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1248,
+    "name": "Tool Vests Wearers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1248_Tool_Vests_Wearers/Tool_Vests_Wearers_06.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1248,
+    "name": "Tool Vests Wearers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1248_Tool_Vests_Wearers/Tool_Vests_Wearers_02.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_06.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_12.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_08.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_08.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_03.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 91,
+  "collectors": [
+   {
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "need": 8
+   },
+   {
+    "category": 13,
+    "name": "Jewelry",
+    "need": 6
+   },
+   {
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1144 @@
+{
+ "order": 165,
+ "stage_id": 165,
+ "content_id": 165,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 8,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_03.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 713,
+    "name": "Bellhop",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_00.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 10,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_05.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "need": 9,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 9,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 838,
+    "name": "Monster Truck",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_12.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_03.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 2,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_02.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_04.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 592,
+    "name": "Roller Skates",
+    "variant": 14,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/592_Roller_Skates/Roller_Skates_14.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_00.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_03.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_06.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 0,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 592,
+    "name": "Roller Skates",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/592_Roller_Skates/Roller_Skates_06.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 592,
+    "name": "Roller Skates",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/592_Roller_Skates/Roller_Skates_09.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 592,
+    "name": "Roller Skates",
+    "variant": 3,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/592_Roller_Skates/Roller_Skates_03.png"
+   }
+  ],
+  [
+   {
+    "id": 23,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 14,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_14.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_00.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_08.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_13.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_03.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_01.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 10,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_10.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 11,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_11.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 4,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_09.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_10.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_12.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_13.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_07.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_11.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 14,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_14.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_09.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 7,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_07.png"
+   }
+  ],
+  [
+   {
+    "id": 45,
+    "type": "collector",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_00.png"
+   },
+   {
+    "id": 46,
+    "type": "collector",
+    "category": 678,
+    "name": "Slow Animal",
+    "need": 6,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_00.png"
+   },
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 224,
+    "name": "Planets",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_00.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 258,
+    "name": "Red HairClip",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_00.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 592,
+    "name": "Roller Skates",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/592_Roller_Skates/Roller_Skates_02.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 93,
+    "name": "Magician",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 672,
+    "name": "Blindfolded",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 980,
+    "name": "Food Badges",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 889,
+    "name": "Lunch Crew",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 10,
+    "name": "Hoodie",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_08.png"
+   }
+  ],
+  [
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "variant": 12,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_12.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_04.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_02.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_02.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1359,
+    "name": "People With Glasses & Coffee",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1359_People_With_Glasses_and_Coffee/People_With_Glasses_and_Coffee_02.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 15,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_15.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 8,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_08.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 11,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_11.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 13,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_13.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_08.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_10.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_01.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_08.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_09.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_13.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_10.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_02.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 15,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_15.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_02.png"
+   }
+  ],
+  [
+   {
+    "id": 89,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_00.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 11,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_11.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 13,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_13.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_15.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_12.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_15.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_12.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_13.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 9,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_09.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_14.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 592,
+    "name": "Roller Skates",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/592_Roller_Skates/Roller_Skates_08.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_06.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_05.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 2,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_02.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 592,
+    "name": "Roller Skates",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/592_Roller_Skates/Roller_Skates_12.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 8,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_08.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_11.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_00.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_04.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_07.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 89,
+  "collectors": [
+   {
+    "category": 838,
+    "name": "Monster Truck",
+    "need": 6
+   },
+   {
+    "category": 713,
+    "name": "Bellhop",
+    "need": 9
+   },
+   {
+    "category": 189,
+    "name": "People Wearing Hats",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1804 @@
+{
+ "order": 39,
+ "stage_id": 39,
+ "content_id": 10186,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 8,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_08.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 92,
+    "name": "Swimmers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_10.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 449,
+    "name": "Board Games",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_00.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 925,
+    "name": "Maltese",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 7,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_12.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_17.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_06.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 11,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_11.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 13,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_13.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_08.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_03.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_16.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_09.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_08.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_00.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_06.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_03.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_10.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_00.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_13.png"
+   }
+  ],
+  [
+   {
+    "id": 52,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_13.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_05.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_02.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_06.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 13,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_13.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 14,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_14.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_01.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_11.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_10.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_12.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_04.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_09.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_08.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_05.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_09.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 13,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_13.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_00.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_09.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_02.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_12.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_08.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_14.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_05.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_03.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_05.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_02.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_07.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_01.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_11.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_14.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 939,
+    "name": "Marine",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/939_Marine/Marine_03.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_00.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_12.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 939,
+    "name": "Marine",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/939_Marine/Marine_02.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_04.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_04.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 939,
+    "name": "Marine",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/939_Marine/Marine_08.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_05.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_11.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 939,
+    "name": "Marine",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/939_Marine/Marine_13.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 308,
+    "name": "Sports Balls",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_00.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 34,
+    "name": "Cold Foods",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_00.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 372,
+    "name": "Party Hats",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_00.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 946,
+    "name": "Medical",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_01.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_00.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 204,
+    "name": "Wild Animals",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_00.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 155,
+    "name": "Fairy",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_00.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_00.png"
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 802,
+    "name": "Traffic Cop",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_00.png"
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_00.png"
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_00.png"
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 939,
+    "name": "Marine",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/939_Marine/Marine_00.png"
+   }
+  ],
+  [
+   {
+    "id": 154,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_01.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_06.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 4,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_04.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_11.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_03.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_12.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_06.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_05.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_15.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 7,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_07.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_03.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_03.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 15,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_15.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_06.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_02.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_05.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_07.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_04.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_00.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_09.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_15.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 7,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_07.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_04.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_08.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_13.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_02.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_11.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_12.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_06.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_13.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_14.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_06.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_12.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_11.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_03.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_14.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_00.png"
+   }
+  ],
+  [
+   {
+    "id": 205,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_12.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_07.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_07.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_02.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_10.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_01.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_01.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_14.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_11.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_10.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_05.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_02.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_07.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_05.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_03.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 372,
+    "name": "Party Hats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/372_Party_Hats/Party_Hats_07.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_00.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_14.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_08.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_10.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_01.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 946,
+    "name": "Medical",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/946_Medical/Medical_13.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_11.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_15.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_13.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_02.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_08.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_00.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_12.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_09.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_00.png"
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 10,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_10.png"
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_04.png"
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_02.png"
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_05.png"
+   },
+   {
+    "id": 240,
+    "type": "card",
+    "category": 939,
+    "name": "Marine",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/939_Marine/Marine_10.png"
+   },
+   {
+    "id": 241,
+    "type": "card",
+    "category": 939,
+    "name": "Marine",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/939_Marine/Marine_00.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 155,
+  "collectors": [
+   {
+    "category": 92,
+    "name": "Swimmers",
+    "need": 6
+   },
+   {
+    "category": 449,
+    "name": "Board Games",
+    "need": 12
+   },
+   {
+    "category": 925,
+    "name": "Maltese",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

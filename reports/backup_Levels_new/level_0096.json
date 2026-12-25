@@ -1,0 +1,1614 @@
+{
+ "order": 96,
+ "stage_id": 96,
+ "content_id": 40096,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 807,
+    "name": "Breakfast",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/807_Breakfast/Breakfast_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 53,
+    "name": "Heels",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_01.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_07.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "need": 7,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 7,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 807,
+    "name": "Breakfast",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/807_Breakfast/Breakfast_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 3,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 807,
+    "name": "Breakfast",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/807_Breakfast/Breakfast_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 807,
+    "name": "Breakfast",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/807_Breakfast/Breakfast_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 807,
+    "name": "Breakfast",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/807_Breakfast/Breakfast_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 11,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_11.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_15.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 2,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 9,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_09.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 919,
+    "name": "Gold Chain",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/919_Gold_Chain/Gold_Chain_12.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 807,
+    "name": "Breakfast",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/807_Breakfast/Breakfast_12.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 919,
+    "name": "Gold Chain",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/919_Gold_Chain/Gold_Chain_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 6,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 1,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_01.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_10.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 12,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_12.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_14.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 919,
+    "name": "Gold Chain",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/919_Gold_Chain/Gold_Chain_11.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 919,
+    "name": "Gold Chain",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/919_Gold_Chain/Gold_Chain_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_11.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 8,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_09.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_06.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_04.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 0,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_00.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 3,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_03.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_15.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_03.png"
+   }
+  ],
+  [
+   {
+    "id": 35,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_10.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 919,
+    "name": "Gold Chain",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/919_Gold_Chain/Gold_Chain_13.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 8,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_08.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 3,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_03.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_04.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 4,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_04.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_05.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 2,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_02.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 919,
+    "name": "Gold Chain",
+    "variant": 4,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/919_Gold_Chain/Gold_Chain_04.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 9,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_09.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_08.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_11.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_00.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_06.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_00.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_07.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_06.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_04.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_13.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_10.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 7,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_07.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_09.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_08.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_03.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_04.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 0,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_00.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_05.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_14.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_11.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_00.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_12.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_11.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_12.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_10.png"
+   }
+  ],
+  [
+   {
+    "id": 69,
+    "type": "collector",
+    "category": 919,
+    "name": "Gold Chain",
+    "need": 10,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/919_Gold_Chain/Gold_Chain_00.png"
+   },
+   {
+    "id": 70,
+    "type": "collector",
+    "category": 574,
+    "name": "Windmills",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_00.png"
+   },
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_00.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 731,
+    "name": "Puppets",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_01.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_00.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 454,
+    "name": "Billiard Items",
+    "need": 8,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 560,
+    "name": "Armored Men",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 1106,
+    "name": "Government",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 1469,
+    "name": "Mops",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 1555,
+    "name": "Dog Brides",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 1263,
+    "name": "Wheeled",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 998,
+    "name": "Hair Clips",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_00.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "card",
+    "category": 919,
+    "name": "Gold Chain",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/919_Gold_Chain/Gold_Chain_01.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_08.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_06.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_11.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_12.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 9,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_09.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_10.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 8,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_08.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 11,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_11.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_09.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_05.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_00.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_06.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_01.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 13,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_13.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_00.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 11,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_11.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 0,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_00.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_02.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_04.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_14.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_13.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_07.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_01.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_11.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_10.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_06.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_12.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_04.png"
+   }
+  ],
+  [
+   {
+    "id": 137,
+    "type": "card",
+    "category": 807,
+    "name": "Breakfast",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/807_Breakfast/Breakfast_10.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 919,
+    "name": "Gold Chain",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/919_Gold_Chain/Gold_Chain_02.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 919,
+    "name": "Gold Chain",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/919_Gold_Chain/Gold_Chain_08.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_02.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_01.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 807,
+    "name": "Breakfast",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/807_Breakfast/Breakfast_05.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 919,
+    "name": "Gold Chain",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/919_Gold_Chain/Gold_Chain_06.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_09.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_08.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_12.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_15.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_07.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_07.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_10.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 8,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_08.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_04.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_12.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_06.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 560,
+    "name": "Armored Men",
+    "variant": 1,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/560_Armored_Men/Armored_Men_01.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_02.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_15.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 9,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_09.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 13,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_13.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_11.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_05.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 0,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_00.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_10.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_03.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_08.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_07.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_09.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_10.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 1,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_01.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_01.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 136,
+  "collectors": [
+   {
+    "category": 53,
+    "name": "Heels",
+    "need": 10
+   },
+   {
+    "category": 807,
+    "name": "Breakfast",
+    "need": 7
+   },
+   {
+    "category": 1008,
+    "name": "Dark Symbols",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

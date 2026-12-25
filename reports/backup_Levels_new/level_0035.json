@@ -1,0 +1,1916 @@
+{
+ "order": 35,
+ "stage_id": 35,
+ "content_id": 10182,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_14.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1512,
+    "name": "Circus Objects",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_04.png",
+    "extra": 8
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_10.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_13.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_13.png",
+    "extra": 12
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1176,
+    "name": "Green Fruits",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_07.png",
+    "extra": 3
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 11,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_14.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 982,
+    "name": "Mukbang",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_00.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_08.png",
+    "extra": 11
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_02.png",
+    "extra": 11
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_09.png",
+    "extra": 11
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_14.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_02.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_08.png",
+    "extra": 3
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_02.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_03.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_08.png",
+    "extra": 6
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_14.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_13.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_13.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_10.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_05.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1175,
+    "name": "Observation",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1175_Observation/Observation_01.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_02.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_02.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_02.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_00.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_13.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_02.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_03.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_14.png",
+    "extra": 2
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_11.png",
+    "extra": 8
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 164,
+    "name": "Wolf",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/164_Wolf/Wolf_13.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 164,
+    "name": "Wolf",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/164_Wolf/Wolf_01.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_02.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 164,
+    "name": "Wolf",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/164_Wolf/Wolf_05.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_08.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_05.png",
+    "extra": 2
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_03.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_04.png",
+    "extra": 2
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 164,
+    "name": "Wolf",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/164_Wolf/Wolf_04.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_06.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_11.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 164,
+    "name": "Wolf",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/164_Wolf/Wolf_07.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_14.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_04.png"
+   }
+  ],
+  [
+   {
+    "id": 48,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_04.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_03.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_05.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_02.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_15.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_04.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_02.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_06.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_00.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_05.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1175,
+    "name": "Observation",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1175_Observation/Observation_00.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_08.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1175,
+    "name": "Observation",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1175_Observation/Observation_04.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_08.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_09.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_00.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1175,
+    "name": "Observation",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1175_Observation/Observation_03.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_04.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_04.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_13.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_11.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_03.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_07.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_07.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_04.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 212,
+    "name": "Animals",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/212_Animals/Animals_01.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_05.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_10.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_09.png",
+    "extra": 12
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_01.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_06.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_10.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_12.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 16,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_16.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 164,
+    "name": "Wolf",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/164_Wolf/Wolf_03.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_13.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_07.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 164,
+    "name": "Wolf",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/164_Wolf/Wolf_14.png",
+    "extra": 4
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_13.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_07.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_08.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_08.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_14.png"
+   }
+  ],
+  [
+   {
+    "id": 95,
+    "type": "collector",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_01.png"
+   },
+   {
+    "id": 96,
+    "type": "collector",
+    "category": 1096,
+    "name": "Construction",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_00.png"
+   },
+   {
+    "id": 97,
+    "type": "collector",
+    "category": 1222,
+    "name": "Light Weight",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_00.png"
+   },
+   {
+    "id": 98,
+    "type": "collector",
+    "category": 413,
+    "name": "Baby Items",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_00.png"
+   },
+   {
+    "id": 99,
+    "type": "collector",
+    "category": 1103,
+    "name": "Elections",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_00.png"
+   },
+   {
+    "id": 100,
+    "type": "collector",
+    "category": 69,
+    "name": "Music Notes",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_00.png"
+   },
+   {
+    "id": 101,
+    "type": "collector",
+    "category": 1175,
+    "name": "Observation",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1175_Observation/Observation_00.png"
+   },
+   {
+    "id": 102,
+    "type": "collector",
+    "category": 527,
+    "name": "Eye Patch",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_01.png"
+   },
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 903,
+    "name": "Cryptids",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_00.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 617,
+    "name": "Chipmunks",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_01.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 212,
+    "name": "Animals",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/212_Animals/Animals_01.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_01.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 246,
+    "name": "Desert Items",
+    "need": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_00.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 164,
+    "name": "Wolf",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/164_Wolf/Wolf_00.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 1229,
+    "name": "Hatted",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_00.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 21,
+    "name": "Poisonous",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_00.png"
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 540,
+    "name": "Pirates",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_01.png"
+   }
+  ],
+  [
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_10.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_09.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_10.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_10.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_14.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_06.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_12.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_05.png",
+    "extra": 11
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_03.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_03.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_07.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_13.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1175,
+    "name": "Observation",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1175_Observation/Observation_13.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_09.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1175,
+    "name": "Observation",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1175_Observation/Observation_10.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_06.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_07.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1175,
+    "name": "Observation",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1175_Observation/Observation_08.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 212,
+    "name": "Animals",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/212_Animals/Animals_11.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_05.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_01.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_09.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_10.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 212,
+    "name": "Animals",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/212_Animals/Animals_09.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 17,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_17.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_13.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 164,
+    "name": "Wolf",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/164_Wolf/Wolf_02.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_04.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_06.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_15.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_00.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_10.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_09.png",
+    "extra": 12
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_11.png"
+   }
+  ],
+  [
+   {
+    "id": 189,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_05.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_03.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_01.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_06.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_14.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_11.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_05.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_07.png",
+    "extra": 8
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_05.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_09.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_11.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_06.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_03.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_15.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_07.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_12.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_07.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_03.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1175,
+    "name": "Observation",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1175_Observation/Observation_12.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_14.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_09.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_01.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 1175,
+    "name": "Observation",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1175_Observation/Observation_14.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_14.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_15.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_05.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_07.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 212,
+    "name": "Animals",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/212_Animals/Animals_14.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_04.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_03.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_15.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_00.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_14.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 164,
+    "name": "Wolf",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/164_Wolf/Wolf_08.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_05.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_07.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_06.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_13.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_11.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_05.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_15.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_05.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_06.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_01.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 185,
+  "collectors": [
+   {
+    "category": 1176,
+    "name": "Green Fruits",
+    "need": 10
+   },
+   {
+    "category": 982,
+    "name": "Mukbang",
+    "need": 10
+   },
+   {
+    "category": 1512,
+    "name": "Circus Objects",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 20,
+  "collector_balanced": true
+ }
+}

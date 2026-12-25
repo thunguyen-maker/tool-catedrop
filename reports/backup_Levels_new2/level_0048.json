@@ -1,0 +1,1604 @@
+{
+ "order": 48,
+ "stage_id": 48,
+ "content_id": 10195,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_13.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_09.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1094,
+    "name": "Social Media",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_15.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_02.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_10.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_11.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_14.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 11,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_11.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 8,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_14.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_08.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 4,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_04.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_15.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_07.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_12.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_14.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 3,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 7,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_02.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_05.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_01.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_07.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_13.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_04.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_02.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 14,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_14.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_04.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 7,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_07.png"
+   }
+  ],
+  [
+   {
+    "id": 62,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_12.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_06.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 5,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_05.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_03.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 12,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_12.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_11.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_02.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_05.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_02.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 12,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_12.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_08.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_09.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_10.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 15,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_15.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_07.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_03.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_12.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 7,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_07.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_05.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_02.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_09.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_04.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_08.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_12.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_05.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_08.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_05.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_08.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_09.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_12.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 12,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_12.png"
+   }
+  ],
+  [
+   {
+    "id": 123,
+    "type": "collector",
+    "category": 553,
+    "name": "Green Skin",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_01.png"
+   },
+   {
+    "id": 124,
+    "type": "collector",
+    "category": 540,
+    "name": "Pirates",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_01.png"
+   },
+   {
+    "id": 125,
+    "type": "collector",
+    "category": 34,
+    "name": "Cold Foods",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_01.png"
+   },
+   {
+    "id": 126,
+    "type": "collector",
+    "category": 952,
+    "name": "Tunnels",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_01.png"
+   },
+   {
+    "id": 127,
+    "type": "collector",
+    "category": 1078,
+    "name": "Pig Injured",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_02.png"
+   },
+   {
+    "id": 128,
+    "type": "collector",
+    "category": 1190,
+    "name": "Measuring Item",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_01.png"
+   },
+   {
+    "id": 129,
+    "type": "collector",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_01.png"
+   },
+   {
+    "id": 130,
+    "type": "collector",
+    "category": 127,
+    "name": "Wild Cats",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_01.png"
+   },
+   {
+    "id": 131,
+    "type": "collector",
+    "category": 71,
+    "name": "Detectives",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_01.png"
+   },
+   {
+    "id": 132,
+    "type": "collector",
+    "category": 1378,
+    "name": "Package Labels",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_01.png"
+   },
+   {
+    "id": 133,
+    "type": "collector",
+    "category": 1161,
+    "name": "Glasses",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_01.png"
+   },
+   {
+    "id": 134,
+    "type": "collector",
+    "category": 248,
+    "name": "Luxury Transport",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_01.png"
+   }
+  ],
+  [
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_06.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_14.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_11.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_05.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_02.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 5,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_05.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_02.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_08.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_10.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 14,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_14.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_03.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_06.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_11.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_05.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_08.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_06.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_11.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_13.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_04.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_02.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_02.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_03.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_10.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_09.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_05.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_06.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_06.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_09.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_10.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_03.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_03.png"
+   }
+  ],
+  [
+   {
+    "id": 245,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_13.png"
+   },
+   {
+    "id": 246,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_09.png"
+   },
+   {
+    "id": 247,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_03.png"
+   },
+   {
+    "id": 248,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 1,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_01.png"
+   },
+   {
+    "id": 249,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_10.png"
+   },
+   {
+    "id": 250,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_04.png"
+   },
+   {
+    "id": 251,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_04.png"
+   },
+   {
+    "id": 252,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_13.png"
+   },
+   {
+    "id": 253,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_10.png"
+   },
+   {
+    "id": 254,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_09.png"
+   },
+   {
+    "id": 255,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_13.png"
+   },
+   {
+    "id": 256,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_14.png"
+   },
+   {
+    "id": 257,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_03.png"
+   },
+   {
+    "id": 258,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_01.png"
+   },
+   {
+    "id": 259,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_12.png"
+   },
+   {
+    "id": 260,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 6,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_06.png"
+   },
+   {
+    "id": 261,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_03.png"
+   },
+   {
+    "id": 262,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 3,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_03.png"
+   },
+   {
+    "id": 263,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_09.png"
+   },
+   {
+    "id": 264,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_13.png"
+   },
+   {
+    "id": 265,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_10.png"
+   },
+   {
+    "id": 266,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_06.png"
+   },
+   {
+    "id": 267,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_10.png"
+   },
+   {
+    "id": 268,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_06.png"
+   },
+   {
+    "id": 269,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_02.png"
+   },
+   {
+    "id": 270,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_12.png"
+   },
+   {
+    "id": 271,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_10.png"
+   },
+   {
+    "id": 272,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_10.png"
+   },
+   {
+    "id": 273,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_14.png"
+   },
+   {
+    "id": 274,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 135,
+  "collectors": [
+   {
+    "category": 1070,
+    "name": "Person With A Beard",
+    "need": 8
+   },
+   {
+    "category": 499,
+    "name": "Singing Strawberries",
+    "need": 11
+   },
+   {
+    "category": 1094,
+    "name": "Social Media",
+    "need": 12
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

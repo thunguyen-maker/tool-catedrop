@@ -1,0 +1,1244 @@
+{
+ "order": 65,
+ "stage_id": 65,
+ "content_id": 10212,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_00.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1205,
+    "name": "Sour",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1205_Sour/Sour_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1205,
+    "name": "Sour",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1205_Sour/Sour_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "variant": 7,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_07.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1054,
+    "name": "Curly",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_15.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1205,
+    "name": "Sour",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1205_Sour/Sour_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 12,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_12.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1205,
+    "name": "Sour",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1205_Sour/Sour_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_02.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1205,
+    "name": "Sour",
+    "variant": 15,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1205_Sour/Sour_15.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_08.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_03.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_08.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_09.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_04.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_03.png"
+   }
+  ],
+  [
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1004,
+    "name": "Sporo phyte",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1004_Sporo_phyte/Sporo_phyte_04.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_10.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 9,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_09.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 16,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_16.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_14.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_14.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_01.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_00.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 7,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_07.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_05.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_00.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_13.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_06.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_01.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1004,
+    "name": "Sporo phyte",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1004_Sporo_phyte/Sporo_phyte_06.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1004,
+    "name": "Sporo phyte",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1004_Sporo_phyte/Sporo_phyte_03.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_02.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1004,
+    "name": "Sporo phyte",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1004_Sporo_phyte/Sporo_phyte_00.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_05.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_15.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_02.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_16.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_15.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_09.png"
+   }
+  ],
+  [
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1046,
+    "name": "Tree House",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 302,
+    "name": "Belts",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1214,
+    "name": "Noodles",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 611,
+    "name": "Keychain",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1004,
+    "name": "Sporo phyte",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1004_Sporo_phyte/Sporo_phyte_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 1095,
+    "name": "Sea Predators",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_00.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_00.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 224,
+    "name": "Planets",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_00.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 352,
+    "name": "Birthday Party",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_00.png"
+   }
+  ],
+  [
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1205,
+    "name": "Sour",
+    "variant": 1,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1205_Sour/Sour_01.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_05.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_12.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_11.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_06.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_09.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_04.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_03.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 12,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_12.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_01.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_06.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_10.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 13,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_13.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 7,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_07.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 3,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_03.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_10.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_11.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_00.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_01.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_02.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_14.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_03.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 11,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_11.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_05.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_01.png"
+   }
+  ],
+  [
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_10.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_13.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_09.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_03.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1004,
+    "name": "Sporo phyte",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1004_Sporo_phyte/Sporo_phyte_01.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1205,
+    "name": "Sour",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1205_Sour/Sour_02.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_14.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_06.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_00.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_05.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 12,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_12.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_03.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_00.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_04.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1004,
+    "name": "Sporo phyte",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1004_Sporo_phyte/Sporo_phyte_02.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 5,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_05.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 224,
+    "name": "Planets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/224_Planets/Planets_08.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 6,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_06.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_02.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_07.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 99,
+  "collectors": [
+   {
+    "category": 1054,
+    "name": "Curly",
+    "need": 6
+   },
+   {
+    "category": 1205,
+    "name": "Sour",
+    "need": 6
+   },
+   {
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 12,
+  "collector_balanced": true
+ }
+}

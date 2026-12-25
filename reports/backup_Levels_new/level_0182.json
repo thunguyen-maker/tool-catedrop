@@ -1,0 +1,2164 @@
+{
+ "order": 182,
+ "stage_id": 182,
+ "content_id": 340182,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 835,
+    "name": "Melting",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/835_Melting/Melting_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 4,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 204,
+    "name": "Wild Animals",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 6,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_07.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 835,
+    "name": "Melting",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/835_Melting/Melting_12.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 6,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_06.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 50,
+    "name": "Measure Tools",
+    "need": 6,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 835,
+    "name": "Melting",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/835_Melting/Melting_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_10.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 835,
+    "name": "Melting",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/835_Melting/Melting_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 2,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 835,
+    "name": "Melting",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/835_Melting/Melting_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 2,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 16,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_16.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 835,
+    "name": "Melting",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/835_Melting/Melting_11.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 835,
+    "name": "Melting",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/835_Melting/Melting_10.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 835,
+    "name": "Melting",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/835_Melting/Melting_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 835,
+    "name": "Melting",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/835_Melting/Melting_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_08.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 835,
+    "name": "Melting",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/835_Melting/Melting_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 835,
+    "name": "Melting",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/835_Melting/Melting_07.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_14.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 5,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_05.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_00.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_00.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_15.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_00.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_03.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_02.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_11.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_17.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 8,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_08.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_09.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_15.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_12.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_03.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_14.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 779,
+    "name": "Birthday",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/779_Birthday/Birthday_11.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 779,
+    "name": "Birthday",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/779_Birthday/Birthday_09.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 779,
+    "name": "Birthday",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/779_Birthday/Birthday_03.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_02.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_09.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_02.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_07.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 9,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_09.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 0,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_00.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_05.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 12,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_12.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_06.png"
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_03.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_15.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_02.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_01.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_04.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_03.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_12.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_07.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_06.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 779,
+    "name": "Birthday",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/779_Birthday/Birthday_12.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_13.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_01.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_13.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_01.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_00.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 779,
+    "name": "Birthday",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/779_Birthday/Birthday_10.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_00.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_03.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_04.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_11.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_11.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_07.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_12.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_03.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_06.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 7,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_07.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_12.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_04.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_06.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_02.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_04.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_03.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_06.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_05.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_08.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_02.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_15.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_03.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_03.png"
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "collector",
+    "category": 1050,
+    "name": "Black White",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_00.png"
+   },
+   {
+    "id": 94,
+    "type": "collector",
+    "category": 178,
+    "name": "Gumball",
+    "need": 10,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_00.png"
+   },
+   {
+    "id": 95,
+    "type": "collector",
+    "category": 885,
+    "name": "Sheriff",
+    "need": 6,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_00.png"
+   },
+   {
+    "id": 96,
+    "type": "collector",
+    "category": 681,
+    "name": "Fossorial",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_00.png"
+   },
+   {
+    "id": 97,
+    "type": "collector",
+    "category": 483,
+    "name": "Party Drinks",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_00.png"
+   },
+   {
+    "id": 98,
+    "type": "collector",
+    "category": 331,
+    "name": "Curly Hair",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_00.png"
+   },
+   {
+    "id": 99,
+    "type": "collector",
+    "category": 243,
+    "name": "Pink Tops",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_00.png"
+   },
+   {
+    "id": 100,
+    "type": "collector",
+    "category": 1142,
+    "name": "Curtains",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_00.png"
+   },
+   {
+    "id": 101,
+    "type": "collector",
+    "category": 779,
+    "name": "Birthday",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/779_Birthday/Birthday_00.png"
+   },
+   {
+    "id": 102,
+    "type": "collector",
+    "category": 1378,
+    "name": "Package Labels",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_00.png"
+   },
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 699,
+    "name": "Graffiti",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_00.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 538,
+    "name": "Zombies",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_00.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 502,
+    "name": "Green Food",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_00.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 88,
+    "name": "Electronics",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_00.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 348,
+    "name": "Skating Gear",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_01.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_00.png"
+   }
+  ],
+  [
+   {
+    "id": 139,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_11.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_11.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_05.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_04.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_03.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_09.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_09.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_14.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_03.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_02.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_13.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_13.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_09.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_12.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_03.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_06.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_05.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_16.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 0,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_00.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_07.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_08.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_14.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_12.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_15.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_04.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_11.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_04.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_07.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_07.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_00.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 779,
+    "name": "Birthday",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/779_Birthday/Birthday_06.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 779,
+    "name": "Birthday",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/779_Birthday/Birthday_00.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_00.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_05.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 1,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_01.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_08.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_04.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_12.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_02.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_08.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_03.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_07.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 10,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_10.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_00.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_04.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_02.png"
+   }
+  ],
+  [
+   {
+    "id": 185,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_04.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_05.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_00.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_08.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_06.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_06.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_03.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_08.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_11.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_13.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_02.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_14.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_09.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 779,
+    "name": "Birthday",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/779_Birthday/Birthday_08.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_06.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 779,
+    "name": "Birthday",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/779_Birthday/Birthday_04.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_05.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_04.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 779,
+    "name": "Birthday",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/779_Birthday/Birthday_14.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_06.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_01.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_08.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_07.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_05.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_15.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_08.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_10.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_13.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_13.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_01.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_02.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_10.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_12.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_14.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 9,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_09.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_09.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 538,
+    "name": "Zombies",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/538_Zombies/Zombies_13.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_13.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_15.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_08.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_07.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_07.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_01.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 191,
+  "collectors": [
+   {
+    "category": 204,
+    "name": "Wild Animals",
+    "need": 10
+   },
+   {
+    "category": 50,
+    "name": "Measure Tools",
+    "need": 6
+   },
+   {
+    "category": 835,
+    "name": "Melting",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 19,
+  "collector_balanced": true
+ }
+}

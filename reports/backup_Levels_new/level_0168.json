@@ -1,0 +1,1106 @@
+{
+ "order": 168,
+ "stage_id": 168,
+ "content_id": 340168,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_08.png",
+    "extra": 4
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_12.png",
+    "extra": 1
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1324,
+    "name": "Rainbow Haired",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1324_Rainbow_Haired/Rainbow_Haired_00.png",
+    "extra": 4
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_06.png",
+    "extra": 1
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_14.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1324,
+    "name": "Rainbow Haired",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1324_Rainbow_Haired/Rainbow_Haired_15.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1324,
+    "name": "Rainbow Haired",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1324_Rainbow_Haired/Rainbow_Haired_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 341,
+    "name": "Camping",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_00.png",
+    "extra": 1
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_07.png",
+    "extra": 4
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_12.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1188,
+    "name": "Elves",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_00.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_04.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 0,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_00.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_11.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "variant": 0,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_00.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_09.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1324,
+    "name": "Rainbow Haired",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1324_Rainbow_Haired/Rainbow_Haired_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_13.png",
+    "extra": 4
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_09.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 211,
+    "name": "Bearded People",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_02.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 209,
+    "name": "Queen",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/209_Queen/Queen_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_07.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_07.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_02.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_10.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_00.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 209,
+    "name": "Queen",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/209_Queen/Queen_03.png"
+   }
+  ],
+  [
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1324,
+    "name": "Rainbow Haired",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1324_Rainbow_Haired/Rainbow_Haired_03.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_11.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_01.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1324,
+    "name": "Rainbow Haired",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1324_Rainbow_Haired/Rainbow_Haired_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_15.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_13.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_03.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_11.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_04.png",
+    "extra": 1
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 209,
+    "name": "Queen",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/209_Queen/Queen_06.png",
+    "extra": 4
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_02.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_06.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_04.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_03.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_10.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 211,
+    "name": "Bearded People",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_08.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_09.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_15.png"
+   }
+  ],
+  [
+   {
+    "id": 45,
+    "type": "collector",
+    "category": 281,
+    "name": "Dragons",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_00.png"
+   },
+   {
+    "id": 46,
+    "type": "collector",
+    "category": 1207,
+    "name": "Bandaged",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_00.png"
+   },
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 692,
+    "name": "Viruses",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_00.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 313,
+    "name": "Dogs",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_00.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "need": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_00.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 211,
+    "name": "Bearded People",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 1337,
+    "name": "People At The Beach",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 209,
+    "name": "Queen",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/209_Queen/Queen_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 916,
+    "name": "Pediatric ian",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 51,
+    "name": "Animal",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_03.png"
+   }
+  ],
+  [
+   {
+    "id": 67,
+    "type": "card",
+    "category": 211,
+    "name": "Bearded People",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_07.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1324,
+    "name": "Rainbow Haired",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1324_Rainbow_Haired/Rainbow_Haired_06.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_08.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_13.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_02.png",
+    "extra": 1
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_12.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_10.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_00.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_01.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_03.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 211,
+    "name": "Bearded People",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_14.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 209,
+    "name": "Queen",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/209_Queen/Queen_11.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 209,
+    "name": "Queen",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/209_Queen/Queen_10.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 211,
+    "name": "Bearded People",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_09.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_10.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 211,
+    "name": "Bearded People",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_00.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_12.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_05.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 209,
+    "name": "Queen",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/209_Queen/Queen_00.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_15.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_12.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_05.png"
+   }
+  ],
+  [
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_13.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_01.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_02.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_13.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_02.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_01.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_15.png",
+    "extra": 4
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_03.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_10.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_07.png",
+    "extra": 1
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_10.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_00.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_03.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_09.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_05.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_11.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_05.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_03.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_00.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 95,
+  "collectors": [
+   {
+    "category": 341,
+    "name": "Camping",
+    "need": 6
+   },
+   {
+    "category": 1188,
+    "name": "Elves",
+    "need": 6
+   },
+   {
+    "category": 1324,
+    "name": "Rainbow Haired",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

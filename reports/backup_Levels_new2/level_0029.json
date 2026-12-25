@@ -1,0 +1,1623 @@
+{
+ "order": 29,
+ "stage_id": 29,
+ "content_id": 10176,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 11,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_11.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_05.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 731,
+    "name": "Puppets",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_08.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_02.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_13.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 426,
+    "name": "Office Items",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_15.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_02.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_11.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 497,
+    "name": "White Horses",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_02.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_10.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_12.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_09.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_10.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_06.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_13.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_04.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_07.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_03.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_09.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_08.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_10.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_08.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_01.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_01.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_06.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_04.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_15.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_13.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_02.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_07.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_01.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_02.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_06.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_08.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_15.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_11.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_08.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_11.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_04.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_08.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_04.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_05.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_02.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_15.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_09.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_04.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_06.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_14.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_07.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_15.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_04.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_09.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_14.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_11.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_05.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_09.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_01.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_02.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_03.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_04.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_08.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_07.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_01.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_05.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_11.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_08.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_13.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_09.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_14.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_09.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_08.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_05.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_06.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_09.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 749,
+    "name": "Sub marine",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_01.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 254,
+    "name": "Wishing Wells",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_01.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 156,
+    "name": "Pharaoh",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_01.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 728,
+    "name": "Antlered",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_01.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 785,
+    "name": "Banana Heads",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_01.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 960,
+    "name": "Spore Beings",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_01.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_01.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_01.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 842,
+    "name": "Director",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_01.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 850,
+    "name": "Judge",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_01.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1211,
+    "name": "Smartphone",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_03.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_05.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_03.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_02.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_04.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_09.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_09.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_02.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_03.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_02.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_06.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_05.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_01.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_03.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_13.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_06.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_09.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_03.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_03.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_03.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_10.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_12.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_03.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_15.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_11.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_06.png",
+    "extra": 0
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_07.png",
+    "extra": 0
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_02.png",
+    "extra": 0
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_06.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_10.png",
+    "extra": 0
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_03.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_07.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_07.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_10.png",
+    "extra": 0
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_14.png",
+    "extra": 0
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_07.png",
+    "extra": 0
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_10.png",
+    "extra": 0
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_12.png",
+    "extra": 0
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_13.png",
+    "extra": 0
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_04.png",
+    "extra": 0
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_02.png",
+    "extra": 0
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_05.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_07.png",
+    "extra": 0
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_11.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_03.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_04.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_09.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 728,
+    "name": "Antlered",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/728_Antlered/Antlered_15.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_06.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_09.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_13.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_04.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_14.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_10.png",
+    "extra": 0
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_06.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_13.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_07.png",
+    "extra": 0
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_10.png",
+    "extra": 0
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_14.png",
+    "extra": 0
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_14.png",
+    "extra": 0
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_07.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 137,
+  "collectors": [
+   {
+    "category": 731,
+    "name": "Puppets",
+    "need": 10
+   },
+   {
+    "category": 497,
+    "name": "White Horses",
+    "need": 7
+   },
+   {
+    "category": 426,
+    "name": "Office Items",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

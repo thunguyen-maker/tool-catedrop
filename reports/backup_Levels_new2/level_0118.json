@@ -1,0 +1,1523 @@
+{
+ "order": 118,
+ "stage_id": 118,
+ "content_id": 340118,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_08.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 338,
+    "name": "Igloos",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/338_Igloos/Igloos_11.png",
+    "extra": 3
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 199,
+    "name": "Super Hero",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_01.png",
+    "extra": 4
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_03.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_03.png",
+    "extra": 2
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_02.png",
+    "extra": 4
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 852,
+    "name": "Tv Anchor",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_15.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_04.png",
+    "extra": 3
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 338,
+    "name": "Igloos",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/338_Igloos/Igloos_01.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_12.png",
+    "extra": 4
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 802,
+    "name": "Traffic Cop",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_11.png",
+    "extra": 12
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_04.png",
+    "extra": 4
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_05.png",
+    "extra": 4
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 338,
+    "name": "Igloos",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/338_Igloos/Igloos_08.png",
+    "extra": 11
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_09.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 39,
+    "name": "Blue hair",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/39_Blue_hair/Blue_hair_04.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_07.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_02.png",
+    "extra": 9
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_02.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_11.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 39,
+    "name": "Blue hair",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/39_Blue_hair/Blue_hair_01.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_03.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_04.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_04.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_04.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_03.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_03.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 338,
+    "name": "Igloos",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/338_Igloos/Igloos_09.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_06.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_05.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_03.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_15.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_01.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_04.png",
+    "extra": 3
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_02.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_06.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_14.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_02.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_13.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 31,
+    "type": "card",
+    "category": 39,
+    "name": "Blue hair",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/39_Blue_hair/Blue_hair_02.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 39,
+    "name": "Blue hair",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/39_Blue_hair/Blue_hair_05.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_13.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_09.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_08.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_11.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_11.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 338,
+    "name": "Igloos",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/338_Igloos/Igloos_02.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_04.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_13.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 338,
+    "name": "Igloos",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/338_Igloos/Igloos_10.png",
+    "extra": 3
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_01.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_04.png",
+    "extra": 9
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_08.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_15.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 338,
+    "name": "Igloos",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/338_Igloos/Igloos_03.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_05.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_02.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_14.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_04.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_08.png",
+    "extra": 4
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_04.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_09.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_03.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_04.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_01.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_10.png",
+    "extra": 8
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_08.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 39,
+    "name": "Blue hair",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/39_Blue_hair/Blue_hair_01.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 192,
+    "name": "Queens",
+    "need": 10,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_01.png",
+    "extra": 3
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 121,
+    "name": "Carriage",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_01.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 84,
+    "name": "Wreaths",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_02.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 976,
+    "name": "Soldier",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_01.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 338,
+    "name": "Igloos",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/338_Igloos/Igloos_01.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 657,
+    "name": "Sleepy",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_01.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "collector",
+    "category": 1217,
+    "name": "Live Shows",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_01.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "collector",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_01.png",
+    "extra": 0
+   },
+   {
+    "id": 70,
+    "type": "collector",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_03.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 1139,
+    "name": "Time Management",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_01.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 512,
+    "name": "Mexico",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_01.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 207,
+    "name": "Animals",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 91,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_14.png",
+    "extra": 0
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_13.png",
+    "extra": 0
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 39,
+    "name": "Blue hair",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/39_Blue_hair/Blue_hair_03.png",
+    "extra": 0
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_02.png",
+    "extra": 3
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 39,
+    "name": "Blue hair",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/39_Blue_hair/Blue_hair_10.png",
+    "extra": 0
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_06.png",
+    "extra": 0
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_13.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_15.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_14.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_14.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_11.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_02.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_07.png",
+    "extra": 2
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 338,
+    "name": "Igloos",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/338_Igloos/Igloos_07.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_01.png",
+    "extra": 3
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_06.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_14.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_08.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_09.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_01.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_12.png",
+    "extra": 4
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_10.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_11.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_15.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_05.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_07.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_04.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_12.png",
+    "extra": 6
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_09.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 121,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_04.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_08.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 39,
+    "name": "Blue hair",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/39_Blue_hair/Blue_hair_06.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 39,
+    "name": "Blue hair",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/39_Blue_hair/Blue_hair_14.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_05.png",
+    "extra": 4
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_05.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_06.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_15.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_13.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_03.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_10.png",
+    "extra": 0
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_15.png",
+    "extra": 0
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_07.png",
+    "extra": 6
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_10.png",
+    "extra": 0
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_08.png",
+    "extra": 0
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_07.png",
+    "extra": 0
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_02.png",
+    "extra": 0
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_09.png",
+    "extra": 0
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_14.png",
+    "extra": 0
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_10.png",
+    "extra": 0
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_05.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_12.png",
+    "extra": 0
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_06.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_15.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_07.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_10.png",
+    "extra": 0
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_10.png",
+    "extra": 0
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_13.png",
+    "extra": 0
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_07.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 127,
+  "collectors": [
+   {
+    "category": 802,
+    "name": "Traffic Cop",
+    "need": 8
+   },
+   {
+    "category": 852,
+    "name": "Tv Anchor",
+    "need": 6
+   },
+   {
+    "category": 199,
+    "name": "Super Hero",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

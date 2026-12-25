@@ -1,0 +1,983 @@
+{
+ "order": 159,
+ "stage_id": 159,
+ "content_id": 159,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1434,
+    "name": "Tetris Blocks",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1434_Tetris_Blocks/Tetris_Blocks_05.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 928,
+    "name": "Dog Collar",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/928_Dog_Collar/Dog_Collar_01.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1434,
+    "name": "Tetris Blocks",
+    "need": 5,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1434_Tetris_Blocks/Tetris_Blocks_01.png",
+    "extra": 2
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 768,
+    "name": "Navi gation",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_15.png",
+    "extra": 1
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_01.png",
+    "extra": 2
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 768,
+    "name": "Navi gation",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_12.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 928,
+    "name": "Dog Collar",
+    "need": 4,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/928_Dog_Collar/Dog_Collar_01.png",
+    "extra": 1
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 928,
+    "name": "Dog Collar",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/928_Dog_Collar/Dog_Collar_15.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1434,
+    "name": "Tetris Blocks",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1434_Tetris_Blocks/Tetris_Blocks_13.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_05.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_15.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 768,
+    "name": "Navi gation",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_02.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 928,
+    "name": "Dog Collar",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/928_Dog_Collar/Dog_Collar_05.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 768,
+    "name": "Navi gation",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_02.png",
+    "extra": 1
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_03.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_02.png",
+    "extra": 2
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 458,
+    "name": "Police Officers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/458_Police_Officers/Police_Officers_15.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1434,
+    "name": "Tetris Blocks",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1434_Tetris_Blocks/Tetris_Blocks_10.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_07.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 768,
+    "name": "Navi gation",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_09.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1434,
+    "name": "Tetris Blocks",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1434_Tetris_Blocks/Tetris_Blocks_07.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_13.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1098,
+    "name": "Colosseum",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1098_Colosseum/Colosseum_08.png",
+    "extra": 1
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 458,
+    "name": "Police Officers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/458_Police_Officers/Police_Officers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_02.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_05.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_06.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1098,
+    "name": "Colosseum",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1098_Colosseum/Colosseum_15.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_13.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_05.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_05.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 17,
+    "type": "card",
+    "category": 768,
+    "name": "Navi gation",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_06.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 211,
+    "name": "Bearded People",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_07.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 768,
+    "name": "Navi gation",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_04.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 458,
+    "name": "Police Officers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/458_Police_Officers/Police_Officers_02.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 458,
+    "name": "Police Officers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/458_Police_Officers/Police_Officers_13.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_02.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_13.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 211,
+    "name": "Bearded People",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_01.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_02.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1098,
+    "name": "Colosseum",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1098_Colosseum/Colosseum_05.png",
+    "extra": 2
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_05.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_10.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1098,
+    "name": "Colosseum",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1098_Colosseum/Colosseum_13.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_02.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_02.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 33,
+    "type": "collector",
+    "category": 458,
+    "name": "Police Officers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/458_Police_Officers/Police_Officers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "collector",
+    "category": 211,
+    "name": "Bearded People",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_01.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "collector",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_02.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "collector",
+    "category": 706,
+    "name": "Calf",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_02.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "collector",
+    "category": 650,
+    "name": "Nordic God",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_01.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "collector",
+    "category": 1383,
+    "name": "Phone Types",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_02.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "collector",
+    "category": 378,
+    "name": "Firefighter",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "collector",
+    "category": 291,
+    "name": "Aliens",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_01.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "collector",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_03.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "collector",
+    "category": 1098,
+    "name": "Colosseum",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1098_Colosseum/Colosseum_01.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "collector",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 211,
+    "name": "Bearded People",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_02.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 928,
+    "name": "Dog Collar",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/928_Dog_Collar/Dog_Collar_07.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 211,
+    "name": "Bearded People",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/211_Bearded_People/Bearded_People_14.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 458,
+    "name": "Police Officers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/458_Police_Officers/Police_Officers_10.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_14.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 458,
+    "name": "Police Officers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/458_Police_Officers/Police_Officers_11.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_03.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_01.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1098,
+    "name": "Colosseum",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1098_Colosseum/Colosseum_07.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_08.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_09.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_13.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_07.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_09.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_14.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_03.png",
+    "extra": 1
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_11.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1434,
+    "name": "Tetris Blocks",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1434_Tetris_Blocks/Tetris_Blocks_04.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_03.png",
+    "extra": 1
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_10.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_10.png",
+    "extra": 2
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_14.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_05.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_03.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_04.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_07.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_04.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_07.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1098,
+    "name": "Colosseum",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1098_Colosseum/Colosseum_04.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 73,
+  "collectors": [
+   {
+    "category": 928,
+    "name": "Dog Collar",
+    "need": 4
+   },
+   {
+    "category": 768,
+    "name": "Navi gation",
+    "need": 6
+   },
+   {
+    "category": 1434,
+    "name": "Tetris Blocks",
+    "need": 5
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

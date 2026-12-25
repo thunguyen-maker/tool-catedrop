@@ -1,0 +1,1233 @@
+{
+ "order": 131,
+ "stage_id": 131,
+ "content_id": 131,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_08.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_04.png",
+    "extra": 9
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1253,
+    "name": "Thorned",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_07.png",
+    "extra": 4
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_01.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_08.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_03.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_06.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_15.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_12.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_08.png",
+    "extra": 4
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 250,
+    "name": "Samurai",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_03.png",
+    "extra": 9
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_13.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_10.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_05.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_05.png",
+    "extra": 2
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_07.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 559,
+    "name": "Military Officers",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_04.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_04.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_04.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_15.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 559,
+    "name": "Military Officers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_12.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_07.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_02.png",
+    "extra": 11
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_07.png",
+    "extra": 9
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_05.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_04.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_01.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_05.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 18,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_18.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_14.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_08.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_14.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_01.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_05.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_07.png",
+    "extra": 12
+   }
+  ],
+  [
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_04.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_12.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_12.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_02.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_09.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_11.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_02.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_10.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_09.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_09.png",
+    "extra": 2
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_11.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_15.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": -3,
+    "name": "Sunglasses Crew",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-3_Sunglasses_Crew/Sunglasses_Crew_07.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_08.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_15.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 167,
+    "name": "Pumpkin",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/167_Pumpkin/Pumpkin_07.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_02.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_01.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_05.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": -3,
+    "name": "Sunglasses Crew",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-3_Sunglasses_Crew/Sunglasses_Crew_04.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_05.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_08.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_02.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 559,
+    "name": "Military Officers",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_02.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 776,
+    "name": "Gargoyles",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_01.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": -2,
+    "name": "Circus",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_02.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 134,
+    "name": "Oviparous",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_03.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 29,
+    "name": "Clock",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_02.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_02.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 167,
+    "name": "Pumpkin",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/167_Pumpkin/Pumpkin_02.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 823,
+    "name": "Cyborg",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_01.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": -3,
+    "name": "Sunglasses Crew",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-3_Sunglasses_Crew/Sunglasses_Crew_01.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 949,
+    "name": "Ruin Marks",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_03.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_01.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_02.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_12.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_06.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_03.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_06.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_08.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_13.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_06.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_04.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_09.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_12.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 167,
+    "name": "Pumpkin",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/167_Pumpkin/Pumpkin_04.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_06.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 167,
+    "name": "Pumpkin",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/167_Pumpkin/Pumpkin_08.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_09.png",
+    "extra": 11
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_03.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_13.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": -3,
+    "name": "Sunglasses Crew",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-3_Sunglasses_Crew/Sunglasses_Crew_01.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_03.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 167,
+    "name": "Pumpkin",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/167_Pumpkin/Pumpkin_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_13.png",
+    "extra": 0
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_03.png",
+    "extra": 0
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 16,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_16.png",
+    "extra": 0
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_13.png",
+    "extra": 0
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 559,
+    "name": "Military Officers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_02.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 559,
+    "name": "Military Officers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_06.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_03.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 559,
+    "name": "Military Officers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_13.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_09.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_10.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_10.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": -3,
+    "name": "Sunglasses Crew",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-3_Sunglasses_Crew/Sunglasses_Crew_08.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_14.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": -3,
+    "name": "Sunglasses Crew",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-3_Sunglasses_Crew/Sunglasses_Crew_05.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 167,
+    "name": "Pumpkin",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/167_Pumpkin/Pumpkin_09.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_10.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 167,
+    "name": "Pumpkin",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/167_Pumpkin/Pumpkin_10.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_10.png",
+    "extra": 8
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": -3,
+    "name": "Sunglasses Crew",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-3_Sunglasses_Crew/Sunglasses_Crew_02.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_10.png",
+    "extra": 4
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": -3,
+    "name": "Sunglasses Crew",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-3_Sunglasses_Crew/Sunglasses_Crew_06.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 98,
+  "collectors": [
+   {
+    "category": 250,
+    "name": "Samurai",
+    "need": 8
+   },
+   {
+    "category": 797,
+    "name": "Umbrella Hat",
+    "need": 6
+   },
+   {
+    "category": 1253,
+    "name": "Thorned",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

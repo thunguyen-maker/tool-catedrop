@@ -1,0 +1,584 @@
+{
+ "order": 4,
+ "stage_id": 4,
+ "content_id": 10317,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 65,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 670,
+    "name": "Teacher",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_05.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1191,
+    "name": "American Football",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_05.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1550,
+    "name": "Bicycles",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1088,
+    "name": "Burger",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1088,
+    "name": "Burger",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_05.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_08.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_00.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1088,
+    "name": "Burger",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_15.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_03.png"
+   }
+  ],
+  [
+   {
+    "id": 30,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_01.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_00.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_00.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_03.png"
+   }
+  ],
+  [
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 508,
+    "name": "Bouquet",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 796,
+    "name": "Buoy",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1088,
+    "name": "Burger",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 605,
+    "name": "Spices",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_03.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 208,
+    "name": "Superheroes",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_00.png"
+   }
+  ],
+  [
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_02.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_03.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_01.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1088,
+    "name": "Burger",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_15.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1088,
+    "name": "Burger",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_12.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_01.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_03.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1088,
+    "name": "Burger",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_10.png"
+   }
+  ],
+  [
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_03.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_07.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_08.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_06.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_04.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 33,
+  "collectors": [
+   {
+    "category": 1550,
+    "name": "Bicycles",
+    "need": 8
+   },
+   {
+    "category": 1191,
+    "name": "American Football",
+    "need": 5
+   },
+   {
+    "category": 670,
+    "name": "Teacher",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 8,
+  "collector_balanced": true
+ }
+}

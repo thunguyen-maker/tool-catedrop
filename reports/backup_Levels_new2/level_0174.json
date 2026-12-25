@@ -1,0 +1,1613 @@
+{
+ "order": 174,
+ "stage_id": 174,
+ "content_id": 340174,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_13.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_04.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 166,
+    "name": "Potion",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_06.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_13.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_03.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_07.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1482,
+    "name": "Indian Culture",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_10.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_14.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_01.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_01.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 20,
+    "name": "Beach",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_13.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_06.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_06.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_12.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_09.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_05.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_05.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_13.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_02.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_03.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_07.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_10.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_04.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_07.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_10.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_07.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_01.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_15.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_11.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_08.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_06.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_13.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_14.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_07.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_08.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_03.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_07.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_03.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_11.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_02.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_14.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 35,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_01.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_01.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_08.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_04.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_06.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_01.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_09.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_15.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_06.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_09.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_08.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_05.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_04.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_13.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_10.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_03.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_04.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_02.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_07.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_07.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_08.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_07.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_05.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_14.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_04.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_01.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_14.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_06.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_03.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_07.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_03.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_02.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_04.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 69,
+    "type": "collector",
+    "category": 548,
+    "name": "Trash",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_01.png",
+    "extra": 0
+   },
+   {
+    "id": 70,
+    "type": "collector",
+    "category": 115,
+    "name": "Frogfolk",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_01.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 1009,
+    "name": "Flower",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_01.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_01.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": -1,
+    "name": "Glasses",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_01.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 55,
+    "name": "Board Games",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_01.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 581,
+    "name": "Polar Animals",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 131,
+    "name": "Firefighter",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_01.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 1569,
+    "name": "Snow Globes",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1569_Snow_Globes/Snow_Globes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 266,
+    "name": "Children's Doors",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_02.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1253,
+    "name": "Thorned",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_10.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_03.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_05.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_15.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_02.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_12.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_09.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_10.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_14.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_11.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_04.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_05.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_05.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_01.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_12.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_04.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_01.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_11.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1569,
+    "name": "Snow Globes",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1569_Snow_Globes/Snow_Globes_07.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_15.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_04.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1569,
+    "name": "Snow Globes",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1569_Snow_Globes/Snow_Globes_11.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_03.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1569,
+    "name": "Snow Globes",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1569_Snow_Globes/Snow_Globes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_08.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_08.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_05.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1569,
+    "name": "Snow Globes",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1569_Snow_Globes/Snow_Globes_15.png",
+    "extra": 0
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_06.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 137,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_03.png",
+    "extra": 0
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_11.png",
+    "extra": 0
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_04.png",
+    "extra": 0
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_02.png",
+    "extra": 0
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_08.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_07.png",
+    "extra": 0
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_14.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_01.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_08.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_11.png",
+    "extra": 0
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_12.png",
+    "extra": 0
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_05.png",
+    "extra": 0
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_09.png",
+    "extra": 0
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_14.png",
+    "extra": 0
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_08.png",
+    "extra": 0
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_06.png",
+    "extra": 0
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_05.png",
+    "extra": 0
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_12.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_03.png",
+    "extra": 0
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_15.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_12.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_08.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_15.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_09.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_02.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1569,
+    "name": "Snow Globes",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1569_Snow_Globes/Snow_Globes_09.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_12.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_11.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_09.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_10.png",
+    "extra": 0
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_01.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_11.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_09.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 136,
+  "collectors": [
+   {
+    "category": 20,
+    "name": "Beach",
+    "need": 10
+   },
+   {
+    "category": 166,
+    "name": "Potion",
+    "need": 7
+   },
+   {
+    "category": 1482,
+    "name": "Indian Culture",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

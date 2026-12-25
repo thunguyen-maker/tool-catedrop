@@ -1,0 +1,1824 @@
+{
+ "order": 125,
+ "stage_id": 125,
+ "content_id": 340125,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 6,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_06.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "need": 6,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_13.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 2,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_02.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_11.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 720,
+    "name": "Crowd Control",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 11,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_11.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_02.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 8,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_08.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_02.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_10.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1025,
+    "name": "Manicure",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1025_Manicure/Manicure_08.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 13,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_10.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_08.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_02.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_13.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_15.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 7,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_07.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_14.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_13.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_00.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 3,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_01.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 9,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_09.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 1,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_01.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_13.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_08.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 1,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 16,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_16.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_14.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_02.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_00.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_08.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_03.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_11.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_04.png"
+   }
+  ],
+  [
+   {
+    "id": 37,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_09.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_06.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1025,
+    "name": "Manicure",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1025_Manicure/Manicure_12.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 11,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_11.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_01.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_09.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_00.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_04.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_06.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 6,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_06.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_10.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_01.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_02.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_01.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_10.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_06.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_08.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_03.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_09.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 14,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_14.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 4,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_04.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_15.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_13.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_08.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_03.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_01.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 10,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_10.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_09.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_02.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 11,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_11.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_01.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_07.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_12.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_13.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_00.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 1025,
+    "name": "Manicure",
+    "need": 6,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1025_Manicure/Manicure_01.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 318,
+    "name": "Scarf Weares",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 265,
+    "name": "Fastfood",
+    "need": 7,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 603,
+    "name": "Fruit Trees",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 34,
+    "name": "Cold Foods",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 61,
+    "name": "Pink Hair",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 617,
+    "name": "Chipmunks",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 119,
+    "name": "Mountain",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1325,
+    "name": "Rings",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 386,
+    "name": "Octopuses",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 552,
+    "name": "Military Equipment",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_00.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 352,
+    "name": "Birthday Party",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_00.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 447,
+    "name": "Boots",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_00.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 415,
+    "name": "Clowns",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_00.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_06.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_07.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1025,
+    "name": "Manicure",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1025_Manicure/Manicure_11.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 2,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_02.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_03.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_10.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_14.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1025,
+    "name": "Manicure",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1025_Manicure/Manicure_02.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 7,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_07.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_12.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_03.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_04.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_14.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_05.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_03.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 34,
+    "name": "Cold Foods",
+    "variant": 3,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/34_Cold_Foods/Cold_Foods_03.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_00.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 9,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_09.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 0,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_00.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_08.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 0,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_00.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_14.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_07.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 8,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_08.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_07.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 13,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_13.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_12.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 4,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_04.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 6,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_06.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_09.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_06.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_06.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_14.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_13.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_13.png"
+   }
+  ],
+  [
+   {
+    "id": 145,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_01.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_03.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_15.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1025,
+    "name": "Manicure",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1025_Manicure/Manicure_15.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_05.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 1025,
+    "name": "Manicure",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1025_Manicure/Manicure_01.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_03.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_08.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_10.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 13,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_13.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_00.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_10.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_14.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_01.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 11,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_11.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_07.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_05.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 8,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_08.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 5,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_05.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 11,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_11.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 10,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_10.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_07.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_07.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 1,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_01.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_15.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 0,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_00.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 15,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_15.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_09.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_12.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 7,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_07.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 4,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_04.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_12.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_06.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_05.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_02.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_08.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 157,
+  "collectors": [
+   {
+    "category": 720,
+    "name": "Crowd Control",
+    "need": 6
+   },
+   {
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "need": 6
+   },
+   {
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 19,
+  "collector_balanced": true
+ }
+}

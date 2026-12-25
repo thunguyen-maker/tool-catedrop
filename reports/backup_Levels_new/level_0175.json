@@ -1,0 +1,1284 @@
+{
+ "order": 175,
+ "stage_id": 175,
+ "content_id": 175,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 8,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 4,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 195,
+    "name": "Babies",
+    "need": 10,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 11,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_02.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1301,
+    "name": "Sports Players",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_05.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_10.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 991,
+    "name": "Chef",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_04.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_14.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_05.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_09.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 11,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_11.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_15.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 4,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_09.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_15.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_15.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_03.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 11,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1430,
+    "name": "Kindergarten",
+    "variant": 0,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1430_Kindergarten/Kindergarten_00.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1430,
+    "name": "Kindergarten",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1430_Kindergarten/Kindergarten_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1430,
+    "name": "Kindergarten",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1430_Kindergarten/Kindergarten_02.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 9,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_09.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_03.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_04.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_04.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 1,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_05.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_03.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_15.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_10.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_12.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_15.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_05.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_10.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 6,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_06.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_07.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_01.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_00.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 10,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_10.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 986,
+    "name": "Farm Animals",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/986_Farm_Animals/Farm_Animals_07.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 986,
+    "name": "Farm Animals",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/986_Farm_Animals/Farm_Animals_14.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_11.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_14.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_08.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1430,
+    "name": "Kindergarten",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1430_Kindergarten/Kindergarten_05.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_05.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 0,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_00.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_02.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 426,
+    "name": "Office Items",
+    "need": 8,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 129,
+    "name": "Broken",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_03.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 476,
+    "name": "Pigs",
+    "need": 6,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 280,
+    "name": "Zodiac",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 778,
+    "name": "Basket Ball",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 233,
+    "name": "Sun glasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 13,
+    "name": "Jewelry",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 986,
+    "name": "Farm Animals",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/986_Farm_Animals/Farm_Animals_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1358,
+    "name": "Winter",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1430,
+    "name": "Kindergarten",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1430_Kindergarten/Kindergarten_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 733,
+    "name": "Stationery",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_00.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_04.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_06.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_13.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_04.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_02.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_01.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_09.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 13,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_13.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 14,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_14.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_02.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_14.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_12.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_12.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_05.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_07.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_06.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_02.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_01.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_10.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1430,
+    "name": "Kindergarten",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1430_Kindergarten/Kindergarten_14.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_09.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_00.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_15.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_12.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_00.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_04.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 476,
+    "name": "Pigs",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/476_Pigs/Pigs_05.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_14.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 0,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_00.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 12,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_12.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_05.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_08.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_11.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 986,
+    "name": "Farm Animals",
+    "variant": 5,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/986_Farm_Animals/Farm_Animals_05.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 986,
+    "name": "Farm Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/986_Farm_Animals/Farm_Animals_10.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_08.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1430,
+    "name": "Kindergarten",
+    "variant": 8,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1430_Kindergarten/Kindergarten_08.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1430,
+    "name": "Kindergarten",
+    "variant": 15,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1430_Kindergarten/Kindergarten_15.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1430,
+    "name": "Kindergarten",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1430_Kindergarten/Kindergarten_11.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 986,
+    "name": "Farm Animals",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/986_Farm_Animals/Farm_Animals_00.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 986,
+    "name": "Farm Animals",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/986_Farm_Animals/Farm_Animals_11.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_09.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 103,
+  "collectors": [
+   {
+    "category": 195,
+    "name": "Babies",
+    "need": 10
+   },
+   {
+    "category": 991,
+    "name": "Chef",
+    "need": 7
+   },
+   {
+    "category": 1301,
+    "name": "Sports Players",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

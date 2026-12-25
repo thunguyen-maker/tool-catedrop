@@ -1,0 +1,1293 @@
+{
+ "order": 27,
+ "stage_id": 27,
+ "content_id": 10174,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_09.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 74,
+    "name": "Trees",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/74_Trees/Trees_09.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_03.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_06.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_06.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 72,
+    "name": "Choir",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_05.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_05.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_06.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_15.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_03.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 74,
+    "name": "Trees",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/74_Trees/Trees_02.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 74,
+    "name": "Trees",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/74_Trees/Trees_06.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_12.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_10.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_10.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_09.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_10.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_07.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 74,
+    "name": "Trees",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/74_Trees/Trees_03.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_10.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_03.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_06.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_01.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_11.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_02.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_15.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_01.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_04.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_03.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_02.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_12.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_13.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_10.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_04.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 28,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_28.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_08.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_11.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_05.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_06.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_08.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_04.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_08.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 74,
+    "name": "Trees",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/74_Trees/Trees_14.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_07.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_07.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_13.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_05.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_09.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_03.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_04.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_10.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_01.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_14.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_07.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_10.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_10.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_07.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 19,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_19.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_13.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_10.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_12.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_01.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_09.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_07.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 492,
+    "name": "Snowmen",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_01.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 353,
+    "name": "Windows",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_02.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1027,
+    "name": "Gym Kids",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_01.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 204,
+    "name": "Wild Animals",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 682,
+    "name": "Meditation",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_01.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 67,
+    "name": "Raincoat",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_01.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 915,
+    "name": "Dog Bone",
+    "need": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_01.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_03.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 741,
+    "name": "Magic Tools",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_01.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 1216,
+    "name": "Underground",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_02.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 363,
+    "name": "Balloons",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_01.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 505,
+    "name": "Sauces",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_01.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_15.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 74,
+    "name": "Trees",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/74_Trees/Trees_04.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_12.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 74,
+    "name": "Trees",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/74_Trees/Trees_11.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 74,
+    "name": "Trees",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/74_Trees/Trees_08.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_07.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_03.png",
+    "extra": 0
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_05.png",
+    "extra": 0
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_09.png",
+    "extra": 0
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_10.png",
+    "extra": 0
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_10.png",
+    "extra": 0
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_05.png",
+    "extra": 0
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_07.png",
+    "extra": 0
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_15.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_02.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_03.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 22,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_22.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_01.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 20,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_20.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 74,
+    "name": "Trees",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/74_Trees/Trees_15.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_04.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_02.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_07.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_05.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_04.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_11.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_06.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_11.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_10.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 204,
+    "name": "Wild Animals",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/204_Wild_Animals/Wild_Animals_15.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_02.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_01.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_04.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_13.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_04.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_12.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_08.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_15.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_05.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_07.png",
+    "extra": 0
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_11.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "need": 7
+   },
+   {
+    "category": 72,
+    "name": "Choir",
+    "need": 7
+   },
+   {
+    "category": 74,
+    "name": "Trees",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

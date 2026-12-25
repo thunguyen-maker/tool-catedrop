@@ -1,0 +1,1143 @@
+{
+ "order": 129,
+ "stage_id": 129,
+ "content_id": 340129,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_08.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_06.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1337,
+    "name": "People At The Beach",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_02.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_07.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_07.png",
+    "extra": 5
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_06.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_08.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 629,
+    "name": "Delivery Staff",
+    "need": 8,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_01.png",
+    "extra": 1
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_01.png",
+    "extra": 1
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_05.png",
+    "extra": 11
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_15.png",
+    "extra": 1
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_13.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 186,
+    "name": "Spartan",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_02.png",
+    "extra": 8
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_03.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_09.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_05.png",
+    "extra": 1
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_04.png",
+    "extra": 2
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_04.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_02.png",
+    "extra": 4
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_11.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_05.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_10.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_04.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_05.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_02.png",
+    "extra": 1
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_02.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_13.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_08.png",
+    "extra": 7
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_03.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_03.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_03.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_04.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_15.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_02.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_10.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 29,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_14.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_12.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_10.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_09.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_08.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_11.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1337,
+    "name": "People At The Beach",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1337_People_At_The_Beach/People_At_The_Beach_05.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_01.png",
+    "extra": 1
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_06.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_11.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_04.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_06.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_13.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1289,
+    "name": "Referees",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1289_Referees/Referees_01.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_02.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_13.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_10.png",
+    "extra": 8
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_01.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_12.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_15.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 180,
+    "name": "Navy",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_01.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 132,
+    "name": "Gardening",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_01.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 221,
+    "name": "Red Neckties",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_01.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 288,
+    "name": "Hot Drinks",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_02.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_03.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 818,
+    "name": "Stacked",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_02.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 903,
+    "name": "Cryptids",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_01.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 1289,
+    "name": "Referees",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1289_Referees/Referees_01.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 626,
+    "name": "Green Fruits",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_01.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 901,
+    "name": "Warehouse",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_01.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 85,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_11.png",
+    "extra": 2
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_14.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_02.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_09.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_07.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_01.png",
+    "extra": 0
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_11.png",
+    "extra": 0
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1289,
+    "name": "Referees",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1289_Referees/Referees_04.png",
+    "extra": 0
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_12.png",
+    "extra": 0
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_02.png",
+    "extra": 0
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_03.png",
+    "extra": 0
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_11.png",
+    "extra": 0
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_06.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_06.png",
+    "extra": 6
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_13.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_07.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_05.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_06.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1289,
+    "name": "Referees",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1289_Referees/Referees_06.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_07.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 113,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_01.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_07.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_15.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_07.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_13.png",
+    "extra": 1
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_14.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1289,
+    "name": "Referees",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1289_Referees/Referees_13.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_15.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_14.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_06.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_09.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_12.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_03.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1289,
+    "name": "Referees",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1289_Referees/Referees_09.png",
+    "extra": 2
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_07.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_03.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_14.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_11.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_04.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 89,
+  "collectors": [
+   {
+    "category": 186,
+    "name": "Spartan",
+    "need": 7
+   },
+   {
+    "category": 1337,
+    "name": "People At The Beach",
+    "need": 6
+   },
+   {
+    "category": 629,
+    "name": "Delivery Staff",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

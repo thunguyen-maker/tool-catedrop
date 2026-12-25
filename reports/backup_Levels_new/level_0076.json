@@ -1,0 +1,1284 @@
+{
+ "order": 76,
+ "stage_id": 76,
+ "content_id": 10223,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 1,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 671,
+    "name": "Rocking Horse",
+    "need": 6,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/671_Rocking_Horse/Rocking_Horse_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_05.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 671,
+    "name": "Rocking Horse",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/671_Rocking_Horse/Rocking_Horse_05.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1221,
+    "name": "Hair dressing",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 671,
+    "name": "Rocking Horse",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/671_Rocking_Horse/Rocking_Horse_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_14.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 982,
+    "name": "Mukbang",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 0,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_00.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 671,
+    "name": "Rocking Horse",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/671_Rocking_Horse/Rocking_Horse_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_06.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_03.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_07.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_07.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_02.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 671,
+    "name": "Rocking Horse",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/671_Rocking_Horse/Rocking_Horse_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_09.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_08.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_09.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_11.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_01.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_10.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_01.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_10.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_05.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_12.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 24,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_24.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_08.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_11.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_14.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_13.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_05.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_03.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_04.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_10.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_13.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 8,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_08.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_02.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_10.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_08.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 4,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_04.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_06.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_05.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_02.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_04.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_06.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_06.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_14.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_07.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_00.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 921,
+    "name": "Supearmen",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_02.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 353,
+    "name": "Windows",
+    "need": 7,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 1009,
+    "name": "Flower",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 197,
+    "name": "Elderly People",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_02.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1444,
+    "name": "Museum",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 916,
+    "name": "Pediatric ian",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 932,
+    "name": "Dog Leash",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 180,
+    "name": "Navy",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 88,
+    "name": "Electronics",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 891,
+    "name": "Beds",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_00.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_03.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 671,
+    "name": "Rocking Horse",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/671_Rocking_Horse/Rocking_Horse_00.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_13.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_10.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_12.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_09.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_14.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 353,
+    "name": "Windows",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/353_Windows/Windows_02.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 13,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_13.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_03.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_00.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_02.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_14.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_12.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_00.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_10.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_02.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_13.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_10.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_13.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_03.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 26,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_26.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 982,
+    "name": "Mukbang",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/982_Mukbang/Mukbang_01.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_06.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_02.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 671,
+    "name": "Rocking Horse",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/671_Rocking_Horse/Rocking_Horse_11.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_13.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_15.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_00.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_04.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_06.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_06.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_07.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_14.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_02.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_01.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_09.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_08.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 18,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_18.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_04.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_16.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_04.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 103,
+  "collectors": [
+   {
+    "category": 1221,
+    "name": "Hair dressing",
+    "need": 10
+   },
+   {
+    "category": 982,
+    "name": "Mukbang",
+    "need": 7
+   },
+   {
+    "category": 671,
+    "name": "Rocking Horse",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

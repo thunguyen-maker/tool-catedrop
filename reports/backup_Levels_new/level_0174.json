@@ -1,0 +1,1481 @@
+{
+ "order": 174,
+ "stage_id": 174,
+ "content_id": 340174,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_07.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "need": 7,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_03.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_10.png",
+    "extra": 4
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_14.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_12.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 717,
+    "name": "Musketeer",
+    "need": 7,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_00.png",
+    "extra": 4
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_13.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_03.png",
+    "extra": 4
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 634,
+    "name": "Boogeymen",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_14.png",
+    "extra": 4
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1399,
+    "name": "Watch Types",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_04.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_12.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_02.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 11,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_11.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 18,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_18.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_14.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_08.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 26,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_26.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_12.png",
+    "extra": 4
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_11.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_03.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_12.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_00.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_10.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_07.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 24,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_24.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_10.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_03.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1399,
+    "name": "Watch Types",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_07.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_02.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_11.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_00.png"
+   }
+  ],
+  [
+   {
+    "id": 35,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_02.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_04.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_10.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1399,
+    "name": "Watch Types",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_02.png",
+    "extra": 4
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_07.png",
+    "extra": 4
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_07.png",
+    "extra": 2
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_12.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_00.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_12.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_04.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_09.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_05.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_06.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 638,
+    "name": "Wrestlers",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/638_Wrestlers/Wrestlers_07.png",
+    "extra": 2
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 638,
+    "name": "Wrestlers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/638_Wrestlers/Wrestlers_05.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_05.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_06.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_05.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_11.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_03.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_07.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 638,
+    "name": "Wrestlers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/638_Wrestlers/Wrestlers_15.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_02.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 638,
+    "name": "Wrestlers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/638_Wrestlers/Wrestlers_10.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_03.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_07.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_00.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_06.png",
+    "extra": 2
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_14.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_10.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_04.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_09.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_11.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_15.png"
+   }
+  ],
+  [
+   {
+    "id": 69,
+    "type": "collector",
+    "category": 837,
+    "name": "Journalism Tools",
+    "need": 10,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_00.png",
+    "extra": 2
+   },
+   {
+    "id": 70,
+    "type": "collector",
+    "category": 443,
+    "name": "Sand castles",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_00.png"
+   },
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 1200,
+    "name": "Elves",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_00.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 447,
+    "name": "Boots",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_00.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 1399,
+    "name": "Watch Types",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_00.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 236,
+    "name": "Red Carpet",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 1074,
+    "name": "Seabed",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 638,
+    "name": "Wrestlers",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/638_Wrestlers/Wrestlers_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 288,
+    "name": "Hot Drinks",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_02.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 861,
+    "name": "Sheikh",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 111,
+    "name": "Animal Lover",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1082,
+    "name": "Island",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_00.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_06.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_07.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_03.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_04.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_14.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_04.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_04.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_01.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_06.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_06.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_05.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_06.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1399,
+    "name": "Watch Types",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_01.png",
+    "extra": 4
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_00.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 638,
+    "name": "Wrestlers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/638_Wrestlers/Wrestlers_03.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_01.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 638,
+    "name": "Wrestlers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/638_Wrestlers/Wrestlers_08.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_01.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_14.png",
+    "extra": 2
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 638,
+    "name": "Wrestlers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/638_Wrestlers/Wrestlers_14.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_02.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_03.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_04.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_09.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1399,
+    "name": "Watch Types",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_15.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_05.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_06.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_10.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_14.png"
+   }
+  ],
+  [
+   {
+    "id": 137,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_10.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_02.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 22,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_22.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_00.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_13.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_13.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 20,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_20.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_05.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_08.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_13.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_08.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1399,
+    "name": "Watch Types",
+    "variant": 0,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1399_Watch_Types/Watch_Types_00.png",
+    "extra": 2
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_08.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_03.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 638,
+    "name": "Wrestlers",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/638_Wrestlers/Wrestlers_09.png",
+    "extra": 2
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_02.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_11.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_08.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1196,
+    "name": "Chefs With Icecreams",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1196_Chefs_With_Icecreams/Chefs_With_Icecreams_10.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 638,
+    "name": "Wrestlers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/638_Wrestlers/Wrestlers_12.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_00.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_10.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_04.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_01.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_11.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_08.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_12.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_11.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_07.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 638,
+    "name": "Wrestlers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/638_Wrestlers/Wrestlers_11.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_13.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_03.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_05.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 136,
+  "collectors": [
+   {
+    "category": 634,
+    "name": "Boogeymen",
+    "need": 10
+   },
+   {
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "need": 7
+   },
+   {
+    "category": 717,
+    "name": "Musketeer",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

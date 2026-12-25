@@ -1,0 +1,1684 @@
+{
+ "order": 171,
+ "stage_id": 171,
+ "content_id": 171,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_08.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 853,
+    "name": "Vlogger",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 15,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 5,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_05.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 777,
+    "name": "Red Boat",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_15.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 12,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_12.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1020,
+    "name": "Baby",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 9,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_09.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 6,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_03.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_09.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_09.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_06.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 3,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_10.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_14.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_08.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_03.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_08.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_08.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_05.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_12.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_01.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1561,
+    "name": "Disco Balls",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_11.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_09.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_01.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_15.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_12.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1561,
+    "name": "Disco Balls",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_05.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_15.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_01.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 14,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_14.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_05.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_04.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_15.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_06.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_15.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_05.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_02.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 6,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_06.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 6,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_06.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_06.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_13.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_08.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_13.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_05.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_02.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_09.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_08.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_12.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_03.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 24,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_24.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_12.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_09.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_03.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_06.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_04.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_10.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_06.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_08.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_14.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 1126,
+    "name": "Latin America",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_01.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 171,
+    "name": "Coffin",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_02.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_01.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 739,
+    "name": "Runners",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_01.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 117,
+    "name": "Viking",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_02.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 1021,
+    "name": "Eye Lash",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_03.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 975,
+    "name": "Utensils",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_01.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_01.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 10,
+    "name": "Hoodie",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_08.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 758,
+    "name": "Eels",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_03.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_01.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1561,
+    "name": "Disco Balls",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_01.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 894,
+    "name": "Horologist",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_01.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 500,
+    "name": "Bees",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_02.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 891,
+    "name": "Beds",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_02.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_12.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_07.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_07.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_15.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_02.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_09.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_10.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_06.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_10.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_09.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_04.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_13.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_03.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_10.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 10,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_10.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_07.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 3,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_03.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_07.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_10.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1561,
+    "name": "Disco Balls",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_09.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_09.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_13.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_14.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_11.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_10.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_05.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1561,
+    "name": "Disco Balls",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_06.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_03.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_04.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_07.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_03.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 20,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_20.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_06.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_04.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_07.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 4,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_04.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 3,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_03.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_07.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_02.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 10,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_10.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_04.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_03.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_06.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_11.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_14.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_10.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_04.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 231,
+    "name": "Celebrities With Mustaches",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/231_Celebrities_With_Mustaches/Celebrities_With_Mustaches_04.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_11.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_11.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_14.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_08.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_09.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_04.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_10.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1561,
+    "name": "Disco Balls",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_07.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_14.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 15,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_15.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_02.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_14.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_10.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_04.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_08.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_07.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 777,
+    "name": "Red Boat",
+    "need": 10
+   },
+   {
+    "category": 1020,
+    "name": "Baby",
+    "need": 7
+   },
+   {
+    "category": 853,
+    "name": "Vlogger",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,984 @@
+{
+ "order": 78,
+ "stage_id": 78,
+ "content_id": 10225,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 160,
+    "name": "Ghost",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/160_Ghost/Ghost_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 297,
+    "name": "Pink Hair",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/297_Pink_Hair/Pink_Hair_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 623,
+    "name": "Alchemists",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/623_Alchemists/Alchemists_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 160,
+    "name": "Ghost",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/160_Ghost/Ghost_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 586,
+    "name": "Jumping Animals",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/586_Jumping_Animals/Jumping_Animals_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 623,
+    "name": "Alchemists",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/623_Alchemists/Alchemists_07.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 160,
+    "name": "Ghost",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/160_Ghost/Ghost_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 623,
+    "name": "Alchemists",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/623_Alchemists/Alchemists_04.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 858,
+    "name": "Coughing",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 586,
+    "name": "Jumping Animals",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/586_Jumping_Animals/Jumping_Animals_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 623,
+    "name": "Alchemists",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/623_Alchemists/Alchemists_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 586,
+    "name": "Jumping Animals",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/586_Jumping_Animals/Jumping_Animals_08.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 160,
+    "name": "Ghost",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/160_Ghost/Ghost_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_08.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 586,
+    "name": "Jumping Animals",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/586_Jumping_Animals/Jumping_Animals_14.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_10.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 160,
+    "name": "Ghost",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/160_Ghost/Ghost_12.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 586,
+    "name": "Jumping Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/586_Jumping_Animals/Jumping_Animals_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1086,
+    "name": "Crafts",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1086_Crafts/Crafts_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_01.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_11.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_09.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_02.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_11.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_12.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_12.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_03.png"
+   }
+  ],
+  [
+   {
+    "id": 17,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1015,
+    "name": "Thunder",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1015_Thunder/Thunder_10.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_09.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_13.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_07.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_14.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1015,
+    "name": "Thunder",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1015_Thunder/Thunder_12.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_01.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_06.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 297,
+    "name": "Pink Hair",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/297_Pink_Hair/Pink_Hair_11.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_05.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_14.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 297,
+    "name": "Pink Hair",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/297_Pink_Hair/Pink_Hair_02.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_06.png"
+   }
+  ],
+  [
+   {
+    "id": 33,
+    "type": "collector",
+    "category": 88,
+    "name": "Electronics",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_01.png"
+   },
+   {
+    "id": 34,
+    "type": "collector",
+    "category": 1015,
+    "name": "Thunder",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1015_Thunder/Thunder_05.png"
+   },
+   {
+    "id": 35,
+    "type": "collector",
+    "category": 945,
+    "name": "Regalia",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_01.png"
+   },
+   {
+    "id": 36,
+    "type": "collector",
+    "category": 586,
+    "name": "Jumping Animals",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/586_Jumping_Animals/Jumping_Animals_01.png"
+   },
+   {
+    "id": 37,
+    "type": "collector",
+    "category": 1086,
+    "name": "Crafts",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1086_Crafts/Crafts_01.png"
+   },
+   {
+    "id": 38,
+    "type": "collector",
+    "category": 297,
+    "name": "Pink Hair",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/297_Pink_Hair/Pink_Hair_01.png"
+   },
+   {
+    "id": 39,
+    "type": "collector",
+    "category": 714,
+    "name": "Dice",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_01.png"
+   },
+   {
+    "id": 40,
+    "type": "collector",
+    "category": 891,
+    "name": "Beds",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_02.png"
+   },
+   {
+    "id": 41,
+    "type": "collector",
+    "category": 483,
+    "name": "Party Drinks",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_01.png"
+   },
+   {
+    "id": 42,
+    "type": "collector",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_01.png"
+   },
+   {
+    "id": 43,
+    "type": "collector",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_03.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_01.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 26,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_26.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_04.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 160,
+    "name": "Ghost",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/160_Ghost/Ghost_06.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_04.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_14.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_03.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_08.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1086,
+    "name": "Crafts",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1086_Crafts/Crafts_07.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1086,
+    "name": "Crafts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1086_Crafts/Crafts_04.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_09.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 297,
+    "name": "Pink Hair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/297_Pink_Hair/Pink_Hair_03.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 297,
+    "name": "Pink Hair",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/297_Pink_Hair/Pink_Hair_15.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_12.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_14.png"
+   }
+  ],
+  [
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1015,
+    "name": "Thunder",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1015_Thunder/Thunder_05.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 623,
+    "name": "Alchemists",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/623_Alchemists/Alchemists_13.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1015,
+    "name": "Thunder",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1015_Thunder/Thunder_07.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_12.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 586,
+    "name": "Jumping Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/586_Jumping_Animals/Jumping_Animals_10.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_10.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_10.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1086,
+    "name": "Crafts",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1086_Crafts/Crafts_12.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_02.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1086,
+    "name": "Crafts",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1086_Crafts/Crafts_03.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 297,
+    "name": "Pink Hair",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/297_Pink_Hair/Pink_Hair_07.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1086,
+    "name": "Crafts",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1086_Crafts/Crafts_10.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_06.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_07.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 891,
+    "name": "Beds",
+    "variant": 20,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/891_Beds/Beds_20.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 73,
+  "collectors": [
+   {
+    "category": 623,
+    "name": "Alchemists",
+    "need": 4
+   },
+   {
+    "category": 858,
+    "name": "Coughing",
+    "need": 6
+   },
+   {
+    "category": 160,
+    "name": "Ghost",
+    "need": 5
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

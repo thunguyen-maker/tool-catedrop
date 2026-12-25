@@ -1,0 +1,2163 @@
+{
+ "order": 122,
+ "stage_id": 122,
+ "content_id": 340122,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_07.png",
+    "extra": 6
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_01.png",
+    "extra": 4
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 887,
+    "name": "Cricket",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_05.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_08.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_02.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_09.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_10.png",
+    "extra": 4
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_10.png",
+    "extra": 5
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_01.png",
+    "extra": 11
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 528,
+    "name": "Pottery",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_02.png",
+    "extra": 6
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_13.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_15.png",
+    "extra": 3
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_04.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_05.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_10.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_14.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_07.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_01.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_04.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_10.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_12.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_08.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_13.png",
+    "extra": 3
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_06.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_10.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_12.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_02.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_15.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_05.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_01.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_11.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_05.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_06.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_13.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_13.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_02.png",
+    "extra": 5
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_02.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_10.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_07.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_07.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_15.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_03.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_02.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_06.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_02.png",
+    "extra": 8
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_10.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 16,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_16.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_09.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 26,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_26.png",
+    "extra": 4
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_02.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_09.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_05.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_02.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_07.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_02.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_09.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_07.png",
+    "extra": 4
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_10.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_13.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_08.png",
+    "extra": 6
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_14.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_07.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_09.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_15.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_03.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_08.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_03.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_06.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_04.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_14.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_14.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_04.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_13.png",
+    "extra": 12
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_07.png",
+    "extra": 1
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_10.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_04.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_04.png",
+    "extra": 9
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_14.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_11.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_13.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_12.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_14.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_06.png",
+    "extra": 0
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_12.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_10.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_06.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_11.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_12.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_07.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_07.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_05.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_01.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 20,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_20.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_15.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_06.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_10.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_11.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_05.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_08.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_01.png",
+    "extra": 9
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_15.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_12.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_04.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "collector",
+    "category": 85,
+    "name": "Knights",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_01.png",
+    "extra": 4
+   },
+   {
+    "id": 94,
+    "type": "collector",
+    "category": 418,
+    "name": "Holed Items",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_01.png",
+    "extra": 0
+   },
+   {
+    "id": 95,
+    "type": "collector",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_03.png",
+    "extra": 1
+   },
+   {
+    "id": 96,
+    "type": "collector",
+    "category": 157,
+    "name": "Windmill",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_01.png",
+    "extra": 0
+   },
+   {
+    "id": 97,
+    "type": "collector",
+    "category": 68,
+    "name": "Retro",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_01.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "collector",
+    "category": 35,
+    "name": "Ninja",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_01.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "collector",
+    "category": 738,
+    "name": "Package Food",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_01.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "collector",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_01.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "collector",
+    "category": 131,
+    "name": "Firefighter",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "collector",
+    "category": 1234,
+    "name": "Vault",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_01.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 885,
+    "name": "Sheriff",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_01.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 1233,
+    "name": "Mail",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_01.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 910,
+    "name": "Striped Animals",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_02.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 375,
+    "name": "Painters",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_01.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_01.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 479,
+    "name": "White Dogs",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 139,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_11.png",
+    "extra": 0
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_02.png",
+    "extra": 0
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_14.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_02.png",
+    "extra": 9
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_08.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_12.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_13.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_11.png",
+    "extra": 0
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_13.png",
+    "extra": 0
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_10.png",
+    "extra": 0
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_08.png",
+    "extra": 0
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_09.png",
+    "extra": 1
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_04.png",
+    "extra": 0
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_06.png",
+    "extra": 0
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_04.png",
+    "extra": 12
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_08.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 418,
+    "name": "Holed Items",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/418_Holed_Items/Holed_Items_05.png",
+    "extra": 0
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_13.png",
+    "extra": 12
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_10.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_11.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_07.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_07.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_04.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_11.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_03.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_01.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_08.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_08.png",
+    "extra": 5
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_11.png",
+    "extra": 0
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_07.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_14.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_04.png",
+    "extra": 0
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_11.png",
+    "extra": 12
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_01.png",
+    "extra": 0
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_08.png",
+    "extra": 9
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_15.png",
+    "extra": 0
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_07.png",
+    "extra": 1
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_03.png",
+    "extra": 12
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_08.png",
+    "extra": 0
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_04.png",
+    "extra": 12
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_13.png",
+    "extra": 0
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_02.png",
+    "extra": 0
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_08.png",
+    "extra": 0
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_15.png",
+    "extra": 0
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 185,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_03.png",
+    "extra": 0
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_01.png",
+    "extra": 0
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_11.png",
+    "extra": 0
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_14.png",
+    "extra": 0
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_06.png",
+    "extra": 0
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_09.png",
+    "extra": 0
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_12.png",
+    "extra": 0
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_03.png",
+    "extra": 0
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_05.png",
+    "extra": 0
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_05.png",
+    "extra": 0
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_08.png",
+    "extra": 0
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_15.png",
+    "extra": 0
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_05.png",
+    "extra": 0
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_01.png",
+    "extra": 0
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_08.png",
+    "extra": 0
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 131,
+    "name": "Firefighter",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/131_Firefighter/Firefighter_12.png",
+    "extra": 0
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 24,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_24.png",
+    "extra": 1
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_05.png",
+    "extra": 0
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_10.png",
+    "extra": 0
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_15.png",
+    "extra": 0
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_12.png",
+    "extra": 0
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 28,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_28.png",
+    "extra": 0
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_12.png",
+    "extra": 0
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 17,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_17.png",
+    "extra": 0
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_04.png",
+    "extra": 0
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_06.png",
+    "extra": 0
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_03.png",
+    "extra": 0
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_06.png",
+    "extra": 0
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_05.png",
+    "extra": 0
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_03.png",
+    "extra": 0
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_04.png",
+    "extra": 0
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 22,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_22.png",
+    "extra": 0
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_02.png",
+    "extra": 0
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_12.png",
+    "extra": 0
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_14.png",
+    "extra": 0
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_05.png",
+    "extra": 0
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_04.png",
+    "extra": 0
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_09.png",
+    "extra": 0
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 479,
+    "name": "White Dogs",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/479_White_Dogs/White_Dogs_05.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 191,
+  "collectors": [
+   {
+    "category": 887,
+    "name": "Cricket",
+    "need": 10
+   },
+   {
+    "category": 1187,
+    "name": "Baby Bibs",
+    "need": 6
+   },
+   {
+    "category": 528,
+    "name": "Pottery",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 19,
+  "collector_balanced": true
+ }
+}

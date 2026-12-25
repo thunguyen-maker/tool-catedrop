@@ -1,0 +1,1294 @@
+{
+ "order": 59,
+ "stage_id": 59,
+ "content_id": 10206,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 722,
+    "name": "Mushroom Head",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/722_Mushroom_Head/Mushroom_Head_02.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 266,
+    "name": "Children's Doors",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_01.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_00.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 722,
+    "name": "Mushroom Head",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/722_Mushroom_Head/Mushroom_Head_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 10,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_10.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_14.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 12,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_00.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 221,
+    "name": "Red Neckties",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_15.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 722,
+    "name": "Mushroom Head",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/722_Mushroom_Head/Mushroom_Head_12.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 7,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 722,
+    "name": "Mushroom Head",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/722_Mushroom_Head/Mushroom_Head_03.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 722,
+    "name": "Mushroom Head",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/722_Mushroom_Head/Mushroom_Head_14.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_12.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_13.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_12.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_13.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_03.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 1,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_01.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_08.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_08.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 762,
+    "name": "Message Bottle",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/762_Message_Bottle/Message_Bottle_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 762,
+    "name": "Message Bottle",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/762_Message_Bottle/Message_Bottle_09.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 13,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_13.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_00.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_13.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_05.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_14.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_15.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_11.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 722,
+    "name": "Mushroom Head",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/722_Mushroom_Head/Mushroom_Head_00.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_10.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_09.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_05.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_15.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_00.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_13.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_07.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_10.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_01.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_14.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_10.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 11,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_11.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_09.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 762,
+    "name": "Message Bottle",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/762_Message_Bottle/Message_Bottle_10.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_11.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 825,
+    "name": "Guards",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_00.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 112,
+    "name": "Clown",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 645,
+    "name": "Robbers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 166,
+    "name": "Potion",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 1469,
+    "name": "Mops",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1137,
+    "name": "Digestion",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 72,
+    "name": "Choir",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 830,
+    "name": "Gas",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 123,
+    "name": "Camera Crew",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 762,
+    "name": "Message Bottle",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/762_Message_Bottle/Message_Bottle_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 935,
+    "name": "Ash Creatures",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_00.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_01.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 3,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_03.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_09.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_02.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_07.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_02.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_00.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 14,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_14.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_09.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_00.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_06.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_11.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_00.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_11.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_08.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_05.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 3,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_03.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_01.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_02.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_12.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 762,
+    "name": "Message Bottle",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/762_Message_Bottle/Message_Bottle_02.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_07.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_13.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_11.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_02.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_00.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_12.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_00.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_10.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_04.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_11.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_06.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_04.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_05.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_03.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 762,
+    "name": "Message Bottle",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/762_Message_Bottle/Message_Bottle_12.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_03.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_12.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_05.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 762,
+    "name": "Message Bottle",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/762_Message_Bottle/Message_Bottle_06.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_00.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 762,
+    "name": "Message Bottle",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/762_Message_Bottle/Message_Bottle_00.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 4,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_04.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_10.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_12.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_04.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 221,
+    "name": "Red Neckties",
+    "need": 5
+   },
+   {
+    "category": 722,
+    "name": "Mushroom Head",
+    "need": 5
+   },
+   {
+    "category": 266,
+    "name": "Children's Doors",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

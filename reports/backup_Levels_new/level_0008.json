@@ -1,0 +1,1004 @@
+{
+ "order": 8,
+ "stage_id": 8,
+ "content_id": 10321,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 100,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 408,
+    "name": "Toy Trains",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/408_Toy_Trains/Toy_Trains_09.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 416,
+    "name": "Green Hats",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 408,
+    "name": "Toy Trains",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/408_Toy_Trains/Toy_Trains_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 408,
+    "name": "Toy Trains",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/408_Toy_Trains/Toy_Trains_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 466,
+    "name": "Gardeners",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/466_Gardeners/Gardeners_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 466,
+    "name": "Gardeners",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/466_Gardeners/Gardeners_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 466,
+    "name": "Gardeners",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/466_Gardeners/Gardeners_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 408,
+    "name": "Toy Trains",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/408_Toy_Trains/Toy_Trains_07.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_16.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 408,
+    "name": "Toy Trains",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/408_Toy_Trains/Toy_Trains_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 466,
+    "name": "Gardeners",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/466_Gardeners/Gardeners_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 466,
+    "name": "Gardeners",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/466_Gardeners/Gardeners_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 408,
+    "name": "Toy Trains",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/408_Toy_Trains/Toy_Trains_11.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_02.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 466,
+    "name": "Gardeners",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/466_Gardeners/Gardeners_06.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_03.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 489,
+    "name": "Angels",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/489_Angels/Angels_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_00.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_00.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_03.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_00.png"
+   }
+  ],
+  [
+   {
+    "id": 23,
+    "type": "card",
+    "category": 466,
+    "name": "Gardeners",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/466_Gardeners/Gardeners_04.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_12.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 408,
+    "name": "Toy Trains",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/408_Toy_Trains/Toy_Trains_08.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_04.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_02.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_03.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_13.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1395,
+    "name": "Watch Types",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1395_Watch_Types/Watch_Types_08.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_12.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_07.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1395,
+    "name": "Watch Types",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1395_Watch_Types/Watch_Types_14.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_01.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_06.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_06.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_15.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 489,
+    "name": "Angels",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/489_Angels/Angels_14.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_06.png"
+   }
+  ],
+  [
+   {
+    "id": 45,
+    "type": "collector",
+    "category": 316,
+    "name": "Cat Supplies",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_02.png"
+   },
+   {
+    "id": 46,
+    "type": "collector",
+    "category": 524,
+    "name": "Cutting Tools",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_02.png"
+   },
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 415,
+    "name": "Clowns",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_00.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 906,
+    "name": "Guns",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_00.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 475,
+    "name": "First Aid",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_00.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1191,
+    "name": "American Football",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 489,
+    "name": "Angels",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/489_Angels/Angels_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 778,
+    "name": "Basket Ball",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1395,
+    "name": "Watch Types",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1395_Watch_Types/Watch_Types_00.png"
+   }
+  ],
+  [
+   {
+    "id": 67,
+    "type": "card",
+    "category": 466,
+    "name": "Gardeners",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/466_Gardeners/Gardeners_14.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_11.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_07.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 466,
+    "name": "Gardeners",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/466_Gardeners/Gardeners_00.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_02.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_05.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_10.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_00.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_08.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 489,
+    "name": "Angels",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/489_Angels/Angels_03.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1395,
+    "name": "Watch Types",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1395_Watch_Types/Watch_Types_03.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_02.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_04.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_11.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_05.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1395,
+    "name": "Watch Types",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1395_Watch_Types/Watch_Types_00.png"
+   }
+  ],
+  [
+   {
+    "id": 89,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_12.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 408,
+    "name": "Toy Trains",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/408_Toy_Trains/Toy_Trains_05.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_01.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_01.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_01.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_09.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_10.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_11.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_06.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_05.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_10.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_11.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_05.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 489,
+    "name": "Angels",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/489_Angels/Angels_12.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 489,
+    "name": "Angels",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/489_Angels/Angels_10.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 489,
+    "name": "Angels",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/489_Angels/Angels_08.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_04.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 75,
+  "collectors": [
+   {
+    "category": 408,
+    "name": "Toy Trains",
+    "need": 7
+   },
+   {
+    "category": 466,
+    "name": "Gardeners",
+    "need": 8
+   },
+   {
+    "category": 416,
+    "name": "Green Hats",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 12,
+  "collector_balanced": true
+ }
+}

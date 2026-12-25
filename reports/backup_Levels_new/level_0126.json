@@ -1,0 +1,1471 @@
+{
+ "order": 126,
+ "stage_id": 126,
+ "content_id": 340126,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 8,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/380_Music/Music_08.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 380,
+    "name": "Music",
+    "need": 11,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/380_Music/Music_00.png",
+    "extra": 3
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_09.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_02.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 927,
+    "name": "Chihuahua",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_00.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 114,
+    "name": "Goblin",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/114_Goblin/Goblin_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/380_Music/Music_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_13.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_01.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_03.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/380_Music/Music_09.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_10.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_14.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_11.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_12.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_09.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_07.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_08.png",
+    "extra": 2
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_06.png",
+    "extra": 3
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_15.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_10.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_07.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_10.png",
+    "extra": 3
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_04.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 114,
+    "name": "Goblin",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/114_Goblin/Goblin_00.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_09.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_09.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_02.png"
+   }
+  ],
+  [
+   {
+    "id": 62,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_12.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_01.png",
+    "extra": 3
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_03.png",
+    "extra": 3
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_04.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_09.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_11.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_14.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_04.png",
+    "extra": 3
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_09.png",
+    "extra": 3
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_06.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_01.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_08.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_10.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_14.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_09.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 114,
+    "name": "Goblin",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/114_Goblin/Goblin_08.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_05.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 114,
+    "name": "Goblin",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/114_Goblin/Goblin_05.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_05.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_05.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_04.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 114,
+    "name": "Goblin",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/114_Goblin/Goblin_09.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_01.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_10.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_03.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_10.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_05.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_08.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_08.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_13.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_15.png"
+   }
+  ],
+  [
+   {
+    "id": 123,
+    "type": "collector",
+    "category": 800,
+    "name": "Sailors",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_00.png"
+   },
+   {
+    "id": 124,
+    "type": "collector",
+    "category": 87,
+    "name": "Keys",
+    "need": 10,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_00.png",
+    "extra": 2
+   },
+   {
+    "id": 125,
+    "type": "collector",
+    "category": 1213,
+    "name": "Atom",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_00.png"
+   },
+   {
+    "id": 126,
+    "type": "collector",
+    "category": 81,
+    "name": "Sleigh",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_00.png"
+   },
+   {
+    "id": 127,
+    "type": "collector",
+    "category": 308,
+    "name": "Sports Balls",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_00.png"
+   },
+   {
+    "id": 128,
+    "type": "collector",
+    "category": 871,
+    "name": "Stretching",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_00.png"
+   },
+   {
+    "id": 129,
+    "type": "collector",
+    "category": 114,
+    "name": "Goblin",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/114_Goblin/Goblin_00.png"
+   },
+   {
+    "id": 130,
+    "type": "collector",
+    "category": 789,
+    "name": "Assassin",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_01.png"
+   },
+   {
+    "id": 131,
+    "type": "collector",
+    "category": 901,
+    "name": "Warehouse",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_00.png"
+   },
+   {
+    "id": 132,
+    "type": "collector",
+    "category": 263,
+    "name": "Earrings",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_00.png"
+   },
+   {
+    "id": 133,
+    "type": "collector",
+    "category": 1054,
+    "name": "Curly",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_00.png"
+   },
+   {
+    "id": 134,
+    "type": "collector",
+    "category": 354,
+    "name": "Bandana Characters",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_00.png"
+   }
+  ],
+  [
+   {
+    "id": 184,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_07.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_05.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_11.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_14.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_15.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_04.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_02.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_02.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_15.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_13.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_14.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_00.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_07.png",
+    "extra": 3
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_11.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 114,
+    "name": "Goblin",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/114_Goblin/Goblin_13.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_11.png",
+    "extra": 2
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_13.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 114,
+    "name": "Goblin",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/114_Goblin/Goblin_06.png",
+    "extra": 0
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_09.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_03.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_03.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 114,
+    "name": "Goblin",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/114_Goblin/Goblin_14.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_05.png",
+    "extra": 2
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_04.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_01.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_03.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_05.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_14.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_08.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_08.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_00.png"
+   }
+  ],
+  [
+   {
+    "id": 245,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_12.png"
+   },
+   {
+    "id": 246,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_07.png"
+   },
+   {
+    "id": 247,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_06.png"
+   },
+   {
+    "id": 248,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_10.png"
+   },
+   {
+    "id": 249,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_13.png"
+   },
+   {
+    "id": 250,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_10.png",
+    "extra": 0
+   },
+   {
+    "id": 251,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_11.png"
+   },
+   {
+    "id": 252,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_08.png"
+   },
+   {
+    "id": 253,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_06.png"
+   },
+   {
+    "id": 254,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_11.png"
+   },
+   {
+    "id": 255,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_13.png"
+   },
+   {
+    "id": 256,
+    "type": "card",
+    "category": 927,
+    "name": "Chihuahua",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/927_Chihuahua/Chihuahua_09.png"
+   },
+   {
+    "id": 257,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_10.png"
+   },
+   {
+    "id": 258,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_03.png"
+   },
+   {
+    "id": 259,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_06.png"
+   },
+   {
+    "id": 260,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_14.png",
+    "extra": 2
+   },
+   {
+    "id": 261,
+    "type": "card",
+    "category": 114,
+    "name": "Goblin",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/114_Goblin/Goblin_11.png",
+    "extra": 0
+   },
+   {
+    "id": 262,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_06.png"
+   },
+   {
+    "id": 263,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_13.png"
+   },
+   {
+    "id": 264,
+    "type": "card",
+    "category": 114,
+    "name": "Goblin",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/114_Goblin/Goblin_12.png",
+    "extra": 2
+   },
+   {
+    "id": 265,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_00.png"
+   },
+   {
+    "id": 266,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_15.png"
+   },
+   {
+    "id": 267,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_01.png"
+   },
+   {
+    "id": 268,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_10.png",
+    "extra": 2
+   },
+   {
+    "id": 269,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_12.png"
+   },
+   {
+    "id": 270,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_04.png"
+   },
+   {
+    "id": 271,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_02.png",
+    "extra": 0
+   },
+   {
+    "id": 272,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_12.png"
+   },
+   {
+    "id": 273,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_07.png"
+   },
+   {
+    "id": 274,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_07.png"
+   },
+   {
+    "id": 275,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_00.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 135,
+  "collectors": [
+   {
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "need": 8
+   },
+   {
+    "category": 380,
+    "name": "Music",
+    "need": 11
+   },
+   {
+    "category": 927,
+    "name": "Chihuahua",
+    "need": 12
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

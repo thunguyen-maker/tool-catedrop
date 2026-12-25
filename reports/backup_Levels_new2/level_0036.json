@@ -1,0 +1,1994 @@
+{
+ "order": 36,
+ "stage_id": 36,
+ "content_id": 10183,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_07.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 214,
+    "name": "People Listening To Music",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_15.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_11.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 880,
+    "name": "Healthy People",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_07.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_11.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1494,
+    "name": "Red Haired Astronauts",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1494_Red_Haired_Astronauts/Red_Haired_Astronauts_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_04.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_02.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1494,
+    "name": "Red Haired Astronauts",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1494_Red_Haired_Astronauts/Red_Haired_Astronauts_07.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_09.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1494,
+    "name": "Red Haired Astronauts",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1494_Red_Haired_Astronauts/Red_Haired_Astronauts_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_15.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1494,
+    "name": "Red Haired Astronauts",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1494_Red_Haired_Astronauts/Red_Haired_Astronauts_02.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_04.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_05.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_07.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_11.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_07.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_08.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_15.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_10.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_02.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_11.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_11.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_14.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 938,
+    "name": "Mythic",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/938_Mythic/Mythic_14.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_04.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_04.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_11.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_14.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 938,
+    "name": "Mythic",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/938_Mythic/Mythic_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_14.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_04.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_14.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_09.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_04.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_01.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_08.png"
+   }
+  ],
+  [
+   {
+    "id": 52,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_12.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_12.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_05.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_05.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_04.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_09.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_03.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_11.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_08.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_05.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_06.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_05.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_02.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_04.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_06.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_03.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_08.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_01.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_10.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_01.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_01.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_02.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_13.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_15.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 938,
+    "name": "Mythic",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/938_Mythic/Mythic_05.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_05.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_08.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_15.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_02.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_01.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_05.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_09.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_08.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 938,
+    "name": "Mythic",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/938_Mythic/Mythic_12.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_01.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_09.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_05.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_12.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_02.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_05.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 938,
+    "name": "Mythic",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/938_Mythic/Mythic_02.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_12.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_04.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_06.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 948,
+    "name": "Butterflies",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_01.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 473,
+    "name": "Ice Cream",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_01.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 681,
+    "name": "Fossorial",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_01.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 197,
+    "name": "Elderly People",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_02.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 517,
+    "name": "Boxer",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_02.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 423,
+    "name": "Monitors",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_01.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 334,
+    "name": "Necklaces",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_01.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 836,
+    "name": "Effigies",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_01.png"
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 246,
+    "name": "Desert Items",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_02.png"
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 1193,
+    "name": "Football Players",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_01.png"
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 938,
+    "name": "Mythic",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/938_Mythic/Mythic_02.png"
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_01.png"
+   },
+   {
+    "id": 115,
+    "type": "collector",
+    "category": 697,
+    "name": "Beekeeper",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_01.png"
+   },
+   {
+    "id": 116,
+    "type": "collector",
+    "category": 250,
+    "name": "Samurai",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_01.png"
+   },
+   {
+    "id": 117,
+    "type": "collector",
+    "category": 382,
+    "name": "Vampire",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_01.png"
+   }
+  ],
+  [
+   {
+    "id": 154,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_04.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_09.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1494,
+    "name": "Red Haired Astronauts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1494_Red_Haired_Astronauts/Red_Haired_Astronauts_09.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_03.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1494,
+    "name": "Red Haired Astronauts",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1494_Red_Haired_Astronauts/Red_Haired_Astronauts_06.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_06.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_12.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_05.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_15.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_09.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_09.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_06.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_09.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_05.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_13.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_16.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_01.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_03.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_06.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_04.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_08.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_02.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_12.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_07.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_12.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_11.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_12.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_12.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_07.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 938,
+    "name": "Mythic",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/938_Mythic/Mythic_06.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_02.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_09.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_06.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 938,
+    "name": "Mythic",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/938_Mythic/Mythic_13.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_11.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_13.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_03.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_12.png"
+   }
+  ],
+  [
+   {
+    "id": 205,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_06.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_03.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_06.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_01.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_13.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_03.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_04.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_02.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_05.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_01.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_09.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_06.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_09.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 197,
+    "name": "Elderly People",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/197_Elderly_People/Elderly_People_03.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_03.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_13.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_10.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_03.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_06.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_03.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 938,
+    "name": "Mythic",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/938_Mythic/Mythic_03.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_03.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_17.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_10.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_10.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_02.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_13.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_07.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_15.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_06.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_06.png"
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_05.png"
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_13.png"
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_03.png"
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_07.png"
+   },
+   {
+    "id": 240,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_10.png"
+   },
+   {
+    "id": 241,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_14.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 174,
+  "collectors": [
+   {
+    "category": 214,
+    "name": "People Listening To Music",
+    "need": 9
+   },
+   {
+    "category": 1494,
+    "name": "Red Haired Astronauts",
+    "need": 5
+   },
+   {
+    "category": 880,
+    "name": "Healthy People",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

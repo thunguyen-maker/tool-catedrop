@@ -1,0 +1,1284 @@
+{
+ "order": 98,
+ "stage_id": 98,
+ "content_id": 40098,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 104,
+    "name": "Rock Music",
+    "variant": 3,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/104_Rock_Music/Rock_Music_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_00.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 776,
+    "name": "Gargoyles",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_06.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_07.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 392,
+    "name": "Eye Masks",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_03.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 104,
+    "name": "Rock Music",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/104_Rock_Music/Rock_Music_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 591,
+    "name": "Picnic Tables",
+    "need": 10,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 104,
+    "name": "Rock Music",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/104_Rock_Music/Rock_Music_09.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_05.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 104,
+    "name": "Rock Music",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/104_Rock_Music/Rock_Music_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_07.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_14.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 104,
+    "name": "Rock Music",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/104_Rock_Music/Rock_Music_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_04.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_10.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_06.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_00.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_07.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_13.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_13.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_09.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_14.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_02.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_01.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_09.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 104,
+    "name": "Rock Music",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/104_Rock_Music/Rock_Music_00.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_12.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_06.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_01.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 104,
+    "name": "Rock Music",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/104_Rock_Music/Rock_Music_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_00.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_14.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_12.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_06.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_00.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_07.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_05.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_13.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_07.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_10.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 6,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_06.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_08.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_01.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_07.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_01.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_05.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_04.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_14.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_10.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 104,
+    "name": "Rock Music",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/104_Rock_Music/Rock_Music_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 1073,
+    "name": "River",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1038,
+    "name": "Minotaur",
+    "need": 7,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 944,
+    "name": "Recipe Creator",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 272,
+    "name": "Burning Man",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 615,
+    "name": "Pilgrims",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 948,
+    "name": "Butterflies",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 888,
+    "name": "Flag Bearers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 248,
+    "name": "Luxury Transport",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 746,
+    "name": "Dress code",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 111,
+    "name": "Animal Lover",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_00.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 104,
+    "name": "Rock Music",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/104_Rock_Music/Rock_Music_08.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_13.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_05.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_07.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_12.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_12.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 0,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_00.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_01.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 6,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_06.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 2,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_02.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_11.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_05.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_13.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_12.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_03.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_08.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 11,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_11.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_09.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_05.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_09.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_06.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_13.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_08.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_11.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_06.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_04.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_03.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_03.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_11.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_01.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_17.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_03.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_00.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_04.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_15.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_14.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_00.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_11.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_15.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_03.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_06.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_12.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 103,
+  "collectors": [
+   {
+    "category": 591,
+    "name": "Picnic Tables",
+    "need": 10
+   },
+   {
+    "category": 776,
+    "name": "Gargoyles",
+    "need": 7
+   },
+   {
+    "category": 392,
+    "name": "Eye Masks",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

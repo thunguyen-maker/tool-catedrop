@@ -1,0 +1,1684 @@
+{
+ "order": 113,
+ "stage_id": 113,
+ "content_id": 113,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 11,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_06.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 514,
+    "name": "Winged",
+    "need": 9,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 2,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_14.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 584,
+    "name": "Science",
+    "need": 8,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/584_Science/Science_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_13.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_01.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 87,
+    "name": "Keys",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_06.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_07.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_07.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 14,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_14.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_14.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_08.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 584,
+    "name": "Science",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/584_Science/Science_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 584,
+    "name": "Science",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/584_Science/Science_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 584,
+    "name": "Science",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/584_Science/Science_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_02.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_04.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_12.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_12.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_08.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 9,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_09.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_02.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_07.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_07.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_08.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_11.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_07.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_11.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_14.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_04.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_11.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_09.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_15.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_12.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_08.png"
+   }
+  ],
+  [
+   {
+    "id": 40,
+    "type": "card",
+    "category": 584,
+    "name": "Science",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/584_Science/Science_08.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_13.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_12.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_02.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 584,
+    "name": "Science",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/584_Science/Science_05.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_10.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_14.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 584,
+    "name": "Science",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/584_Science/Science_12.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_06.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 584,
+    "name": "Science",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/584_Science/Science_09.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_09.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_09.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_12.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_11.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_06.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_11.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 3,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_03.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_06.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 8,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_08.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_05.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_06.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_05.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_06.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_06.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_07.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 5,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_05.png"
+   }
+  ],
+  [
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 800,
+    "name": "Sailors",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 718,
+    "name": "Nurse",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 451,
+    "name": "Farm",
+    "need": 9,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_01.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1056,
+    "name": "Camper Van",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_02.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 547,
+    "name": "Caution",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_01.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_01.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 171,
+    "name": "Coffin",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_02.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_01.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 370,
+    "name": "Baby Products",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_01.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 354,
+    "name": "Bandana Characters",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_01.png"
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 72,
+    "name": "Choir",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_05.png"
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 256,
+    "name": "Norigae",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_01.png"
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 531,
+    "name": "Game Controller",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_01.png"
+   },
+   {
+    "id": 92,
+    "type": "collector",
+    "category": 924,
+    "name": "Star Maps",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_01.png"
+   }
+  ],
+  [
+   {
+    "id": 118,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_03.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_09.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_04.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_15.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 7,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_07.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_13.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_05.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_03.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_10.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_08.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_01.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_07.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_10.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_15.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_15.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_13.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 2,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_02.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_15.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_05.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_10.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_02.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_12.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 8,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_08.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_10.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_15.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_08.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_03.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_11.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_10.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_07.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_04.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_05.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_03.png"
+   }
+  ],
+  [
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 4,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_04.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_05.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 584,
+    "name": "Science",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/584_Science/Science_03.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_06.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_10.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_02.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_01.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_07.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 171,
+    "name": "Coffin",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/171_Coffin/Coffin_02.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_03.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_12.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_05.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_09.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_03.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_14.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_07.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_01.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_13.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_03.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_11.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_04.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_05.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_10.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_05.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_02.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_09.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_14.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_06.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_10.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_06.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_03.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_13.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_10.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_03.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 256,
+    "name": "Norigae",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/256_Norigae/Norigae_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 584,
+    "name": "Science",
+    "need": 8
+   },
+   {
+    "category": 87,
+    "name": "Keys",
+    "need": 9
+   },
+   {
+    "category": 514,
+    "name": "Winged",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

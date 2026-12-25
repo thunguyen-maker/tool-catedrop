@@ -1,0 +1,1744 @@
+{
+ "order": 42,
+ "stage_id": 42,
+ "content_id": 10189,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 480,
+    "name": "Ducks",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1531,
+    "name": "Cat Brides",
+    "variant": 1,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1531_Cat_Brides/Cat_Brides_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 698,
+    "name": "Camouflaged",
+    "variant": 3,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/698_Camouflaged/Camouflaged_03.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 10,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_15.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 310,
+    "name": "Cold Drinks",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 15,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_15.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 667,
+    "name": "Baby Walker",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_14.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 15,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_15.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_00.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_02.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_00.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_02.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_12.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 16,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/460_Children/Children_16.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 698,
+    "name": "Camouflaged",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/698_Camouflaged/Camouflaged_00.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1531,
+    "name": "Cat Brides",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1531_Cat_Brides/Cat_Brides_14.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 698,
+    "name": "Camouflaged",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/698_Camouflaged/Camouflaged_02.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_01.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 698,
+    "name": "Camouflaged",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/698_Camouflaged/Camouflaged_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 698,
+    "name": "Camouflaged",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/698_Camouflaged/Camouflaged_04.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 12,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1531,
+    "name": "Cat Brides",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1531_Cat_Brides/Cat_Brides_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 698,
+    "name": "Camouflaged",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/698_Camouflaged/Camouflaged_12.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_15.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_12.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_10.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_11.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_11.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 698,
+    "name": "Camouflaged",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/698_Camouflaged/Camouflaged_09.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_07.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_02.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 4,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 369,
+    "name": "Weddings",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/369_Weddings/Weddings_09.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_01.png"
+   }
+  ],
+  [
+   {
+    "id": 39,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_05.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_06.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_04.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_01.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_10.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_04.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_09.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_12.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_00.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_13.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_12.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_04.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_05.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_01.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_03.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_00.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_11.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_03.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_06.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_07.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_15.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_10.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_00.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_02.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_11.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_03.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_08.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_03.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_05.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 369,
+    "name": "Weddings",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/369_Weddings/Weddings_12.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 369,
+    "name": "Weddings",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/369_Weddings/Weddings_14.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_07.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_13.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_04.png"
+   }
+  ],
+  [
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 1013,
+    "name": "Businesswomen",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 79,
+    "name": "Gifts",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 460,
+    "name": "Children",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 698,
+    "name": "Camouflaged",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/698_Camouflaged/Camouflaged_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1531,
+    "name": "Cat Brides",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1531_Cat_Brides/Cat_Brides_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 694,
+    "name": "Waffles",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 832,
+    "name": "Holes",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 1418,
+    "name": "Music Studio",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_01.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 475,
+    "name": "First Aid",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_00.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 82,
+    "name": "Snowman",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_00.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_00.png"
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 369,
+    "name": "Weddings",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/369_Weddings/Weddings_00.png"
+   }
+  ],
+  [
+   {
+    "id": 115,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_08.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_10.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 12,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_12.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_08.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_09.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_09.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_06.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_11.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_09.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_00.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_07.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_08.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_14.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1531,
+    "name": "Cat Brides",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1531_Cat_Brides/Cat_Brides_02.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_10.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 698,
+    "name": "Camouflaged",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/698_Camouflaged/Camouflaged_07.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_06.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_11.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_08.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_07.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_12.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_06.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_05.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_05.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_03.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 9,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_09.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 698,
+    "name": "Camouflaged",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/698_Camouflaged/Camouflaged_11.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 369,
+    "name": "Weddings",
+    "variant": 11,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/369_Weddings/Weddings_11.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_09.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_09.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 369,
+    "name": "Weddings",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/369_Weddings/Weddings_08.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_03.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_15.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_01.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_10.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_10.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_09.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_05.png"
+   }
+  ],
+  [
+   {
+    "id": 153,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_13.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_06.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_11.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_11.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_02.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_07.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_17.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_01.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_09.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1531,
+    "name": "Cat Brides",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1531_Cat_Brides/Cat_Brides_00.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 698,
+    "name": "Camouflaged",
+    "variant": 14,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/698_Camouflaged/Camouflaged_14.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_04.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_11.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_13.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_04.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_13.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_12.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_01.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_06.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_00.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 14,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_14.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_00.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_12.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_04.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_12.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_01.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_14.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_05.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_06.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 369,
+    "name": "Weddings",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/369_Weddings/Weddings_03.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 475,
+    "name": "First Aid",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/475_First_Aid/First_Aid_01.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_14.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 149,
+  "collectors": [
+   {
+    "category": 667,
+    "name": "Baby Walker",
+    "need": 10
+   },
+   {
+    "category": 480,
+    "name": "Ducks",
+    "need": 12
+   },
+   {
+    "category": 310,
+    "name": "Cold Drinks",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

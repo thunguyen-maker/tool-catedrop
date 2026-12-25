@@ -1,0 +1,1234 @@
+{
+ "order": 60,
+ "stage_id": 60,
+ "content_id": 10207,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_10.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 311,
+    "name": "Reading",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_07.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_15.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1506,
+    "name": "Flower Houses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_13.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 8,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 8,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 723,
+    "name": "Cyberpunk",
+    "need": 8,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_12.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_08.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_07.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 0,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_00.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_03.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 303,
+    "name": "Poisonous",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/303_Poisonous/Poisonous_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_07.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_12.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_07.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 0,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_00.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_07.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_12.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 264,
+    "name": "Celebrity",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 264,
+    "name": "Celebrity",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_02.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_13.png"
+   }
+  ],
+  [
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_05.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_04.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 19,
+    "name": "Emoji",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/19_Emoji/Emoji_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 19,
+    "name": "Emoji",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/19_Emoji/Emoji_09.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1045,
+    "name": "Mohawk",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1045_Mohawk/Mohawk_09.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1045,
+    "name": "Mohawk",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1045_Mohawk/Mohawk_08.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 11,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_11.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1045,
+    "name": "Mohawk",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1045_Mohawk/Mohawk_05.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_06.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_11.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 19,
+    "name": "Emoji",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/19_Emoji/Emoji_11.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_09.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_12.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_10.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_05.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_12.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_05.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_09.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_06.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_01.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_15.png"
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_00.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 1045,
+    "name": "Mohawk",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1045_Mohawk/Mohawk_05.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 303,
+    "name": "Poisonous",
+    "need": 7,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/303_Poisonous/Poisonous_00.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 19,
+    "name": "Emoji",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/19_Emoji/Emoji_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 68,
+    "name": "Retro",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 490,
+    "name": "Costumes",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 963,
+    "name": "Metro",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 884,
+    "name": "Rusty",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 291,
+    "name": "Aliens",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1464,
+    "name": "Movie Set",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 767,
+    "name": "Starfish",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 264,
+    "name": "Celebrity",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_00.png"
+   }
+  ],
+  [
+   {
+    "id": 70,
+    "type": "card",
+    "category": 19,
+    "name": "Emoji",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/19_Emoji/Emoji_14.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1045,
+    "name": "Mohawk",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1045_Mohawk/Mohawk_07.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 19,
+    "name": "Emoji",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/19_Emoji/Emoji_02.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_09.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_12.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1045,
+    "name": "Mohawk",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1045_Mohawk/Mohawk_06.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 303,
+    "name": "Poisonous",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/303_Poisonous/Poisonous_11.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_00.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_03.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_01.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 303,
+    "name": "Poisonous",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/303_Poisonous/Poisonous_00.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 303,
+    "name": "Poisonous",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/303_Poisonous/Poisonous_04.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 303,
+    "name": "Poisonous",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/303_Poisonous/Poisonous_05.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 19,
+    "name": "Emoji",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/19_Emoji/Emoji_00.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_12.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_02.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_05.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_01.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_10.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 264,
+    "name": "Celebrity",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_05.png"
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "card",
+    "category": 264,
+    "name": "Celebrity",
+    "variant": 8,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_08.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_15.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 303,
+    "name": "Poisonous",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/303_Poisonous/Poisonous_13.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_04.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_10.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_06.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 19,
+    "name": "Emoji",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/19_Emoji/Emoji_15.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_07.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 303,
+    "name": "Poisonous",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/303_Poisonous/Poisonous_14.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 19,
+    "name": "Emoji",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/19_Emoji/Emoji_08.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_03.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_04.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_02.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_08.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_10.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_15.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_08.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 264,
+    "name": "Celebrity",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_11.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_01.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1464,
+    "name": "Movie Set",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1464_Movie_Set/Movie_Set_01.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_03.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 264,
+    "name": "Celebrity",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_06.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_03.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 98,
+  "collectors": [
+   {
+    "category": 723,
+    "name": "Cyberpunk",
+    "need": 8
+   },
+   {
+    "category": 1506,
+    "name": "Flower Houses",
+    "need": 6
+   },
+   {
+    "category": 311,
+    "name": "Reading",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

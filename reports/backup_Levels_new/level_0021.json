@@ -1,0 +1,1244 @@
+{
+ "order": 21,
+ "stage_id": 21,
+ "content_id": 347021,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_15.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 580,
+    "name": "Knitting Animals",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 656,
+    "name": "Artisan",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_04.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_01.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 688,
+    "name": "Dancers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_00.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_01.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_05.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_05.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_03.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_00.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_06.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_12.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_10.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_03.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_03.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_10.png"
+   }
+  ],
+  [
+   {
+    "id": 30,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_12.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_15.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_02.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_07.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_13.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_02.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_08.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_07.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_04.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_03.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_14.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_00.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_04.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_08.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_00.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_06.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_09.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_07.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_02.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_07.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_08.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_14.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_10.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_09.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_03.png"
+   }
+  ],
+  [
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 63,
+    "name": "Guitarists",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 375,
+    "name": "Painters",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 27,
+    "name": "Painting",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 841,
+    "name": "Diagrams",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 26,
+    "name": "Music",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_02.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 70,
+    "name": "Singers",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_00.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 866,
+    "name": "Dancing",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_00.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 123,
+    "name": "Camera Crew",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_00.png"
+   }
+  ],
+  [
+   {
+    "id": 88,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_13.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_07.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_09.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_07.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_09.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_13.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_11.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_03.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_09.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_12.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_12.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_04.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_01.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_05.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_03.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_11.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_15.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_09.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_06.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_11.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_06.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_15.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_01.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_06.png"
+   }
+  ],
+  [
+   {
+    "id": 117,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_13.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_12.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_05.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_09.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_05.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_02.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_01.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_13.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_06.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_09.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_03.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_10.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_09.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_12.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_08.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_00.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_04.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_08.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_01.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 26,
+    "name": "Music",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/26_Music/Music_05.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 99,
+  "collectors": [
+   {
+    "category": 580,
+    "name": "Knitting Animals",
+    "need": 6
+   },
+   {
+    "category": 688,
+    "name": "Dancers",
+    "need": 6
+   },
+   {
+    "category": 656,
+    "name": "Artisan",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 12,
+  "collector_balanced": true
+ }
+}

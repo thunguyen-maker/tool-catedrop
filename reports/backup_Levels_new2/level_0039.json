@@ -1,0 +1,1804 @@
+{
+ "order": 39,
+ "stage_id": 39,
+ "content_id": 10186,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_05.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1194,
+    "name": "Pink Cats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_14.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_06.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_15.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_12.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 591,
+    "name": "Picnic Tables",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 18,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_18.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 4,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_07.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_12.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_11.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_06.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_15.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 12,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_12.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_08.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_02.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_10.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_13.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 29,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_29.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_15.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_12.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_08.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 14,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_14.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_02.png"
+   }
+  ],
+  [
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_13.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_14.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_03.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_14.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_05.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_13.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_03.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_04.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_14.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 9,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_09.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_05.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_11.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_15.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_09.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_06.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_12.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_06.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 14,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_14.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_04.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_06.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_02.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_04.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_09.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_15.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_11.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_12.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_13.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 9,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_09.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_16.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_04.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_04.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_02.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_11.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 1,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_01.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_06.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_13.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_10.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_10.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_03.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_02.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_13.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 1009,
+    "name": "Flower",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_01.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 1250,
+    "name": "Wayfarers",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_01.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 569,
+    "name": "Galactic Planets",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_01.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 142,
+    "name": "Painting",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_01.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_01.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 462,
+    "name": "Hoodies",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_01.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_01.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 824,
+    "name": "Horned",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_01.png"
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 980,
+    "name": "Food Badges",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_02.png"
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 1006,
+    "name": "Maps",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_01.png"
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_02.png"
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 350,
+    "name": "Fish",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_01.png"
+   }
+  ],
+  [
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_11.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_04.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_04.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_03.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_10.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_12.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_11.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_12.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_06.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_01.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 10,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_10.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_03.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_07.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_14.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 30,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_30.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_09.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_14.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_03.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_02.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_13.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_10.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_01.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_06.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_15.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_07.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_10.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_07.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_09.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_05.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_14.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_04.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_11.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_04.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 5,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_05.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_06.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_14.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_03.png"
+   }
+  ],
+  [
+   {
+    "id": 205,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_01.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_11.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_08.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 7,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_07.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_15.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_04.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_01.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_01.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 3,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_03.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_09.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_08.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_04.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_11.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_08.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_15.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_02.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_04.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_13.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_15.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_05.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 1,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_01.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_08.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_03.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 23,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_23.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_06.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_05.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_12.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_07.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_08.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_08.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 824,
+    "name": "Horned",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/824_Horned/Horned_15.png"
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 1113,
+    "name": "Kitchen iItem",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1113_Kitchen_iItem/Kitchen_iItem_03.png"
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 10,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_10.png"
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_05.png"
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_08.png"
+   },
+   {
+    "id": 240,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_09.png"
+   },
+   {
+    "id": 241,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 155,
+  "collectors": [
+   {
+    "category": 1194,
+    "name": "Pink Cats",
+    "need": 6
+   },
+   {
+    "category": 1210,
+    "name": "Antenna Heads",
+    "need": 12
+   },
+   {
+    "category": 591,
+    "name": "Picnic Tables",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

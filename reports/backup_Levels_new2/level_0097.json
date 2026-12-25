@@ -1,0 +1,1304 @@
+{
+ "order": 97,
+ "stage_id": 97,
+ "content_id": 40097,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_02.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 833,
+    "name": "Electrical Items",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_07.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 120,
+    "name": "Volcano",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_06.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_12.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_09.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1041,
+    "name": "Hair Dryer",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1041_Hair_Dryer/Hair_Dryer_14.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_03.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_14.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 873,
+    "name": "Transparent",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/873_Transparent/Transparent_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_02.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_09.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 873,
+    "name": "Transparent",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/873_Transparent/Transparent_04.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 873,
+    "name": "Transparent",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/873_Transparent/Transparent_06.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1110,
+    "name": "Eye Actions",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1110_Eye_Actions/Eye_Actions_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 169,
+    "name": "Skeleton",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/169_Skeleton/Skeleton_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_13.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1110,
+    "name": "Eye Actions",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1110_Eye_Actions/Eye_Actions_10.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1110,
+    "name": "Eye Actions",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1110_Eye_Actions/Eye_Actions_11.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_11.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_10.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_11.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_13.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_05.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_04.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_03.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_12.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 873,
+    "name": "Transparent",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/873_Transparent/Transparent_02.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 873,
+    "name": "Transparent",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/873_Transparent/Transparent_09.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_06.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_14.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 873,
+    "name": "Transparent",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/873_Transparent/Transparent_05.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1197,
+    "name": "Clowns",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1197_Clowns/Clowns_06.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_08.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_14.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1197,
+    "name": "Clowns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1197_Clowns/Clowns_02.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1110,
+    "name": "Eye Actions",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1110_Eye_Actions/Eye_Actions_08.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_11.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_04.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_11.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_01.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_02.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1197,
+    "name": "Clowns",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1197_Clowns/Clowns_10.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1197,
+    "name": "Clowns",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1197_Clowns/Clowns_08.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_03.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 291,
+    "name": "Aliens",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1250,
+    "name": "Wayfarers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 41,
+    "name": "Reading",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 717,
+    "name": "Musketeer",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 873,
+    "name": "Transparent",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/873_Transparent/Transparent_02.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 18,
+    "name": "Snacks",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1262,
+    "name": "Parade Crew",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1197,
+    "name": "Clowns",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1197_Clowns/Clowns_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 151,
+    "name": "Nocturnal",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1110,
+    "name": "Eye Actions",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1110_Eye_Actions/Eye_Actions_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 313,
+    "name": "Dogs",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 169,
+    "name": "Skeleton",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/169_Skeleton/Skeleton_03.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 775,
+    "name": "Shipwreck",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_01.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_13.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_08.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_02.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_03.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_06.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_02.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_08.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_02.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_13.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_03.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_10.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_07.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1250,
+    "name": "Wayfarers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1250_Wayfarers/Wayfarers_12.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1197,
+    "name": "Clowns",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1197_Clowns/Clowns_11.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_07.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1110,
+    "name": "Eye Actions",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1110_Eye_Actions/Eye_Actions_05.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1197,
+    "name": "Clowns",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1197_Clowns/Clowns_01.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_06.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_11.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 169,
+    "name": "Skeleton",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/169_Skeleton/Skeleton_04.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_08.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 169,
+    "name": "Skeleton",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/169_Skeleton/Skeleton_10.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_06.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_07.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_10.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_10.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_15.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_01.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_04.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_05.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_02.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_05.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 291,
+    "name": "Aliens",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/291_Aliens/Aliens_09.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 873,
+    "name": "Transparent",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/873_Transparent/Transparent_07.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_10.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1110,
+    "name": "Eye Actions",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1110_Eye_Actions/Eye_Actions_02.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 169,
+    "name": "Skeleton",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/169_Skeleton/Skeleton_03.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 169,
+    "name": "Skeleton",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/169_Skeleton/Skeleton_09.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_12.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_09.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_08.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_09.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 169,
+    "name": "Skeleton",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/169_Skeleton/Skeleton_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 105,
+  "collectors": [
+   {
+    "category": 120,
+    "name": "Volcano",
+    "need": 6
+   },
+   {
+    "category": 1041,
+    "name": "Hair Dryer",
+    "need": 7
+   },
+   {
+    "category": 833,
+    "name": "Electrical Items",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

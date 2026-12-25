@@ -1,0 +1,1614 @@
+{
+ "order": 52,
+ "stage_id": 52,
+ "content_id": 10199,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 651,
+    "name": "Package Label",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/651_Package_Label/Package_Label_02.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 93,
+    "name": "Magician",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 13,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 651,
+    "name": "Package Label",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/651_Package_Label/Package_Label_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 651,
+    "name": "Package Label",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/651_Package_Label/Package_Label_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 651,
+    "name": "Package Label",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/651_Package_Label/Package_Label_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 651,
+    "name": "Package Label",
+    "need": 7,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/651_Package_Label/Package_Label_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 2,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 651,
+    "name": "Package Label",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/651_Package_Label/Package_Label_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_00.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 24,
+    "name": "Birds",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 651,
+    "name": "Package Label",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/651_Package_Label/Package_Label_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_02.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 651,
+    "name": "Package Label",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/651_Package_Label/Package_Label_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_13.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_13.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_09.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 9,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_09.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_15.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_10.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_05.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_06.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_13.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_00.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_05.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_15.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_00.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_00.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_01.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_08.png"
+   }
+  ],
+  [
+   {
+    "id": 35,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_14.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_15.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_06.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 15,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_15.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_06.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_02.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_00.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_02.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_03.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_11.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_10.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_08.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_06.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_03.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_03.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_10.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_04.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_05.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_14.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_07.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_10.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_00.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_09.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_11.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_00.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_07.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_10.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_13.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_08.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_01.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_09.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_03.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_01.png"
+   }
+  ],
+  [
+   {
+    "id": 69,
+    "type": "collector",
+    "category": 570,
+    "name": "Space ships",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_00.png"
+   },
+   {
+    "id": 70,
+    "type": "collector",
+    "category": 856,
+    "name": "Marble Holder",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_00.png"
+   },
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 205,
+    "name": "Angry",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_00.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 682,
+    "name": "Meditation",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_00.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 737,
+    "name": "Marching Band",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_00.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 863,
+    "name": "Pair",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 417,
+    "name": "The 1980s",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 654,
+    "name": "Street Performers",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 357,
+    "name": "Groceries",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 77,
+    "name": "Santa",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/77_Santa/Santa_02.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_00.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_11.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_02.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_10.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_01.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_11.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_02.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_07.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_11.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_14.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_13.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_12.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_07.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_10.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 2,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_02.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_10.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_07.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_15.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_05.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 77,
+    "name": "Santa",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/77_Santa/Santa_06.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_03.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_12.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_03.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 77,
+    "name": "Santa",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/77_Santa/Santa_02.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_02.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 77,
+    "name": "Santa",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/77_Santa/Santa_07.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_08.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_15.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_05.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 77,
+    "name": "Santa",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/77_Santa/Santa_12.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_11.png"
+   }
+  ],
+  [
+   {
+    "id": 137,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_14.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_03.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_05.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_13.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_01.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_01.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_04.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_06.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_06.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_05.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_03.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 737,
+    "name": "Marching Band",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/737_Marching_Band/Marching_Band_10.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 205,
+    "name": "Angry",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/205_Angry/Angry_13.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_02.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_04.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_04.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_05.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_09.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_01.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_01.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_02.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_09.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_14.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_02.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_08.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_14.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 77,
+    "name": "Santa",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/77_Santa/Santa_05.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_08.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_06.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_02.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_12.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_09.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 357,
+    "name": "Groceries",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/357_Groceries/Groceries_15.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_01.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 136,
+  "collectors": [
+   {
+    "category": 93,
+    "name": "Magician",
+    "need": 10
+   },
+   {
+    "category": 24,
+    "name": "Birds",
+    "need": 7
+   },
+   {
+    "category": 651,
+    "name": "Package Label",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

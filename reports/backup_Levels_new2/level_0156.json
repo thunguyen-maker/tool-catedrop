@@ -1,0 +1,1824 @@
+{
+ "order": 156,
+ "stage_id": 156,
+ "content_id": 340156,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 10,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_07.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 575,
+    "name": "Polka Dots",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 11,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 7,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_07.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 8,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 776,
+    "name": "Gargoyles",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 14,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_13.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_11.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 885,
+    "name": "Sheriff",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 4,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 11,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_11.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_15.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_08.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 5,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_05.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 9,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_09.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_07.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_11.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 170,
+    "name": "Spellbook",
+    "variant": 7,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/170_Spellbook/Spellbook_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 14,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_01.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 170,
+    "name": "Spellbook",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/170_Spellbook/Spellbook_06.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_13.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 11,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_11.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_03.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_10.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_15.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_03.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 5,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_05.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_10.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_03.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_08.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_10.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_04.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_03.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_03.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_10.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 7,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_07.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_14.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_14.png"
+   }
+  ],
+  [
+   {
+    "id": 37,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_14.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_11.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_04.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_08.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_01.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_05.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 170,
+    "name": "Spellbook",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/170_Spellbook/Spellbook_10.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 170,
+    "name": "Spellbook",
+    "variant": 8,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/170_Spellbook/Spellbook_08.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 4,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_04.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_09.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_08.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_07.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_08.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_10.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_02.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_15.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_10.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_14.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_15.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_07.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_04.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_12.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_11.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_14.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_11.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_04.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_01.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_05.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_12.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_02.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_12.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_11.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_07.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_03.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_01.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_01.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 1375,
+    "name": "Device Users",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_01.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 170,
+    "name": "Spellbook",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/170_Spellbook/Spellbook_01.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 1112,
+    "name": "Hygiene",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_01.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 942,
+    "name": "Menu Holder",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_01.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_01.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 667,
+    "name": "Baby Walker",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_01.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 215,
+    "name": "Cats",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 566,
+    "name": "Plasma Blades",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1019,
+    "name": "Mango Kids",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_01.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 243,
+    "name": "Pink Tops",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_02.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 681,
+    "name": "Fossorial",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_01.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 697,
+    "name": "Beekeeper",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_01.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 332,
+    "name": "Bald",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_01.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 724,
+    "name": "Pool Floats",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_01.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 1263,
+    "name": "Wheeled",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_01.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 1050,
+    "name": "Black White",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_01.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_08.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_04.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_02.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 170,
+    "name": "Spellbook",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/170_Spellbook/Spellbook_14.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_10.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_12.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 9,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_09.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_04.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_11.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_08.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_07.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_11.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_05.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_12.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_02.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_08.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_06.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_04.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_05.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_02.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_02.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_05.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_02.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_12.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_06.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_02.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_08.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_05.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 15,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_15.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_12.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_08.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_05.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_04.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_05.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_02.png"
+   }
+  ],
+  [
+   {
+    "id": 145,
+    "type": "card",
+    "category": 885,
+    "name": "Sheriff",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/885_Sheriff/Sheriff_02.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 776,
+    "name": "Gargoyles",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/776_Gargoyles/Gargoyles_05.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_06.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 170,
+    "name": "Spellbook",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/170_Spellbook/Spellbook_01.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_15.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 15,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_15.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1068,
+    "name": "Person With A Mustache",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1068_Person_With_A_Mustache/Person_With_A_Mustache_12.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 1,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_01.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_05.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_11.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_12.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_13.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_09.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_06.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_13.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_10.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_12.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_01.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_09.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_06.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_01.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_13.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 243,
+    "name": "Pink Tops",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/243_Pink_Tops/Pink_Tops_13.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_13.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_04.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_09.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_06.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_13.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_10.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_02.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_10.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_09.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_06.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_06.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_13.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 157,
+  "collectors": [
+   {
+    "category": 776,
+    "name": "Gargoyles",
+    "need": 6
+   },
+   {
+    "category": 885,
+    "name": "Sheriff",
+    "need": 6
+   },
+   {
+    "category": 575,
+    "name": "Polka Dots",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 19,
+  "collector_balanced": true
+ }
+}

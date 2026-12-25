@@ -1,0 +1,1074 @@
+{
+ "order": 106,
+ "stage_id": 106,
+ "content_id": 40106,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_09.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 643,
+    "name": "Billiards",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_03.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 89,
+    "name": "Pink Aliens",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_06.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 952,
+    "name": "Tunnels",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_12.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_05.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_12.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_14.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1386,
+    "name": "Cats With Books",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 687,
+    "name": "Embedded Elves",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/687_Embedded_Elves/Embedded_Elves_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_13.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1451,
+    "name": "Body Parts",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1451_Body_Parts/Body_Parts_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1478,
+    "name": "English Culture",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1478_English_Culture/English_Culture_02.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1478,
+    "name": "English Culture",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1478_English_Culture/English_Culture_11.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_05.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_12.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1478,
+    "name": "English Culture",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1478_English_Culture/English_Culture_13.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_13.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 687,
+    "name": "Embedded Elves",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/687_Embedded_Elves/Embedded_Elves_09.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 687,
+    "name": "Embedded Elves",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/687_Embedded_Elves/Embedded_Elves_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 687,
+    "name": "Embedded Elves",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/687_Embedded_Elves/Embedded_Elves_08.png"
+   }
+  ],
+  [
+   {
+    "id": 22,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_06.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_07.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_13.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_02.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_11.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_03.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_10.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_09.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1386,
+    "name": "Cats With Books",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_02.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_13.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_14.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_05.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_07.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_06.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1478,
+    "name": "English Culture",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1478_English_Culture/English_Culture_05.png"
+   }
+  ],
+  [
+   {
+    "id": 43,
+    "type": "collector",
+    "category": 957,
+    "name": "Office",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_01.png"
+   },
+   {
+    "id": 44,
+    "type": "collector",
+    "category": 190,
+    "name": "Blue hair",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_01.png"
+   },
+   {
+    "id": 45,
+    "type": "collector",
+    "category": 108,
+    "name": "Romans",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_01.png"
+   },
+   {
+    "id": 46,
+    "type": "collector",
+    "category": 1451,
+    "name": "Body Parts",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1451_Body_Parts/Body_Parts_01.png"
+   },
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 720,
+    "name": "Crowd Control",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_01.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 1478,
+    "name": "English Culture",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1478_English_Culture/English_Culture_01.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 634,
+    "name": "Boogeymen",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_02.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1386,
+    "name": "Cats With Books",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_01.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 687,
+    "name": "Embedded Elves",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/687_Embedded_Elves/Embedded_Elves_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_02.png"
+   }
+  ],
+  [
+   {
+    "id": 64,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_03.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_09.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_07.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_06.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_03.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_09.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_11.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_13.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1451,
+    "name": "Body Parts",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1451_Body_Parts/Body_Parts_05.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1451,
+    "name": "Body Parts",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1451_Body_Parts/Body_Parts_12.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1386,
+    "name": "Cats With Books",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_06.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 687,
+    "name": "Embedded Elves",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/687_Embedded_Elves/Embedded_Elves_02.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_14.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_05.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_06.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1478,
+    "name": "English Culture",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1478_English_Culture/English_Culture_03.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 687,
+    "name": "Embedded Elves",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/687_Embedded_Elves/Embedded_Elves_03.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_10.png"
+   }
+  ],
+  [
+   {
+    "id": 85,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_04.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_04.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_04.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_09.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_13.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1451,
+    "name": "Body Parts",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1451_Body_Parts/Body_Parts_14.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1386,
+    "name": "Cats With Books",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_13.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_04.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_12.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_02.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_10.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_06.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1478,
+    "name": "English Culture",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1478_English_Culture/English_Culture_09.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_07.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_04.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_07.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 499,
+    "name": "Singing Strawberries",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/499_Singing_Strawberries/Singing_Strawberries_04.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_04.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1386,
+    "name": "Cats With Books",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_04.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 82,
+  "collectors": [
+   {
+    "category": 89,
+    "name": "Pink Aliens",
+    "need": 6
+   },
+   {
+    "category": 643,
+    "name": "Billiards",
+    "need": 6
+   },
+   {
+    "category": 952,
+    "name": "Tunnels",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

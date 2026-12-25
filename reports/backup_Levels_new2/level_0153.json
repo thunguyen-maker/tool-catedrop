@@ -1,0 +1,1294 @@
+{
+ "order": 153,
+ "stage_id": 153,
+ "content_id": 153,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_11.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1094,
+    "name": "Social Media",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_15.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 802,
+    "name": "Traffic Cop",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1106,
+    "name": "Government",
+    "need": 8,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_13.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_06.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_06.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 2,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 9,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_09.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_06.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_02.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 8,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_08.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_12.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_12.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 8,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_08.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_03.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_14.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_09.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_05.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_14.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_12.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 1,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 8,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_08.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_13.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_10.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_03.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_02.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_01.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 11,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_11.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 11,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_11.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 5,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_05.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_05.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_09.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_03.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_02.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_15.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "need": 6,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 498,
+    "name": "Monsters",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_02.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1067,
+    "name": "Musician",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 608,
+    "name": "Palm Trees",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 15,
+    "name": "Baking",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 830,
+    "name": "Gas",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 42,
+    "name": "Elder",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 811,
+    "name": "Karate",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1427,
+    "name": "Koala",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_02.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_01.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 748,
+    "name": "Prisoner",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_01.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_06.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_11.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_02.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 6,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_06.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_13.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_02.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_11.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 15,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_15.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_03.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 7,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_07.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_03.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_05.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_04.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_07.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_13.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_10.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 2,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_02.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_07.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_01.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_04.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 12,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_12.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_05.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_07.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_07.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_08.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_14.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_12.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1094,
+    "name": "Social Media",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1094_Social_Media/Social_Media_05.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_01.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 10,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_10.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_02.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_04.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 7,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_07.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_07.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 15,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_15.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_14.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_11.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_10.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_02.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_08.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_04.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 15,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_15.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 811,
+    "name": "Karate",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/811_Karate/Karate_05.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_09.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_11.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_06.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_03.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_13.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_10.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_02.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_04.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 802,
+    "name": "Traffic Cop",
+    "need": 7
+   },
+   {
+    "category": 1094,
+    "name": "Social Media",
+    "need": 8
+   },
+   {
+    "category": 1106,
+    "name": "Government",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

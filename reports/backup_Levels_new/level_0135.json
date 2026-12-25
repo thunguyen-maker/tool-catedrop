@@ -1,0 +1,1204 @@
+{
+ "order": 135,
+ "stage_id": 135,
+ "content_id": 135,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_02.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 628,
+    "name": "Police Officers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 988,
+    "name": "Can Fly",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/988_Can_Fly/Can_Fly_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "variant": 9,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 11,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_11.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 24,
+    "name": "Birds",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 13,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_13.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 988,
+    "name": "Can Fly",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/988_Can_Fly/Can_Fly_05.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 0,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 15,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_15.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 988,
+    "name": "Can Fly",
+    "need": 6,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/988_Can_Fly/Can_Fly_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 14,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_14.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_08.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 1,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_01.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_11.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 8,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_08.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 988,
+    "name": "Can Fly",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/988_Can_Fly/Can_Fly_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_05.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_02.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 878,
+    "name": "Boiling",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_12.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_11.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_10.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 878,
+    "name": "Boiling",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_06.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 878,
+    "name": "Boiling",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_07.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_07.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 309,
+    "name": "Angry Crew",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/309_Angry_Crew/Angry_Crew_01.png"
+   }
+  ],
+  [
+   {
+    "id": 23,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_03.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_04.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_09.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_14.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 628,
+    "name": "Police Officers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/628_Police_Officers/Police_Officers_05.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 309,
+    "name": "Angry Crew",
+    "variant": 0,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/309_Angry_Crew/Angry_Crew_00.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_15.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 309,
+    "name": "Angry Crew",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/309_Angry_Crew/Angry_Crew_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_04.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_09.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_08.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_10.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_14.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 13,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_13.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 0,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_00.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_14.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 309,
+    "name": "Angry Crew",
+    "variant": 14,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/309_Angry_Crew/Angry_Crew_14.png"
+   }
+  ],
+  [
+   {
+    "id": 45,
+    "type": "collector",
+    "category": 1105,
+    "name": "Condiment",
+    "need": 9,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_00.png"
+   },
+   {
+    "id": 46,
+    "type": "collector",
+    "category": 90,
+    "name": "Blue Aliens",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_00.png"
+   },
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_01.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 915,
+    "name": "Dog Bone",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_01.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "need": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_01.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 940,
+    "name": "Ice Art",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_01.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 570,
+    "name": "Space ships",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 478,
+    "name": "Airplanes",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 878,
+    "name": "Boiling",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 309,
+    "name": "Angry Crew",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/309_Angry_Crew/Angry_Crew_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_03.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 958,
+    "name": "Spore Clouds",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 715,
+    "name": "Ferryman",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_00.png"
+   }
+  ],
+  [
+   {
+    "id": 67,
+    "type": "card",
+    "category": 988,
+    "name": "Can Fly",
+    "variant": 13,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/988_Can_Fly/Can_Fly_13.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_03.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_01.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 988,
+    "name": "Can Fly",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/988_Can_Fly/Can_Fly_10.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_12.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1523,
+    "name": "Dessert Snacks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1523_Dessert_Snacks/Dessert_Snacks_02.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_11.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_00.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 5,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_05.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 0,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_00.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 14,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_14.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 309,
+    "name": "Angry Crew",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/309_Angry_Crew/Angry_Crew_12.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_00.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 309,
+    "name": "Angry Crew",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/309_Angry_Crew/Angry_Crew_03.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 4,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_04.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_03.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_00.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_10.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_04.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_01.png"
+   }
+  ],
+  [
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_09.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 8,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_08.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_02.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_02.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 988,
+    "name": "Can Fly",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/988_Can_Fly/Can_Fly_06.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_14.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 10,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_10.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_03.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_09.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_04.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_11.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 715,
+    "name": "Ferryman",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/715_Ferryman/Ferryman_09.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_06.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 878,
+    "name": "Boiling",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_15.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_15.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_12.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 878,
+    "name": "Boiling",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_01.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_09.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 878,
+    "name": "Boiling",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_12.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_13.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_03.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 95,
+  "collectors": [
+   {
+    "category": 24,
+    "name": "Birds",
+    "need": 6
+   },
+   {
+    "category": 628,
+    "name": "Police Officers",
+    "need": 6
+   },
+   {
+    "category": 988,
+    "name": "Can Fly",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

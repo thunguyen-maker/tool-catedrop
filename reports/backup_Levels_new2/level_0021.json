@@ -1,0 +1,1244 @@
+{
+ "order": 21,
+ "stage_id": 21,
+ "content_id": 347021,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 249,
+    "name": "Christmas",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/249_Christmas/Christmas_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_09.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 477,
+    "name": "Snails",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_08.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_09.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 230,
+    "name": "Medical Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_12.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_12.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 249,
+    "name": "Christmas",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/249_Christmas/Christmas_08.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 249,
+    "name": "Christmas",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/249_Christmas/Christmas_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_06.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_07.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_10.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 249,
+    "name": "Christmas",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/249_Christmas/Christmas_14.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 230,
+    "name": "Medical Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_13.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 230,
+    "name": "Medical Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_13.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_06.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_03.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 230,
+    "name": "Medical Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_03.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_13.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_10.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_04.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_10.png"
+   }
+  ],
+  [
+   {
+    "id": 30,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_09.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_14.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_07.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 249,
+    "name": "Christmas",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/249_Christmas/Christmas_07.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_15.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_09.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_07.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_08.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_04.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_10.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_09.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_14.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 230,
+    "name": "Medical Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_10.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 230,
+    "name": "Medical Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_07.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_04.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_14.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_05.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_09.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_11.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_08.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_06.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_02.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_10.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_06.png"
+   }
+  ],
+  [
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 245,
+    "name": "People With Necklaces",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 249,
+    "name": "Christmas",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/249_Christmas/Christmas_03.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1526,
+    "name": "Towels",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 230,
+    "name": "Medical Items",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 764,
+    "name": "Seashells",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 1023,
+    "name": "Ice",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_01.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 68,
+    "name": "Retro",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_01.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 1221,
+    "name": "Hair dressing",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_01.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 1300,
+    "name": "Surfboards",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_01.png"
+   }
+  ],
+  [
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_07.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 230,
+    "name": "Medical Items",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_14.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_04.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_03.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_02.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_14.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_05.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_04.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_04.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 249,
+    "name": "Christmas",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/249_Christmas/Christmas_10.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 230,
+    "name": "Medical Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_04.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_12.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_02.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_08.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_01.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_15.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_11.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_01.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_08.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_04.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_07.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_11.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_05.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_07.png"
+   }
+  ],
+  [
+   {
+    "id": 117,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_15.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_02.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_03.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_12.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_13.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_11.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_01.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/406_Pigs_With_Glasses/Pigs_With_Glasses_14.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 249,
+    "name": "Christmas",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/249_Christmas/Christmas_12.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_08.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 230,
+    "name": "Medical Items",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_11.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 230,
+    "name": "Medical Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_01.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 230,
+    "name": "Medical Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/230_Medical_Items/Medical_Items_08.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_07.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 249,
+    "name": "Christmas",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/249_Christmas/Christmas_15.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 249,
+    "name": "Christmas",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/249_Christmas/Christmas_11.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_15.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 68,
+    "name": "Retro",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/68_Retro/Retro_05.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_13.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_01.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 99,
+  "collectors": [
+   {
+    "category": 477,
+    "name": "Snails",
+    "need": 6
+   },
+   {
+    "category": 406,
+    "name": "Pigs With Glasses",
+    "need": 6
+   },
+   {
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 12,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,748 @@
+{
+ "order": 99,
+ "stage_id": 99,
+ "content_id": 40099,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_00.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 0,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_05.png",
+    "extra": 2
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 915,
+    "name": "Dog Bone",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_08.png",
+    "extra": 7
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_06.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 315,
+    "name": "Paw Prints",
+    "variant": 8,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "need": 5,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_00.png",
+    "extra": 2
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_05.png",
+    "extra": 8
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 315,
+    "name": "Paw Prints",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_03.png",
+    "extra": 11
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 315,
+    "name": "Paw Prints",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_05.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_02.png",
+    "extra": 2
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 445,
+    "name": "Shopping Carts",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_07.png",
+    "extra": 2
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_07.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_11.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 898,
+    "name": "Headbands",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 0,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_00.png",
+    "extra": 4
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 898,
+    "name": "Headbands",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 898,
+    "name": "Headbands",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_08.png",
+    "extra": 11
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_04.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 898,
+    "name": "Headbands",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_07.png"
+   }
+  ],
+  [
+   {
+    "id": 17,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_03.png",
+    "extra": 4
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_14.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1184,
+    "name": "Blue Haired With Glasses",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1184_Blue_Haired_With_Glasses/Blue_Haired_With_Glasses_07.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 362,
+    "name": "Food Stalls",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_06.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 362,
+    "name": "Food Stalls",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_07.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_06.png",
+    "extra": 5
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 315,
+    "name": "Paw Prints",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_14.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 898,
+    "name": "Headbands",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_09.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1184,
+    "name": "Blue Haired With Glasses",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1184_Blue_Haired_With_Glasses/Blue_Haired_With_Glasses_04.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1455,
+    "name": "Slippers",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_00.png"
+   }
+  ],
+  [
+   {
+    "id": 33,
+    "type": "collector",
+    "category": 775,
+    "name": "Shipwreck",
+    "need": 5,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_00.png",
+    "extra": 4
+   },
+   {
+    "id": 34,
+    "type": "collector",
+    "category": 135,
+    "name": "Planets",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_00.png"
+   },
+   {
+    "id": 35,
+    "type": "collector",
+    "category": 315,
+    "name": "Paw Prints",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_00.png"
+   },
+   {
+    "id": 36,
+    "type": "collector",
+    "category": 362,
+    "name": "Food Stalls",
+    "need": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_02.png"
+   },
+   {
+    "id": 37,
+    "type": "collector",
+    "category": 973,
+    "name": "Mystic Key",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_01.png"
+   },
+   {
+    "id": 38,
+    "type": "collector",
+    "category": 898,
+    "name": "Headbands",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_07.png"
+   },
+   {
+    "id": 39,
+    "type": "collector",
+    "category": 1184,
+    "name": "Blue Haired With Glasses",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1184_Blue_Haired_With_Glasses/Blue_Haired_With_Glasses_04.png"
+   },
+   {
+    "id": 40,
+    "type": "collector",
+    "category": 1467,
+    "name": "Buckets",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_00.png"
+   },
+   {
+    "id": 41,
+    "type": "collector",
+    "category": 1455,
+    "name": "Slippers",
+    "need": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_00.png"
+   },
+   {
+    "id": 42,
+    "type": "collector",
+    "category": 445,
+    "name": "Shopping Carts",
+    "need": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_02.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_06.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_09.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_07.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_08.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1184,
+    "name": "Blue Haired With Glasses",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1184_Blue_Haired_With_Glasses/Blue_Haired_With_Glasses_10.png",
+    "extra": 4
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_10.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 315,
+    "name": "Paw Prints",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_06.png",
+    "extra": 11
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 445,
+    "name": "Shopping Carts",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_04.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1455,
+    "name": "Slippers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_02.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 362,
+    "name": "Food Stalls",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_10.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1455,
+    "name": "Slippers",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_04.png"
+   }
+  ],
+  [
+   {
+    "id": 65,
+    "type": "card",
+    "category": 915,
+    "name": "Dog Bone",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/915_Dog_Bone/Dog_Bone_01.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_02.png",
+    "extra": 2
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_12.png",
+    "extra": 3
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1184,
+    "name": "Blue Haired With Glasses",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1184_Blue_Haired_With_Glasses/Blue_Haired_With_Glasses_08.png",
+    "extra": 12
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_08.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_09.png",
+    "extra": 3
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 445,
+    "name": "Shopping Carts",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_13.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_12.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1455,
+    "name": "Slippers",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_06.png",
+    "extra": 8
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_09.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 55,
+  "collectors": [
+   {
+    "category": 596,
+    "name": "Lunar Rovers",
+    "need": 6
+   },
+   {
+    "category": 1508,
+    "name": "Painting Canvases",
+    "need": 5
+   },
+   {
+    "category": 915,
+    "name": "Dog Bone",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 13,
+  "collector_balanced": true
+ }
+}

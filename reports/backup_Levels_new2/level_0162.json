@@ -1,0 +1,1294 @@
+{
+ "order": 162,
+ "stage_id": 162,
+ "content_id": 340162,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_11.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1220,
+    "name": "Written Works",
+    "need": 5,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 2,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1220,
+    "name": "Written Works",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1220,
+    "name": "Written Works",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_10.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "need": 5,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_10.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_07.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1220,
+    "name": "Written Works",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1220,
+    "name": "Written Works",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_14.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 496,
+    "name": "Christmas",
+    "variant": 15,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/496_Christmas/Christmas_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_14.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_07.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 2,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_02.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_08.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 496,
+    "name": "Christmas",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/496_Christmas/Christmas_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_01.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 496,
+    "name": "Christmas",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/496_Christmas/Christmas_02.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_04.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_10.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_09.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 162,
+    "name": "Reaper",
+    "variant": 3,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/162_Reaper/Reaper_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_10.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 13,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_13.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_11.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_03.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_04.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_13.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 496,
+    "name": "Christmas",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/496_Christmas/Christmas_01.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_15.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_09.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1128,
+    "name": "Characters With Horns",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1128_Characters_With_Horns/Characters_With_Horns_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_02.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_08.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_06.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 162,
+    "name": "Reaper",
+    "variant": 10,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/162_Reaper/Reaper_10.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_10.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_14.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 3,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_15.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 28,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_28.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_11.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_12.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_06.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_09.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 162,
+    "name": "Reaper",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/162_Reaper/Reaper_15.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 162,
+    "name": "Reaper",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/162_Reaper/Reaper_12.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_05.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_10.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 945,
+    "name": "Regalia",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_01.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 351,
+    "name": "Aquarium",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_01.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 496,
+    "name": "Christmas",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/496_Christmas/Christmas_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 896,
+    "name": "Bites",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 208,
+    "name": "Superheroes",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 213,
+    "name": "Pets",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_04.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 29,
+    "name": "Clock",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_02.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 462,
+    "name": "Hoodies",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 625,
+    "name": "Smoke",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 162,
+    "name": "Reaper",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/162_Reaper/Reaper_02.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1176,
+    "name": "Green Fruits",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_01.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 496,
+    "name": "Christmas",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/496_Christmas/Christmas_14.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_12.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 388,
+    "name": "Hats And Glasses",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/388_Hats_And_Glasses/Hats_And_Glasses_08.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_02.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_04.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_03.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_08.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_13.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_10.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_04.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 25,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_25.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_09.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_06.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_07.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_01.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_14.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_14.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_11.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_08.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_08.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_04.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_02.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1220,
+    "name": "Written Works",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_07.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 5,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_05.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_15.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 945,
+    "name": "Regalia",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/945_Regalia/Regalia_07.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 496,
+    "name": "Christmas",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/496_Christmas/Christmas_13.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_16.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_15.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_06.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 496,
+    "name": "Christmas",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/496_Christmas/Christmas_03.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_14.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_07.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_06.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_07.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_01.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 162,
+    "name": "Reaper",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/162_Reaper/Reaper_02.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_05.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_02.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_02.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_09.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_03.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_06.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_13.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 162,
+    "name": "Reaper",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/162_Reaper/Reaper_09.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 162,
+    "name": "Reaper",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/162_Reaper/Reaper_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 1220,
+    "name": "Written Works",
+    "need": 5
+   },
+   {
+    "category": 1128,
+    "name": "Characters With Horns",
+    "need": 5
+   },
+   {
+    "category": 388,
+    "name": "Hats And Glasses",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

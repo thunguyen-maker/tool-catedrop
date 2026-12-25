@@ -1,0 +1,2334 @@
+{
+ "order": 188,
+ "stage_id": 188,
+ "content_id": 10290,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 14,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 676,
+    "name": "Courtroom",
+    "variant": 12,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/676_Courtroom/Courtroom_12.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 76,
+    "name": "Cookies",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 676,
+    "name": "Courtroom",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/676_Courtroom/Courtroom_06.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_11.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 419,
+    "name": "Glass Items",
+    "need": 8,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_12.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "need": 10,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 676,
+    "name": "Courtroom",
+    "variant": 0,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/676_Courtroom/Courtroom_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_10.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 676,
+    "name": "Courtroom",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/676_Courtroom/Courtroom_14.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_04.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_00.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_08.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_07.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_08.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_02.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_11.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_01.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_05.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_16.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_13.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_15.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_01.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_09.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_05.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 9,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_09.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_14.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_00.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_00.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_00.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_12.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_07.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_08.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_14.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_07.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_07.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 6,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_06.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_05.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_08.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_00.png"
+   }
+  ],
+  [
+   {
+    "id": 62,
+    "type": "card",
+    "category": 676,
+    "name": "Courtroom",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/676_Courtroom/Courtroom_11.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 676,
+    "name": "Courtroom",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/676_Courtroom/Courtroom_10.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_02.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_04.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_07.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_07.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_04.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_02.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_14.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_11.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_07.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_05.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_03.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_09.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_05.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_10.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_08.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_07.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_13.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_09.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_17.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_04.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_02.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_08.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_02.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_15.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_07.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_08.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_05.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_12.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_10.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_15.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_02.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_08.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_10.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_11.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_03.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_15.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_03.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_15.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_02.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_06.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_13.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_02.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_10.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_05.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_10.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_08.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_05.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_06.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_13.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_09.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_02.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_00.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_03.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_11.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_04.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_15.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_14.png"
+   }
+  ],
+  [
+   {
+    "id": 123,
+    "type": "collector",
+    "category": 676,
+    "name": "Courtroom",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/676_Courtroom/Courtroom_00.png"
+   },
+   {
+    "id": 124,
+    "type": "collector",
+    "category": 37,
+    "name": "Winter Clothes",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_00.png"
+   },
+   {
+    "id": 125,
+    "type": "collector",
+    "category": 380,
+    "name": "Music",
+    "need": 11,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/380_Music/Music_00.png"
+   },
+   {
+    "id": 126,
+    "type": "collector",
+    "category": 590,
+    "name": "Astronauts",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_00.png"
+   },
+   {
+    "id": 127,
+    "type": "collector",
+    "category": 1512,
+    "name": "Circus Objects",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_01.png"
+   },
+   {
+    "id": 128,
+    "type": "collector",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_00.png"
+   },
+   {
+    "id": 129,
+    "type": "collector",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_00.png"
+   },
+   {
+    "id": 130,
+    "type": "collector",
+    "category": 1002,
+    "name": "Laptop",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_00.png"
+   },
+   {
+    "id": 131,
+    "type": "collector",
+    "category": 522,
+    "name": "Tennis",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_00.png"
+   },
+   {
+    "id": 132,
+    "type": "collector",
+    "category": 1077,
+    "name": "Mammal",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_00.png"
+   },
+   {
+    "id": 133,
+    "type": "collector",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_00.png"
+   },
+   {
+    "id": 134,
+    "type": "collector",
+    "category": 65,
+    "name": "Tattoos",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_00.png"
+   },
+   {
+    "id": 135,
+    "type": "collector",
+    "category": 105,
+    "name": "Balloons",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_00.png"
+   },
+   {
+    "id": 136,
+    "type": "collector",
+    "category": 548,
+    "name": "Trash",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_00.png"
+   },
+   {
+    "id": 137,
+    "type": "collector",
+    "category": 215,
+    "name": "Cats",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_00.png"
+   },
+   {
+    "id": 138,
+    "type": "collector",
+    "category": 571,
+    "name": "Chair",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_00.png"
+   }
+  ],
+  [
+   {
+    "id": 184,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_12.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 676,
+    "name": "Courtroom",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/676_Courtroom/Courtroom_09.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_02.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_01.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_00.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 676,
+    "name": "Courtroom",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/676_Courtroom/Courtroom_07.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_08.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_11.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_06.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_04.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 676,
+    "name": "Courtroom",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/676_Courtroom/Courtroom_05.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_13.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 676,
+    "name": "Courtroom",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/676_Courtroom/Courtroom_08.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_06.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_15.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_13.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 4,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_04.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_03.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_06.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_14.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_07.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_05.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 10,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_10.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_15.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_07.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_02.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_10.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_13.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 9,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_09.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 6,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_06.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_06.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_00.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_12.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_00.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 12,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_12.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 7,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_07.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_00.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_15.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_05.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_08.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_15.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_14.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_01.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_07.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_10.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 548,
+    "name": "Trash",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/548_Trash/Trash_11.png"
+   }
+  ],
+  [
+   {
+    "id": 245,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_01.png"
+   },
+   {
+    "id": 246,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_09.png"
+   },
+   {
+    "id": 247,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 11,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_11.png"
+   },
+   {
+    "id": 248,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_11.png"
+   },
+   {
+    "id": 249,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_05.png"
+   },
+   {
+    "id": 250,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_01.png"
+   },
+   {
+    "id": 251,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_10.png"
+   },
+   {
+    "id": 252,
+    "type": "card",
+    "category": 380,
+    "name": "Music",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/380_Music/Music_03.png"
+   },
+   {
+    "id": 253,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_10.png"
+   },
+   {
+    "id": 254,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_03.png"
+   },
+   {
+    "id": 255,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_09.png"
+   },
+   {
+    "id": 256,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_02.png"
+   },
+   {
+    "id": 257,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_01.png"
+   },
+   {
+    "id": 258,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_00.png"
+   },
+   {
+    "id": 259,
+    "type": "card",
+    "category": 1512,
+    "name": "Circus Objects",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1512_Circus_Objects/Circus_Objects_14.png"
+   },
+   {
+    "id": 260,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_02.png"
+   },
+   {
+    "id": 261,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_04.png"
+   },
+   {
+    "id": 262,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_06.png"
+   },
+   {
+    "id": 263,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_07.png"
+   },
+   {
+    "id": 264,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_09.png"
+   },
+   {
+    "id": 265,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_10.png"
+   },
+   {
+    "id": 266,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 9,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_09.png"
+   },
+   {
+    "id": 267,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_03.png"
+   },
+   {
+    "id": 268,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_04.png"
+   },
+   {
+    "id": 269,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 4,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_04.png"
+   },
+   {
+    "id": 270,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_01.png"
+   },
+   {
+    "id": 271,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_03.png"
+   },
+   {
+    "id": 272,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_01.png"
+   },
+   {
+    "id": 273,
+    "type": "card",
+    "category": 522,
+    "name": "Tennis",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/522_Tennis/Tennis_04.png"
+   },
+   {
+    "id": 274,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_03.png"
+   },
+   {
+    "id": 275,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_08.png"
+   },
+   {
+    "id": 276,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 13,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_13.png"
+   },
+   {
+    "id": 277,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_04.png"
+   },
+   {
+    "id": 278,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 15,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_15.png"
+   },
+   {
+    "id": 279,
+    "type": "card",
+    "category": 65,
+    "name": "Tattoos",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/65_Tattoos/Tattoos_11.png"
+   },
+   {
+    "id": 280,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_02.png"
+   },
+   {
+    "id": 281,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 11,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_11.png"
+   },
+   {
+    "id": 282,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_14.png"
+   },
+   {
+    "id": 283,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_01.png"
+   },
+   {
+    "id": 284,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_04.png"
+   },
+   {
+    "id": 285,
+    "type": "card",
+    "category": 215,
+    "name": "Cats",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/215_Cats/Cats_14.png"
+   },
+   {
+    "id": 286,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_12.png"
+   },
+   {
+    "id": 287,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_07.png"
+   },
+   {
+    "id": 288,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_04.png"
+   },
+   {
+    "id": 289,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_05.png"
+   },
+   {
+    "id": 290,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_08.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 208,
+  "collectors": [
+   {
+    "category": 76,
+    "name": "Cookies",
+    "need": 6
+   },
+   {
+    "category": 419,
+    "name": "Glass Items",
+    "need": 8
+   },
+   {
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 19,
+  "collector_balanced": true
+ }
+}

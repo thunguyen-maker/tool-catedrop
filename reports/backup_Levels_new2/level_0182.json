@@ -1,0 +1,2164 @@
+{
+ "order": 182,
+ "stage_id": 182,
+ "content_id": 340182,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 3,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_03.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_05.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 2,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_13.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 953,
+    "name": "Mansion",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_15.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 13,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 15,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_15.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 4,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_09.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 12,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_11.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_08.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_15.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_14.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_09.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_10.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_15.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_12.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_13.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_05.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_02.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_09.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_13.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_05.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_02.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_02.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_13.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_06.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_03.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 11,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_14.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_09.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_01.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 2,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_02.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_10.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_05.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_04.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_01.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_02.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 6,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_06.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_05.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_12.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_04.png"
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 13,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_13.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_14.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_14.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_01.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_10.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_13.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_03.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_12.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_10.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_07.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_06.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_06.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_13.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_06.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_13.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_09.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_06.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 10,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_10.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_09.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_07.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_10.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_11.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_07.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_04.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_12.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_09.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_03.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_08.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_10.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_11.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_10.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_01.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_02.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_10.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_10.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_07.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_12.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_06.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_15.png"
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "collector",
+    "category": 906,
+    "name": "Guns",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_01.png"
+   },
+   {
+    "id": 94,
+    "type": "collector",
+    "category": 159,
+    "name": "Hot Drinks",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_01.png"
+   },
+   {
+    "id": 95,
+    "type": "collector",
+    "category": 1169,
+    "name": "Nuts",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_03.png"
+   },
+   {
+    "id": 96,
+    "type": "collector",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_01.png"
+   },
+   {
+    "id": 97,
+    "type": "collector",
+    "category": 1234,
+    "name": "Vault",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_01.png"
+   },
+   {
+    "id": 98,
+    "type": "collector",
+    "category": 1018,
+    "name": "Joker",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_01.png"
+   },
+   {
+    "id": 99,
+    "type": "collector",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_01.png"
+   },
+   {
+    "id": 100,
+    "type": "collector",
+    "category": 283,
+    "name": "Alien",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_01.png"
+   },
+   {
+    "id": 101,
+    "type": "collector",
+    "category": 641,
+    "name": "Record Keepers",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_01.png"
+   },
+   {
+    "id": 102,
+    "type": "collector",
+    "category": 37,
+    "name": "Winter Clothes",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_01.png"
+   },
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 1239,
+    "name": "Dispos able",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_01.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 860,
+    "name": "Scouts",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_01.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 451,
+    "name": "Farm",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_01.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 745,
+    "name": "Coral",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_01.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 492,
+    "name": "Snowmen",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_01.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 1213,
+    "name": "Atom",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_02.png"
+   }
+  ],
+  [
+   {
+    "id": 139,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_13.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_11.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_15.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_01.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_01.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_05.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_15.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 13,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_13.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_03.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_13.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 10,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_10.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_14.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_07.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_03.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_07.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_10.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_14.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_07.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_05.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_14.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_10.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_04.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_04.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_04.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_01.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_11.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_03.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_09.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_03.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_10.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_03.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_08.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_11.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_07.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_07.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_14.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 4,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_04.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_11.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_03.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_04.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_15.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_03.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_08.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_14.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_03.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_08.png"
+   }
+  ],
+  [
+   {
+    "id": 185,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_02.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_08.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 906,
+    "name": "Guns",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/906_Guns/Guns_07.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_15.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_04.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_03.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_04.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_08.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_04.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_01.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_01.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_08.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_07.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_13.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_08.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_04.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_02.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_15.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_06.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_11.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_02.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_10.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_06.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 1,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_01.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_08.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_15.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_08.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_11.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 12,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_12.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_13.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 1072,
+    "name": "Eyes Closed",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1072_Eyes_Closed/Eyes_Closed_01.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_08.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_02.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_15.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_12.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 451,
+    "name": "Farm",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/451_Farm/Farm_13.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 860,
+    "name": "Scouts",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/860_Scouts/Scouts_02.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_07.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_04.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_10.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_03.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_09.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_05.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_13.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 191,
+  "collectors": [
+   {
+    "category": 1132,
+    "name": "Carpenter Items",
+    "need": 10
+   },
+   {
+    "category": 953,
+    "name": "Mansion",
+    "need": 6
+   },
+   {
+    "category": 227,
+    "name": "Luxury Makeup",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 19,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1724 @@
+{
+ "order": 40,
+ "stage_id": 40,
+ "content_id": 10187,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1247,
+    "name": "Go Karting",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1247_Go_Karting/Go_Karting_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1120,
+    "name": "Hamburger",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1120_Hamburger/Hamburger_15.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1247,
+    "name": "Go Karting",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1247_Go_Karting/Go_Karting_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_13.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1247,
+    "name": "Go Karting",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1247_Go_Karting/Go_Karting_11.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 110,
+    "name": "Skiing",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/110_Skiing/Skiing_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 110,
+    "name": "Skiing",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/110_Skiing/Skiing_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 110,
+    "name": "Skiing",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/110_Skiing/Skiing_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1099,
+    "name": "Sushi",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 110,
+    "name": "Skiing",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/110_Skiing/Skiing_06.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_15.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_11.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1247,
+    "name": "Go Karting",
+    "variant": 3,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1247_Go_Karting/Go_Karting_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 110,
+    "name": "Skiing",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/110_Skiing/Skiing_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_02.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_15.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_01.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1120,
+    "name": "Hamburger",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1120_Hamburger/Hamburger_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_01.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1120,
+    "name": "Hamburger",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1120_Hamburger/Hamburger_12.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_15.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_06.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 4,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1120,
+    "name": "Hamburger",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1120_Hamburger/Hamburger_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_15.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_15.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_01.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_05.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_15.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_12.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 15,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_15.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 2,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_02.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 8,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_08.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 12,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_12.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 3,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_02.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_15.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_09.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_15.png"
+   }
+  ],
+  [
+   {
+    "id": 39,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_08.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 110,
+    "name": "Skiing",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/110_Skiing/Skiing_08.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1247,
+    "name": "Go Karting",
+    "variant": 14,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1247_Go_Karting/Go_Karting_14.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 12,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_12.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1247,
+    "name": "Go Karting",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1247_Go_Karting/Go_Karting_02.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_12.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 110,
+    "name": "Skiing",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/110_Skiing/Skiing_02.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 15,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_15.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_12.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_10.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_15.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_03.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_11.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_09.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_03.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_12.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_08.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_02.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_08.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_09.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 11,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_11.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1120,
+    "name": "Hamburger",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1120_Hamburger/Hamburger_11.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_02.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_09.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_15.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_02.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_09.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 12,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_12.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_06.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_06.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_06.png"
+   }
+  ],
+  [
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 76,
+    "name": "Cookies",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_01.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 859,
+    "name": "Kung Fu",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_01.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 694,
+    "name": "Waffles",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 92,
+    "name": "Swimmers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_01.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 529,
+    "name": "Skateboards",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_01.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 1214,
+    "name": "Noodles",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_01.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 1120,
+    "name": "Hamburger",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1120_Hamburger/Hamburger_01.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_01.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 1127,
+    "name": "Meat",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_01.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 288,
+    "name": "Hot Drinks",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_02.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 40,
+    "name": "Yoga",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_01.png"
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 1191,
+    "name": "American Football",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_01.png"
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 622,
+    "name": "Referees",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_01.png"
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 816,
+    "name": "Climbers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_01.png"
+   }
+  ],
+  [
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_04.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 110,
+    "name": "Skiing",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/110_Skiing/Skiing_05.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_13.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 110,
+    "name": "Skiing",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/110_Skiing/Skiing_04.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_10.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1247,
+    "name": "Go Karting",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1247_Go_Karting/Go_Karting_09.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_14.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_14.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1247,
+    "name": "Go Karting",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1247_Go_Karting/Go_Karting_13.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_09.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_12.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_13.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_13.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_02.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 694,
+    "name": "Waffles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/694_Waffles/Waffles_04.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_13.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_03.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_01.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_12.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_09.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_06.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_10.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_11.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_02.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1120,
+    "name": "Hamburger",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1120_Hamburger/Hamburger_08.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_09.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_09.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_02.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 7,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_07.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_13.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_12.png"
+   }
+  ],
+  [
+   {
+    "id": 153,
+    "type": "card",
+    "category": 1247,
+    "name": "Go Karting",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1247_Go_Karting/Go_Karting_01.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 11,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_11.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_07.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_10.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 4,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_04.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_04.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_07.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_03.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 9,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_09.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1214,
+    "name": "Noodles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1214_Noodles/Noodles_04.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_08.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_13.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_06.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_06.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 13,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_13.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_10.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1120,
+    "name": "Hamburger",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1120_Hamburger/Hamburger_13.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_04.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_02.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_03.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_11.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_07.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_14.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_04.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 40,
+    "name": "Yoga",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/40_Yoga/Yoga_04.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 288,
+    "name": "Hot Drinks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/288_Hot_Drinks/Hot_Drinks_11.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_13.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_03.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_10.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_07.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_14.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_04.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_05.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_11.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 11,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 147,
+  "collectors": [
+   {
+    "category": 1247,
+    "name": "Go Karting",
+    "need": 8
+   },
+   {
+    "category": 110,
+    "name": "Skiing",
+    "need": 8
+   },
+   {
+    "category": 1099,
+    "name": "Sushi",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

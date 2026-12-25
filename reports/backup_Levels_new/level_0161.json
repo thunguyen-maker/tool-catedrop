@@ -1,0 +1,1104 @@
+{
+ "order": 161,
+ "stage_id": 161,
+ "content_id": 161,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1484,
+    "name": "Elephants",
+    "variant": 13,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1484_Elephants/Elephants_13.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1484,
+    "name": "Elephants",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1484_Elephants/Elephants_08.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 949,
+    "name": "Ruin Marks",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_00.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 3,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_03.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1484,
+    "name": "Elephants",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1484_Elephants/Elephants_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_00.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_09.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1126,
+    "name": "Latin America",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 12,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 12,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_12.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1484,
+    "name": "Elephants",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1484_Elephants/Elephants_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_02.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1484,
+    "name": "Elephants",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1484_Elephants/Elephants_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_00.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_15.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_08.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_01.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 9,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_09.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_14.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_11.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 10,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_10.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_12.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_05.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_06.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_09.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 12,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_12.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_05.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_04.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_09.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_14.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_02.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1162,
+    "name": "Glasses",
+    "variant": 13,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1162_Glasses/Glasses_13.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_01.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_00.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_01.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_00.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_00.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_12.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1162,
+    "name": "Glasses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1162_Glasses/Glasses_09.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_09.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_11.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_07.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 235,
+    "name": "Astronauts",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_01.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1550,
+    "name": "Bicycles",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 693,
+    "name": "Summer Sports",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 844,
+    "name": "Topiary",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_03.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 752,
+    "name": "Microbes",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 463,
+    "name": "Rocking Horses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 414,
+    "name": "Lamps",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 180,
+    "name": "Navy",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 677,
+    "name": "Fast Animals",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 841,
+    "name": "Diagrams",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1162,
+    "name": "Glasses",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1162_Glasses/Glasses_03.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 415,
+    "name": "Clowns",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_00.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_03.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1550,
+    "name": "Bicycles",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1550_Bicycles/Bicycles_01.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_09.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_10.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_13.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_02.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_06.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_12.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_02.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_15.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1162,
+    "name": "Glasses",
+    "variant": 6,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1162_Glasses/Glasses_06.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_08.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_07.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_10.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_04.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_08.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_03.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_05.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_08.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_03.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_14.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_03.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_01.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_14.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_10.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1162,
+    "name": "Glasses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1162_Glasses/Glasses_03.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_07.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_14.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_10.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_02.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_08.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_11.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 14,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_14.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_00.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_05.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_15.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 85,
+  "collectors": [
+   {
+    "category": 1126,
+    "name": "Latin America",
+    "need": 7
+   },
+   {
+    "category": 949,
+    "name": "Ruin Marks",
+    "need": 6
+   },
+   {
+    "category": 1484,
+    "name": "Elephants",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

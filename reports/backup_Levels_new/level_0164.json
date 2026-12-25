@@ -1,0 +1,1136 @@
+{
+ "order": 164,
+ "stage_id": 164,
+ "content_id": 340164,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 0,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 33,
+    "name": "Fruits",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/33_Fruits/Fruits_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 33,
+    "name": "Fruits",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/33_Fruits/Fruits_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_08.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1024,
+    "name": "Handbag",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_00.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 33,
+    "name": "Fruits",
+    "variant": 0,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/33_Fruits/Fruits_00.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 866,
+    "name": "Dancing",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_14.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 33,
+    "name": "Fruits",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/33_Fruits/Fruits_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_06.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_12.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_13.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_07.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_11.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_13.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_08.png",
+    "extra": 1
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_09.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1439,
+    "name": "Bubble Maker",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1439_Bubble_Maker/Bubble_Maker_07.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_02.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1439,
+    "name": "Bubble Maker",
+    "variant": 18,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1439_Bubble_Maker/Bubble_Maker_18.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_15.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_05.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 407,
+    "name": "Hoodies",
+    "variant": 20,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/407_Hoodies/Hoodies_20.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_11.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_14.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_12.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_15.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_15.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_11.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1439,
+    "name": "Bubble Maker",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1439_Bubble_Maker/Bubble_Maker_09.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 33,
+    "name": "Fruits",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/33_Fruits/Fruits_12.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 407,
+    "name": "Hoodies",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/407_Hoodies/Hoodies_05.png",
+    "extra": 1
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_06.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_04.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_09.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_07.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_11.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_00.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_12.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_13.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_03.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_15.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_06.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_13.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_10.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_09.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_01.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_04.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 407,
+    "name": "Hoodies",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/407_Hoodies/Hoodies_01.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "need": 7,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_01.png",
+    "extra": 1
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 102,
+    "name": "Lanterns",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 375,
+    "name": "Painters",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1439,
+    "name": "Bubble Maker",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1439_Bubble_Maker/Bubble_Maker_04.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 213,
+    "name": "Pets",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 972,
+    "name": "Patient",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_04.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 645,
+    "name": "Robbers",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 407,
+    "name": "Hoodies",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/407_Hoodies/Hoodies_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 319,
+    "name": "Athlete",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_00.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 582,
+    "name": "Graduate",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_01.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 524,
+    "name": "Cutting Tools",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_00.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_02.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 33,
+    "name": "Fruits",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/33_Fruits/Fruits_10.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_13.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_06.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_06.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_14.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_06.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_02.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_04.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 407,
+    "name": "Hoodies",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/407_Hoodies/Hoodies_02.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_04.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_09.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_14.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_10.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_08.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_00.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_01.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_07.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_05.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 407,
+    "name": "Hoodies",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/407_Hoodies/Hoodies_08.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_01.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_10.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_12.png",
+    "extra": 1
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_13.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1439,
+    "name": "Bubble Maker",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1439_Bubble_Maker/Bubble_Maker_14.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 33,
+    "name": "Fruits",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/33_Fruits/Fruits_15.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_14.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_08.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 375,
+    "name": "Painters",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/375_Painters/Painters_01.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_12.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_04.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1439,
+    "name": "Bubble Maker",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1439_Bubble_Maker/Bubble_Maker_04.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1439,
+    "name": "Bubble Maker",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1439_Bubble_Maker/Bubble_Maker_15.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_01.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_05.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_10.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_03.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_03.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 407,
+    "name": "Hoodies",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/407_Hoodies/Hoodies_06.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_04.png",
+    "extra": 1
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_13.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_01.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 99,
+  "collectors": [
+   {
+    "category": 33,
+    "name": "Fruits",
+    "need": 6
+   },
+   {
+    "category": 866,
+    "name": "Dancing",
+    "need": 9
+   },
+   {
+    "category": 1024,
+    "name": "Handbag",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

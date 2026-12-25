@@ -1,0 +1,664 @@
+{
+ "order": 5,
+ "stage_id": 5,
+ "content_id": 10318,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 65,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 675,
+    "name": "Animal Homes",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_03.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1076,
+    "name": "Pizza",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_03.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_03.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_00.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_13.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_01.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_02.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_05.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_00.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_00.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_00.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_00.png"
+   }
+  ],
+  [
+   {
+    "id": 30,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_04.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_02.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_01.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_06.png"
+   }
+  ],
+  [
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 818,
+    "name": "Stacked",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_02.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 607,
+    "name": "Bell Peppers",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 413,
+    "name": "Baby Items",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 447,
+    "name": "Boots",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1152,
+    "name": "Butterflies",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 524,
+    "name": "Cutting Tools",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_00.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 287,
+    "name": "Teapots",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_00.png"
+   }
+  ],
+  [
+   {
+    "id": 88,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_05.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_05.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_02.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_04.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 818,
+    "name": "Stacked",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/818_Stacked/Stacked_02.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_03.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_02.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_01.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_00.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 524,
+    "name": "Cutting Tools",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/524_Cutting_Tools/Cutting_Tools_07.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_04.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_06.png"
+   }
+  ],
+  [
+   {
+    "id": 117,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_02.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_01.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_12.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_00.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_07.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_05.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 41,
+  "collectors": [
+   {
+    "category": 604,
+    "name": "Yellow Fruits",
+    "need": 4
+   },
+   {
+    "category": 1076,
+    "name": "Pizza",
+    "need": 4
+   },
+   {
+    "category": 675,
+    "name": "Animal Homes",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 10,
+  "collector_balanced": true
+ }
+}

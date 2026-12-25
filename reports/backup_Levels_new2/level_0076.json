@@ -1,0 +1,1284 @@
+{
+ "order": 76,
+ "stage_id": 76,
+ "content_id": 10223,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 2,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_02.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "need": 6,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_08.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1074,
+    "name": "Seabed",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_06.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1149,
+    "name": "Engineers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 9,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_09.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_05.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_13.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_13.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_09.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_08.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_08.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_05.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_02.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_08.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_13.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_08.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_02.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_05.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_02.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_06.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_13.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_09.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_13.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_10.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_03.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_12.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_03.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_09.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_10.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_09.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_06.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 6,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_06.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_13.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_13.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_03.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 3,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/653_Security/Security_03.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_09.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_06.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_02.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_09.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_06.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_09.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_13.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_10.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_14.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1251,
+    "name": "Gauntleted",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_02.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 267,
+    "name": "Students",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 498,
+    "name": "Monsters",
+    "need": 7,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_02.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 514,
+    "name": "Winged",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 673,
+    "name": "Archers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 55,
+    "name": "Board Games",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1482,
+    "name": "Indian Culture",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 653,
+    "name": "Security",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 668,
+    "name": "Polo",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 948,
+    "name": "Butterflies",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 502,
+    "name": "Green Food",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 42,
+    "name": "Elder",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_01.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_14.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_13.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_14.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_07.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_04.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_09.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_10.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_11.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_02.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 9,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_09.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_13.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_03.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_14.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_03.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_10.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_03.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 6,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_06.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_03.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_07.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_07.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_04.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_07.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_11.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_11.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_06.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_03.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 514,
+    "name": "Winged",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/514_Winged/Winged_11.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_03.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_03.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_03.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_07.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1482,
+    "name": "Indian Culture",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1482_Indian_Culture/Indian_Culture_11.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_10.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_07.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 7,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_07.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_07.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_14.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_11.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_04.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_04.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_11.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 103,
+  "collectors": [
+   {
+    "category": 1074,
+    "name": "Seabed",
+    "need": 10
+   },
+   {
+    "category": 1149,
+    "name": "Engineers",
+    "need": 7
+   },
+   {
+    "category": 1384,
+    "name": "Purple Aliens",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

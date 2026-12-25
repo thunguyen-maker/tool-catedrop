@@ -1,0 +1,2054 @@
+{
+ "order": 38,
+ "stage_id": 38,
+ "content_id": 10185,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_13.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_03.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 739,
+    "name": "Runners",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_10.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 931,
+    "name": "War Animals",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_13.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_01.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 21,
+    "name": "Poisonous",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_15.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_08.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_10.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_10.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_13.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_13.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_10.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_07.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_13.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_03.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_13.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_10.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_10.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_07.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_07.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_13.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_14.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_03.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_03.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_04.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_13.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_01.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_10.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_03.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_13.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_15.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_03.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_08.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_01.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_10.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_02.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_07.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_13.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_06.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_15.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_03.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_02.png"
+   }
+  ],
+  [
+   {
+    "id": 46,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_07.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_14.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_04.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_12.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_03.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_06.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_07.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_15.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_12.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_11.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_14.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_10.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_14.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_04.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_10.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_04.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_11.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_11.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_07.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_14.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_14.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_01.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_04.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_04.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_04.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_11.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_10.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_01.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_11.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_11.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_02.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_04.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_01.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_14.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_14.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_13.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_04.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_06.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_07.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_07.png"
+   }
+  ],
+  [
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 192,
+    "name": "Queens",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_01.png"
+   },
+   {
+    "id": 92,
+    "type": "collector",
+    "category": 1108,
+    "name": "Whales",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_01.png"
+   },
+   {
+    "id": 93,
+    "type": "collector",
+    "category": 765,
+    "name": "Light house",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_01.png"
+   },
+   {
+    "id": 94,
+    "type": "collector",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_01.png"
+   },
+   {
+    "id": 95,
+    "type": "collector",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_01.png"
+   },
+   {
+    "id": 96,
+    "type": "collector",
+    "category": 964,
+    "name": "Kitchen",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_01.png"
+   },
+   {
+    "id": 97,
+    "type": "collector",
+    "category": 1000,
+    "name": "Circus",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_01.png"
+   },
+   {
+    "id": 98,
+    "type": "collector",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_01.png"
+   },
+   {
+    "id": 99,
+    "type": "collector",
+    "category": 1185,
+    "name": "Calengars",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_01.png"
+   },
+   {
+    "id": 100,
+    "type": "collector",
+    "category": 936,
+    "name": "Poodle",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_01.png"
+   },
+   {
+    "id": 101,
+    "type": "collector",
+    "category": 753,
+    "name": "Veiled",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_01.png"
+   },
+   {
+    "id": 102,
+    "type": "collector",
+    "category": 294,
+    "name": "Clergy",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_01.png"
+   },
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 1060,
+    "name": "Capital Cities",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_01.png"
+   }
+  ],
+  [
+   {
+    "id": 136,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_01.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_08.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_03.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_05.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_08.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_08.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_15.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_15.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_01.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_08.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_01.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_08.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_05.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_15.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_14.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_11.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_08.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_04.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_11.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_01.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_01.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_01.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_07.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_15.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_08.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_11.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_14.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_08.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_11.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_15.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_02.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_10.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_12.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_12.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_09.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_04.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_09.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_03.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_04.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_04.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_08.png"
+   }
+  ],
+  [
+   {
+    "id": 181,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_08.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_05.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_12.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_15.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_05.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_11.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_12.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_02.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_02.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_01.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_05.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_05.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_12.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_02.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_12.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_02.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_05.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_12.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_05.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_12.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_02.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 589,
+    "name": "Hoodie Wearers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/589_Hoodie_Wearers/Hoodie_Wearers_02.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_02.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_15.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_05.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_09.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_08.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_08.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_02.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_15.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_05.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_07.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_12.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_02.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_05.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 936,
+    "name": "Poodle",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/936_Poodle/Poodle_02.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_05.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_10.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_15.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 783,
+    "name": "Hazardous Materials Handling",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/783_Hazardous_Materials_Handling/Hazardous_Materials_Handling_02.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_05.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 180,
+  "collectors": [
+   {
+    "category": 931,
+    "name": "War Animals",
+    "need": 10
+   },
+   {
+    "category": 21,
+    "name": "Poisonous",
+    "need": 12
+   },
+   {
+    "category": 739,
+    "name": "Runners",
+    "need": 12
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

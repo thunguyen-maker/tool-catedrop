@@ -1,0 +1,1294 @@
+{
+ "order": 194,
+ "stage_id": 194,
+ "content_id": 10287,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1540,
+    "name": "Cats With Ties",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1540_Cats_With_Ties/Cats_With_Ties_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_05.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1540,
+    "name": "Cats With Ties",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1540_Cats_With_Ties/Cats_With_Ties_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_15.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 840,
+    "name": "Architect",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 2,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1540,
+    "name": "Cats With Ties",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1540_Cats_With_Ties/Cats_With_Ties_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1301,
+    "name": "Sports Players",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_13.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1540,
+    "name": "Cats With Ties",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1540_Cats_With_Ties/Cats_With_Ties_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_06.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_04.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_13.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_08.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1540,
+    "name": "Cats With Ties",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1540_Cats_With_Ties/Cats_With_Ties_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_08.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_03.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1225,
+    "name": "Fragile",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1225_Fragile/Fragile_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_13.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_14.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_14.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 2,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 5,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_01.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_07.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1540,
+    "name": "Cats With Ties",
+    "variant": 15,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1540_Cats_With_Ties/Cats_With_Ties_15.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_06.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_12.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_12.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_07.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_13.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_15.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_03.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_05.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_05.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_07.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_01.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_14.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_09.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_09.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_07.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_02.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_12.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_04.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_06.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_10.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_11.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 45,
+    "name": "Makeup",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_01.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 759,
+    "name": "Florists",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_01.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 358,
+    "name": "Green Vegetables",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 199,
+    "name": "Super Hero",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 994,
+    "name": "Junk Food",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 80,
+    "name": "Reindeer",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 91,
+    "name": "Shells",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 861,
+    "name": "Sheikh",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1225,
+    "name": "Fragile",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1225_Fragile/Fragile_02.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_05.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_04.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_05.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_11.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_13.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_04.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_02.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 1,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_01.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_07.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_12.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_01.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 14,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_14.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_07.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1225,
+    "name": "Fragile",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1225_Fragile/Fragile_02.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_13.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 11,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_11.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1225,
+    "name": "Fragile",
+    "variant": 9,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1225_Fragile/Fragile_09.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1225,
+    "name": "Fragile",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1225_Fragile/Fragile_13.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1225,
+    "name": "Fragile",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1225_Fragile/Fragile_10.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_04.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_11.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_08.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1301,
+    "name": "Sports Players",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1301_Sports_Players/Sports_Players_01.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_04.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_02.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_08.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_06.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_06.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_11.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_01.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_04.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_08.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_05.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 199,
+    "name": "Super Hero",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/199_Super_Hero/Super_Hero_10.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_01.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_09.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_13.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1225,
+    "name": "Fragile",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1225_Fragile/Fragile_11.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_13.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 3,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_03.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_06.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_08.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1225,
+    "name": "Fragile",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1225_Fragile/Fragile_08.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 994,
+    "name": "Junk Food",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/994_Junk_Food/Junk_Food_15.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_15.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 1301,
+    "name": "Sports Players",
+    "need": 5
+   },
+   {
+    "category": 1540,
+    "name": "Cats With Ties",
+    "need": 5
+   },
+   {
+    "category": 840,
+    "name": "Architect",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

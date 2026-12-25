@@ -1,0 +1,1264 @@
+{
+ "order": 11,
+ "stage_id": 11,
+ "content_id": 10324,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 120,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 386,
+    "name": "Octopuses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_03.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_03.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1114,
+    "name": "Shellfish",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_06.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_14.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 350,
+    "name": "Fish",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_00.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_02.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_04.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_00.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_07.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 386,
+    "name": "Octopuses",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/386_Octopuses/Octopuses_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_17.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_03.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_00.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_15.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_09.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_10.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_08.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 304,
+    "name": "Water Sports",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_02.png"
+   }
+  ],
+  [
+   {
+    "id": 30,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_03.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_06.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_05.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_04.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_07.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_00.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_08.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_09.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_05.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_04.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_08.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_02.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_02.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_00.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 304,
+    "name": "Water Sports",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_04.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_04.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_13.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_05.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_09.png"
+   }
+  ],
+  [
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 745,
+    "name": "Coral",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1265,
+    "name": "Anchors",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1185,
+    "name": "Calengars",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 180,
+    "name": "Navy",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 120,
+    "name": "Volcano",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 478,
+    "name": "Airplanes",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_00.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 673,
+    "name": "Archers",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_00.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 1108,
+    "name": "Whales",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_00.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 540,
+    "name": "Pirates",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_01.png"
+   },
+   {
+    "id": 68,
+    "type": "collector",
+    "category": 20,
+    "name": "Beach",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_00.png"
+   },
+   {
+    "id": 69,
+    "type": "collector",
+    "category": 304,
+    "name": "Water Sports",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_01.png"
+   },
+   {
+    "id": 70,
+    "type": "collector",
+    "category": 1010,
+    "name": "Storm",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_00.png"
+   },
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 183,
+    "name": "Ship",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_07.png"
+   }
+  ],
+  [
+   {
+    "id": 88,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_07.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_09.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_00.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_05.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_12.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_13.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_14.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_00.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_11.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_13.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_12.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 304,
+    "name": "Water Sports",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_08.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_11.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_11.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_09.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_04.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_11.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_12.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_00.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_08.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_09.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_04.png"
+   }
+  ],
+  [
+   {
+    "id": 117,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_05.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_04.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_11.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_07.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_02.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_10.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_06.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 350,
+    "name": "Fish",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/350_Fish/Fish_04.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 745,
+    "name": "Coral",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/745_Coral/Coral_11.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 478,
+    "name": "Airplanes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/478_Airplanes/Airplanes_05.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_12.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_00.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_01.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_02.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_11.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 304,
+    "name": "Water Sports",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_10.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_00.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 304,
+    "name": "Water Sports",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_12.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_01.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_10.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_12.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 101,
+  "collectors": [
+   {
+    "category": 350,
+    "name": "Fish",
+    "need": 8
+   },
+   {
+    "category": 1114,
+    "name": "Shellfish",
+    "need": 7
+   },
+   {
+    "category": 386,
+    "name": "Octopuses",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

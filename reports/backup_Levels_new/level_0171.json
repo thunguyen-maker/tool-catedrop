@@ -1,0 +1,1684 @@
+{
+ "order": 171,
+ "stage_id": 171,
+ "content_id": 171,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_03.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 425,
+    "name": "Makeup",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_07.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_05.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1253,
+    "name": "Thorned",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_00.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_07.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 831,
+    "name": "Crying",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_11.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_04.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_14.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_08.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 10,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_10.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_12.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_03.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_04.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_07.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_03.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 212,
+    "name": "Animals",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/212_Animals/Animals_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_00.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_00.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_15.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_05.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_17.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 16,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_16.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 23,
+    "name": "Skates",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/23_Skates/Skates_02.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_07.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_03.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_13.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_10.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 6,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_06.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_15.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_05.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 798,
+    "name": "Heraldry",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/798_Heraldry/Heraldry_03.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_08.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_11.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_02.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_03.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_07.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_01.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_09.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_14.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_14.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_04.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_10.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 798,
+    "name": "Heraldry",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/798_Heraldry/Heraldry_00.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_09.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 0,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_00.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 23,
+    "name": "Skates",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/23_Skates/Skates_15.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_02.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_03.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_13.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_00.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_12.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_08.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 798,
+    "name": "Heraldry",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/798_Heraldry/Heraldry_05.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_02.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 15,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_15.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_14.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_03.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_04.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_09.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 23,
+    "name": "Skates",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/23_Skates/Skates_11.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 148,
+    "name": "Charm",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_00.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 956,
+    "name": "Bells",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_03.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 993,
+    "name": "Healthy Food",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_00.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 688,
+    "name": "Dancers",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 2,
+    "name": "Royal Family",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 741,
+    "name": "Magic Tools",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 70,
+    "name": "Singers",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 798,
+    "name": "Heraldry",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/798_Heraldry/Heraldry_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 212,
+    "name": "Animals",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/212_Animals/Animals_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 402,
+    "name": "Picnic Items",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 23,
+    "name": "Skates",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/23_Skates/Skates_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 985,
+    "name": "Couple",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 998,
+    "name": "Hair Clips",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 739,
+    "name": "Runners",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_00.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_06.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_06.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_10.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_15.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_03.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_15.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_01.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 798,
+    "name": "Heraldry",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/798_Heraldry/Heraldry_02.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_11.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_12.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_11.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_09.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_02.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 11,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_11.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_00.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_01.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_14.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_07.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_04.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_12.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 212,
+    "name": "Animals",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/212_Animals/Animals_11.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 212,
+    "name": "Animals",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/212_Animals/Animals_09.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_02.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 212,
+    "name": "Animals",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/212_Animals/Animals_14.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_13.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 23,
+    "name": "Skates",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/23_Skates/Skates_00.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_00.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 23,
+    "name": "Skates",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/23_Skates/Skates_12.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 23,
+    "name": "Skates",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/23_Skates/Skates_04.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_09.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 798,
+    "name": "Heraldry",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/798_Heraldry/Heraldry_01.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 739,
+    "name": "Runners",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/739_Runners/Runners_10.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_08.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_09.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_04.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 1253,
+    "name": "Thorned",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1253_Thorned/Thorned_01.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_05.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_15.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_06.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_12.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_05.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_09.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_06.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_15.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_00.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_03.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_14.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_04.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 10,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_10.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_06.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_07.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_08.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_15.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_10.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 798,
+    "name": "Heraldry",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/798_Heraldry/Heraldry_04.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_01.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 798,
+    "name": "Heraldry",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/798_Heraldry/Heraldry_06.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 23,
+    "name": "Skates",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/23_Skates/Skates_10.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 998,
+    "name": "Hair Clips",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/998_Hair_Clips/Hair_Clips_01.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_14.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 23,
+    "name": "Skates",
+    "variant": 7,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/23_Skates/Skates_07.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_07.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 23,
+    "name": "Skates",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/23_Skates/Skates_06.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 23,
+    "name": "Skates",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/23_Skates/Skates_01.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 1253,
+    "name": "Thorned",
+    "need": 10
+   },
+   {
+    "category": 831,
+    "name": "Crying",
+    "need": 7
+   },
+   {
+    "category": 425,
+    "name": "Makeup",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

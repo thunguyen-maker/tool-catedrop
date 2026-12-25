@@ -1,0 +1,1144 @@
+{
+ "order": 101,
+ "stage_id": 101,
+ "content_id": 40101,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_07.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 565,
+    "name": "Characters With Horns",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_07.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_00.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 546,
+    "name": "Apron",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_04.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 7,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_07.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_13.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_00.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_15.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 481,
+    "name": "Rainy Days",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/481_Rainy_Days/Rainy_Days_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_14.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_00.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_09.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_03.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_13.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_11.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 2,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 4,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_04.png"
+   }
+  ],
+  [
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_06.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_02.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_10.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_01.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_11.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_04.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_09.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 481,
+    "name": "Rainy Days",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/481_Rainy_Days/Rainy_Days_06.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_15.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_13.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_07.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_08.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_00.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_11.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_05.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_02.png"
+   }
+  ],
+  [
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1259,
+    "name": "Turtleneck",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 673,
+    "name": "Archers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1416,
+    "name": "Office Items",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 481,
+    "name": "Rainy Days",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/481_Rainy_Days/Rainy_Days_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 864,
+    "name": "Soft",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 607,
+    "name": "Bell Peppers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 922,
+    "name": "Mechanic",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_00.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 593,
+    "name": "Sunsets",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_00.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 579,
+    "name": "Face Paint",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_00.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 678,
+    "name": "Slow Animal",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_00.png"
+   }
+  ],
+  [
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_07.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 481,
+    "name": "Rainy Days",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/481_Rainy_Days/Rainy_Days_07.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_02.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_09.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_10.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_13.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_09.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_14.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_00.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_07.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 481,
+    "name": "Rainy Days",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/481_Rainy_Days/Rainy_Days_11.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_10.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_07.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_02.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_03.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_13.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_01.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_00.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_04.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_04.png"
+   }
+  ],
+  [
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 6,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_06.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_02.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 481,
+    "name": "Rainy Days",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/481_Rainy_Days/Rainy_Days_13.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_05.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_03.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_08.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 5,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_05.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 6,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_06.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_14.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 481,
+    "name": "Rainy Days",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/481_Rainy_Days/Rainy_Days_00.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 237,
+    "name": "Blue Necktie And Hat",
+    "variant": 9,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/237_Blue_Necktie_And_Hat/Blue_Necktie_And_Hat_09.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_00.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_14.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_12.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 481,
+    "name": "Rainy Days",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/481_Rainy_Days/Rainy_Days_01.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_01.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_10.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_15.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 89,
+  "collectors": [
+   {
+    "category": 546,
+    "name": "Apron",
+    "need": 7
+   },
+   {
+    "category": 565,
+    "name": "Characters With Horns",
+    "need": 6
+   },
+   {
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

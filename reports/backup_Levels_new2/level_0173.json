@@ -1,0 +1,1683 @@
+{
+ "order": 173,
+ "stage_id": 173,
+ "content_id": 173,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_12.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_04.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 805,
+    "name": "Repair",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_12.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_02.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_07.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 187,
+    "name": "Waiter",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_02.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_06.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_04.png",
+    "extra": 4
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_12.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 382,
+    "name": "Vampire",
+    "need": 9,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_01.png",
+    "extra": 4
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_04.png",
+    "extra": 2
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_01.png",
+    "extra": 4
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_08.png",
+    "extra": 4
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_10.png",
+    "extra": 5
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_06.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_07.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_14.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_15.png",
+    "extra": 2
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_07.png",
+    "extra": 8
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_14.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_05.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_02.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_04.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_11.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_11.png",
+    "extra": 2
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_08.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_09.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_03.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_08.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_12.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_05.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_14.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_13.png",
+    "extra": 3
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_14.png",
+    "extra": 4
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_11.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/959_Library/Library_05.png",
+    "extra": 7
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_15.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_07.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_01.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_04.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_04.png",
+    "extra": 2
+   }
+  ],
+  [
+   {
+    "id": 40,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_09.png",
+    "extra": 4
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_08.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_12.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_05.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_10.png",
+    "extra": 8
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_06.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_03.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_02.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_01.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_02.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_09.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_10.png",
+    "extra": 3
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_04.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/959_Library/Library_13.png",
+    "extra": 11
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_07.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_06.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_07.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_07.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_11.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/959_Library/Library_02.png",
+    "extra": 8
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_04.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_02.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_11.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_14.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_01.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_03.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_13.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_15.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 658,
+    "name": "Wizard Gear",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/658_Wizard_Gear/Wizard_Gear_01.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_01.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_09.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_12.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 852,
+    "name": "Tv Anchor",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_01.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 214,
+    "name": "People Listening To Music",
+    "need": 8,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_01.png",
+    "extra": 2
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_01.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 753,
+    "name": "Veiled",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_01.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 486,
+    "name": "Desserts",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_01.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 1058,
+    "name": "Classic Radios",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_01.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 726,
+    "name": "Raver",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_01.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 959,
+    "name": "Library",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_01.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 1185,
+    "name": "Calengars",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_01.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 1454,
+    "name": "Microorganisms",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_01.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_01.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 1483,
+    "name": "Towers",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 658,
+    "name": "Wizard Gear",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/658_Wizard_Gear/Wizard_Gear_01.png",
+    "extra": 0
+   },
+   {
+    "id": 92,
+    "type": "collector",
+    "category": 424,
+    "name": "Sports Balls",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_04.png",
+    "extra": 4
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_04.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_10.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_07.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_06.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_05.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_03.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_11.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_13.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_06.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_11.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_01.png",
+    "extra": 2
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_03.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_14.png",
+    "extra": 0
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_14.png",
+    "extra": 0
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_07.png",
+    "extra": 0
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/959_Library/Library_08.png",
+    "extra": 2
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_13.png",
+    "extra": 0
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_02.png",
+    "extra": 11
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_15.png",
+    "extra": 0
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_11.png",
+    "extra": 0
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_13.png",
+    "extra": 0
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_06.png",
+    "extra": 0
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_05.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_08.png",
+    "extra": 0
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_09.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 658,
+    "name": "Wizard Gear",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/658_Wizard_Gear/Wizard_Gear_13.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_06.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_01.png",
+    "extra": 0
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 658,
+    "name": "Wizard Gear",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/658_Wizard_Gear/Wizard_Gear_12.png",
+    "extra": 0
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_02.png",
+    "extra": 0
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_15.png",
+    "extra": 0
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_14.png",
+    "extra": 0
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_12.png",
+    "extra": 0
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_08.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 157,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_13.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_14.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_10.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_03.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_08.png",
+    "extra": 2
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_13.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_10.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 214,
+    "name": "People Listening To Music",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/214_People_Listening_To_Music/People_Listening_To_Music_03.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_01.png",
+    "extra": 12
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 852,
+    "name": "Tv Anchor",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/852_Tv_Anchor/Tv_Anchor_06.png",
+    "extra": 2
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_12.png",
+    "extra": 12
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 753,
+    "name": "Veiled",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/753_Veiled/Veiled_11.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_05.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_05.png",
+    "extra": 0
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_02.png",
+    "extra": 0
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_12.png",
+    "extra": 0
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_11.png",
+    "extra": 2
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_09.png",
+    "extra": 0
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/959_Library/Library_06.png",
+    "extra": 11
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_10.png",
+    "extra": 0
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_08.png",
+    "extra": 0
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_01.png",
+    "extra": 0
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_10.png",
+    "extra": 0
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_04.png",
+    "extra": 0
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_15.png",
+    "extra": 0
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_03.png",
+    "extra": 0
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_03.png",
+    "extra": 0
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 658,
+    "name": "Wizard Gear",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/658_Wizard_Gear/Wizard_Gear_08.png",
+    "extra": 0
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_03.png",
+    "extra": 0
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 658,
+    "name": "Wizard Gear",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/658_Wizard_Gear/Wizard_Gear_05.png",
+    "extra": 0
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 658,
+    "name": "Wizard Gear",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/658_Wizard_Gear/Wizard_Gear_15.png",
+    "extra": 0
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_09.png",
+    "extra": 0
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 658,
+    "name": "Wizard Gear",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/658_Wizard_Gear/Wizard_Gear_02.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 805,
+    "name": "Repair",
+    "need": 8
+   },
+   {
+    "category": 187,
+    "name": "Waiter",
+    "need": 9
+   },
+   {
+    "category": 382,
+    "name": "Vampire",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

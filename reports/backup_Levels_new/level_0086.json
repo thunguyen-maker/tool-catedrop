@@ -1,0 +1,1164 @@
+{
+ "order": 86,
+ "stage_id": 86,
+ "content_id": 10233,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 725,
+    "name": "Kite",
+    "need": 4,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 3,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_10.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 152,
+    "name": "Fisherman",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_05.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 12,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_12.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 907,
+    "name": "Construction Worker",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_04.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_11.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_08.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 14,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_15.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_01.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_11.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_05.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_13.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_11.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_12.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_12.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_07.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1118,
+    "name": "Restaurant",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1118_Restaurant/Restaurant_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1118,
+    "name": "Restaurant",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1118_Restaurant/Restaurant_01.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_09.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 12,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_12.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_11.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_10.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_02.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_00.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_12.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_11.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_08.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_00.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_01.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_08.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_06.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_13.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_04.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1118,
+    "name": "Restaurant",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1118_Restaurant/Restaurant_03.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 714,
+    "name": "Dice",
+    "need": 6,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_00.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 159,
+    "name": "Hot Drinks",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 258,
+    "name": "Red HairClip",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 828,
+    "name": "Caps",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 508,
+    "name": "Bouquet",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 51,
+    "name": "Animal",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_03.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1118,
+    "name": "Restaurant",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1118_Restaurant/Restaurant_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 20,
+    "name": "Beach",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_03.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 421,
+    "name": "Basketball",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_00.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_06.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_04.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_08.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_14.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_07.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_11.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_05.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_01.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_12.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1118,
+    "name": "Restaurant",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1118_Restaurant/Restaurant_04.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_09.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1118,
+    "name": "Restaurant",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1118_Restaurant/Restaurant_12.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_00.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1118,
+    "name": "Restaurant",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1118_Restaurant/Restaurant_15.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1118,
+    "name": "Restaurant",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1118_Restaurant/Restaurant_05.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_03.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_06.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_12.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_06.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1118,
+    "name": "Restaurant",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1118_Restaurant/Restaurant_00.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 15,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_15.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_00.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_06.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_13.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 159,
+    "name": "Hot Drinks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/159_Hot_Drinks/Hot_Drinks_14.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_14.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_09.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_01.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 714,
+    "name": "Dice",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/714_Dice/Dice_10.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_07.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_13.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_14.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_05.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_05.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_07.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_06.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1118,
+    "name": "Restaurant",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1118_Restaurant/Restaurant_09.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 797,
+    "name": "Umbrella Hat",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/797_Umbrella_Hat/Umbrella_Hat_06.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_02.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_12.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1118,
+    "name": "Restaurant",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1118_Restaurant/Restaurant_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 91,
+  "collectors": [
+   {
+    "category": 152,
+    "name": "Fisherman",
+    "need": 8
+   },
+   {
+    "category": 907,
+    "name": "Construction Worker",
+    "need": 6
+   },
+   {
+    "category": 725,
+    "name": "Kite",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

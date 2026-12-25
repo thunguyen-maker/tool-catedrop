@@ -1,0 +1,2103 @@
+{
+ "order": 178,
+ "stage_id": 178,
+ "content_id": 340178,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_06.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_07.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 985,
+    "name": "Couple",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_06.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_13.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_11.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_06.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1038,
+    "name": "Minotaur",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_04.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 150,
+    "name": "Stone Age",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/150_Stone_Age/Stone_Age_04.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_08.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 672,
+    "name": "Blindfolded",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_05.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_13.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_03.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_02.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_05.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_04.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_06.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_08.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 150,
+    "name": "Stone Age",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/150_Stone_Age/Stone_Age_05.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_02.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_04.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_04.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_12.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_01.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_04.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_05.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_01.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_10.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_13.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_09.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_13.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_03.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_01.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_06.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 150,
+    "name": "Stone Age",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/150_Stone_Age/Stone_Age_14.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_13.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 150,
+    "name": "Stone Age",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/150_Stone_Age/Stone_Age_01.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_04.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_14.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_01.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_04.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_08.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_02.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_04.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_08.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_11.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_15.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_06.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_10.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_04.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_04.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_15.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_01.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_14.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_08.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_01.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_15.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_08.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_03.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_05.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_12.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_01.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_03.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_10.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_07.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_14.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 150,
+    "name": "Stone Age",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/150_Stone_Age/Stone_Age_10.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_03.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_10.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_02.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_04.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_11.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_11.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_15.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_01.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_06.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_08.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_05.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_08.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_05.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_02.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_09.png",
+    "extra": 0
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_09.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_15.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_05.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1230,
+    "name": "Hatted Women",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1230_Hatted_Women/Hatted_Women_04.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_10.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_15.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_12.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_04.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_13.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_08.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_05.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_05.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_15.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_09.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_02.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_12.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_08.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_13.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 95,
+    "type": "collector",
+    "category": 901,
+    "name": "Warehouse",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_01.png",
+    "extra": 0
+   },
+   {
+    "id": 96,
+    "type": "collector",
+    "category": 287,
+    "name": "Teapots",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_01.png",
+    "extra": 0
+   },
+   {
+    "id": 97,
+    "type": "collector",
+    "category": 150,
+    "name": "Stone Age",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/150_Stone_Age/Stone_Age_01.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "collector",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_01.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "collector",
+    "category": 838,
+    "name": "Monster Truck",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_01.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "collector",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_01.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "collector",
+    "category": 194,
+    "name": "Police Officers",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "collector",
+    "category": 1053,
+    "name": "Nature Life",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_01.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_01.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 580,
+    "name": "Knitting Animals",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 1230,
+    "name": "Hatted Women",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1230_Hatted_Women/Hatted_Women_02.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 70,
+    "name": "Singers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 784,
+    "name": "Formal Wear",
+    "need": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_01.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 1006,
+    "name": "Maps",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_01.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 617,
+    "name": "Chipmunks",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 888,
+    "name": "Flag Bearers",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 85,
+    "name": "Knights",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 142,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_13.png",
+    "extra": 0
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_05.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_14.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_11.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_12.png",
+    "extra": 0
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 150,
+    "name": "Stone Age",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/150_Stone_Age/Stone_Age_11.png",
+    "extra": 0
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_06.png",
+    "extra": 0
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_05.png",
+    "extra": 0
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_12.png",
+    "extra": 0
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_15.png",
+    "extra": 0
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_07.png",
+    "extra": 0
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_10.png",
+    "extra": 0
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_04.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_02.png",
+    "extra": 0
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_02.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_09.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_01.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_12.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_12.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_06.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_13.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_13.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_10.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_02.png",
+    "extra": 0
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_04.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1230,
+    "name": "Hatted Women",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1230_Hatted_Women/Hatted_Women_12.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_02.png",
+    "extra": 0
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_05.png",
+    "extra": 0
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_12.png",
+    "extra": 0
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_02.png",
+    "extra": 0
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_15.png",
+    "extra": 0
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_12.png",
+    "extra": 0
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_09.png",
+    "extra": 0
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_02.png",
+    "extra": 0
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_13.png",
+    "extra": 0
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_12.png",
+    "extra": 0
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_03.png",
+    "extra": 0
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_10.png",
+    "extra": 0
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_07.png",
+    "extra": 0
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_03.png",
+    "extra": 0
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_09.png",
+    "extra": 0
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_10.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 189,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_03.png",
+    "extra": 0
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_10.png",
+    "extra": 0
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 568,
+    "name": "Tattooed Robots",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/568_Tattooed_Robots/Tattooed_Robots_11.png",
+    "extra": 0
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_15.png",
+    "extra": 0
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 150,
+    "name": "Stone Age",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/150_Stone_Age/Stone_Age_02.png",
+    "extra": 0
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_07.png",
+    "extra": 0
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_12.png",
+    "extra": 0
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_14.png",
+    "extra": 0
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 150,
+    "name": "Stone Age",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/150_Stone_Age/Stone_Age_09.png",
+    "extra": 0
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_08.png",
+    "extra": 0
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_08.png",
+    "extra": 0
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 150,
+    "name": "Stone Age",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/150_Stone_Age/Stone_Age_08.png",
+    "extra": 0
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_10.png",
+    "extra": 0
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 838,
+    "name": "Monster Truck",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/838_Monster_Truck/Monster_Truck_03.png",
+    "extra": 0
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_07.png",
+    "extra": 0
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_07.png",
+    "extra": 0
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_14.png",
+    "extra": 0
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1230,
+    "name": "Hatted Women",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1230_Hatted_Women/Hatted_Women_02.png",
+    "extra": 0
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_14.png",
+    "extra": 0
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_14.png",
+    "extra": 0
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_13.png",
+    "extra": 0
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 580,
+    "name": "Knitting Animals",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/580_Knitting_Animals/Knitting_Animals_11.png",
+    "extra": 0
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 1230,
+    "name": "Hatted Women",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1230_Hatted_Women/Hatted_Women_07.png",
+    "extra": 0
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_06.png",
+    "extra": 0
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_10.png",
+    "extra": 0
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_02.png",
+    "extra": 0
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_07.png",
+    "extra": 0
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_14.png",
+    "extra": 0
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_07.png",
+    "extra": 0
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_07.png",
+    "extra": 0
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 617,
+    "name": "Chipmunks",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/617_Chipmunks/Chipmunks_14.png",
+    "extra": 0
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 85,
+    "name": "Knights",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/85_Knights/Knights_07.png",
+    "extra": 0
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_01.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 185,
+  "collectors": [
+   {
+    "category": 985,
+    "name": "Couple",
+    "need": 10
+   },
+   {
+    "category": 1038,
+    "name": "Minotaur",
+    "need": 10
+   },
+   {
+    "category": 672,
+    "name": "Blindfolded",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 20,
+  "collector_balanced": true
+ }
+}

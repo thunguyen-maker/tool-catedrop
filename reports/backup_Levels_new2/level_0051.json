@@ -1,0 +1,1624 @@
+{
+ "order": 51,
+ "stage_id": 51,
+ "content_id": 10198,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 771,
+    "name": "Urchins",
+    "variant": 15,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_15.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 771,
+    "name": "Urchins",
+    "variant": 3,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_03.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 771,
+    "name": "Urchins",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_01.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_12.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_02.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 327,
+    "name": "Retro Items",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 771,
+    "name": "Urchins",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 771,
+    "name": "Urchins",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 771,
+    "name": "Urchins",
+    "variant": 11,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_11.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 6,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 771,
+    "name": "Urchins",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_09.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 5,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_05.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 771,
+    "name": "Urchins",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_10.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_02.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_02.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_13.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_13.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 8,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_08.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_06.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_12.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 14,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_09.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_07.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_05.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_04.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_01.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_05.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_09.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_02.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_09.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_06.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_08.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_06.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_09.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_06.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_02.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_09.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_14.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_03.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_03.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_07.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_10.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_11.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_07.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_13.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_11.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_10.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_06.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_10.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_10.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_07.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_13.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_02.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_09.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_03.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_13.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_05.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_04.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_06.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_11.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_06.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 3,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_03.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_10.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 449,
+    "name": "Board Games",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_01.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 650,
+    "name": "Nordic God",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_01.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 889,
+    "name": "Lunch Crew",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_01.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 444,
+    "name": "Garden Tools",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_01.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 901,
+    "name": "Warehouse",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_01.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 366,
+    "name": "Green Hair",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_01.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 1300,
+    "name": "Surfboards",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_01.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 621,
+    "name": "Obese",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_01.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 973,
+    "name": "Mystic Key",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 736,
+    "name": "Hip Hop",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 806,
+    "name": "Bitter Foods",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_01.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 871,
+    "name": "Stretching",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_01.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 311,
+    "name": "Reading",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_01.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_03.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 771,
+    "name": "Urchins",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_13.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_13.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_10.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_04.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 771,
+    "name": "Urchins",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_08.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_14.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_14.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_02.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_08.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_12.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_10.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 7,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_07.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_01.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_05.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 901,
+    "name": "Warehouse",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/901_Warehouse/Warehouse_15.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 7,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_07.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_09.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_14.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_08.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_07.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_13.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_04.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_11.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_03.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_08.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 3,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_03.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_09.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1384,
+    "name": "Purple Aliens",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1384_Purple_Aliens/Purple_Aliens_09.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 771,
+    "name": "Urchins",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_07.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_01.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_11.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 771,
+    "name": "Urchins",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/771_Urchins/Urchins_14.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 889,
+    "name": "Lunch Crew",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/889_Lunch_Crew/Lunch_Crew_15.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_12.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_14.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_06.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_08.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 327,
+    "name": "Retro Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/327_Retro_Items/Retro_Items_08.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_13.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_05.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 12,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_12.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_11.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_04.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_08.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_15.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_08.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 6,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_06.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_10.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_07.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_07.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_08.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_15.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_13.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_14.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_08.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_14.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_11.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_15.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_15.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 137,
+  "collectors": [
+   {
+    "category": 327,
+    "name": "Retro Items",
+    "need": 10
+   },
+   {
+    "category": 1384,
+    "name": "Purple Aliens",
+    "need": 7
+   },
+   {
+    "category": 771,
+    "name": "Urchins",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

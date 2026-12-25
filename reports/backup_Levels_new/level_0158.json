@@ -1,0 +1,1472 @@
+{
+ "order": 158,
+ "stage_id": 158,
+ "content_id": 340158,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 11,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/957_Office/Office_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 755,
+    "name": "Gamers With Headphones",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/755_Gamers_With_Headphones/Gamers_With_Headphones_12.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 755,
+    "name": "Gamers With Headphones",
+    "need": 8,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/755_Gamers_With_Headphones/Gamers_With_Headphones_00.png",
+    "extra": 4
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 974,
+    "name": "Scavenger",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 755,
+    "name": "Gamers With Headphones",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/755_Gamers_With_Headphones/Gamers_With_Headphones_03.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 974,
+    "name": "Scavenger",
+    "variant": 0,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 974,
+    "name": "Scavenger",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_05.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 974,
+    "name": "Scavenger",
+    "need": 11,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_00.png",
+    "extra": 2
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 755,
+    "name": "Gamers With Headphones",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/755_Gamers_With_Headphones/Gamers_With_Headphones_10.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 974,
+    "name": "Scavenger",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_15.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 755,
+    "name": "Gamers With Headphones",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/755_Gamers_With_Headphones/Gamers_With_Headphones_06.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 957,
+    "name": "Office",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 755,
+    "name": "Gamers With Headphones",
+    "variant": 0,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/755_Gamers_With_Headphones/Gamers_With_Headphones_00.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_11.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 8,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_08.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_10.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_04.png",
+    "extra": 4
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_09.png",
+    "extra": 2
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_10.png",
+    "extra": 4
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 0,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_00.png",
+    "extra": 4
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_11.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_04.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 141,
+    "name": "Bicorn",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/141_Bicorn/Bicorn_14.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 141,
+    "name": "Bicorn",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/141_Bicorn/Bicorn_10.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 141,
+    "name": "Bicorn",
+    "variant": 8,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/141_Bicorn/Bicorn_08.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_10.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 808,
+    "name": "Fencing",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/808_Fencing/Fencing_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 141,
+    "name": "Bicorn",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/141_Bicorn/Bicorn_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_08.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_07.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_14.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 808,
+    "name": "Fencing",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/808_Fencing/Fencing_07.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_04.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 808,
+    "name": "Fencing",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/808_Fencing/Fencing_01.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_03.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 808,
+    "name": "Fencing",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/808_Fencing/Fencing_15.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_12.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_06.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_02.png"
+   }
+  ],
+  [
+   {
+    "id": 62,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_07.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 974,
+    "name": "Scavenger",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_07.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_12.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 974,
+    "name": "Scavenger",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_02.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 755,
+    "name": "Gamers With Headphones",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/755_Gamers_With_Headphones/Gamers_With_Headphones_05.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 974,
+    "name": "Scavenger",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_01.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_11.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_02.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 0,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/957_Office/Office_00.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_11.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_14.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_09.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_07.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_06.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 73,
+    "name": "Elves",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/73_Elves/Elves_02.png",
+    "extra": 3
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 73,
+    "name": "Elves",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/73_Elves/Elves_07.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 73,
+    "name": "Elves",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/73_Elves/Elves_03.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_06.png",
+    "extra": 4
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_07.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_10.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_05.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_07.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 0,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_00.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_01.png",
+    "extra": 4
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 141,
+    "name": "Bicorn",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/141_Bicorn/Bicorn_06.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_13.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_07.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_01.png",
+    "extra": 4
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_00.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_14.png"
+   }
+  ],
+  [
+   {
+    "id": 123,
+    "type": "collector",
+    "category": 1303,
+    "name": "Coffee",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_00.png"
+   },
+   {
+    "id": 124,
+    "type": "collector",
+    "category": 1053,
+    "name": "Nature Life",
+    "need": 10,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_00.png",
+    "extra": 3
+   },
+   {
+    "id": 125,
+    "type": "collector",
+    "category": 73,
+    "name": "Elves",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/73_Elves/Elves_00.png"
+   },
+   {
+    "id": 126,
+    "type": "collector",
+    "category": 140,
+    "name": "Listener",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_00.png"
+   },
+   {
+    "id": 127,
+    "type": "collector",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_00.png"
+   },
+   {
+    "id": 128,
+    "type": "collector",
+    "category": 141,
+    "name": "Bicorn",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/141_Bicorn/Bicorn_00.png"
+   },
+   {
+    "id": 129,
+    "type": "collector",
+    "category": 82,
+    "name": "Snowman",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_00.png"
+   },
+   {
+    "id": 130,
+    "type": "collector",
+    "category": 808,
+    "name": "Fencing",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/808_Fencing/Fencing_00.png"
+   },
+   {
+    "id": 131,
+    "type": "collector",
+    "category": 351,
+    "name": "Aquarium",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_00.png"
+   },
+   {
+    "id": 132,
+    "type": "collector",
+    "category": 756,
+    "name": "Dolphin",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_00.png"
+   },
+   {
+    "id": 133,
+    "type": "collector",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_00.png"
+   },
+   {
+    "id": 134,
+    "type": "collector",
+    "category": 367,
+    "name": "Balloon Kids",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_00.png"
+   }
+  ],
+  [
+   {
+    "id": 184,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_06.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_06.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 974,
+    "name": "Scavenger",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_13.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 755,
+    "name": "Gamers With Headphones",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/755_Gamers_With_Headphones/Gamers_With_Headphones_04.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_04.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_03.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_10.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 73,
+    "name": "Elves",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/73_Elves/Elves_10.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 73,
+    "name": "Elves",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/73_Elves/Elves_05.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_03.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_09.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_12.png",
+    "extra": 3
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_02.png",
+    "extra": 4
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_04.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_11.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 808,
+    "name": "Fencing",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/808_Fencing/Fencing_13.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 141,
+    "name": "Bicorn",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/141_Bicorn/Bicorn_13.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_04.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 808,
+    "name": "Fencing",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/808_Fencing/Fencing_06.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_05.png",
+    "extra": 2
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_06.png",
+    "extra": 3
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_01.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_07.png",
+    "extra": 2
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_09.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_01.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_11.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_05.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_07.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_00.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_11.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_09.png"
+   }
+  ],
+  [
+   {
+    "id": 245,
+    "type": "card",
+    "category": 974,
+    "name": "Scavenger",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_12.png"
+   },
+   {
+    "id": 246,
+    "type": "card",
+    "category": 974,
+    "name": "Scavenger",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_09.png"
+   },
+   {
+    "id": 247,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_01.png"
+   },
+   {
+    "id": 248,
+    "type": "card",
+    "category": 755,
+    "name": "Gamers With Headphones",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/755_Gamers_With_Headphones/Gamers_With_Headphones_01.png"
+   },
+   {
+    "id": 249,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_13.png"
+   },
+   {
+    "id": 250,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_13.png",
+    "extra": 2
+   },
+   {
+    "id": 251,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_08.png"
+   },
+   {
+    "id": 252,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_07.png",
+    "extra": 2
+   },
+   {
+    "id": 253,
+    "type": "card",
+    "category": 974,
+    "name": "Scavenger",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/974_Scavenger/Scavenger_11.png"
+   },
+   {
+    "id": 254,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_01.png"
+   },
+   {
+    "id": 255,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_04.png"
+   },
+   {
+    "id": 256,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/957_Office/Office_09.png"
+   },
+   {
+    "id": 257,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_12.png"
+   },
+   {
+    "id": 258,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_12.png"
+   },
+   {
+    "id": 259,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_12.png"
+   },
+   {
+    "id": 260,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 0,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_00.png",
+    "extra": 3
+   },
+   {
+    "id": 261,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_15.png",
+    "extra": 2
+   },
+   {
+    "id": 262,
+    "type": "card",
+    "category": 141,
+    "name": "Bicorn",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/141_Bicorn/Bicorn_01.png"
+   },
+   {
+    "id": 263,
+    "type": "card",
+    "category": 73,
+    "name": "Elves",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/73_Elves/Elves_06.png"
+   },
+   {
+    "id": 264,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_03.png",
+    "extra": 3
+   },
+   {
+    "id": 265,
+    "type": "card",
+    "category": 141,
+    "name": "Bicorn",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/141_Bicorn/Bicorn_00.png"
+   },
+   {
+    "id": 266,
+    "type": "card",
+    "category": 808,
+    "name": "Fencing",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/808_Fencing/Fencing_10.png",
+    "extra": 2
+   },
+   {
+    "id": 267,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_12.png"
+   },
+   {
+    "id": 268,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_15.png"
+   },
+   {
+    "id": 269,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_10.png"
+   },
+   {
+    "id": 270,
+    "type": "card",
+    "category": 808,
+    "name": "Fencing",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/808_Fencing/Fencing_12.png"
+   },
+   {
+    "id": 271,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_08.png",
+    "extra": 3
+   },
+   {
+    "id": 272,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_10.png"
+   },
+   {
+    "id": 273,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_04.png"
+   },
+   {
+    "id": 274,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_05.png"
+   },
+   {
+    "id": 275,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_15.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 135,
+  "collectors": [
+   {
+    "category": 755,
+    "name": "Gamers With Headphones",
+    "need": 8
+   },
+   {
+    "category": 974,
+    "name": "Scavenger",
+    "need": 11
+   },
+   {
+    "category": 957,
+    "name": "Office",
+    "need": 12
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

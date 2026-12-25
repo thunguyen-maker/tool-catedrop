@@ -1,0 +1,1684 @@
+{
+ "order": 70,
+ "stage_id": 70,
+ "content_id": 10217,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_06.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 993,
+    "name": "Healthy Food",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_10.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_12.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_00.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 236,
+    "name": "Red Carpet",
+    "need": 9,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 3,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_07.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 732,
+    "name": "Spotboys",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_03.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_14.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_12.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 14,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_14.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_09.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_12.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_12.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_00.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_00.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_08.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_15.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 878,
+    "name": "Boiling",
+    "variant": 9,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_09.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 320,
+    "name": "Hats And Blue Hair",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/320_Hats_And_Blue_Hair/Hats_And_Blue_Hair_08.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 320,
+    "name": "Hats And Blue Hair",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/320_Hats_And_Blue_Hair/Hats_And_Blue_Hair_05.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_15.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 320,
+    "name": "Hats And Blue Hair",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/320_Hats_And_Blue_Hair/Hats_And_Blue_Hair_11.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 10,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_10.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_14.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 878,
+    "name": "Boiling",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_02.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_02.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_13.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_07.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_05.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_15.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_10.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 1,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_01.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_06.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_08.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_11.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_10.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_04.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_01.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_04.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_14.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_06.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_05.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_07.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_04.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_07.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_12.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_01.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_12.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 1,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_01.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_01.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_03.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_10.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_13.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 878,
+    "name": "Boiling",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_14.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_10.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_00.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_08.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_06.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_11.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_01.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_06.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_10.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_01.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 535,
+    "name": "Head phones",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_00.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 957,
+    "name": "Office",
+    "need": 9,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/957_Office/Office_00.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 1085,
+    "name": "Biomes",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 1284,
+    "name": "Rays",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 220,
+    "name": "Tattooed",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 629,
+    "name": "Delivery Staff",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 697,
+    "name": "Beekeeper",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 320,
+    "name": "Hats And Blue Hair",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/320_Hats_And_Blue_Hair/Hats_And_Blue_Hair_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 581,
+    "name": "Polar Animals",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 669,
+    "name": "Zookeeper",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 878,
+    "name": "Boiling",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 679,
+    "name": "Amusement Park",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 56,
+    "name": "Chemical Lab",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_00.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_07.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 0,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_00.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_11.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_02.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 236,
+    "name": "Red Carpet",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/236_Red_Carpet/Red_Carpet_12.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_08.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_08.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 993,
+    "name": "Healthy Food",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/993_Healthy_Food/Healthy_Food_13.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_06.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_15.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_02.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_15.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 320,
+    "name": "Hats And Blue Hair",
+    "variant": 7,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/320_Hats_And_Blue_Hair/Hats_And_Blue_Hair_07.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_05.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 219,
+    "name": "Elderly People With Glasses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/219_Elderly_People_With_Glasses/Elderly_People_With_Glasses_12.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_01.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_10.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_14.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 12,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_12.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_07.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_00.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_13.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_03.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_04.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_12.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 878,
+    "name": "Boiling",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_10.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_01.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_14.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_05.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_02.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_09.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 878,
+    "name": "Boiling",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/878_Boiling/Boiling_03.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_02.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 2,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_02.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_09.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_00.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_01.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 11,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_11.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_13.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_03.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_11.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_03.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_14.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_00.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_11.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 629,
+    "name": "Delivery Staff",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/629_Delivery_Staff/Delivery_Staff_06.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_14.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_15.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_12.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_07.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_14.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_05.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_09.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_06.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_12.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_09.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_11.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_04.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_11.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_08.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_10.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_02.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_07.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_05.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 993,
+    "name": "Healthy Food",
+    "need": 10
+   },
+   {
+    "category": 732,
+    "name": "Spotboys",
+    "need": 7
+   },
+   {
+    "category": 236,
+    "name": "Red Carpet",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

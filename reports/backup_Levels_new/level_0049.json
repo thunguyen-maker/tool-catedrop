@@ -1,0 +1,1294 @@
+{
+ "order": 49,
+ "stage_id": 49,
+ "content_id": 10196,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_12.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1007,
+    "name": "Time",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1007_Time/Time_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 6,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_06.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 799,
+    "name": "Play ground",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 646,
+    "name": "Tribal People",
+    "variant": 4,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/646_Tribal_People/Tribal_People_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 646,
+    "name": "Tribal People",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/646_Tribal_People/Tribal_People_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_04.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 492,
+    "name": "Snowmen",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 0,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_00.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 1,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_01.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_10.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_00.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 646,
+    "name": "Tribal People",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/646_Tribal_People/Tribal_People_14.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_15.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_06.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1561,
+    "name": "Disco Balls",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_12.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 12,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_12.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_14.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_00.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_12.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_05.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_00.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1007,
+    "name": "Time",
+    "variant": 9,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1007_Time/Time_09.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_09.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_01.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 646,
+    "name": "Tribal People",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/646_Tribal_People/Tribal_People_05.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 646,
+    "name": "Tribal People",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/646_Tribal_People/Tribal_People_03.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1007,
+    "name": "Time",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1007_Time/Time_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_07.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 646,
+    "name": "Tribal People",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/646_Tribal_People/Tribal_People_15.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1561,
+    "name": "Disco Balls",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 646,
+    "name": "Tribal People",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/646_Tribal_People/Tribal_People_10.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_05.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1561,
+    "name": "Disco Balls",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_05.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_13.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1007,
+    "name": "Time",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1007_Time/Time_07.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_08.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_07.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 315,
+    "name": "Paw Prints",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_13.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 315,
+    "name": "Paw Prints",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_12.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_04.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 315,
+    "name": "Paw Prints",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_02.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 315,
+    "name": "Paw Prints",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_00.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 549,
+    "name": "Red Hair",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1007,
+    "name": "Time",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1007_Time/Time_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 646,
+    "name": "Tribal People",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/646_Tribal_People/Tribal_People_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 254,
+    "name": "Wishing Wells",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 503,
+    "name": "Straw berry",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1561,
+    "name": "Disco Balls",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 315,
+    "name": "Paw Prints",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 498,
+    "name": "Monsters",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_02.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 409,
+    "name": "Piglets",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_00.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 1378,
+    "name": "Package Labels",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_00.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_00.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_11.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_11.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_15.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_05.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_08.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_06.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 0,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_00.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_11.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 646,
+    "name": "Tribal People",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/646_Tribal_People/Tribal_People_13.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_14.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 646,
+    "name": "Tribal People",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/646_Tribal_People/Tribal_People_01.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_02.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1007,
+    "name": "Time",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1007_Time/Time_02.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1007,
+    "name": "Time",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1007_Time/Time_10.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_08.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_13.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_11.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_07.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_11.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 315,
+    "name": "Paw Prints",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_01.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_10.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 315,
+    "name": "Paw Prints",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/315_Paw_Prints/Paw_Prints_15.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_02.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 0,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_00.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_09.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_11.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_03.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_11.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_05.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_04.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1007,
+    "name": "Time",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1007_Time/Time_05.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_13.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_10.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_01.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1007,
+    "name": "Time",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1007_Time/Time_01.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_03.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_00.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 5,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_05.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_10.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_08.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_13.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_10.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_15.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_06.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_02.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_11.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_02.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1378,
+    "name": "Package Labels",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1378_Package_Labels/Package_Labels_14.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 492,
+    "name": "Snowmen",
+    "need": 7
+   },
+   {
+    "category": 1317,
+    "name": "Ninja Tools",
+    "need": 7
+   },
+   {
+    "category": 799,
+    "name": "Play ground",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

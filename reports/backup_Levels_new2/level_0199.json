@@ -1,0 +1,1163 @@
+{
+ "order": 199,
+ "stage_id": 199,
+ "content_id": 199,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_14.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 624,
+    "name": "Farmers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_02.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_09.png",
+    "extra": 4
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_09.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_02.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1062,
+    "name": "Launges",
+    "need": 4,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_08.png",
+    "extra": 4
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_10.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_06.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_06.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_08.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 517,
+    "name": "Boxer",
+    "need": 8,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_02.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_03.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_01.png",
+    "extra": 4
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_09.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_10.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_03.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_04.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_04.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_07.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_10.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_10.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_02.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_03.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_02.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_05.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_05.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_09.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_04.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_11.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_07.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_03.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_08.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_09.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_05.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_06.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_04.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_08.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_08.png",
+    "extra": 4
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_14.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_04.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_04.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_05.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_14.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_03.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_11.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_01.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_04.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_01.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_03.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_06.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_05.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_01.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_02.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_14.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_10.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_05.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_04.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_01.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1056,
+    "name": "Camper Van",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_02.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 853,
+    "name": "Vlogger",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_01.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 785,
+    "name": "Banana Heads",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_01.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 836,
+    "name": "Effigies",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_01.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 616,
+    "name": "Superbowl",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_01.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 858,
+    "name": "Coughing",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_01.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 681,
+    "name": "Fossorial",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_01.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_02.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 565,
+    "name": "Characters With Horns",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_01.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 415,
+    "name": "Clowns",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_01.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 781,
+    "name": "Blue hair",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_09.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_05.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_03.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_02.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_11.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_12.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_08.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_03.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_12.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_02.png",
+    "extra": 4
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_14.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_15.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_07.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_09.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_06.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_13.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_02.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_07.png",
+    "extra": 0
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_15.png",
+    "extra": 0
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_03.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_09.png",
+    "extra": 4
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_02.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_05.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1056,
+    "name": "Camper Van",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1056_Camper_Van/Camper_Van_05.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_06.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_04.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_02.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_01.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 517,
+    "name": "Boxer",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/517_Boxer/Boxer_12.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_11.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_15.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_09.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_12.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 415,
+    "name": "Clowns",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/415_Clowns/Clowns_11.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_12.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 681,
+    "name": "Fossorial",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/681_Fossorial/Fossorial_11.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 91,
+  "collectors": [
+   {
+    "category": 517,
+    "name": "Boxer",
+    "need": 8
+   },
+   {
+    "category": 624,
+    "name": "Farmers",
+    "need": 6
+   },
+   {
+    "category": 1062,
+    "name": "Launges",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

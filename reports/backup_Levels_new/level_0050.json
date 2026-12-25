@@ -1,0 +1,1684 @@
+{
+ "order": 50,
+ "stage_id": 50,
+ "content_id": 10197,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 12,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_08.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 108,
+    "name": "Romans",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 5,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_05.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 5,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_03.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1127,
+    "name": "Meat",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_13.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 934,
+    "name": "Manuscript",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 6,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_06.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_11.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_09.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 15,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_15.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_06.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_00.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_14.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 1,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_09.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_04.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_02.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_09.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1052,
+    "name": "High Energy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1052_High_Energy/High_Energy_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1052,
+    "name": "High Energy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1052_High_Energy/High_Energy_07.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_12.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_02.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_04.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_09.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_15.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_12.png"
+   }
+  ],
+  [
+   {
+    "id": 40,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_06.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_11.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_12.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_04.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_07.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_00.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_03.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_02.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 8,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_08.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_07.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_02.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_08.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1052,
+    "name": "High Energy",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1052_High_Energy/High_Energy_13.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_13.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_06.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_03.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_00.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_01.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_15.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_10.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_13.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_08.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_06.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_00.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_04.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_04.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_11.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_09.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_05.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_08.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_14.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_14.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_09.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_00.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_07.png"
+   }
+  ],
+  [
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 942,
+    "name": "Menu Holder",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 25,
+    "name": "Camping",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 1052,
+    "name": "High Energy",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1052_High_Energy/High_Energy_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 816,
+    "name": "Climbers",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_00.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 163,
+    "name": "Vampire",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_00.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_01.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 1383,
+    "name": "Phone Types",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_02.png"
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 731,
+    "name": "Puppets",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_01.png"
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 1099,
+    "name": "Sushi",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_00.png"
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_00.png"
+   },
+   {
+    "id": 92,
+    "type": "collector",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_00.png"
+   }
+  ],
+  [
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1127,
+    "name": "Meat",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1127_Meat/Meat_15.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_08.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_02.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_06.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_11.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_08.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_02.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_15.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_03.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_10.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_12.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_04.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1052,
+    "name": "High Energy",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1052_High_Energy/High_Energy_00.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_07.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_02.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_03.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_06.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 1052,
+    "name": "High Energy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1052_High_Energy/High_Energy_10.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_08.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_04.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_09.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_11.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_04.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_01.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_09.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_13.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_07.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_07.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 1,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_01.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_00.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_08.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_12.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_11.png"
+   }
+  ],
+  [
+   {
+    "id": 157,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_06.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_13.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_02.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_01.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_00.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_15.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_04.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 791,
+    "name": "Blondes With Glasses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/791_Blondes_With_Glasses/Blondes_With_Glasses_07.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_14.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_12.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 942,
+    "name": "Menu Holder",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/942_Menu_Holder/Menu_Holder_01.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_09.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1052,
+    "name": "High Energy",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1052_High_Energy/High_Energy_08.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1052,
+    "name": "High Energy",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1052_High_Energy/High_Energy_03.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 816,
+    "name": "Climbers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/816_Climbers/Climbers_14.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1052,
+    "name": "High Energy",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1052_High_Energy/High_Energy_11.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_14.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_09.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_14.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 1052,
+    "name": "High Energy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1052_High_Energy/High_Energy_06.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_02.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 731,
+    "name": "Puppets",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/731_Puppets/Puppets_05.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_05.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_03.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 13,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_13.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_05.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_12.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_10.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_06.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_02.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_10.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_13.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_06.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_02.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_00.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 108,
+    "name": "Romans",
+    "need": 8
+   },
+   {
+    "category": 934,
+    "name": "Manuscript",
+    "need": 9
+   },
+   {
+    "category": 1127,
+    "name": "Meat",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

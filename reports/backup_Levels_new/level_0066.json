@@ -1,0 +1,1374 @@
+{
+ "order": 66,
+ "stage_id": 66,
+ "content_id": 10213,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_13.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_14.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 186,
+    "name": "Spartan",
+    "need": 12,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 4,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_14.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_10.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 35,
+    "name": "Ninja",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 6,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 5,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 803,
+    "name": "Miners",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 7,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_07.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_11.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_01.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 1,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_00.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_00.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_05.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_12.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_06.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_00.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_09.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_15.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_08.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 663,
+    "name": "Caveman Item",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/663_Caveman_Item/Caveman_Item_06.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_12.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_14.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_06.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_04.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_13.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_07.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_15.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_07.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_05.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_12.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_05.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 15,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_15.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_11.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 663,
+    "name": "Caveman Item",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/663_Caveman_Item/Caveman_Item_10.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_09.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_07.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_07.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_11.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_13.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_11.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_00.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_06.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 663,
+    "name": "Caveman Item",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/663_Caveman_Item/Caveman_Item_00.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_13.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 663,
+    "name": "Caveman Item",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/663_Caveman_Item/Caveman_Item_09.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_14.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_02.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_06.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 663,
+    "name": "Caveman Item",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/663_Caveman_Item/Caveman_Item_12.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_08.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1152,
+    "name": "Butterflies",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 122,
+    "name": "Dog",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "need": 9,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1106,
+    "name": "Government",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1427,
+    "name": "Koala",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 28,
+    "name": "Toys",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 612,
+    "name": "Mimes",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 663,
+    "name": "Caveman Item",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/663_Caveman_Item/Caveman_Item_00.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_00.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 151,
+    "name": "Nocturnal",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_00.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_00.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_13.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_14.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_11.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_02.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_08.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_03.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_12.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_06.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 1,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_01.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 663,
+    "name": "Caveman Item",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/663_Caveman_Item/Caveman_Item_14.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_01.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 9,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_09.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 663,
+    "name": "Caveman Item",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/663_Caveman_Item/Caveman_Item_13.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_05.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_07.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_00.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_03.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 663,
+    "name": "Caveman Item",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/663_Caveman_Item/Caveman_Item_01.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_13.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_10.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_10.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_14.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_02.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_05.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_12.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_00.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 3,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_03.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 9,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_09.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_06.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 604,
+    "name": "Yellow Fruits",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/604_Yellow_Fruits/Yellow_Fruits_00.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 0,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_00.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_12.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_11.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_00.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_04.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_00.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_02.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 663,
+    "name": "Caveman Item",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/663_Caveman_Item/Caveman_Item_02.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_01.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_01.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_11.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_01.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_09.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_08.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_08.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_09.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_04.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_04.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 112,
+  "collectors": [
+   {
+    "category": 186,
+    "name": "Spartan",
+    "need": 12
+   },
+   {
+    "category": 35,
+    "name": "Ninja",
+    "need": 9
+   },
+   {
+    "category": 803,
+    "name": "Miners",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1244 @@
+{
+ "order": 83,
+ "stage_id": 83,
+ "content_id": 10230,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 4,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 905,
+    "name": "Rockstar",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/905_Rockstar/Rockstar_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 905,
+    "name": "Rockstar",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/905_Rockstar/Rockstar_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_03.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 194,
+    "name": "Police Officers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 905,
+    "name": "Rockstar",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/905_Rockstar/Rockstar_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 905,
+    "name": "Rockstar",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/905_Rockstar/Rockstar_01.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 621,
+    "name": "Obese",
+    "need": 6,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 905,
+    "name": "Rockstar",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/905_Rockstar/Rockstar_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 905,
+    "name": "Rockstar",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/905_Rockstar/Rockstar_02.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 905,
+    "name": "Rockstar",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/905_Rockstar/Rockstar_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_08.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 905,
+    "name": "Rockstar",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/905_Rockstar/Rockstar_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_11.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 7,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_07.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 905,
+    "name": "Rockstar",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/905_Rockstar/Rockstar_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 289,
+    "name": "Sports Balls",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/289_Sports_Balls/Sports_Balls_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 1,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_01.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_04.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1255,
+    "name": "Cheese Mongers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1255_Cheese_Mongers/Cheese_Mongers_15.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_13.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 289,
+    "name": "Sports Balls",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/289_Sports_Balls/Sports_Balls_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 289,
+    "name": "Sports Balls",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/289_Sports_Balls/Sports_Balls_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1255,
+    "name": "Cheese Mongers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1255_Cheese_Mongers/Cheese_Mongers_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1255,
+    "name": "Cheese Mongers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1255_Cheese_Mongers/Cheese_Mongers_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1255,
+    "name": "Cheese Mongers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1255_Cheese_Mongers/Cheese_Mongers_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_04.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1255,
+    "name": "Cheese Mongers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1255_Cheese_Mongers/Cheese_Mongers_05.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_01.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_10.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_12.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_01.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 12,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_12.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_14.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_01.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_11.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_04.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_15.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 10,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_10.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_11.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_09.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_08.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_01.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 1,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_01.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_08.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 18,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_18.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_05.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 22,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_22.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_13.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 882,
+    "name": "Bandana",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1176,
+    "name": "Green Fruits",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 122,
+    "name": "Dog",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_02.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 289,
+    "name": "Sports Balls",
+    "need": 6,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/289_Sports_Balls/Sports_Balls_02.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1226,
+    "name": "Mechanisms",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 118,
+    "name": "Helmet",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1255,
+    "name": "Cheese Mongers",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1255_Cheese_Mongers/Cheese_Mongers_02.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 861,
+    "name": "Sheikh",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 581,
+    "name": "Polar Animals",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": -2,
+    "name": "Circus",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_02.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 575,
+    "name": "Polka Dots",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_01.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 66,
+    "name": "Egypt",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_01.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_08.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_08.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_15.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 289,
+    "name": "Sports Balls",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/289_Sports_Balls/Sports_Balls_17.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_01.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_08.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 9,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_09.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_05.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 12,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_12.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_02.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_09.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_09.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_13.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_10.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_12.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_15.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_10.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_08.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_10.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_07.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_14.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 581,
+    "name": "Polar Animals",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/581_Polar_Animals/Polar_Animals_08.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_01.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_01.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_03.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_14.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 905,
+    "name": "Rockstar",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/905_Rockstar/Rockstar_14.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 16,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_16.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_03.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1176,
+    "name": "Green Fruits",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1176_Green_Fruits/Green_Fruits_10.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_02.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_04.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 289,
+    "name": "Sports Balls",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/289_Sports_Balls/Sports_Balls_13.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_12.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 289,
+    "name": "Sports Balls",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/289_Sports_Balls/Sports_Balls_15.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_07.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1255,
+    "name": "Cheese Mongers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1255_Cheese_Mongers/Cheese_Mongers_12.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 122,
+    "name": "Dog",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/122_Dog/Dog_14.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1255,
+    "name": "Cheese Mongers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1255_Cheese_Mongers/Cheese_Mongers_06.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_06.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 861,
+    "name": "Sheikh",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/861_Sheikh/Sheikh_12.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_11.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_14.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1255,
+    "name": "Cheese Mongers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1255_Cheese_Mongers/Cheese_Mongers_11.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_07.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 99,
+  "collectors": [
+   {
+    "category": 194,
+    "name": "Police Officers",
+    "need": 6
+   },
+   {
+    "category": 905,
+    "name": "Rockstar",
+    "need": 9
+   },
+   {
+    "category": 621,
+    "name": "Obese",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1872 @@
+{
+ "order": 148,
+ "stage_id": 148,
+ "content_id": 340148,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_12.png",
+    "extra": 1
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 867,
+    "name": "Unhealthy",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_00.png",
+    "extra": 1
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_05.png",
+    "extra": 1
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_14.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_02.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 527,
+    "name": "Eye Patch",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_13.png",
+    "extra": 2
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_06.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_10.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1263,
+    "name": "Wheeled",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_07.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_15.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_14.png",
+    "extra": 2
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_05.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_01.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_10.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_06.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_07.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_02.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_03.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_06.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_08.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_12.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_08.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_09.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_01.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_07.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_11.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_09.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_04.png",
+    "extra": 1
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_03.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_00.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_11.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 527,
+    "name": "Eye Patch",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/527_Eye_Patch/Eye_Patch_01.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_15.png",
+    "extra": 4
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_10.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_03.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_14.png",
+    "extra": 4
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_07.png",
+    "extra": 1
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_14.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_12.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_11.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_15.png"
+   }
+  ],
+  [
+   {
+    "id": 46,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_08.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_09.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_00.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_06.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_04.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_05.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_14.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_09.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_10.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_13.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_15.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_11.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_01.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_06.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_13.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_14.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_06.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_10.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_09.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_03.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_07.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_04.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_03.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_08.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 0,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_00.png",
+    "extra": 4
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_15.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_00.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_09.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_06.png",
+    "extra": 4
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_00.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_08.png",
+    "extra": 2
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_02.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_10.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_03.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_04.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_01.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_13.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_00.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_10.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_07.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_03.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_09.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_12.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_01.png"
+   }
+  ],
+  [
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 25,
+    "name": "Camping",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_00.png",
+    "extra": 2
+   },
+   {
+    "id": 92,
+    "type": "collector",
+    "category": 648,
+    "name": "Hair Bun",
+    "need": 11,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_00.png",
+    "extra": 4
+   },
+   {
+    "id": 93,
+    "type": "collector",
+    "category": 63,
+    "name": "Guitarists",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_00.png"
+   },
+   {
+    "id": 94,
+    "type": "collector",
+    "category": 675,
+    "name": "Animal Homes",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_00.png"
+   },
+   {
+    "id": 95,
+    "type": "collector",
+    "category": 1023,
+    "name": "Ice",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_00.png"
+   },
+   {
+    "id": 96,
+    "type": "collector",
+    "category": 1555,
+    "name": "Dog Brides",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_00.png"
+   },
+   {
+    "id": 97,
+    "type": "collector",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_00.png"
+   },
+   {
+    "id": 98,
+    "type": "collector",
+    "category": 528,
+    "name": "Pottery",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_00.png"
+   },
+   {
+    "id": 99,
+    "type": "collector",
+    "category": 376,
+    "name": "Musicians",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_00.png"
+   },
+   {
+    "id": 100,
+    "type": "collector",
+    "category": 1204,
+    "name": "Students",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_00.png"
+   },
+   {
+    "id": 101,
+    "type": "collector",
+    "category": 933,
+    "name": "Vampire",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_00.png"
+   },
+   {
+    "id": 102,
+    "type": "collector",
+    "category": 453,
+    "name": "Card Suits",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_00.png"
+   },
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 664,
+    "name": "Green Skin",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_00.png"
+   }
+  ],
+  [
+   {
+    "id": 136,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_04.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_05.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_01.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_00.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_03.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_01.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_00.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_04.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_01.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_00.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_01.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_05.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_05.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_09.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_10.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_01.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_06.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_06.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_12.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_02.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_12.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_02.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_00.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_07.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_13.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_05.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_06.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_01.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_04.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_06.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_10.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_08.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_11.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_05.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_07.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_07.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_05.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_02.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_02.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_08.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_14.png"
+   }
+  ],
+  [
+   {
+    "id": 181,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_13.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_15.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_11.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_08.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_14.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_10.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 1263,
+    "name": "Wheeled",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1263_Wheeled/Wheeled_02.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_11.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_02.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 25,
+    "name": "Camping",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/25_Camping/Camping_03.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_11.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_12.png",
+    "extra": 2
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_09.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_07.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_10.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 63,
+    "name": "Guitarists",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/63_Guitarists/Guitarists_00.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_06.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_02.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_03.png",
+    "extra": 2
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_04.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_02.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_14.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 1023,
+    "name": "Ice",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1023_Ice/Ice_02.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_05.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_04.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_13.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_04.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_09.png",
+    "extra": 1
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 1059,
+    "name": "Pumpkin Kids",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1059_Pumpkin_Kids/Pumpkin_Kids_10.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_01.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_11.png",
+    "extra": 4
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_05.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_01.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_10.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_13.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_09.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_12.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_10.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_00.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 528,
+    "name": "Pottery",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/528_Pottery/Pottery_14.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 664,
+    "name": "Green Skin",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/664_Green_Skin/Green_Skin_00.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 180,
+  "collectors": [
+   {
+    "category": 1263,
+    "name": "Wheeled",
+    "need": 10
+   },
+   {
+    "category": 867,
+    "name": "Unhealthy",
+    "need": 12
+   },
+   {
+    "category": 527,
+    "name": "Eye Patch",
+    "need": 12
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

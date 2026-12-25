@@ -1,0 +1,1604 @@
+{
+ "order": 48,
+ "stage_id": 48,
+ "content_id": 10195,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_03.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 323,
+    "name": "Magical Creatures",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_05.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1235,
+    "name": "Money",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_04.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_00.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_15.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_11.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_00.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_11.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_02.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 13,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_13.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_15.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_08.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_05.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_05.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 12,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_12.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_12.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_10.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_12.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_08.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_07.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_07.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_15.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_02.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_04.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_04.png"
+   }
+  ],
+  [
+   {
+    "id": 62,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_10.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 7,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_07.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_07.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_15.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_08.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_11.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_10.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_05.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 5,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_05.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_14.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_05.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_02.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_06.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_13.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_06.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 11,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_11.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_04.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 4,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_04.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_09.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_14.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_05.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_08.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_06.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_09.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_03.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_07.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_13.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_01.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_00.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_14.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_00.png"
+   }
+  ],
+  [
+   {
+    "id": 123,
+    "type": "collector",
+    "category": 765,
+    "name": "Light house",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_00.png"
+   },
+   {
+    "id": 124,
+    "type": "collector",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_00.png"
+   },
+   {
+    "id": 125,
+    "type": "collector",
+    "category": 54,
+    "name": "Churches",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_00.png"
+   },
+   {
+    "id": 126,
+    "type": "collector",
+    "category": 500,
+    "name": "Bees",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_00.png"
+   },
+   {
+    "id": 127,
+    "type": "collector",
+    "category": 318,
+    "name": "Scarf Weares",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_00.png"
+   },
+   {
+    "id": 128,
+    "type": "collector",
+    "category": 76,
+    "name": "Cookies",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_00.png"
+   },
+   {
+    "id": 129,
+    "type": "collector",
+    "category": 102,
+    "name": "Lanterns",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_01.png"
+   },
+   {
+    "id": 130,
+    "type": "collector",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_03.png"
+   },
+   {
+    "id": 131,
+    "type": "collector",
+    "category": 1262,
+    "name": "Parade Crew",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_00.png"
+   },
+   {
+    "id": 132,
+    "type": "collector",
+    "category": 603,
+    "name": "Fruit Trees",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_00.png"
+   },
+   {
+    "id": 133,
+    "type": "collector",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_00.png"
+   },
+   {
+    "id": 134,
+    "type": "collector",
+    "category": 272,
+    "name": "Burning Man",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_00.png"
+   }
+  ],
+  [
+   {
+    "id": 184,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_13.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_01.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_09.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_04.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_05.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_06.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_00.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_02.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_14.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_16.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_13.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_12.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_13.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_03.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_05.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_03.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_03.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_09.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_08.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_11.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_09.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_01.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_05.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_04.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 10,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_10.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_02.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_00.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_14.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 2,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_02.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 15,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_15.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 1,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_01.png"
+   }
+  ],
+  [
+   {
+    "id": 245,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_11.png"
+   },
+   {
+    "id": 246,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_09.png"
+   },
+   {
+    "id": 247,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_14.png"
+   },
+   {
+    "id": 248,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 3,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_03.png"
+   },
+   {
+    "id": 249,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_08.png"
+   },
+   {
+    "id": 250,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_13.png"
+   },
+   {
+    "id": 251,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_00.png"
+   },
+   {
+    "id": 252,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_13.png"
+   },
+   {
+    "id": 253,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_00.png"
+   },
+   {
+    "id": 254,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_03.png"
+   },
+   {
+    "id": 255,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_09.png"
+   },
+   {
+    "id": 256,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_03.png"
+   },
+   {
+    "id": 257,
+    "type": "card",
+    "category": 534,
+    "name": "Cats With Popcorn",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/534_Cats_With_Popcorn/Cats_With_Popcorn_07.png"
+   },
+   {
+    "id": 258,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_01.png"
+   },
+   {
+    "id": 259,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_08.png"
+   },
+   {
+    "id": 260,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 2,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_02.png"
+   },
+   {
+    "id": 261,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_01.png"
+   },
+   {
+    "id": 262,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_08.png"
+   },
+   {
+    "id": 263,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_03.png"
+   },
+   {
+    "id": 264,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_11.png"
+   },
+   {
+    "id": 265,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_00.png"
+   },
+   {
+    "id": 266,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_02.png"
+   },
+   {
+    "id": 267,
+    "type": "card",
+    "category": 500,
+    "name": "Bees",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/500_Bees/Bees_00.png"
+   },
+   {
+    "id": 268,
+    "type": "card",
+    "category": 272,
+    "name": "Burning Man",
+    "variant": 11,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/272_Burning_Man/Burning_Man_11.png"
+   },
+   {
+    "id": 269,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_11.png"
+   },
+   {
+    "id": 270,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 4,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_04.png"
+   },
+   {
+    "id": 271,
+    "type": "card",
+    "category": 102,
+    "name": "Lanterns",
+    "variant": 8,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/102_Lanterns/Lanterns_08.png"
+   },
+   {
+    "id": 272,
+    "type": "card",
+    "category": 1262,
+    "name": "Parade Crew",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1262_Parade_Crew/Parade_Crew_05.png"
+   },
+   {
+    "id": 273,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_11.png"
+   },
+   {
+    "id": 274,
+    "type": "card",
+    "category": 189,
+    "name": "People Wearing Hats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/189_People_Wearing_Hats/People_Wearing_Hats_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 135,
+  "collectors": [
+   {
+    "category": 1235,
+    "name": "Money",
+    "need": 8
+   },
+   {
+    "category": 323,
+    "name": "Magical Creatures",
+    "need": 11
+   },
+   {
+    "category": 601,
+    "name": "Coconut Drinks",
+    "need": 12
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

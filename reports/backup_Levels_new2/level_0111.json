@@ -1,0 +1,1683 @@
+{
+ "order": 111,
+ "stage_id": 111,
+ "content_id": 340111,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 708,
+    "name": "Survival Kit",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/708_Survival_Kit/Survival_Kit_12.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 708,
+    "name": "Survival Kit",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/708_Survival_Kit/Survival_Kit_02.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 708,
+    "name": "Survival Kit",
+    "need": 9,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/708_Survival_Kit/Survival_Kit_01.png",
+    "extra": 2
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_15.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 708,
+    "name": "Survival Kit",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/708_Survival_Kit/Survival_Kit_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_07.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 708,
+    "name": "Survival Kit",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/708_Survival_Kit/Survival_Kit_06.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 280,
+    "name": "Zodiac",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_07.png",
+    "extra": 2
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_11.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 708,
+    "name": "Survival Kit",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/708_Survival_Kit/Survival_Kit_10.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 708,
+    "name": "Survival Kit",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/708_Survival_Kit/Survival_Kit_07.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 712,
+    "name": "Totems",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_12.png",
+    "extra": 2
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 708,
+    "name": "Survival Kit",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/708_Survival_Kit/Survival_Kit_14.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_05.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_01.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 708,
+    "name": "Survival Kit",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/708_Survival_Kit/Survival_Kit_01.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_02.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_05.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_09.png",
+    "extra": 2
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_15.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_12.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_03.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_05.png",
+    "extra": 2
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_02.png",
+    "extra": 1
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_03.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_04.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_09.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_10.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_01.png",
+    "extra": 1
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 631,
+    "name": "Medical Staff",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/631_Medical_Staff/Medical_Staff_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_09.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_13.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_04.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_01.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 322,
+    "name": "Necktie Characters",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/322_Necktie_Characters/Necktie_Characters_05.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_02.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_14.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_05.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_08.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_07.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_02.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_01.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_05.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_12.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_02.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_14.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_04.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_10.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 322,
+    "name": "Necktie Characters",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/322_Necktie_Characters/Necktie_Characters_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_08.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 57,
+    "name": "Dessert",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_05.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_09.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_02.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 708,
+    "name": "Survival Kit",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/708_Survival_Kit/Survival_Kit_15.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_06.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 154,
+    "name": "Shoes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/154_Shoes/Shoes_05.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_01.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 154,
+    "name": "Shoes",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/154_Shoes/Shoes_02.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_10.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 154,
+    "name": "Shoes",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/154_Shoes/Shoes_06.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_12.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_02.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 154,
+    "name": "Shoes",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/154_Shoes/Shoes_13.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 154,
+    "name": "Shoes",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/154_Shoes/Shoes_04.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_09.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 57,
+    "name": "Dessert",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_09.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_06.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_06.png",
+    "extra": 1
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 631,
+    "name": "Medical Staff",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/631_Medical_Staff/Medical_Staff_04.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_13.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_01.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_13.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_02.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 322,
+    "name": "Necktie Characters",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/322_Necktie_Characters/Necktie_Characters_06.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_06.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_13.png",
+    "extra": 1
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_14.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_11.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_10.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_04.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 154,
+    "name": "Shoes",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/154_Shoes/Shoes_02.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 645,
+    "name": "Robbers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 790,
+    "name": "Frisbee",
+    "need": 9,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_01.png",
+    "extra": 1
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 255,
+    "name": "Military Uniforms",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_01.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 57,
+    "name": "Dessert",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_01.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 631,
+    "name": "Medical Staff",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/631_Medical_Staff/Medical_Staff_01.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_02.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_01.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_01.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_01.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 322,
+    "name": "Necktie Characters",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/322_Necktie_Characters/Necktie_Characters_01.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_04.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 453,
+    "name": "Card Suits",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_01.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 294,
+    "name": "Clergy",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_01.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 188,
+    "name": "Water Sports",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 57,
+    "name": "Dessert",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_06.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 631,
+    "name": "Medical Staff",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/631_Medical_Staff/Medical_Staff_13.png",
+    "extra": 2
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_02.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 57,
+    "name": "Dessert",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_13.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_13.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 631,
+    "name": "Medical Staff",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/631_Medical_Staff/Medical_Staff_02.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_02.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_13.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 57,
+    "name": "Dessert",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_03.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 631,
+    "name": "Medical Staff",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/631_Medical_Staff/Medical_Staff_08.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 57,
+    "name": "Dessert",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_14.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 57,
+    "name": "Dessert",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_04.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_10.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 57,
+    "name": "Dessert",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_11.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_12.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_03.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 57,
+    "name": "Dessert",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_01.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_14.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_08.png",
+    "extra": 1
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_01.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_09.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_04.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_04.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_03.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 322,
+    "name": "Necktie Characters",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/322_Necktie_Characters/Necktie_Characters_03.png",
+    "extra": 0
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_15.png",
+    "extra": 0
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 322,
+    "name": "Necktie Characters",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/322_Necktie_Characters/Necktie_Characters_14.png",
+    "extra": 0
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 322,
+    "name": "Necktie Characters",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/322_Necktie_Characters/Necktie_Characters_04.png",
+    "extra": 0
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_09.png",
+    "extra": 0
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_03.png",
+    "extra": 0
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 188,
+    "name": "Water Sports",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/188_Water_Sports/Water_Sports_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_10.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_11.png",
+    "extra": 2
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_10.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_04.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_14.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_11.png",
+    "extra": 0
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 154,
+    "name": "Shoes",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/154_Shoes/Shoes_08.png",
+    "extra": 0
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_11.png",
+    "extra": 0
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 57,
+    "name": "Dessert",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_08.png",
+    "extra": 0
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_04.png",
+    "extra": 0
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 57,
+    "name": "Dessert",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/57_Dessert/Dessert_15.png",
+    "extra": 0
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_06.png",
+    "extra": 0
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_01.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_08.png",
+    "extra": 0
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_07.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_15.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_15.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_15.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 631,
+    "name": "Medical Staff",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/631_Medical_Staff/Medical_Staff_03.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 631,
+    "name": "Medical Staff",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/631_Medical_Staff/Medical_Staff_07.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 435,
+    "name": "Pumpkin-costume And Glasses Kids",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/435_Pumpkin_costume_And_Glasses_Kids/Pumpkin_costume_And_Glasses_Kids_03.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_11.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_13.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_15.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 322,
+    "name": "Necktie Characters",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/322_Necktie_Characters/Necktie_Characters_11.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_06.png",
+    "extra": 0
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_01.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 322,
+    "name": "Necktie Characters",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/322_Necktie_Characters/Necktie_Characters_01.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_13.png",
+    "extra": 0
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 322,
+    "name": "Necktie Characters",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/322_Necktie_Characters/Necktie_Characters_08.png",
+    "extra": 0
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 322,
+    "name": "Necktie Characters",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/322_Necktie_Characters/Necktie_Characters_15.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 712,
+    "name": "Totems",
+    "need": 10
+   },
+   {
+    "category": 280,
+    "name": "Zodiac",
+    "need": 7
+   },
+   {
+    "category": 708,
+    "name": "Survival Kit",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

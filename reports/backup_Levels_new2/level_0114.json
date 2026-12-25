@@ -1,0 +1,1623 @@
+{
+ "order": 114,
+ "stage_id": 114,
+ "content_id": 340114,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_03.png",
+    "extra": 7
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_06.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 191,
+    "name": "Animals",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_10.png",
+    "extra": 2
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_13.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_09.png",
+    "extra": 11
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1142,
+    "name": "Curtains",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_03.png",
+    "extra": 3
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_11.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_14.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_02.png",
+    "extra": 5
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 539,
+    "name": "Cats",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_06.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_11.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_15.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_05.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_04.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_06.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_08.png",
+    "extra": 2
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_09.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_08.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_01.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_07.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_03.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_07.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_03.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_13.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_02.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_05.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_13.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_11.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_09.png",
+    "extra": 12
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_14.png",
+    "extra": 12
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_03.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_11.png",
+    "extra": 2
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_01.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_01.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_12.png",
+    "extra": 11
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_09.png",
+    "extra": 4
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_08.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_13.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_03.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_14.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_03.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_14.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_11.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_06.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_15.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_08.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_01.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_08.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_12.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_09.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_03.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_12.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_04.png",
+    "extra": 12
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_08.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_04.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_09.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_07.png",
+    "extra": 7
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_03.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_08.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_08.png",
+    "extra": 8
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_12.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_11.png",
+    "extra": 2
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_10.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_04.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_14.png",
+    "extra": 3
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_08.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_04.png",
+    "extra": 5
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_08.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_15.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_15.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_02.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 734,
+    "name": "Talismans",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_01.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 502,
+    "name": "Green Food",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_01.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 248,
+    "name": "Luxury Transport",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_01.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 810,
+    "name": "Fighter",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 424,
+    "name": "Sports Balls",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_01.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 552,
+    "name": "Military Equipment",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_01.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 674,
+    "name": "Bikers",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 216,
+    "name": "Mustached People",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_01.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 1039,
+    "name": "Moon",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_02.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 754,
+    "name": "Zombie",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_01.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 367,
+    "name": "Balloon Kids",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_01.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 641,
+    "name": "Record Keepers",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_02.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_13.png",
+    "extra": 8
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_05.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_12.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_13.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_05.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_06.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_05.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_07.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_07.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_08.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_10.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_15.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_15.png",
+    "extra": 5
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_02.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_05.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_12.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_05.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_12.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_07.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_06.png",
+    "extra": 4
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_12.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_10.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_07.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_11.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_02.png",
+    "extra": 0
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_11.png",
+    "extra": 0
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_01.png",
+    "extra": 12
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_02.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_10.png",
+    "extra": 0
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_10.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_15.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_06.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_08.png",
+    "extra": 0
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_04.png",
+    "extra": 0
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_09.png",
+    "extra": 0
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_09.png",
+    "extra": 0
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_01.png",
+    "extra": 0
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_11.png",
+    "extra": 0
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_06.png",
+    "extra": 0
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_03.png",
+    "extra": 0
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_12.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 552,
+    "name": "Military Equipment",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/552_Military_Equipment/Military_Equipment_06.png",
+    "extra": 11
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_09.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_09.png",
+    "extra": 11
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_13.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_08.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_06.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_15.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_01.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_05.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_02.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_14.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_06.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_06.png",
+    "extra": 0
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_15.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_09.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_06.png",
+    "extra": 0
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_09.png",
+    "extra": 0
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_13.png",
+    "extra": 7
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 367,
+    "name": "Balloon Kids",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/367_Balloon_Kids/Balloon_Kids_06.png",
+    "extra": 0
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_01.png",
+    "extra": 9
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 137,
+  "collectors": [
+   {
+    "category": 539,
+    "name": "Cats",
+    "need": 10
+   },
+   {
+    "category": 191,
+    "name": "Animals",
+    "need": 7
+   },
+   {
+    "category": 1142,
+    "name": "Curtains",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

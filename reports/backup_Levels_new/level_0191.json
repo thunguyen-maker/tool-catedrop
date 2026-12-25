@@ -1,0 +1,904 @@
+{
+ "order": 191,
+ "stage_id": 191,
+ "content_id": 191,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1093,
+    "name": "Egg",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1093_Egg/Egg_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1093,
+    "name": "Egg",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1093_Egg/Egg_15.png",
+    "extra": 12
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 787,
+    "name": "Turbaned",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1093,
+    "name": "Egg",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1093_Egg/Egg_01.png",
+    "extra": 9
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_03.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_11.png",
+    "extra": 9
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 844,
+    "name": "Topiary",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 202,
+    "name": "Blue Characters",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/202_Blue_Characters/Blue_Characters_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 202,
+    "name": "Blue Characters",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/202_Blue_Characters/Blue_Characters_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_12.png",
+    "extra": 8
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 202,
+    "name": "Blue Characters",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/202_Blue_Characters/Blue_Characters_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 202,
+    "name": "Blue Characters",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/202_Blue_Characters/Blue_Characters_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_11.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_12.png",
+    "extra": 9
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 660,
+    "name": "Sad Clown",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/660_Sad_Clown/Sad_Clown_13.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 202,
+    "name": "Blue Characters",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/202_Blue_Characters/Blue_Characters_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_13.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 202,
+    "name": "Blue Characters",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/202_Blue_Characters/Blue_Characters_06.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 660,
+    "name": "Sad Clown",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/660_Sad_Clown/Sad_Clown_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 660,
+    "name": "Sad Clown",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/660_Sad_Clown/Sad_Clown_10.png",
+    "extra": 3
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 22,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_22.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_09.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_09.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 0,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_00.png",
+    "extra": 8
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_11.png"
+   }
+  ],
+  [
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1093,
+    "name": "Egg",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1093_Egg/Egg_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 202,
+    "name": "Blue Characters",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/202_Blue_Characters/Blue_Characters_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1093,
+    "name": "Egg",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1093_Egg/Egg_11.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_05.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 660,
+    "name": "Sad Clown",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/660_Sad_Clown/Sad_Clown_15.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_15.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_10.png",
+    "extra": 11
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_05.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_12.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_06.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_10.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 337,
+    "name": "Magic Door",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/337_Magic_Door/Magic_Door_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 337,
+    "name": "Magic Door",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/337_Magic_Door/Magic_Door_01.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_00.png"
+   }
+  ],
+  [
+   {
+    "id": 33,
+    "type": "collector",
+    "category": 660,
+    "name": "Sad Clown",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/660_Sad_Clown/Sad_Clown_00.png"
+   },
+   {
+    "id": 34,
+    "type": "collector",
+    "category": 823,
+    "name": "Cyborg",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_00.png"
+   },
+   {
+    "id": 35,
+    "type": "collector",
+    "category": 910,
+    "name": "Striped Animals",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_00.png"
+   },
+   {
+    "id": 36,
+    "type": "collector",
+    "category": 1093,
+    "name": "Egg",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1093_Egg/Egg_01.png"
+   },
+   {
+    "id": 37,
+    "type": "collector",
+    "category": 334,
+    "name": "Necklaces",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_00.png"
+   },
+   {
+    "id": 38,
+    "type": "collector",
+    "category": 726,
+    "name": "Raver",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_00.png"
+   },
+   {
+    "id": 39,
+    "type": "collector",
+    "category": 285,
+    "name": "Green Clothes",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_00.png"
+   },
+   {
+    "id": 40,
+    "type": "collector",
+    "category": 337,
+    "name": "Magic Door",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/337_Magic_Door/Magic_Door_00.png"
+   },
+   {
+    "id": 41,
+    "type": "collector",
+    "category": 1375,
+    "name": "Device Users",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_00.png"
+   },
+   {
+    "id": 42,
+    "type": "collector",
+    "category": 1191,
+    "name": "American Football",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_00.png"
+   },
+   {
+    "id": 43,
+    "type": "collector",
+    "category": 545,
+    "name": "Bags",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_00.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 28,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_28.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 337,
+    "name": "Magic Door",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/337_Magic_Door/Magic_Door_03.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_14.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_09.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_06.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 337,
+    "name": "Magic Door",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/337_Magic_Door/Magic_Door_02.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_01.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 337,
+    "name": "Magic Door",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/337_Magic_Door/Magic_Door_07.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_13.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_01.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_03.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_13.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_14.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1375,
+    "name": "Device Users",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1375_Device_Users/Device_Users_08.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_13.png"
+   }
+  ],
+  [
+   {
+    "id": 65,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_05.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_05.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_09.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 660,
+    "name": "Sad Clown",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/660_Sad_Clown/Sad_Clown_02.png",
+    "extra": 3
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1093,
+    "name": "Egg",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1093_Egg/Egg_05.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 660,
+    "name": "Sad Clown",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/660_Sad_Clown/Sad_Clown_11.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_06.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_12.png",
+    "extra": 12
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_08.png",
+    "extra": 12
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_00.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_04.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 334,
+    "name": "Necklaces",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/334_Necklaces/Necklaces_08.png",
+    "extra": 5
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 285,
+    "name": "Green Clothes",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/285_Green_Clothes/Green_Clothes_02.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_10.png",
+    "extra": 8
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 337,
+    "name": "Magic Door",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/337_Magic_Door/Magic_Door_00.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 73,
+  "collectors": [
+   {
+    "category": 844,
+    "name": "Topiary",
+    "need": 4
+   },
+   {
+    "category": 202,
+    "name": "Blue Characters",
+    "need": 6
+   },
+   {
+    "category": 787,
+    "name": "Turbaned",
+    "need": 5
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

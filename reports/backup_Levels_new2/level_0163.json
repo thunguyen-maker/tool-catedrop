@@ -1,0 +1,1233 @@
+{
+ "order": 163,
+ "stage_id": 163,
+ "content_id": 163,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_04.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 8,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_08.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 833,
+    "name": "Electrical Items",
+    "need": 8,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_01.png",
+    "extra": 4
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_13.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_01.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_11.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 828,
+    "name": "Caps",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_07.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_03.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_05.png",
+    "extra": 4
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_03.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_11.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_09.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_01.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_06.png",
+    "extra": 3
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_07.png",
+    "extra": 7
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_02.png",
+    "extra": 4
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_02.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 16,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_16.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_08.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_12.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_10.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_09.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_02.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1428,
+    "name": "Fossils",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1428_Fossils/Fossils_02.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_02.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_13.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_10.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_07.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_06.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1428,
+    "name": "Fossils",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1428_Fossils/Fossils_09.png",
+    "extra": 7
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_13.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_03.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_09.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_06.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 24,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_03.png",
+    "extra": 4
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_15.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_14.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_07.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_15.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1428,
+    "name": "Fossils",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1428_Fossils/Fossils_03.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_13.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_10.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_01.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_10.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_02.png",
+    "extra": 9
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_07.png",
+    "extra": 2
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_02.png",
+    "extra": 9
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_09.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_13.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 556,
+    "name": "Armored Women",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/556_Armored_Women/Armored_Women_09.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_04.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_10.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_10.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_04.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_14.png",
+    "extra": 6
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_07.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "need": 7,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_02.png",
+    "extra": 2
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 751,
+    "name": "Empresses",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_02.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 340,
+    "name": "Public Transit",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_01.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": -2,
+    "name": "Circus",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_02.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1428,
+    "name": "Fossils",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1428_Fossils/Fossils_01.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 152,
+    "name": "Fisherman",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_02.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 610,
+    "name": "Hot Chips",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_01.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 556,
+    "name": "Armored Women",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/556_Armored_Women/Armored_Women_02.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 493,
+    "name": "Snowflakes",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 311,
+    "name": "Reading",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_01.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_01.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 419,
+    "name": "Glass Items",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 70,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_05.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_07.png",
+    "extra": 4
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_11.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_06.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_12.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_08.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1428,
+    "name": "Fossils",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1428_Fossils/Fossils_10.png",
+    "extra": 2
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_10.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_07.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_14.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_14.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_11.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 556,
+    "name": "Armored Women",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/556_Armored_Women/Armored_Women_06.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1428,
+    "name": "Fossils",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1428_Fossils/Fossils_14.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 556,
+    "name": "Armored Women",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/556_Armored_Women/Armored_Women_07.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_11.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_05.png",
+    "extra": 11
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_15.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_11.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_01.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 556,
+    "name": "Armored Women",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/556_Armored_Women/Armored_Women_11.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_15.png",
+    "extra": 2
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_05.png",
+    "extra": 0
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_04.png",
+    "extra": 0
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_11.png",
+    "extra": 9
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_07.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_14.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1428,
+    "name": "Fossils",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1428_Fossils/Fossils_01.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_11.png",
+    "extra": 4
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_04.png",
+    "extra": 2
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_08.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": -2,
+    "name": "Circus",
+    "variant": 22,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/-2_Circus/Circus_22.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1428,
+    "name": "Fossils",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1428_Fossils/Fossils_08.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_01.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_15.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_08.png",
+    "extra": 8
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 556,
+    "name": "Armored Women",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/556_Armored_Women/Armored_Women_08.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_01.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 556,
+    "name": "Armored Women",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/556_Armored_Women/Armored_Women_05.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_12.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_15.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1070,
+    "name": "Person With A Beard",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1070_Person_With_A_Beard/Person_With_A_Beard_08.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_12.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 98,
+  "collectors": [
+   {
+    "category": 833,
+    "name": "Electrical Items",
+    "need": 8
+   },
+   {
+    "category": 1008,
+    "name": "Dark Symbols",
+    "need": 6
+   },
+   {
+    "category": 828,
+    "name": "Caps",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

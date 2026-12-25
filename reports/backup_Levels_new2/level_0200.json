@@ -1,0 +1,1244 @@
+{
+ "order": 200,
+ "stage_id": 200,
+ "content_id": 340200,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_05.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 912,
+    "name": "Anatomical",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_02.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 796,
+    "name": "Buoy",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 6,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_10.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 8,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 585,
+    "name": "Shell Hiders",
+    "need": 6,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_07.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_11.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_01.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 13,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_13.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_08.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 4,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 796,
+    "name": "Buoy",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/796_Buoy/Buoy_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 14,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 12,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_12.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 7,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_07.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_16.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_10.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1231,
+    "name": "Mathematics",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1231_Mathematics/Mathematics_09.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1231,
+    "name": "Mathematics",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1231_Mathematics/Mathematics_06.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1231,
+    "name": "Mathematics",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1231_Mathematics/Mathematics_13.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1231,
+    "name": "Mathematics",
+    "variant": 3,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1231_Mathematics/Mathematics_03.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_09.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_01.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_02.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_13.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1231,
+    "name": "Mathematics",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1231_Mathematics/Mathematics_10.png"
+   }
+  ],
+  [
+   {
+    "id": 30,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 10,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_10.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_02.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_04.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_09.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_07.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_11.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_07.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 9,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_09.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_03.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 4,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_04.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_09.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 16,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_16.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_09.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_10.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_06.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1231,
+    "name": "Mathematics",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1231_Mathematics/Mathematics_07.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_03.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_06.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_03.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 12,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_12.png"
+   }
+  ],
+  [
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 770,
+    "name": "Plankton",
+    "need": 9,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 562,
+    "name": "Robots",
+    "need": 9,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 450,
+    "name": "Colorful Fish",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 756,
+    "name": "Dolphin",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1400,
+    "name": "Phone Holders",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 50,
+    "name": "Measure Tools",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_01.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 183,
+    "name": "Ship",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_04.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 1231,
+    "name": "Mathematics",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1231_Mathematics/Mathematics_01.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 709,
+    "name": "Echo locators",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_01.png"
+   }
+  ],
+  [
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_07.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_07.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_14.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 5,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_05.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 6,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_06.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_13.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_04.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_06.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_10.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1231,
+    "name": "Mathematics",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1231_Mathematics/Mathematics_04.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_11.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_10.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_10.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_07.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_14.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_04.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_07.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_01.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_05.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_04.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_04.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 17,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_17.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_08.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_11.png"
+   }
+  ],
+  [
+   {
+    "id": 117,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_02.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 4,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_04.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 1,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_01.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_15.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 1,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_01.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_08.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_09.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_08.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_01.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 10,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_10.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 1,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_01.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_08.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_15.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 13,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_13.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_09.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 3,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_03.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_02.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1231,
+    "name": "Mathematics",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1231_Mathematics/Mathematics_01.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 1231,
+    "name": "Mathematics",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1231_Mathematics/Mathematics_08.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 8,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_08.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 99,
+  "collectors": [
+   {
+    "category": 585,
+    "name": "Shell Hiders",
+    "need": 6
+   },
+   {
+    "category": 912,
+    "name": "Anatomical",
+    "need": 6
+   },
+   {
+    "category": 796,
+    "name": "Buoy",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 12,
+  "collector_balanced": true
+ }
+}

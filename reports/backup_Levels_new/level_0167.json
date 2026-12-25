@@ -1,0 +1,1164 @@
+{
+ "order": 167,
+ "stage_id": 167,
+ "content_id": 167,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 8,
+    "name": "Vegetable",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/8_Vegetable/Vegetable_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 8,
+    "name": "Vegetable",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/8_Vegetable/Vegetable_05.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 137,
+    "name": "Student",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 445,
+    "name": "Shopping Carts",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 8,
+    "name": "Vegetable",
+    "variant": 11,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/8_Vegetable/Vegetable_11.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 8,
+    "name": "Vegetable",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/8_Vegetable/Vegetable_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_07.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 445,
+    "name": "Shopping Carts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 8,
+    "name": "Vegetable",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/8_Vegetable/Vegetable_12.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 445,
+    "name": "Shopping Carts",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 445,
+    "name": "Shopping Carts",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 6,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_06.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 445,
+    "name": "Shopping Carts",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/445_Shopping_Carts/Shopping_Carts_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 8,
+    "name": "Vegetable",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/8_Vegetable/Vegetable_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_13.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_02.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 11,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_11.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 5,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_08.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_13.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_06.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 4,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_00.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 15,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_15.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_04.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_01.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_00.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_14.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 97,
+    "name": "Sunglasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_02.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 97,
+    "name": "Sunglasses",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_00.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_12.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_02.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1333,
+    "name": "Musicians",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_08.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_09.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 4,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_04.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1333,
+    "name": "Musicians",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_14.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_09.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_07.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_06.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1044,
+    "name": "Circus Tents",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_00.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 912,
+    "name": "Anatomical",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 625,
+    "name": "Smoke",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 97,
+    "name": "Sunglasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 325,
+    "name": "Wizards",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 619,
+    "name": "Drivers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_03.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 765,
+    "name": "Light house",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1333,
+    "name": "Musicians",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 549,
+    "name": "Red Hair",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 191,
+    "name": "Animals",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_01.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_00.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_09.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_00.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_04.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_06.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_04.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 97,
+    "name": "Sunglasses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_03.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1333,
+    "name": "Musicians",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_07.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 97,
+    "name": "Sunglasses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_09.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_01.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_02.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_15.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_01.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_08.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_04.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_06.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_00.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_09.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_03.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_08.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_09.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_07.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_05.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 8,
+    "name": "Vegetable",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/8_Vegetable/Vegetable_02.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_03.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 625,
+    "name": "Smoke",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/625_Smoke/Smoke_13.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1333,
+    "name": "Musicians",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_00.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_05.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_02.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_11.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 97,
+    "name": "Sunglasses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_04.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 97,
+    "name": "Sunglasses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_11.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_10.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 549,
+    "name": "Red Hair",
+    "variant": 5,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/549_Red_Hair/Red_Hair_05.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 12,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_12.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_06.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_01.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_13.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 601,
+    "name": "Coconut Drinks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/601_Coconut_Drinks/Coconut_Drinks_01.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 191,
+    "name": "Animals",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/191_Animals/Animals_11.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1333,
+    "name": "Musicians",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_13.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_03.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 91,
+  "collectors": [
+   {
+    "category": 137,
+    "name": "Student",
+    "need": 8
+   },
+   {
+    "category": 8,
+    "name": "Vegetable",
+    "need": 6
+   },
+   {
+    "category": 445,
+    "name": "Shopping Carts",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

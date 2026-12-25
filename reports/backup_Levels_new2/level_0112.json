@@ -1,0 +1,1293 @@
+{
+ "order": 112,
+ "stage_id": 112,
+ "content_id": 340112,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_08.png",
+    "extra": 3
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_01.png",
+    "extra": 3
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 914,
+    "name": "Utensils",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/914_Utensils/Utensils_02.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_06.png",
+    "extra": 10
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 914,
+    "name": "Utensils",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/914_Utensils/Utensils_02.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_06.png",
+    "extra": 5
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 76,
+    "name": "Cookies",
+    "need": 7,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_01.png",
+    "extra": 1
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/137_Student/Student_04.png",
+    "extra": 1
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_05.png",
+    "extra": 2
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_04.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_03.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1012,
+    "name": "Caged Animals",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_09.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 11,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_11.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_04.png",
+    "extra": 1
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 914,
+    "name": "Utensils",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/914_Utensils/Utensils_03.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_11.png",
+    "extra": 9
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_10.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_15.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 914,
+    "name": "Utensils",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/914_Utensils/Utensils_11.png",
+    "extra": 6
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_03.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/137_Student/Student_01.png",
+    "extra": 3
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_12.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_08.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_04.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_08.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_09.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_02.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_11.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_15.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_08.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_08.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_14.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_01.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_10.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_10.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_11.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_06.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_07.png",
+    "extra": 12
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_03.png",
+    "extra": 3
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_04.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 914,
+    "name": "Utensils",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/914_Utensils/Utensils_12.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_07.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_06.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_10.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_05.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_14.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_02.png",
+    "extra": 1
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_14.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 19,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_19.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_03.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_06.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_03.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_02.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_01.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_13.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_14.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_06.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_05.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_02.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 814,
+    "name": "Cotton Candy",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/814_Cotton_Candy/Cotton_Candy_06.png",
+    "extra": 8
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_02.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_11.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 59,
+    "name": "Blonde Hair",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_01.png",
+    "extra": 3
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 888,
+    "name": "Flag Bearers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 683,
+    "name": "Mirrors",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_01.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 922,
+    "name": "Mechanic",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_01.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 553,
+    "name": "Green Skin",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_01.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 137,
+    "name": "Student",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_01.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1561,
+    "name": "Disco Balls",
+    "need": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_01.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 177,
+    "name": "Prince",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_01.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_02.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 220,
+    "name": "Tattooed",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_01.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 590,
+    "name": "Astronauts",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_01.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 812,
+    "name": "Evil Nun",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_01.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 814,
+    "name": "Cotton Candy",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/814_Cotton_Candy/Cotton_Candy_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_14.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 76,
+    "name": "Cookies",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/76_Cookies/Cookies_03.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 914,
+    "name": "Utensils",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/914_Utensils/Utensils_04.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_07.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 914,
+    "name": "Utensils",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/914_Utensils/Utensils_13.png",
+    "extra": 5
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 914,
+    "name": "Utensils",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/914_Utensils/Utensils_05.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_05.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 814,
+    "name": "Cotton Candy",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/814_Cotton_Candy/Cotton_Candy_05.png",
+    "extra": 1
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_05.png",
+    "extra": 0
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1561,
+    "name": "Disco Balls",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_01.png",
+    "extra": 0
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_06.png",
+    "extra": 0
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 814,
+    "name": "Cotton Candy",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/814_Cotton_Candy/Cotton_Candy_02.png",
+    "extra": 0
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_04.png",
+    "extra": 0
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 814,
+    "name": "Cotton Candy",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/814_Cotton_Candy/Cotton_Candy_08.png",
+    "extra": 0
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 553,
+    "name": "Green Skin",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/553_Green_Skin/Green_Skin_01.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_14.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_09.png",
+    "extra": 8
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_07.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 814,
+    "name": "Cotton Candy",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/814_Cotton_Candy/Cotton_Candy_15.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 914,
+    "name": "Utensils",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/914_Utensils/Utensils_07.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_03.png",
+    "extra": 9
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_02.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_10.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 888,
+    "name": "Flag Bearers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/888_Flag_Bearers/Flag_Bearers_08.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_07.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_02.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_13.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_02.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_06.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1561,
+    "name": "Disco Balls",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_09.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_03.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_03.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1561,
+    "name": "Disco Balls",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1561_Disco_Balls/Disco_Balls_07.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_04.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 21,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_21.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_12.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 814,
+    "name": "Cotton Candy",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/814_Cotton_Candy/Cotton_Candy_09.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_04.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_11.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_06.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_02.png",
+    "extra": 0
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1079,
+    "name": "Pineapple Kids",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1079_Pineapple_Kids/Pineapple_Kids_07.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 76,
+    "name": "Cookies",
+    "need": 7
+   },
+   {
+    "category": 1012,
+    "name": "Caged Animals",
+    "need": 7
+   },
+   {
+    "category": 914,
+    "name": "Utensils",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

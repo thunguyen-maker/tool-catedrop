@@ -1,0 +1,1184 @@
+{
+ "order": 31,
+ "stage_id": 31,
+ "content_id": 10178,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_12.png",
+    "extra": 3
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_08.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_06.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 11,
+    "name": "Juice",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_09.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 944,
+    "name": "Recipe Creator",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_13.png",
+    "extra": 3
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_10.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_14.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_14.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_08.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 696,
+    "name": "Love Symbols",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/696_Love_Symbols/Love_Symbols_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_15.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_03.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_14.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_02.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_15.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 999,
+    "name": "Sleep Gear",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/999_Sleep_Gear/Sleep_Gear_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_08.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 999,
+    "name": "Sleep Gear",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/999_Sleep_Gear/Sleep_Gear_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 999,
+    "name": "Sleep Gear",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/999_Sleep_Gear/Sleep_Gear_09.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_01.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_06.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_14.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_12.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_15.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_00.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_11.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 696,
+    "name": "Love Symbols",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/696_Love_Symbols/Love_Symbols_10.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_02.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_00.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_07.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_10.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_05.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_03.png",
+    "extra": 2
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 999,
+    "name": "Sleep Gear",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/999_Sleep_Gear/Sleep_Gear_14.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_00.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_00.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_07.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_10.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_05.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_07.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_11.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 836,
+    "name": "Effigies",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1416,
+    "name": "Office Items",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 696,
+    "name": "Love Symbols",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/696_Love_Symbols/Love_Symbols_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1169,
+    "name": "Nuts",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_03.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 579,
+    "name": "Face Paint",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 535,
+    "name": "Head phones",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 922,
+    "name": "Mechanic",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 999,
+    "name": "Sleep Gear",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/999_Sleep_Gear/Sleep_Gear_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 425,
+    "name": "Makeup",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 760,
+    "name": "Puffer fish",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 196,
+    "name": "Cats",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 716,
+    "name": "Foal",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_00.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_07.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_03.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_13.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_07.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 696,
+    "name": "Love Symbols",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/696_Love_Symbols/Love_Symbols_00.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_02.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_09.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_12.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_10.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_01.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 696,
+    "name": "Love Symbols",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/696_Love_Symbols/Love_Symbols_08.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 696,
+    "name": "Love Symbols",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/696_Love_Symbols/Love_Symbols_01.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_12.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_13.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_09.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_08.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_15.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_05.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 999,
+    "name": "Sleep Gear",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/999_Sleep_Gear/Sleep_Gear_02.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_08.png",
+    "extra": 2
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_06.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_01.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_09.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_04.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_06.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_10.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_13.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_14.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 696,
+    "name": "Love Symbols",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/696_Love_Symbols/Love_Symbols_12.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1416,
+    "name": "Office Items",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1416_Office_Items/Office_Items_10.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_13.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_11.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_03.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_13.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 0,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_00.png",
+    "extra": 2
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_08.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1169,
+    "name": "Nuts",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1169_Nuts/Nuts_05.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 579,
+    "name": "Face Paint",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/579_Face_Paint/Face_Paint_07.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_06.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_03.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_04.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 999,
+    "name": "Sleep Gear",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/999_Sleep_Gear/Sleep_Gear_00.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_03.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_00.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_01.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_03.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_02.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 425,
+    "name": "Makeup",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/425_Makeup/Makeup_07.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 105,
+  "collectors": [
+   {
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "need": 6
+   },
+   {
+    "category": 944,
+    "name": "Recipe Creator",
+    "need": 7
+   },
+   {
+    "category": 11,
+    "name": "Juice",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

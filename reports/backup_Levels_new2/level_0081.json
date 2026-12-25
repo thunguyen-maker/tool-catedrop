@@ -1,0 +1,1293 @@
+{
+ "order": 81,
+ "stage_id": 81,
+ "content_id": 10228,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_06.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_08.png",
+    "extra": 3
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 134,
+    "name": "Oviparous",
+    "need": 5,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_03.png",
+    "extra": 3
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_05.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_13.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/842_Director/Director_05.png",
+    "extra": 3
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 89,
+    "name": "Pink Aliens",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 97,
+    "name": "Sunglasses",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_02.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_10.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_14.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 97,
+    "name": "Sunglasses",
+    "need": 5,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_02.png",
+    "extra": 4
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_10.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_07.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 97,
+    "name": "Sunglasses",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_04.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_11.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 97,
+    "name": "Sunglasses",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_09.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_07.png",
+    "extra": 4
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 134,
+    "name": "Oviparous",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/134_Oviparous/Oviparous_08.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_12.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_08.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_12.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_02.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_09.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_06.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_13.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_10.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_09.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_02.png",
+    "extra": 3
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_08.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 312,
+    "name": "Chefs",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/312_Chefs/Chefs_13.png",
+    "extra": 4
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_06.png",
+    "extra": 9
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_12.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_01.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 312,
+    "name": "Chefs",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/312_Chefs/Chefs_10.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_05.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 312,
+    "name": "Chefs",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/312_Chefs/Chefs_12.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_01.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_10.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_05.png",
+    "extra": 6
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_07.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_13.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_04.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_03.png",
+    "extra": 5
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1241,
+    "name": "Hair Band Wearers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1241_Hair_Band_Wearers/Hair_Band_Wearers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_05.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_01.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_02.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_13.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_11.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_14.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_09.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1241,
+    "name": "Hair Band Wearers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1241_Hair_Band_Wearers/Hair_Band_Wearers_11.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_03.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_02.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_15.png",
+    "extra": 6
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_02.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_07.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_04.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_09.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 312,
+    "name": "Chefs",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/312_Chefs/Chefs_01.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_06.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_02.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1126,
+    "name": "Latin America",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_01.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 842,
+    "name": "Director",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_01.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 566,
+    "name": "Plasma Blades",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_01.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 27,
+    "name": "Painting",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_01.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 894,
+    "name": "Horologist",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_01.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1241,
+    "name": "Hair Band Wearers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1241_Hair_Band_Wearers/Hair_Band_Wearers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 271,
+    "name": "Sun Loungers",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 704,
+    "name": "Soft Item",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_01.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1097,
+    "name": "North Africa",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_01.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_01.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 312,
+    "name": "Chefs",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/312_Chefs/Chefs_01.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1058,
+    "name": "Classic Radios",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/842_Director/Director_04.png",
+    "extra": 9
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_10.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_14.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 8,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_08.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 97,
+    "name": "Sunglasses",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_03.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_13.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_10.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_02.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_08.png",
+    "extra": 3
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_06.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1241,
+    "name": "Hair Band Wearers",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1241_Hair_Band_Wearers/Hair_Band_Wearers_01.png",
+    "extra": 7
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1058,
+    "name": "Classic Radios",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1058_Classic_Radios/Classic_Radios_10.png",
+    "extra": 4
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_07.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_10.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_05.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_14.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1241,
+    "name": "Hair Band Wearers",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1241_Hair_Band_Wearers/Hair_Band_Wearers_09.png",
+    "extra": 0
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_11.png",
+    "extra": 0
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_02.png",
+    "extra": 0
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 312,
+    "name": "Chefs",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/312_Chefs/Chefs_07.png",
+    "extra": 0
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 97,
+    "name": "Sunglasses",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/97_Sunglasses/Sunglasses_11.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1241,
+    "name": "Hair Band Wearers",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1241_Hair_Band_Wearers/Hair_Band_Wearers_14.png",
+    "extra": 3
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_07.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_01.png",
+    "extra": 8
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 89,
+    "name": "Pink Aliens",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/89_Pink_Aliens/Pink_Aliens_15.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1126,
+    "name": "Latin America",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1126_Latin_America/Latin_America_08.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_01.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_04.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/842_Director/Director_08.png",
+    "extra": 6
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1241,
+    "name": "Hair Band Wearers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1241_Hair_Band_Wearers/Hair_Band_Wearers_08.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_04.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 566,
+    "name": "Plasma Blades",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/566_Plasma_Blades/Plasma_Blades_01.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_14.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_15.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_07.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_07.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 312,
+    "name": "Chefs",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/312_Chefs/Chefs_04.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_02.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 312,
+    "name": "Chefs",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/312_Chefs/Chefs_14.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_11.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_01.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1529,
+    "name": "Foods With Eggs",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1529_Foods_With_Eggs/Foods_With_Eggs_08.png",
+    "extra": 6
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 134,
+    "name": "Oviparous",
+    "need": 5
+   },
+   {
+    "category": 97,
+    "name": "Sunglasses",
+    "need": 5
+   },
+   {
+    "category": 89,
+    "name": "Pink Aliens",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

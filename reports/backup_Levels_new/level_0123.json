@@ -1,0 +1,1964 @@
+{
+ "order": 123,
+ "stage_id": 123,
+ "content_id": 340123,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 12,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_12.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 302,
+    "name": "Belts",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 10,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 10,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_10.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_13.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 280,
+    "name": "Zodiac",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_00.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_10.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_15.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_07.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 883,
+    "name": "Caped",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_13.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 7,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_03.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_02.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1143,
+    "name": "Rugs",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1143_Rugs/Rugs_07.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1143,
+    "name": "Rugs",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1143_Rugs/Rugs_09.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1143,
+    "name": "Rugs",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1143_Rugs/Rugs_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_15.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1143,
+    "name": "Rugs",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1143_Rugs/Rugs_15.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_10.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 2,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_15.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 9,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_09.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1143,
+    "name": "Rugs",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1143_Rugs/Rugs_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 513,
+    "name": "Percussion",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_04.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_04.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_14.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_12.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_02.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_09.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_13.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 3,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_03.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_00.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_06.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_02.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 513,
+    "name": "Percussion",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_00.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_06.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_04.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_14.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_06.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_01.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_06.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_07.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_06.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_05.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_08.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 2,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_02.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_15.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_14.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_03.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_11.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_02.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1143,
+    "name": "Rugs",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1143_Rugs/Rugs_14.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1143,
+    "name": "Rugs",
+    "variant": 8,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1143_Rugs/Rugs_08.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1143,
+    "name": "Rugs",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1143_Rugs/Rugs_05.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_05.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_14.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_16.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_15.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_12.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_07.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_08.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 14,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_14.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_00.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_04.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_06.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_04.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_07.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_08.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_12.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_02.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_04.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_14.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_05.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_00.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_00.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "collector",
+    "category": 1143,
+    "name": "Rugs",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1143_Rugs/Rugs_00.png"
+   },
+   {
+    "id": 98,
+    "type": "collector",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_00.png"
+   },
+   {
+    "id": 99,
+    "type": "collector",
+    "category": 1006,
+    "name": "Maps",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_00.png"
+   },
+   {
+    "id": 100,
+    "type": "collector",
+    "category": 983,
+    "name": "Order Slip",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_00.png"
+   },
+   {
+    "id": 101,
+    "type": "collector",
+    "category": 520,
+    "name": "Mermaid",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_01.png"
+   },
+   {
+    "id": 102,
+    "type": "collector",
+    "category": 513,
+    "name": "Percussion",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_00.png"
+   },
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 448,
+    "name": "Fishing",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_00.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_00.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 413,
+    "name": "Baby Items",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_00.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 307,
+    "name": "Sea Animals",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_00.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 178,
+    "name": "Gumball",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_00.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 1031,
+    "name": "Lips",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_00.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 975,
+    "name": "Utensils",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_00.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 863,
+    "name": "Pair",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_00.png"
+   }
+  ],
+  [
+   {
+    "id": 145,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_14.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1143,
+    "name": "Rugs",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1143_Rugs/Rugs_03.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_14.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_01.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_00.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_04.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1143,
+    "name": "Rugs",
+    "variant": 12,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1143_Rugs/Rugs_12.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_00.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_02.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_08.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_15.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_11.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_13.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_09.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_01.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 513,
+    "name": "Percussion",
+    "variant": 3,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_03.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_05.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 513,
+    "name": "Percussion",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_07.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 513,
+    "name": "Percussion",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_02.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_12.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_02.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 513,
+    "name": "Percussion",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_12.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_09.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_01.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_09.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_13.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_02.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_14.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_00.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_10.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_08.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_08.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_11.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_07.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_01.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_10.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_05.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_15.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_01.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_07.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_06.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_01.png"
+   }
+  ],
+  [
+   {
+    "id": 193,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_08.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_11.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_07.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_12.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_03.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_03.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 9,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_09.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_05.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 513,
+    "name": "Percussion",
+    "variant": 13,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_13.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 983,
+    "name": "Order Slip",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/983_Order_Slip/Order_Slip_11.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_06.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_11.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 14,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_14.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 513,
+    "name": "Percussion",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_11.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_04.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_01.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_15.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_05.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 513,
+    "name": "Percussion",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_04.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_02.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_07.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 513,
+    "name": "Percussion",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_05.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_02.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_12.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 513,
+    "name": "Percussion",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/513_Percussion/Percussion_06.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_10.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_03.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 10,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_10.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_08.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_00.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_00.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_04.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 13,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_13.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_04.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_02.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_11.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_09.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_13.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_03.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_13.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 975,
+    "name": "Utensils",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/975_Utensils/Utensils_00.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_11.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_15.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 171,
+  "collectors": [
+   {
+    "category": 302,
+    "name": "Belts",
+    "need": 7
+   },
+   {
+    "category": 883,
+    "name": "Caped",
+    "need": 6
+   },
+   {
+    "category": 280,
+    "name": "Zodiac",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

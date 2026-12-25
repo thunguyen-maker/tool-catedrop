@@ -1,0 +1,1219 @@
+{
+ "order": 130,
+ "stage_id": 130,
+ "content_id": 340130,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 181,
+    "name": "Scuba",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/181_Scuba/Scuba_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_11.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 519,
+    "name": "Rover",
+    "need": 5,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/519_Rover/Rover_01.png",
+    "extra": 3
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_11.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 181,
+    "name": "Scuba",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/181_Scuba/Scuba_12.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 8,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_05.png",
+    "extra": 3
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 181,
+    "name": "Scuba",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/181_Scuba/Scuba_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_03.png",
+    "extra": 3
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 519,
+    "name": "Rover",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/519_Rover/Rover_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 519,
+    "name": "Rover",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/519_Rover/Rover_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 756,
+    "name": "Dolphin",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_06.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 181,
+    "name": "Scuba",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/181_Scuba/Scuba_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 519,
+    "name": "Rover",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/519_Rover/Rover_15.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_09.png",
+    "extra": 1
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 519,
+    "name": "Rover",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/519_Rover/Rover_02.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_14.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 179,
+    "name": "Ship master",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/179_Ship_master/Ship_master_04.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 179,
+    "name": "Ship master",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/179_Ship_master/Ship_master_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 181,
+    "name": "Scuba",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/181_Scuba/Scuba_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_08.png",
+    "extra": 10
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_10.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_05.png",
+    "extra": 3
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_04.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_04.png",
+    "extra": 3
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_06.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_10.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_01.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 181,
+    "name": "Scuba",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/181_Scuba/Scuba_07.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_11.png",
+    "extra": 1
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_07.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 179,
+    "name": "Ship master",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/179_Ship_master/Ship_master_08.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_03.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 179,
+    "name": "Ship master",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/179_Ship_master/Ship_master_05.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_06.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_12.png",
+    "extra": 9
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_01.png",
+    "extra": 7
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_09.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_01.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_08.png",
+    "extra": 8
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_12.png",
+    "extra": 1
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_15.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_06.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_08.png",
+    "extra": 4
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_15.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_04.png",
+    "extra": 12
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_05.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_02.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_05.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1082,
+    "name": "Island",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_01.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 179,
+    "name": "Ship master",
+    "need": 7,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/179_Ship_master/Ship_master_01.png",
+    "extra": 1
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 66,
+    "name": "Egypt",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 52,
+    "name": "Road Signs",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_01.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 448,
+    "name": "Fishing",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 576,
+    "name": "Amusement Park",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_01.png",
+    "extra": 4
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1265,
+    "name": "Anchors",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_03.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 355,
+    "name": "Airports",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1060,
+    "name": "Capital Cities",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 770,
+    "name": "Plankton",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 766,
+    "name": "Stingray",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 585,
+    "name": "Shell Hiders",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 573,
+    "name": "Castles",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_01.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_08.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 179,
+    "name": "Ship master",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/179_Ship_master/Ship_master_12.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 756,
+    "name": "Dolphin",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/756_Dolphin/Dolphin_14.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 179,
+    "name": "Ship master",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/179_Ship_master/Ship_master_03.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_05.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_04.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_06.png",
+    "extra": 10
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_11.png",
+    "extra": 2
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_07.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_13.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_07.png",
+    "extra": 10
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_09.png",
+    "extra": 10
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_03.png",
+    "extra": 6
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_01.png",
+    "extra": 4
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_06.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_13.png",
+    "extra": 7
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_15.png",
+    "extra": 12
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_12.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_06.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_09.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_12.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_15.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 519,
+    "name": "Rover",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/519_Rover/Rover_09.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_02.png",
+    "extra": 1
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_09.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_04.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_07.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 179,
+    "name": "Ship master",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/179_Ship_master/Ship_master_07.png",
+    "extra": 3
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_04.png",
+    "extra": 4
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_03.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_02.png",
+    "extra": 2
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_08.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_06.png",
+    "extra": 11
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_15.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_10.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_05.png",
+    "extra": 4
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_10.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_13.png",
+    "extra": 10
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_07.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_03.png",
+    "extra": 10
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_12.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_15.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_07.png",
+    "extra": 11
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_07.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_11.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_09.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 519,
+    "name": "Rover",
+    "need": 5
+   },
+   {
+    "category": 181,
+    "name": "Scuba",
+    "need": 5
+   },
+   {
+    "category": 756,
+    "name": "Dolphin",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

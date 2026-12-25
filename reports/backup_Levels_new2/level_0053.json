@@ -1,0 +1,1304 @@
+{
+ "order": 53,
+ "stage_id": 53,
+ "content_id": 10200,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_08.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_12.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 723,
+    "name": "Cyberpunk",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_01.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 239,
+    "name": "Aliens",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_13.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_05.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1508,
+    "name": "Painting Canvases",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1508_Painting_Canvases/Painting_Canvases_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_02.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_06.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_04.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_12.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_01.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_04.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_08.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_12.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_04.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1549,
+    "name": "Things That Make Noise",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1549_Things_That_Make_Noise/Things_That_Make_Noise_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1549,
+    "name": "Things That Make Noise",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1549_Things_That_Make_Noise/Things_That_Make_Noise_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1340,
+    "name": "Diving",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1340_Diving/Diving_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_04.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_05.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_12.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_08.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_05.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_02.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_05.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_08.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_02.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_15.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_13.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_09.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_10.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1549,
+    "name": "Things That Make Noise",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1549_Things_That_Make_Noise/Things_That_Make_Noise_08.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1549,
+    "name": "Things That Make Noise",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1549_Things_That_Make_Noise/Things_That_Make_Noise_15.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_13.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_07.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_10.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1549,
+    "name": "Things That Make Noise",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1549_Things_That_Make_Noise/Things_That_Make_Noise_02.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1549,
+    "name": "Things That Make Noise",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1549_Things_That_Make_Noise/Things_That_Make_Noise_09.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1340,
+    "name": "Diving",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1340_Diving/Diving_04.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_01.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_03.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 393,
+    "name": "Mustached Men",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/393_Mustached_Men/Mustached_Men_04.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_09.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_06.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1340,
+    "name": "Diving",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1340_Diving/Diving_11.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1340,
+    "name": "Diving",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1340_Diving/Diving_01.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 419,
+    "name": "Glass Items",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 13,
+    "name": "Jewelry",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 182,
+    "name": "Shield",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1207,
+    "name": "Bandaged",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1549,
+    "name": "Things That Make Noise",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1549_Things_That_Make_Noise/Things_That_Make_Noise_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_02.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1077,
+    "name": "Mammal",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1340,
+    "name": "Diving",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1340_Diving/Diving_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 393,
+    "name": "Mustached Men",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/393_Mustached_Men/Mustached_Men_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 1582,
+    "name": "Season",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_02.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_10.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_06.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_10.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_13.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_02.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 554,
+    "name": "Samurai With Glasses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/554_Samurai_With_Glasses/Samurai_With_Glasses_14.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_04.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_01.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_15.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_13.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_10.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_07.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_08.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1340,
+    "name": "Diving",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1340_Diving/Diving_02.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 393,
+    "name": "Mustached Men",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/393_Mustached_Men/Mustached_Men_01.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 393,
+    "name": "Mustached Men",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/393_Mustached_Men/Mustached_Men_05.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_10.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_05.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_15.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_13.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 393,
+    "name": "Mustached Men",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/393_Mustached_Men/Mustached_Men_12.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_07.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_09.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_10.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_07.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_02.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_09.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 13,
+    "name": "Jewelry",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/13_Jewelry/Jewelry_07.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_10.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_05.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_02.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_13.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_07.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_13.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_13.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_07.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1340,
+    "name": "Diving",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1340_Diving/Diving_10.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1456,
+    "name": "Things That Keep You Warm",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1456_Things_That_Keep_You_Warm/Things_That_Keep_You_Warm_07.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_04.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_03.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 393,
+    "name": "Mustached Men",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/393_Mustached_Men/Mustached_Men_02.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_07.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 393,
+    "name": "Mustached Men",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/393_Mustached_Men/Mustached_Men_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 105,
+  "collectors": [
+   {
+    "category": 723,
+    "name": "Cyberpunk",
+    "need": 6
+   },
+   {
+    "category": 1508,
+    "name": "Painting Canvases",
+    "need": 7
+   },
+   {
+    "category": 239,
+    "name": "Aliens",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

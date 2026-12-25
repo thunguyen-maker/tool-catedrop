@@ -1,0 +1,1624 @@
+{
+ "order": 51,
+ "stage_id": 51,
+ "content_id": 10198,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_03.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1422,
+    "name": "Lawyers",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_08.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 8,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_10.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 115,
+    "name": "Frogfolk",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_13.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_15.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1097,
+    "name": "North Africa",
+    "need": 7,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_14.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_06.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_04.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_00.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_02.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_07.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_11.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_17.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_06.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_07.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_04.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_11.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_12.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_15.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_01.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_09.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_05.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_05.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_12.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_02.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_00.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_01.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_06.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_04.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_09.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_12.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_11.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_11.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_14.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_03.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_10.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_08.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_06.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_07.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_04.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_02.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_03.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_02.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_02.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_14.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_13.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_03.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_01.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_12.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_13.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_08.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_01.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_00.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_03.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_07.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_07.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_00.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_05.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 831,
+    "name": "Crying",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_00.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 331,
+    "name": "Curly Hair",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_00.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 129,
+    "name": "Broken",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_00.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 1194,
+    "name": "Pink Cats",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 1198,
+    "name": "Rabbits",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 634,
+    "name": "Boogeymen",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 702,
+    "name": "Artifacts",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 591,
+    "name": "Picnic Tables",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 67,
+    "name": "Raincoat",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1217,
+    "name": "Live Shows",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 997,
+    "name": "Zombie Chef",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 666,
+    "name": "Otters",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_00.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_00.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_01.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_04.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_01.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_03.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_10.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_14.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_15.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_05.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_14.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_07.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_06.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_05.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_07.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_04.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_15.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_01.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 6,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_06.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_09.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_12.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_05.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_15.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_06.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_07.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_12.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_02.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_08.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_03.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 331,
+    "name": "Curly Hair",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/331_Curly_Hair/Curly_Hair_13.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_02.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_07.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_07.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_04.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_08.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 129,
+    "name": "Broken",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/129_Broken/Broken_03.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_07.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_11.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_00.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_05.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 115,
+    "name": "Frogfolk",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/115_Frogfolk/Frogfolk_02.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_08.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 831,
+    "name": "Crying",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/831_Crying/Crying_04.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_04.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_14.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_02.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_01.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_15.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 634,
+    "name": "Boogeymen",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/634_Boogeymen/Boogeymen_10.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_02.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_03.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_00.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_12.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_15.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_14.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_14.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_04.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_05.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_10.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_15.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_00.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1217,
+    "name": "Live Shows",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1217_Live_Shows/Live_Shows_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 137,
+  "collectors": [
+   {
+    "category": 115,
+    "name": "Frogfolk",
+    "need": 10
+   },
+   {
+    "category": 1097,
+    "name": "North Africa",
+    "need": 7
+   },
+   {
+    "category": 1422,
+    "name": "Lawyers",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

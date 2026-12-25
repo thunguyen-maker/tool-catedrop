@@ -1,0 +1,1244 @@
+{
+ "order": 196,
+ "stage_id": 196,
+ "content_id": 340196,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1140,
+    "name": "Animal Nests",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1140_Animal_Nests/Animal_Nests_07.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "need": 6,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1140,
+    "name": "Animal Nests",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1140_Animal_Nests/Animal_Nests_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1140,
+    "name": "Animal Nests",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1140_Animal_Nests/Animal_Nests_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1140,
+    "name": "Animal Nests",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1140_Animal_Nests/Animal_Nests_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1140,
+    "name": "Animal Nests",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1140_Animal_Nests/Animal_Nests_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1140,
+    "name": "Animal Nests",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1140_Animal_Nests/Animal_Nests_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_01.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 787,
+    "name": "Turbaned",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1140,
+    "name": "Animal Nests",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1140_Animal_Nests/Animal_Nests_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 1,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_03.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1140,
+    "name": "Animal Nests",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1140_Animal_Nests/Animal_Nests_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 7,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_08.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_14.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_09.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_07.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_07.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_06.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 898,
+    "name": "Headbands",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 240,
+    "name": "UFO",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/240_UFO/UFO_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_07.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_14.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_11.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_11.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_06.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_04.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_05.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 898,
+    "name": "Headbands",
+    "variant": 14,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_14.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 4,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_04.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_15.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_07.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_01.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_04.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_05.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_01.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_04.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 240,
+    "name": "UFO",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/240_UFO/UFO_14.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_01.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 240,
+    "name": "UFO",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/240_UFO/UFO_04.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 240,
+    "name": "UFO",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/240_UFO/UFO_08.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_08.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_15.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_08.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_15.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 898,
+    "name": "Headbands",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_08.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 494,
+    "name": "Secret Agents",
+    "need": 7,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_02.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 72,
+    "name": "Choir",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_05.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_03.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 133,
+    "name": "Biohazard",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_02.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 898,
+    "name": "Headbands",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_07.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1542,
+    "name": "Native Accessories",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 557,
+    "name": "Soldiers",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_01.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 240,
+    "name": "UFO",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/240_UFO/UFO_02.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 733,
+    "name": "Stationery",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_01.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_10.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_02.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_03.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 11,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_11.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_05.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_12.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_08.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_12.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1586,
+    "name": "Baby Bottles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1586_Baby_Bottles/Baby_Bottles_02.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 898,
+    "name": "Headbands",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_12.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_12.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 240,
+    "name": "UFO",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/240_UFO/UFO_02.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_15.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_06.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 12,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_12.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_09.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_03.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_03.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_10.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 898,
+    "name": "Headbands",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_09.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1140,
+    "name": "Animal Nests",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1140_Animal_Nests/Animal_Nests_13.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_09.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 3,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_03.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1140,
+    "name": "Animal Nests",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1140_Animal_Nests/Animal_Nests_10.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_14.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_09.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_02.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 3,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_03.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 72,
+    "name": "Choir",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/72_Choir/Choir_10.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_03.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_10.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_13.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 532,
+    "name": "Elderly People Drinking Coffee",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/532_Elderly_People_Drinking_Coffee/Elderly_People_Drinking_Coffee_15.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_10.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_03.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_09.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_10.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_11.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 898,
+    "name": "Headbands",
+    "variant": 13,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/898_Headbands/Headbands_13.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_10.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_04.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 240,
+    "name": "UFO",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/240_UFO/UFO_13.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 99,
+  "collectors": [
+   {
+    "category": 787,
+    "name": "Turbaned",
+    "need": 6
+   },
+   {
+    "category": 1140,
+    "name": "Animal Nests",
+    "need": 9
+   },
+   {
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

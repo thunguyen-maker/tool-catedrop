@@ -1,0 +1,1374 @@
+{
+ "order": 88,
+ "stage_id": 88,
+ "content_id": 10235,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 433,
+    "name": "Babies In Pink Clothes",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/433_Babies_In_Pink_Clothes/Babies_In_Pink_Clothes_15.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 10,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_10.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 113,
+    "name": "Cowboy",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_01.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 1,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 433,
+    "name": "Babies In Pink Clothes",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/433_Babies_In_Pink_Clothes/Babies_In_Pink_Clothes_05.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 433,
+    "name": "Babies In Pink Clothes",
+    "need": 6,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/433_Babies_In_Pink_Clothes/Babies_In_Pink_Clothes_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 8,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 15,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_15.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 433,
+    "name": "Babies In Pink Clothes",
+    "variant": 2,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/433_Babies_In_Pink_Clothes/Babies_In_Pink_Clothes_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1084,
+    "name": "Ancient City",
+    "need": 12,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 13,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_13.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 1,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_01.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_12.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 433,
+    "name": "Babies In Pink Clothes",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/433_Babies_In_Pink_Clothes/Babies_In_Pink_Clothes_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 433,
+    "name": "Babies In Pink Clothes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/433_Babies_In_Pink_Clothes/Babies_In_Pink_Clothes_07.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_07.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_06.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_15.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_03.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 14,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_14.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_16.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_07.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_15.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1069,
+    "name": "Tattoo",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1069_Tattoo/Tattoo_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_01.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_13.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_02.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_05.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1069,
+    "name": "Tattoo",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1069_Tattoo/Tattoo_05.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_13.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_02.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_03.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 17,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_17.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 8,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_08.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_11.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_06.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_03.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_02.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_14.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_08.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_02.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 8,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_08.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_04.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_05.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_12.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_07.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_08.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_02.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_03.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_03.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1069,
+    "name": "Tattoo",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1069_Tattoo/Tattoo_04.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 940,
+    "name": "Ice Art",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1469,
+    "name": "Mops",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_02.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 402,
+    "name": "Picnic Items",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 844,
+    "name": "Topiary",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_03.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1136,
+    "name": "Auto Racing",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_03.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 650,
+    "name": "Nordic God",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 716,
+    "name": "Foal",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1069,
+    "name": "Tattoo",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1069_Tattoo/Tattoo_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 856,
+    "name": "Marble Holder",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_01.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 853,
+    "name": "Vlogger",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_01.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 632,
+    "name": "Amphibian",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_01.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 71,
+    "name": "Detectives",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_01.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_14.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_13.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_09.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_04.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_01.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_02.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_08.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_14.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 13,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_13.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_08.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_13.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_15.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_04.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_02.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_09.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_02.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_05.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1069,
+    "name": "Tattoo",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1069_Tattoo/Tattoo_02.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_01.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_03.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_10.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_07.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_12.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_04.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_04.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_04.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1069,
+    "name": "Tattoo",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1069_Tattoo/Tattoo_01.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_07.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 940,
+    "name": "Ice Art",
+    "variant": 11,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/940_Ice_Art/Ice_Art_11.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_05.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_14.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_04.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_11.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_07.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_05.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1469,
+    "name": "Mops",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1469_Mops/Mops_13.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 433,
+    "name": "Babies In Pink Clothes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/433_Babies_In_Pink_Clothes/Babies_In_Pink_Clothes_11.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_04.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_13.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 844,
+    "name": "Topiary",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/844_Topiary/Topiary_11.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1136,
+    "name": "Auto Racing",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1136_Auto_Racing/Auto_Racing_06.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_03.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_03.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 650,
+    "name": "Nordic God",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/650_Nordic_God/Nordic_God_08.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 11,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_11.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_10.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1158,
+    "name": "Snowmen With Microphones",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1158_Snowmen_With_Microphones/Snowmen_With_Microphones_11.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 11,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_11.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1069,
+    "name": "Tattoo",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1069_Tattoo/Tattoo_03.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_03.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 112,
+  "collectors": [
+   {
+    "category": 1084,
+    "name": "Ancient City",
+    "need": 12
+   },
+   {
+    "category": 113,
+    "name": "Cowboy",
+    "need": 9
+   },
+   {
+    "category": 433,
+    "name": "Babies In Pink Clothes",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

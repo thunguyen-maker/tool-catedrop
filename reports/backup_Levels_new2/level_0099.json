@@ -1,0 +1,755 @@
+{
+ "order": 99,
+ "stage_id": 99,
+ "content_id": 40099,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_11.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 706,
+    "name": "Calf",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_10.png",
+    "extra": 2
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_12.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_04.png",
+    "extra": 3
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 849,
+    "name": "Hand Signs",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/849_Hand_Signs/Hand_Signs_13.png",
+    "extra": 3
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_01.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 805,
+    "name": "Repair",
+    "need": 5,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_01.png",
+    "extra": 3
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_13.png",
+    "extra": 7
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_12.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_04.png",
+    "extra": 3
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_07.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_03.png",
+    "extra": 3
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_07.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_03.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 849,
+    "name": "Hand Signs",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/849_Hand_Signs/Hand_Signs_04.png",
+    "extra": 4
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_09.png",
+    "extra": 2
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_10.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_04.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_06.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_11.png",
+    "extra": 2
+   }
+  ],
+  [
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 849,
+    "name": "Hand Signs",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/849_Hand_Signs/Hand_Signs_09.png",
+    "extra": 2
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_14.png",
+    "extra": 2
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 706,
+    "name": "Calf",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/706_Calf/Calf_08.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 362,
+    "name": "Food Stalls",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_02.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_09.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_04.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_07.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 362,
+    "name": "Food Stalls",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_06.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_13.png"
+   }
+  ],
+  [
+   {
+    "id": 33,
+    "type": "collector",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "need": 5,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_01.png",
+    "extra": 2
+   },
+   {
+    "id": 34,
+    "type": "collector",
+    "category": 849,
+    "name": "Hand Signs",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/849_Hand_Signs/Hand_Signs_04.png"
+   },
+   {
+    "id": 35,
+    "type": "collector",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_01.png"
+   },
+   {
+    "id": 36,
+    "type": "collector",
+    "category": 693,
+    "name": "Summer Sports",
+    "need": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_02.png"
+   },
+   {
+    "id": 37,
+    "type": "collector",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_02.png"
+   },
+   {
+    "id": 38,
+    "type": "collector",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_01.png"
+   },
+   {
+    "id": 39,
+    "type": "collector",
+    "category": 362,
+    "name": "Food Stalls",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_02.png"
+   },
+   {
+    "id": 40,
+    "type": "collector",
+    "category": 972,
+    "name": "Patient",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_04.png"
+   },
+   {
+    "id": 41,
+    "type": "collector",
+    "category": 619,
+    "name": "Drivers",
+    "need": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_01.png"
+   },
+   {
+    "id": 42,
+    "type": "collector",
+    "category": 78,
+    "name": "Fireplace",
+    "need": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_02.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_11.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_07.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_01.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 849,
+    "name": "Hand Signs",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/849_Hand_Signs/Hand_Signs_07.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 362,
+    "name": "Food Stalls",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_10.png",
+    "extra": 2
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_04.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_08.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_04.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_02.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_07.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_08.png"
+   }
+  ],
+  [
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1195_Cats_With_Coffee/Cats_With_Coffee_15.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 972,
+    "name": "Patient",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/972_Patient/Patient_11.png",
+    "extra": 3
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 849,
+    "name": "Hand Signs",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/849_Hand_Signs/Hand_Signs_05.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 362,
+    "name": "Food Stalls",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_07.png",
+    "extra": 8
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_04.png",
+    "extra": 7
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 849,
+    "name": "Hand Signs",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/849_Hand_Signs/Hand_Signs_12.png",
+    "extra": 4
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_15.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_14.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_05.png",
+    "extra": 8
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_12.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 75,
+    "name": "Christmas Outfit",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/75_Christmas_Outfit/Christmas_Outfit_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 55,
+  "collectors": [
+   {
+    "category": 706,
+    "name": "Calf",
+    "need": 6
+   },
+   {
+    "category": 805,
+    "name": "Repair",
+    "need": 5
+   },
+   {
+    "category": 1195,
+    "name": "Cats With Coffee",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 13,
+  "collector_balanced": true
+ }
+}

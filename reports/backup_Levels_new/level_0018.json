@@ -1,0 +1,1174 @@
+{
+ "order": 18,
+ "stage_id": 18,
+ "content_id": 347018,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 110,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_03.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 147,
+    "name": "First Aid",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_06.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_06.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1034,
+    "name": "Selfie",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1034_Selfie/Selfie_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_04.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1034,
+    "name": "Selfie",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1034_Selfie/Selfie_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1034,
+    "name": "Selfie",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1034_Selfie/Selfie_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1034,
+    "name": "Selfie",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1034_Selfie/Selfie_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_08.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_12.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1034,
+    "name": "Selfie",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1034_Selfie/Selfie_00.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_02.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_00.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_08.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1154,
+    "name": "Land scapes",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1154_Land_scapes/Land_scapes_08.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_11.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_04.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_08.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_05.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_11.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 379,
+    "name": "Fire fighter",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/379_Fire_fighter/Fire_fighter_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 379,
+    "name": "Fire fighter",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/379_Fire_fighter/Fire_fighter_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_01.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_07.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_03.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_06.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_00.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_01.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_10.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_14.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_14.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_07.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_15.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_07.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 379,
+    "name": "Fire fighter",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/379_Fire_fighter/Fire_fighter_08.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_10.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_11.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1154,
+    "name": "Land scapes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1154_Land_scapes/Land_scapes_01.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_03.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 379,
+    "name": "Fire fighter",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/379_Fire_fighter/Fire_fighter_12.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 882,
+    "name": "Bandana",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 637,
+    "name": "Beach",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1030,
+    "name": "Diva",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_02.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1154,
+    "name": "Land scapes",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1154_Land_scapes/Land_scapes_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 454,
+    "name": "Billiard Items",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 908,
+    "name": "Armore",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1444,
+    "name": "Museum",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_00.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 379,
+    "name": "Fire fighter",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/379_Fire_fighter/Fire_fighter_00.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 1358,
+    "name": "Winter",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_00.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1034,
+    "name": "Selfie",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1034_Selfie/Selfie_02.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_07.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_04.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1154,
+    "name": "Land scapes",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1154_Land_scapes/Land_scapes_14.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_04.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_01.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1154,
+    "name": "Land scapes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1154_Land_scapes/Land_scapes_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_08.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_13.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_01.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_05.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 379,
+    "name": "Fire fighter",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/379_Fire_fighter/Fire_fighter_01.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_05.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_08.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_00.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_14.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_03.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 379,
+    "name": "Fire fighter",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/379_Fire_fighter/Fire_fighter_03.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_00.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_11.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_05.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_01.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_15.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1034,
+    "name": "Selfie",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1034_Selfie/Selfie_09.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_12.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_02.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_01.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_00.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_00.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_02.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_16.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 326,
+    "name": "Tailoring Supplies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/326_Tailoring_Supplies/Tailoring_Supplies_12.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_09.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_01.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_04.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 454,
+    "name": "Billiard Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/454_Billiard_Items/Billiard_Items_09.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 379,
+    "name": "Fire fighter",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/379_Fire_fighter/Fire_fighter_00.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_13.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_04.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_00.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_10.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_07.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_00.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 92,
+  "collectors": [
+   {
+    "category": 1034,
+    "name": "Selfie",
+    "need": 6
+   },
+   {
+    "category": 1040,
+    "name": "Beach Outfit",
+    "need": 6
+   },
+   {
+    "category": 147,
+    "name": "First Aid",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

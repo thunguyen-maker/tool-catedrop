@@ -1,0 +1,1304 @@
+{
+ "order": 75,
+ "stage_id": 75,
+ "content_id": 10222,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_05.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 641,
+    "name": "Record Keepers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_06.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_00.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_10.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 2,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 904,
+    "name": "Bad Smell",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_13.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 0,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_00.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_04.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_15.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 13,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_02.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_00.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_15.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_10.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_12.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1228,
+    "name": "Carnival",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1228_Carnival/Carnival_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_01.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_11.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_11.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_12.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_01.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_13.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_06.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_02.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_07.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_01.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_08.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_07.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_04.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": -1,
+    "name": "Glasses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_03.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_00.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_12.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_11.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_06.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 1,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_01.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1228,
+    "name": "Carnival",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1228_Carnival/Carnival_05.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1228,
+    "name": "Carnival",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1228_Carnival/Carnival_03.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_08.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_02.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_00.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 859,
+    "name": "Kung Fu",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 992,
+    "name": "Hand Stand",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 1188,
+    "name": "Elves",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 575,
+    "name": "Polka Dots",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 413,
+    "name": "Baby Items",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": -1,
+    "name": "Glasses",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/-1_Glasses/Glasses_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 483,
+    "name": "Party Drinks",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 265,
+    "name": "Fastfood",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 208,
+    "name": "Superheroes",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 1228,
+    "name": "Carnival",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1228_Carnival/Carnival_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 60,
+    "name": "Pink Cats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 674,
+    "name": "Bikers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_00.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 859,
+    "name": "Kung Fu",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/859_Kung_Fu/Kung_Fu_04.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_05.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_15.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_14.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_05.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_13.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_12.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_13.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_10.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 7,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_07.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_02.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_03.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_04.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_17.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_05.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_05.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_10.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_03.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_07.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 6,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_06.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_03.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1228,
+    "name": "Carnival",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1228_Carnival/Carnival_13.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_11.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_02.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_03.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1587,
+    "name": "Chefs With Pans",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1587_Chefs_With_Pans/Chefs_With_Pans_12.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_05.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_07.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 992,
+    "name": "Hand Stand",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/992_Hand_Stand/Hand_Stand_01.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 0,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_00.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 12,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_12.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_03.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_13.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_10.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_01.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_15.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_09.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 1,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_01.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_15.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_09.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_08.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_11.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_06.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1228,
+    "name": "Carnival",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1228_Carnival/Carnival_01.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1228,
+    "name": "Carnival",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1228_Carnival/Carnival_02.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_12.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_13.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 105,
+  "collectors": [
+   {
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "need": 6
+   },
+   {
+    "category": 641,
+    "name": "Record Keepers",
+    "need": 7
+   },
+   {
+    "category": 904,
+    "name": "Bad Smell",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

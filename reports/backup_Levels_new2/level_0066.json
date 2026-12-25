@@ -1,0 +1,1374 @@
+{
+ "order": 66,
+ "stage_id": 66,
+ "content_id": 10213,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 135,
+    "name": "Planets",
+    "need": 12,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_11.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 969,
+    "name": "Construction Worker",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 510,
+    "name": "Japan",
+    "variant": 6,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/510_Japan/Japan_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 869,
+    "name": "Exercising",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_08.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_01.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 5,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_05.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_02.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 510,
+    "name": "Japan",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/510_Japan/Japan_03.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_07.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 7,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_09.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_14.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_06.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_11.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_10.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_08.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_01.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_04.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 7,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_07.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 577,
+    "name": "Candy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_02.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 510,
+    "name": "Japan",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/510_Japan/Japan_09.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_10.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 3,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_03.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 510,
+    "name": "Japan",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/510_Japan/Japan_01.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_02.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_17.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_07.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 577,
+    "name": "Candy",
+    "variant": 1,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_01.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_06.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_14.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_14.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_08.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_14.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_04.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_11.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_01.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_04.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_13.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 12,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_12.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 577,
+    "name": "Candy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_10.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_15.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_14.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_10.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_08.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 510,
+    "name": "Japan",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/510_Japan/Japan_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 324,
+    "name": "Magic Tools",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_03.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 881,
+    "name": "Knitting",
+    "need": 9,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 51,
+    "name": "Animal",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_03.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1142,
+    "name": "Curtains",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 180,
+    "name": "Navy",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 64,
+    "name": "Violinists",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 56,
+    "name": "Chemical Lab",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 421,
+    "name": "Basketball",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_01.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 577,
+    "name": "Candy",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_01.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_01.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 1106,
+    "name": "Government",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_01.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_08.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_07.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_13.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_14.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_04.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 13,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_13.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 510,
+    "name": "Japan",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/510_Japan/Japan_12.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 510,
+    "name": "Japan",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/510_Japan/Japan_04.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_02.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_13.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_01.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_07.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_07.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_03.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 51,
+    "name": "Animal",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/51_Animal/Animal_10.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_09.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_05.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_02.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_13.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_05.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_01.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1147,
+    "name": "Singer Strawberries",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1147_Singer_Strawberries/Singer_Strawberries_04.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 577,
+    "name": "Candy",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_03.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_12.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_06.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_06.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_03.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_05.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_03.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_12.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_07.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_10.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 324,
+    "name": "Magic Tools",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/324_Magic_Tools/Magic_Tools_04.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_03.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 180,
+    "name": "Navy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/180_Navy/Navy_10.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 8,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_08.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 11,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_11.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_08.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1367,
+    "name": "Curly Haired With Headphones",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1367_Curly_Haired_With_Headphones/Curly_Haired_With_Headphones_13.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 577,
+    "name": "Candy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_09.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_04.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_05.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_03.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_10.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_12.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 577,
+    "name": "Candy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_06.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1106,
+    "name": "Government",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1106_Government/Government_03.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 112,
+  "collectors": [
+   {
+    "category": 135,
+    "name": "Planets",
+    "need": 12
+   },
+   {
+    "category": 969,
+    "name": "Construction Worker",
+    "need": 9
+   },
+   {
+    "category": 869,
+    "name": "Exercising",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

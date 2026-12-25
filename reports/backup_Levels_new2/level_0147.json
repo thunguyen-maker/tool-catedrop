@@ -1,0 +1,1524 @@
+{
+ "order": 147,
+ "stage_id": 147,
+ "content_id": 340147,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 428,
+    "name": "Cheer leaders",
+    "variant": 4,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/428_Cheer_leaders/Cheer_leaders_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1527,
+    "name": "Dogs With Sunglasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1527_Dogs_With_Sunglasses/Dogs_With_Sunglasses_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 428,
+    "name": "Cheer leaders",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/428_Cheer_leaders/Cheer_leaders_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_15.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1527,
+    "name": "Dogs With Sunglasses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1527_Dogs_With_Sunglasses/Dogs_With_Sunglasses_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1527,
+    "name": "Dogs With Sunglasses",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1527_Dogs_With_Sunglasses/Dogs_With_Sunglasses_15.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 428,
+    "name": "Cheer leaders",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/428_Cheer_leaders/Cheer_leaders_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1527,
+    "name": "Dogs With Sunglasses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1527_Dogs_With_Sunglasses/Dogs_With_Sunglasses_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 3,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_03.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 428,
+    "name": "Cheer leaders",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/428_Cheer_leaders/Cheer_leaders_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1527,
+    "name": "Dogs With Sunglasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1527_Dogs_With_Sunglasses/Dogs_With_Sunglasses_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 266,
+    "name": "Children's Doors",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 10,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 15,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_15.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1527,
+    "name": "Dogs With Sunglasses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1527_Dogs_With_Sunglasses/Dogs_With_Sunglasses_09.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_08.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_09.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_15.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 428,
+    "name": "Cheer leaders",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/428_Cheer_leaders/Cheer_leaders_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_12.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_13.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_10.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_09.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_16.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_11.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_08.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_01.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_15.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_05.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_08.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_08.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_05.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_15.png"
+   }
+  ],
+  [
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_06.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 12,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_12.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 428,
+    "name": "Cheer leaders",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/428_Cheer_leaders/Cheer_leaders_08.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_12.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_02.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_13.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 9,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_09.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_08.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_12.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_06.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_03.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_05.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_05.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_14.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_02.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_10.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_02.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_02.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_02.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_12.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_03.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_01.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_09.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_05.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_09.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_06.png"
+   }
+  ],
+  [
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 239,
+    "name": "Aliens",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_02.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 717,
+    "name": "Musketeer",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_01.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 300,
+    "name": "Pink Cats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_01.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 107,
+    "name": "Locks",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_01.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 842,
+    "name": "Director",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_01.png"
+   },
+   {
+    "id": 68,
+    "type": "collector",
+    "category": 246,
+    "name": "Desert Items",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_02.png"
+   },
+   {
+    "id": 69,
+    "type": "collector",
+    "category": 508,
+    "name": "Bouquet",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_01.png"
+   },
+   {
+    "id": 70,
+    "type": "collector",
+    "category": 520,
+    "name": "Mermaid",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_01.png"
+   },
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 35,
+    "name": "Ninja",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_01.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 1081,
+    "name": "Banking",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_01.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 216,
+    "name": "Mustached People",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_01.png"
+   }
+  ],
+  [
+   {
+    "id": 91,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_04.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 428,
+    "name": "Cheer leaders",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/428_Cheer_leaders/Cheer_leaders_06.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_03.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_07.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_09.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_13.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_03.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_02.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_09.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_06.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_07.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_12.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_06.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_09.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_13.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_13.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 13,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/842_Director/Director_13.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_02.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_03.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 6,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_06.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_06.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_10.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_10.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_03.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_13.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_10.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_14.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_02.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_07.png"
+   }
+  ],
+  [
+   {
+    "id": 121,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_11.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 428,
+    "name": "Cheer leaders",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/428_Cheer_leaders/Cheer_leaders_11.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_04.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1527,
+    "name": "Dogs With Sunglasses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1527_Dogs_With_Sunglasses/Dogs_With_Sunglasses_07.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_11.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 428,
+    "name": "Cheer leaders",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/428_Cheer_leaders/Cheer_leaders_10.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_10.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_14.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_06.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_02.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1245,
+    "name": "Burger Lovers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1245_Burger_Lovers/Burger_Lovers_04.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_11.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_07.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_01.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_03.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_07.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_04.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 508,
+    "name": "Bouquet",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/508_Bouquet/Bouquet_14.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 717,
+    "name": "Musketeer",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/717_Musketeer/Musketeer_01.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 842,
+    "name": "Director",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/842_Director/Director_07.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 7,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_07.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_04.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_14.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_10.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_14.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_04.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_04.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 35,
+    "name": "Ninja",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/35_Ninja/Ninja_11.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_11.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 216,
+    "name": "Mustached People",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/216_Mustached_People/Mustached_People_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 127,
+  "collectors": [
+   {
+    "category": 428,
+    "name": "Cheer leaders",
+    "need": 8
+   },
+   {
+    "category": 266,
+    "name": "Children's Doors",
+    "need": 6
+   },
+   {
+    "category": 1527,
+    "name": "Dogs With Sunglasses",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

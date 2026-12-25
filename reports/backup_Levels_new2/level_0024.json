@@ -1,0 +1,1074 @@
+{
+ "order": 24,
+ "stage_id": 24,
+ "content_id": 10171,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 18,
+    "name": "Snacks",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_07.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 768,
+    "name": "Navi gation",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 96,
+    "name": "Masks",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_04.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 768,
+    "name": "Navi gation",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_15.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1188,
+    "name": "Elves",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_01.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 768,
+    "name": "Navi gation",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_12.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_07.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_12.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_08.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_04.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_03.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_08.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_11.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_03.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_14.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1274,
+    "name": "Lighthouses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1274_Lighthouses/Lighthouses_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_15.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_05.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_06.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_04.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_07.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_02.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_15.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_03.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_11.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1274,
+    "name": "Lighthouses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1274_Lighthouses/Lighthouses_14.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_02.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_02.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_06.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_10.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_04.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_13.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_08.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_06.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_09.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1002,
+    "name": "Laptop",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_01.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1274,
+    "name": "Lighthouses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1274_Lighthouses/Lighthouses_02.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 768,
+    "name": "Navi gation",
+    "need": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_02.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 9,
+    "name": "Leather Jacket",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1022,
+    "name": "Tasters",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 856,
+    "name": "Marble Holder",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 317,
+    "name": "Vehicles",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 213,
+    "name": "Pets",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_04.png"
+   }
+  ],
+  [
+   {
+    "id": 74,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_01.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_13.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_04.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_05.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1274,
+    "name": "Lighthouses",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1274_Lighthouses/Lighthouses_08.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_10.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1274,
+    "name": "Lighthouses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1274_Lighthouses/Lighthouses_12.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_14.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_06.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_09.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_11.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_15.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_12.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_06.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_10.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_14.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 213,
+    "name": "Pets",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/213_Pets/Pets_10.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 317,
+    "name": "Vehicles",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/317_Vehicles/Vehicles_01.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1274,
+    "name": "Lighthouses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1274_Lighthouses/Lighthouses_09.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 768,
+    "name": "Navi gation",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/768_Navi_gation/Navi_gation_09.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_03.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_08.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_03.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_09.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_10.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_03.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_09.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1274,
+    "name": "Lighthouses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1274_Lighthouses/Lighthouses_03.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_06.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_01.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_15.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_03.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_10.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_03.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 82,
+  "collectors": [
+   {
+    "category": 96,
+    "name": "Masks",
+    "need": 11
+   },
+   {
+    "category": 1188,
+    "name": "Elves",
+    "need": 7
+   },
+   {
+    "category": 18,
+    "name": "Snacks",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 11,
+  "collector_balanced": true
+ }
+}

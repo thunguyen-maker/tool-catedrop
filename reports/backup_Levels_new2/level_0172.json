@@ -1,0 +1,1294 @@
+{
+ "order": 172,
+ "stage_id": 172,
+ "content_id": 340172,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 1,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 2,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 644,
+    "name": "Hunters",
+    "need": 7,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_01.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_01.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_02.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 4,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_11.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_07.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_15.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_11.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_08.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_14.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 290,
+    "name": "Planets",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/290_Planets/Planets_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 8,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1071,
+    "name": "Micro phone",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1071_Micro_phone/Micro_phone_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_10.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_05.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_04.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_09.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_08.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_09.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_07.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 2,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_02.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_04.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_08.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_03.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1071,
+    "name": "Micro phone",
+    "variant": 6,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1071_Micro_phone/Micro_phone_06.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 168,
+    "name": "Cauldron",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/168_Cauldron/Cauldron_11.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_05.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_12.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1071,
+    "name": "Micro phone",
+    "variant": 8,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1071_Micro_phone/Micro_phone_08.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_07.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1071,
+    "name": "Micro phone",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1071_Micro_phone/Micro_phone_01.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 168,
+    "name": "Cauldron",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/168_Cauldron/Cauldron_01.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_02.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 290,
+    "name": "Planets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/290_Planets/Planets_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 290,
+    "name": "Planets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/290_Planets/Planets_08.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1071,
+    "name": "Micro phone",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1071_Micro_phone/Micro_phone_10.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 290,
+    "name": "Planets",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/290_Planets/Planets_02.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 562,
+    "name": "Robots",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 880,
+    "name": "Healthy People",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 738,
+    "name": "Package Food",
+    "need": 8,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 9,
+    "name": "Leather Jacket",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 168,
+    "name": "Cauldron",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/168_Cauldron/Cauldron_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 460,
+    "name": "Children",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 767,
+    "name": "Starfish",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 443,
+    "name": "Sand castles",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 417,
+    "name": "The 1980s",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 290,
+    "name": "Planets",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/290_Planets/Planets_01.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_01.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 78,
+    "name": "Fireplace",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_02.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 1071,
+    "name": "Micro phone",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1071_Micro_phone/Micro_phone_01.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_12.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_05.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 168,
+    "name": "Cauldron",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/168_Cauldron/Cauldron_15.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_08.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_03.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_02.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_05.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_07.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 4,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_04.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 168,
+    "name": "Cauldron",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/168_Cauldron/Cauldron_05.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_12.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_17.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 168,
+    "name": "Cauldron",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/168_Cauldron/Cauldron_12.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 168,
+    "name": "Cauldron",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/168_Cauldron/Cauldron_09.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 168,
+    "name": "Cauldron",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/168_Cauldron/Cauldron_13.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_03.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 168,
+    "name": "Cauldron",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/168_Cauldron/Cauldron_10.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 290,
+    "name": "Planets",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/290_Planets/Planets_09.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_02.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_04.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_03.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1071,
+    "name": "Micro phone",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1071_Micro_phone/Micro_phone_04.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 290,
+    "name": "Planets",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/290_Planets/Planets_13.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_03.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_11.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1477_Ancient_Theatres/Ancient_Theatres_08.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_13.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_09.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_05.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_07.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 168,
+    "name": "Cauldron",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/168_Cauldron/Cauldron_07.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_10.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_16.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_01.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 460,
+    "name": "Children",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/460_Children/Children_12.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_06.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 738,
+    "name": "Package Food",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/738_Package_Food/Package_Food_07.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 290,
+    "name": "Planets",
+    "variant": 10,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/290_Planets/Planets_10.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_09.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_01.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 290,
+    "name": "Planets",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/290_Planets/Planets_07.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_06.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_11.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_14.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 417,
+    "name": "The 1980s",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/417_The_1980s/The_1980s_04.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_15.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 644,
+    "name": "Hunters",
+    "need": 7
+   },
+   {
+    "category": 1477,
+    "name": "Ancient Theatres",
+    "need": 7
+   },
+   {
+    "category": 1100,
+    "name": "Cooking Methods",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

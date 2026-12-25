@@ -1,0 +1,1244 @@
+{
+ "order": 200,
+ "stage_id": 200,
+ "content_id": 340200,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 12,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_12.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 803,
+    "name": "Miners",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 13,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_07.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 319,
+    "name": "Athlete",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_10.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_09.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1212,
+    "name": "Book",
+    "need": 6,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_07.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_01.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_12.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_07.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_04.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_12.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 319,
+    "name": "Athlete",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/319_Athlete/Athlete_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 15,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_15.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 4,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 813,
+    "name": "Atlantean",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_06.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 813,
+    "name": "Atlantean",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_13.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/176_Block/Block_09.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_08.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 1,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 2,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/176_Block/Block_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/176_Block/Block_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 6,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_06.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/176_Block/Block_00.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_03.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 14,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_14.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 4,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_04.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_12.png"
+   }
+  ],
+  [
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 0,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_00.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 12,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_12.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_00.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 813,
+    "name": "Atlantean",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_07.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_11.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 813,
+    "name": "Atlantean",
+    "variant": 16,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_16.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_06.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_02.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_02.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_05.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_10.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_04.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_07.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_11.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/176_Block/Block_08.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 10,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_10.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 5,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_05.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 12,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_12.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/176_Block/Block_07.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_15.png"
+   }
+  ],
+  [
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 531,
+    "name": "Game Controller",
+    "need": 9,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 363,
+    "name": "Balloons",
+    "need": 9,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 813,
+    "name": "Atlantean",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 1097,
+    "name": "North Africa",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1427,
+    "name": "Koala",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 176,
+    "name": "Block",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/176_Block/Block_00.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 997,
+    "name": "Zombie Chef",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_00.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 444,
+    "name": "Garden Tools",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_00.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 759,
+    "name": "Florists",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_00.png"
+   }
+  ],
+  [
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 0,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_00.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 0,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_00.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_14.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 6,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_06.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 8,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_08.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_15.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_10.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 813,
+    "name": "Atlantean",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_11.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 11,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_11.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_04.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_01.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/176_Block/Block_13.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_06.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_08.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_02.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_05.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/176_Block/Block_10.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_09.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_13.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/176_Block/Block_01.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_05.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_01.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_03.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/176_Block/Block_14.png"
+   }
+  ],
+  [
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_05.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_02.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 3,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/176_Block/Block_03.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 813,
+    "name": "Atlantean",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_17.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_07.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 813,
+    "name": "Atlantean",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_01.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 813,
+    "name": "Atlantean",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_14.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_02.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_10.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 813,
+    "name": "Atlantean",
+    "variant": 12,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_12.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_00.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_14.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1097,
+    "name": "North Africa",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1097_North_Africa/North_Africa_11.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 997,
+    "name": "Zombie Chef",
+    "variant": 14,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/997_Zombie_Chef/Zombie_Chef_14.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_07.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 813,
+    "name": "Atlantean",
+    "variant": 10,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_10.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 813,
+    "name": "Atlantean",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/813_Atlantean/Atlantean_09.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 11,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_11.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 444,
+    "name": "Garden Tools",
+    "variant": 9,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/444_Garden_Tools/Garden_Tools_09.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 176,
+    "name": "Block",
+    "variant": 11,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/176_Block/Block_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 99,
+  "collectors": [
+   {
+    "category": 1212,
+    "name": "Book",
+    "need": 6
+   },
+   {
+    "category": 803,
+    "name": "Miners",
+    "need": 6
+   },
+   {
+    "category": 319,
+    "name": "Athlete",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 12,
+  "collector_balanced": true
+ }
+}

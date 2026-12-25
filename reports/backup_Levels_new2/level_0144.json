@@ -1,0 +1,1284 @@
+{
+ "order": 144,
+ "stage_id": 144,
+ "content_id": 340144,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_10.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 323,
+    "name": "Magical Creatures",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_01.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_13.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 991,
+    "name": "Chef",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1204,
+    "name": "Students",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_07.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_14.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1048,
+    "name": "House",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1048_House/House_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_08.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_06.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_09.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1048,
+    "name": "House",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1048_House/House_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1048,
+    "name": "House",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1048_House/House_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_11.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_02.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_10.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_01.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_11.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 609,
+    "name": "Calavera Face Paint",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/609_Calavera_Face_Paint/Calavera_Face_Paint_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_03.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_07.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_10.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 609,
+    "name": "Calavera Face Paint",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/609_Calavera_Face_Paint/Calavera_Face_Paint_15.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 609,
+    "name": "Calavera Face Paint",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/609_Calavera_Face_Paint/Calavera_Face_Paint_09.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_15.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_06.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_02.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_09.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1048,
+    "name": "House",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1048_House/House_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_09.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_08.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_04.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_06.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_02.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1048,
+    "name": "House",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1048_House/House_09.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1048,
+    "name": "House",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1048_House/House_10.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 609,
+    "name": "Calavera Face Paint",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/609_Calavera_Face_Paint/Calavera_Face_Paint_11.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_12.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_05.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_12.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_02.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_13.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_11.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 609,
+    "name": "Calavera Face Paint",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/609_Calavera_Face_Paint/Calavera_Face_Paint_07.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 609,
+    "name": "Calavera Face Paint",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/609_Calavera_Face_Paint/Calavera_Face_Paint_03.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 609,
+    "name": "Calavera Face Paint",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/609_Calavera_Face_Paint/Calavera_Face_Paint_08.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_01.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 195,
+    "name": "Babies",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 854,
+    "name": "Block Heads",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1048,
+    "name": "House",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1048_House/House_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 1087,
+    "name": "Yarn",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 84,
+    "name": "Wreaths",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_02.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 48,
+    "name": "Movies",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1138,
+    "name": "Rodents",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_02.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 609,
+    "name": "Calavera Face Paint",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/609_Calavera_Face_Paint/Calavera_Face_Paint_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 775,
+    "name": "Shipwreck",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 88,
+    "name": "Electronics",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1188,
+    "name": "Elves",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 1104,
+    "name": "Circulatory System",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_01.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_02.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_02.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_01.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_10.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_04.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_12.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_07.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_07.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 48,
+    "name": "Movies",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/48_Movies/Movies_11.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_03.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_11.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_02.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_13.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_08.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_10.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_08.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_04.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_02.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_04.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 195,
+    "name": "Babies",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/195_Babies/Babies_10.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1204,
+    "name": "Students",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1204_Students/Students_15.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_09.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 991,
+    "name": "Chef",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/991_Chef/Chef_14.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 323,
+    "name": "Magical Creatures",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/323_Magical_Creatures/Magical_Creatures_13.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_14.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_10.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1048,
+    "name": "House",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1048_House/House_01.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_14.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_11.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_05.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_02.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_13.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_02.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_12.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 88,
+    "name": "Electronics",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/88_Electronics/Electronics_06.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_11.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_01.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1188,
+    "name": "Elves",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1188_Elves/Elves_03.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_01.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 775,
+    "name": "Shipwreck",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/775_Shipwreck/Shipwreck_03.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_09.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 103,
+  "collectors": [
+   {
+    "category": 323,
+    "name": "Magical Creatures",
+    "need": 10
+   },
+   {
+    "category": 991,
+    "name": "Chef",
+    "need": 7
+   },
+   {
+    "category": 1204,
+    "name": "Students",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

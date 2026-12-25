@@ -1,0 +1,1204 @@
+{
+ "order": 67,
+ "stage_id": 67,
+ "content_id": 10214,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 879,
+    "name": "Sharp",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/879_Sharp/Sharp_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 879,
+    "name": "Sharp",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/879_Sharp/Sharp_09.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 111,
+    "name": "Animal Lover",
+    "need": 6,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 4,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 13,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_13.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 15,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_15.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "need": 6,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_00.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 5,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1438,
+    "name": "Babysitters",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1438_Babysitters/Babysitters_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 879,
+    "name": "Sharp",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/879_Sharp/Sharp_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 879,
+    "name": "Sharp",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/879_Sharp/Sharp_00.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 879,
+    "name": "Sharp",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/879_Sharp/Sharp_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 14,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_14.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 11,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_09.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 879,
+    "name": "Sharp",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/879_Sharp/Sharp_08.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 0,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_00.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 1,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 879,
+    "name": "Sharp",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/879_Sharp/Sharp_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_12.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 9,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_09.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_08.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_10.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_09.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 15,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_15.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 0,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 978,
+    "name": "Green Hat",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/978_Green_Hat/Green_Hat_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_01.png"
+   }
+  ],
+  [
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1092,
+    "name": "Archery",
+    "variant": 4,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1092_Archery/Archery_04.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_05.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1438,
+    "name": "Babysitters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1438_Babysitters/Babysitters_03.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_00.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_04.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1438,
+    "name": "Babysitters",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1438_Babysitters/Babysitters_01.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_08.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_13.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_13.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1092,
+    "name": "Archery",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1092_Archery/Archery_15.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_05.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_14.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1092,
+    "name": "Archery",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1092_Archery/Archery_14.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_11.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1092,
+    "name": "Archery",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1092_Archery/Archery_13.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_08.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_02.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_01.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_01.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 978,
+    "name": "Green Hat",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/978_Green_Hat/Green_Hat_09.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_05.png"
+   }
+  ],
+  [
+   {
+    "id": 45,
+    "type": "collector",
+    "category": 540,
+    "name": "Pirates",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_01.png"
+   },
+   {
+    "id": 46,
+    "type": "collector",
+    "category": 248,
+    "name": "Luxury Transport",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_00.png"
+   },
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 1438,
+    "name": "Babysitters",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1438_Babysitters/Babysitters_00.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 42,
+    "name": "Elder",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_01.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "need": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_00.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1092,
+    "name": "Archery",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1092_Archery/Archery_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 778,
+    "name": "Basket Ball",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_02.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 787,
+    "name": "Turbaned",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 364,
+    "name": "Flower",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 978,
+    "name": "Green Hat",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/978_Green_Hat/Green_Hat_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_00.png"
+   }
+  ],
+  [
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_03.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_06.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_05.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_01.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_12.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_15.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 12,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_12.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_04.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1092,
+    "name": "Archery",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1092_Archery/Archery_02.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_10.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_06.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_03.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_03.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_02.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 978,
+    "name": "Green Hat",
+    "variant": 10,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/978_Green_Hat/Green_Hat_10.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_05.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_10.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 978,
+    "name": "Green Hat",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/978_Green_Hat/Green_Hat_07.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 434,
+    "name": "Grandfathers With Babies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/434_Grandfathers_With_Babies/Grandfathers_With_Babies_03.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_06.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_09.png"
+   }
+  ],
+  [
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_11.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1438,
+    "name": "Babysitters",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1438_Babysitters/Babysitters_12.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_00.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_01.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_08.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1438,
+    "name": "Babysitters",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1438_Babysitters/Babysitters_00.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_02.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 540,
+    "name": "Pirates",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/540_Pirates/Pirates_03.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_13.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 14,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_14.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_04.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_14.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 248,
+    "name": "Luxury Transport",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/248_Luxury_Transport/Luxury_Transport_01.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_11.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 978,
+    "name": "Green Hat",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/978_Green_Hat/Green_Hat_04.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_07.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1092,
+    "name": "Archery",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1092_Archery/Archery_05.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 778,
+    "name": "Basket Ball",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/778_Basket_Ball/Basket_Ball_15.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1166,
+    "name": "Long Haired Women With Books",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1166_Long_Haired_Women_With_Books/Long_Haired_Women_With_Books_05.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 978,
+    "name": "Green Hat",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/978_Green_Hat/Green_Hat_12.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 95,
+  "collectors": [
+   {
+    "category": 111,
+    "name": "Animal Lover",
+    "need": 6
+   },
+   {
+    "category": 879,
+    "name": "Sharp",
+    "need": 6
+   },
+   {
+    "category": 1178,
+    "name": "Prayer Beads",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

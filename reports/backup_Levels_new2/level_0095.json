@@ -1,0 +1,1624 @@
+{
+ "order": 95,
+ "stage_id": 95,
+ "content_id": 40095,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 4,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 245,
+    "name": "People With Necklaces",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 11,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 15,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_15.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 749,
+    "name": "Sub marine",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_13.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_01.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 571,
+    "name": "Chair",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_15.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_11.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_08.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 5,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_05.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 8,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_08.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_05.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_12.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_12.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 7,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_07.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_07.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_15.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/293_Church/Church_14.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_04.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 1,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_01.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 1,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/293_Church/Church_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_11.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_01.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_14.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_12.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_16.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_09.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_08.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_01.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_12.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_11.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_02.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_05.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_12.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_07.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_03.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_16.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 571,
+    "name": "Chair",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/571_Chair/Chair_01.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_03.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_08.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_11.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_05.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_09.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 795,
+    "name": "Treen Grown",
+    "variant": 7,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/795_Treen_Grown/Treen_Grown_07.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_12.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 1,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_01.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_08.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 795,
+    "name": "Treen Grown",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/795_Treen_Grown/Treen_Grown_04.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 795,
+    "name": "Treen Grown",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/795_Treen_Grown/Treen_Grown_11.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_01.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_05.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_05.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_12.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_02.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_12.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_08.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_05.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_02.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_12.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_09.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 477,
+    "name": "Snails",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_02.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_03.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 925,
+    "name": "Maltese",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_01.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_01.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 795,
+    "name": "Treen Grown",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/795_Treen_Grown/Treen_Grown_03.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 96,
+    "name": "Masks",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_01.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 736,
+    "name": "Hip Hop",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_01.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 293,
+    "name": "Church",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_01.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 1216,
+    "name": "Underground",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_02.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 1047,
+    "name": "Vending Machines",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 235,
+    "name": "Astronauts",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_01.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 656,
+    "name": "Artisan",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_01.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 760,
+    "name": "Puffer fish",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_01.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 795,
+    "name": "Treen Grown",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/795_Treen_Grown/Treen_Grown_15.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_03.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_06.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_15.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_04.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_11.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 11,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_11.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 795,
+    "name": "Treen Grown",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/795_Treen_Grown/Treen_Grown_09.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 13,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_13.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_13.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 3,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_03.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 795,
+    "name": "Treen Grown",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/795_Treen_Grown/Treen_Grown_03.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_12.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_02.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_15.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_09.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_09.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_02.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_01.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_16.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_02.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_04.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_03.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_06.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_06.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_09.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_06.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 26,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_26.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 3,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_03.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 22,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_22.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_11.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_03.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_14.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_09.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 6,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_06.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_14.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 795,
+    "name": "Treen Grown",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/795_Treen_Grown/Treen_Grown_10.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_13.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_13.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_10.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_17.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 2,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_02.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 925,
+    "name": "Maltese",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/925_Maltese/Maltese_03.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_05.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_03.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 9,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_09.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_06.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_03.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 10,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_10.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_05.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_10.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 397,
+    "name": "Beach Volleyball Gear",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/397_Beach_Volleyball_Gear/Beach_Volleyball_Gear_17.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_06.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_03.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 96,
+    "name": "Masks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/96_Masks/Masks_03.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 235,
+    "name": "Astronauts",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/235_Astronauts/Astronauts_13.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_08.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_03.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_13.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 293,
+    "name": "Church",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/293_Church/Church_10.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_10.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 27,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_27.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 656,
+    "name": "Artisan",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/656_Artisan/Artisan_12.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 137,
+  "collectors": [
+   {
+    "category": 245,
+    "name": "People With Necklaces",
+    "need": 10
+   },
+   {
+    "category": 749,
+    "name": "Sub marine",
+    "need": 7
+   },
+   {
+    "category": 571,
+    "name": "Chair",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

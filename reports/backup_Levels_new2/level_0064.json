@@ -1,0 +1,1164 @@
+{
+ "order": 64,
+ "stage_id": 64,
+ "content_id": 10211,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 14,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 4,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 187,
+    "name": "Waiter",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 909,
+    "name": "Back packer",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/909_Back_packer/Back_packer_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 909,
+    "name": "Back packer",
+    "variant": 4,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/909_Back_packer/Back_packer_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 909,
+    "name": "Back packer",
+    "need": 6,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/909_Back_packer/Back_packer_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 11,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 767,
+    "name": "Starfish",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 909,
+    "name": "Back packer",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/909_Back_packer/Back_packer_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 909,
+    "name": "Back packer",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/909_Back_packer/Back_packer_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 767,
+    "name": "Starfish",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/767_Starfish/Starfish_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_04.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 909,
+    "name": "Back packer",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/909_Back_packer/Back_packer_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_03.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 6,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_06.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 909,
+    "name": "Back packer",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/909_Back_packer/Back_packer_05.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_12.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_07.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_13.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_04.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_07.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_14.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_05.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_10.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_07.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_06.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_14.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_10.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_02.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_10.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_12.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_12.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_06.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_02.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_15.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_09.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_03.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_11.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_01.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_15.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_11.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_02.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_13.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_08.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_01.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 12,
+    "name": "Insects",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_01.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 233,
+    "name": "Sun glasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_02.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 84,
+    "name": "Wreaths",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_02.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 712,
+    "name": "Totems",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 875,
+    "name": "Dart",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 255,
+    "name": "Military Uniforms",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 904,
+    "name": "Bad Smell",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 250,
+    "name": "Samurai",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 733,
+    "name": "Stationery",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_01.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_03.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_03.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_12.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_02.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_10.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_14.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_12.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 84,
+    "name": "Wreaths",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/84_Wreaths/Wreaths_02.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 6,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_06.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_01.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "variant": 1,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_01.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 11,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_11.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_10.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1373,
+    "name": "Phone Talkers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1373_Phone_Talkers/Phone_Talkers_03.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 733,
+    "name": "Stationery",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/733_Stationery/Stationery_12.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_02.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 3,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_03.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 441,
+    "name": "Bearded Wizards",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/441_Bearded_Wizards/Bearded_Wizards_01.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_10.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_02.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_11.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_02.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_06.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_11.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_01.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_02.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_09.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 6,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_06.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_15.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_09.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 255,
+    "name": "Military Uniforms",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/255_Military_Uniforms/Military_Uniforms_07.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 587,
+    "name": "Snack Hamsters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/587_Snack_Hamsters/Snack_Hamsters_05.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_12.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 250,
+    "name": "Samurai",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/250_Samurai/Samurai_04.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_04.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 91,
+  "collectors": [
+   {
+    "category": 187,
+    "name": "Waiter",
+    "need": 8
+   },
+   {
+    "category": 909,
+    "name": "Back packer",
+    "need": 6
+   },
+   {
+    "category": 767,
+    "name": "Starfish",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

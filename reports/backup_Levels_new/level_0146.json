@@ -1,0 +1,1994 @@
+{
+ "order": 146,
+ "stage_id": 146,
+ "content_id": 340146,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_00.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 498,
+    "name": "Monsters",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 7,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_07.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 6,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_12.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 829,
+    "name": "Floating",
+    "need": 11,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_10.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_13.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_04.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 903,
+    "name": "Cryptids",
+    "need": 9,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 661,
+    "name": "String Instrument",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/661_String_Instrument/String_Instrument_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_13.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_14.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 14,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_05.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 661,
+    "name": "String Instrument",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/661_String_Instrument/String_Instrument_02.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_00.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_04.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_15.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_14.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_15.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_11.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_00.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_03.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_06.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_06.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_09.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_05.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_02.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_09.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 703,
+    "name": "Wearable",
+    "variant": 17,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/703_Wearable/Wearable_17.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_13.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 149,
+    "name": "Hippie",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/149_Hippie/Hippie_03.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 703,
+    "name": "Wearable",
+    "variant": 10,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/703_Wearable/Wearable_10.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_00.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_01.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_11.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 703,
+    "name": "Wearable",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/703_Wearable/Wearable_11.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 703,
+    "name": "Wearable",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/703_Wearable/Wearable_14.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_07.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_00.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_04.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 149,
+    "name": "Hippie",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/149_Hippie/Hippie_01.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_14.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_11.png"
+   }
+  ],
+  [
+   {
+    "id": 52,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_11.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_15.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_11.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_12.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_09.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_14.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_09.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_13.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 661,
+    "name": "String Instrument",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/661_String_Instrument/String_Instrument_07.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_00.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 703,
+    "name": "Wearable",
+    "variant": 16,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/703_Wearable/Wearable_16.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_08.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 661,
+    "name": "String Instrument",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/661_String_Instrument/String_Instrument_03.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_07.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 14,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_14.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_13.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_09.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 661,
+    "name": "String Instrument",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/661_String_Instrument/String_Instrument_11.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_11.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_01.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_00.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_05.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_07.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_11.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_15.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 3,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_03.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_12.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_00.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_09.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_01.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_07.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_05.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_09.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_03.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_10.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_05.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 703,
+    "name": "Wearable",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/703_Wearable/Wearable_01.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_06.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 149,
+    "name": "Hippie",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/149_Hippie/Hippie_08.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_08.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 661,
+    "name": "String Instrument",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/661_String_Instrument/String_Instrument_00.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 1077,
+    "name": "Mammal",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_00.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 292,
+    "name": "Candles",
+    "need": 12,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_00.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 882,
+    "name": "Bandana",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_00.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 803,
+    "name": "Miners",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_00.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 166,
+    "name": "Potion",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_00.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 410,
+    "name": "Microphones",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_00.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 1050,
+    "name": "Black White",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_00.png"
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_00.png"
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 830,
+    "name": "Gas",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_00.png"
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 142,
+    "name": "Painting",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_00.png"
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 679,
+    "name": "Amusement Park",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_00.png"
+   },
+   {
+    "id": 115,
+    "type": "collector",
+    "category": 1124,
+    "name": "Energy Sources",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_00.png"
+   },
+   {
+    "id": 116,
+    "type": "collector",
+    "category": 703,
+    "name": "Wearable",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/703_Wearable/Wearable_01.png"
+   },
+   {
+    "id": 117,
+    "type": "collector",
+    "category": 149,
+    "name": "Hippie",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/149_Hippie/Hippie_01.png"
+   }
+  ],
+  [
+   {
+    "id": 154,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_13.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_02.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_05.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_15.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_03.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_00.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 661,
+    "name": "String Instrument",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/661_String_Instrument/String_Instrument_12.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_04.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_00.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 661,
+    "name": "String Instrument",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/661_String_Instrument/String_Instrument_06.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_15.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_03.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_13.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_09.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_01.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 0,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_00.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_01.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_03.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_10.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_10.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_12.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_03.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_00.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_09.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_05.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_02.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_01.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_04.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 166,
+    "name": "Potion",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/166_Potion/Potion_02.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_08.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_06.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_07.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 703,
+    "name": "Wearable",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/703_Wearable/Wearable_03.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_01.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_04.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 703,
+    "name": "Wearable",
+    "variant": 12,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/703_Wearable/Wearable_12.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_08.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_07.png"
+   }
+  ],
+  [
+   {
+    "id": 205,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_08.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 661,
+    "name": "String Instrument",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/661_String_Instrument/String_Instrument_01.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 10,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_10.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_09.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_01.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_11.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 803,
+    "name": "Miners",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/803_Miners/Miners_08.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_04.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_02.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_11.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 410,
+    "name": "Microphones",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/410_Microphones/Microphones_04.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_01.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_14.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 882,
+    "name": "Bandana",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/882_Bandana/Bandana_08.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_11.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_10.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_05.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_07.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_03.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 703,
+    "name": "Wearable",
+    "variant": 18,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/703_Wearable/Wearable_18.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_10.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_10.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 1171,
+    "name": "Green Vegetables",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1171_Green_Vegetables/Green_Vegetables_03.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 703,
+    "name": "Wearable",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/703_Wearable/Wearable_04.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 149,
+    "name": "Hippie",
+    "variant": 15,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/149_Hippie/Hippie_15.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_13.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 149,
+    "name": "Hippie",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/149_Hippie/Hippie_05.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_00.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_03.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_04.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 149,
+    "name": "Hippie",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/149_Hippie/Hippie_12.png"
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_06.png"
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_11.png"
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_14.png"
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 149,
+    "name": "Hippie",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/149_Hippie/Hippie_04.png"
+   },
+   {
+    "id": 240,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_05.png"
+   },
+   {
+    "id": 241,
+    "type": "card",
+    "category": 149,
+    "name": "Hippie",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/149_Hippie/Hippie_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 174,
+  "collectors": [
+   {
+    "category": 903,
+    "name": "Cryptids",
+    "need": 9
+   },
+   {
+    "category": 498,
+    "name": "Monsters",
+    "need": 5
+   },
+   {
+    "category": 829,
+    "name": "Floating",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

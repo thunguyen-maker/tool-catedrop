@@ -1,0 +1,1154 @@
+{
+ "order": 170,
+ "stage_id": 170,
+ "content_id": 340170,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 299,
+    "name": "Frying Pans",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/299_Frying_Pans/Frying_Pans_08.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "need": 7,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 8,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_08.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_06.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 484,
+    "name": "Speakers",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/484_Speakers/Speakers_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_00.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 4,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_04.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1458,
+    "name": "Rotary Phones",
+    "variant": 0,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1458_Rotary_Phones/Rotary_Phones_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 484,
+    "name": "Speakers",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/484_Speakers/Speakers_15.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 0,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 8,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 6,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_14.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_04.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 484,
+    "name": "Speakers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/484_Speakers/Speakers_00.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 299,
+    "name": "Frying Pans",
+    "variant": 2,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/299_Frying_Pans/Frying_Pans_02.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_04.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 299,
+    "name": "Frying Pans",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/299_Frying_Pans/Frying_Pans_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 484,
+    "name": "Speakers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/484_Speakers/Speakers_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 5,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_10.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 15,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_15.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 0,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_00.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_13.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_13.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_00.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_03.png"
+   }
+  ],
+  [
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_01.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_02.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 484,
+    "name": "Speakers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/484_Speakers/Speakers_07.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_13.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 484,
+    "name": "Speakers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/484_Speakers/Speakers_13.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 299,
+    "name": "Frying Pans",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/299_Frying_Pans/Frying_Pans_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1458,
+    "name": "Rotary Phones",
+    "variant": 14,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1458_Rotary_Phones/Rotary_Phones_14.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1458,
+    "name": "Rotary Phones",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1458_Rotary_Phones/Rotary_Phones_01.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_08.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_15.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_06.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_04.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 14,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_14.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_10.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 14,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_14.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_06.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_01.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_12.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_11.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_07.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_06.png"
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 299,
+    "name": "Frying Pans",
+    "need": 6,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/299_Frying_Pans/Frying_Pans_00.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 1458,
+    "name": "Rotary Phones",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1458_Rotary_Phones/Rotary_Phones_00.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1067,
+    "name": "Musician",
+    "need": 6,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_00.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 864,
+    "name": "Soft",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 346,
+    "name": "Hats",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 340,
+    "name": "Public Transit",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1264,
+    "name": "Pauldron",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 366,
+    "name": "Green Hair",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1062,
+    "name": "Launges",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_00.png"
+   }
+  ],
+  [
+   {
+    "id": 70,
+    "type": "card",
+    "category": 484,
+    "name": "Speakers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/484_Speakers/Speakers_14.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_00.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1353,
+    "name": "Dessert Shop",
+    "variant": 13,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1353_Dessert_Shop/Dessert_Shop_13.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 299,
+    "name": "Frying Pans",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/299_Frying_Pans/Frying_Pans_01.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1458,
+    "name": "Rotary Phones",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1458_Rotary_Phones/Rotary_Phones_04.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_14.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_02.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_10.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_00.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_11.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_00.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_09.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_08.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_11.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 4,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_04.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_10.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_15.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_08.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 10,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_10.png"
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "card",
+    "category": 484,
+    "name": "Speakers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/484_Speakers/Speakers_04.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 484,
+    "name": "Speakers",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/484_Speakers/Speakers_02.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_01.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 10,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_10.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 299,
+    "name": "Frying Pans",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/299_Frying_Pans/Frying_Pans_00.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1458,
+    "name": "Rotary Phones",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1458_Rotary_Phones/Rotary_Phones_10.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1458,
+    "name": "Rotary Phones",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1458_Rotary_Phones/Rotary_Phones_03.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_12.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_14.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 10,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_10.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 484,
+    "name": "Speakers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/484_Speakers/Speakers_08.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 340,
+    "name": "Public Transit",
+    "variant": 14,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/340_Public_Transit/Public_Transit_14.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_01.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_03.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_04.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 0,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_00.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 5,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_05.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1462,
+    "name": "Shoes With Stones",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1462_Shoes_With_Stones/Shoes_With_Stones_00.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 9,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_09.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 366,
+    "name": "Green Hair",
+    "variant": 1,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/366_Green_Hair/Green_Hair_01.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 90,
+  "collectors": [
+   {
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "need": 6
+   },
+   {
+    "category": 484,
+    "name": "Speakers",
+    "need": 9
+   },
+   {
+    "category": 1353,
+    "name": "Dessert Shop",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 13,
+  "collector_balanced": true
+ }
+}

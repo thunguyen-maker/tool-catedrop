@@ -1,0 +1,1144 @@
+{
+ "order": 165,
+ "stage_id": 165,
+ "content_id": 165,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 161,
+    "name": "Candy",
+    "variant": 1,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/161_Candy/Candy_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 161,
+    "name": "Candy",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/161_Candy/Candy_05.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 358,
+    "name": "Green Vegetables",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_09.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 11,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_06.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 931,
+    "name": "War Animals",
+    "need": 9,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_14.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_13.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 761,
+    "name": "Butcher",
+    "need": 6,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_03.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_08.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_08.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 161,
+    "name": "Candy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/161_Candy/Candy_02.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 198,
+    "name": "Listening to music",
+    "variant": 12,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/198_Listening_to_music/Listening_to_music_12.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 161,
+    "name": "Candy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/161_Candy/Candy_09.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_13.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 14,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_14.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 5,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_05.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_12.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 15,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_15.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 10,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_10.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 10,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_10.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_03.png"
+   }
+  ],
+  [
+   {
+    "id": 23,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_05.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 198,
+    "name": "Listening to music",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/198_Listening_to_music/Listening_to_music_14.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_07.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_14.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 198,
+    "name": "Listening to music",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/198_Listening_to_music/Listening_to_music_01.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_03.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_09.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_05.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 161,
+    "name": "Candy",
+    "variant": 13,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/161_Candy/Candy_13.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 1,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_01.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 198,
+    "name": "Listening to music",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/198_Listening_to_music/Listening_to_music_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 10,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_10.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_12.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_12.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_06.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 14,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_14.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 15,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_15.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_11.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_14.png"
+   }
+  ],
+  [
+   {
+    "id": 45,
+    "type": "collector",
+    "category": 198,
+    "name": "Listening to music",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/198_Listening_to_music/Listening_to_music_01.png"
+   },
+   {
+    "id": 46,
+    "type": "collector",
+    "category": 161,
+    "name": "Candy",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/161_Candy/Candy_01.png"
+   },
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 292,
+    "name": "Candles",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_01.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_01.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 643,
+    "name": "Billiards",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_01.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 118,
+    "name": "Helmet",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_01.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 426,
+    "name": "Office Items",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 764,
+    "name": "Seashells",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 113,
+    "name": "Cowboy",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 144,
+    "name": "Bride",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_02.png"
+   }
+  ],
+  [
+   {
+    "id": 67,
+    "type": "card",
+    "category": 198,
+    "name": "Listening to music",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/198_Listening_to_music/Listening_to_music_08.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_07.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 931,
+    "name": "War Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/931_War_Animals/War_Animals_05.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_07.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 198,
+    "name": "Listening to music",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/198_Listening_to_music/Listening_to_music_03.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 13,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_13.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_05.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_02.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_07.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 13,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_13.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 6,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_06.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_09.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "variant": 7,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_07.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_14.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_08.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_03.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_07.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_13.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_07.png"
+   }
+  ],
+  [
+   {
+    "id": 89,
+    "type": "card",
+    "category": 161,
+    "name": "Candy",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/161_Candy/Candy_04.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_03.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_04.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_06.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_08.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_14.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_12.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 358,
+    "name": "Green Vegetables",
+    "variant": 2,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/358_Green_Vegetables/Green_Vegetables_02.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1442,
+    "name": "Balloon Artists",
+    "variant": 4,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1442_Balloon_Artists/Balloon_Artists_04.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_02.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_11.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_04.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_10.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_05.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 643,
+    "name": "Billiards",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/643_Billiards/Billiards_02.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_12.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_02.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 426,
+    "name": "Office Items",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/426_Office_Items/Office_Items_11.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 764,
+    "name": "Seashells",
+    "variant": 1,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/764_Seashells/Seashells_01.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 89,
+  "collectors": [
+   {
+    "category": 761,
+    "name": "Butcher",
+    "need": 6
+   },
+   {
+    "category": 358,
+    "name": "Green Vegetables",
+    "need": 9
+   },
+   {
+    "category": 931,
+    "name": "War Animals",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

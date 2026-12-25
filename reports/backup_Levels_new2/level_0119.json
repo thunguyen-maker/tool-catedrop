@@ -1,0 +1,2053 @@
+{
+ "order": 119,
+ "stage_id": 119,
+ "content_id": 340119,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_08.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_14.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 135,
+    "name": "Planets",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_01.png",
+    "extra": 1
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_07.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_02.png",
+    "extra": 1
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_03.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_12.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 799,
+    "name": "Play ground",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_01.png",
+    "extra": 3
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_01.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_14.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_15.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_01.png",
+    "extra": 3
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_02.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_15.png",
+    "extra": 1
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_14.png",
+    "extra": 1
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_06.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_12.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_04.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_13.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_08.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_04.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_02.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 16,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_16.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_06.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_07.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_08.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_07.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_03.png",
+    "extra": 3
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_04.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_11.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_07.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_04.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_08.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_05.png",
+    "extra": 3
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_08.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_01.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_06.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_04.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_02.png",
+    "extra": 2
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_07.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_10.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_04.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_01.png",
+    "extra": 1
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_03.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_11.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_03.png",
+    "extra": 2
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_08.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_07.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_04.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_07.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_14.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_01.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_07.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_05.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_08.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 46,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_01.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_10.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_11.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_02.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_01.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_11.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_08.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_01.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_05.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_03.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_11.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_06.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_08.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_12.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_15.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_10.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_03.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_05.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_04.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_11.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_12.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_02.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_11.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_02.png",
+    "extra": 0
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_08.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_01.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_01.png",
+    "extra": 2
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_01.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_02.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_15.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_10.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_06.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_15.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_12.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_14.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_08.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_11.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_01.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_09.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_08.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 677,
+    "name": "Fast Animals",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_01.png",
+    "extra": 0
+   },
+   {
+    "id": 92,
+    "type": "collector",
+    "category": 1022,
+    "name": "Tasters",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_01.png",
+    "extra": 0
+   },
+   {
+    "id": 93,
+    "type": "collector",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_01.png",
+    "extra": 0
+   },
+   {
+    "id": 94,
+    "type": "collector",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 95,
+    "type": "collector",
+    "category": 697,
+    "name": "Beekeeper",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_01.png",
+    "extra": 0
+   },
+   {
+    "id": 96,
+    "type": "collector",
+    "category": 465,
+    "name": "Nail Polish",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_01.png",
+    "extra": 2
+   },
+   {
+    "id": 97,
+    "type": "collector",
+    "category": 352,
+    "name": "Birthday Party",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_01.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "collector",
+    "category": 351,
+    "name": "Aquarium",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_01.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "collector",
+    "category": 4,
+    "name": "Jacket",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_01.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "collector",
+    "category": 848,
+    "name": "Dwarf",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_01.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "collector",
+    "category": 543,
+    "name": "Journalist",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_01.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "collector",
+    "category": 332,
+    "name": "Bald",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_01.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 402,
+    "name": "Picnic Items",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 136,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_02.png",
+    "extra": 0
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_06.png",
+    "extra": 0
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_05.png",
+    "extra": 0
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_09.png",
+    "extra": 0
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_11.png",
+    "extra": 0
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_10.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_12.png",
+    "extra": 0
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_12.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_14.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_15.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_01.png",
+    "extra": 0
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_05.png",
+    "extra": 0
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_02.png",
+    "extra": 0
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_03.png",
+    "extra": 0
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_15.png",
+    "extra": 0
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_08.png",
+    "extra": 0
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_07.png",
+    "extra": 0
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_09.png",
+    "extra": 0
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_05.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_12.png",
+    "extra": 0
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_04.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_06.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_02.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_13.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_12.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_14.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_02.png",
+    "extra": 1
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_09.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_01.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_09.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 799,
+    "name": "Play ground",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/799_Play_ground/Play_ground_05.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_14.png",
+    "extra": 2
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_05.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_05.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_09.png",
+    "extra": 3
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_02.png",
+    "extra": 1
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_12.png",
+    "extra": 0
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_07.png",
+    "extra": 0
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 16,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_16.png",
+    "extra": 0
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 16,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_16.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 181,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_12.png",
+    "extra": 0
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_04.png",
+    "extra": 0
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_03.png",
+    "extra": 0
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_05.png",
+    "extra": 0
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 677,
+    "name": "Fast Animals",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/677_Fast_Animals/Fast_Animals_06.png",
+    "extra": 0
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_13.png",
+    "extra": 0
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 1022,
+    "name": "Tasters",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1022_Tasters/Tasters_10.png",
+    "extra": 0
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_13.png",
+    "extra": 0
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_09.png",
+    "extra": 0
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 268,
+    "name": "Children In Pink Clothes",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/268_Children_In_Pink_Clothes/Children_In_Pink_Clothes_10.png",
+    "extra": 0
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_06.png",
+    "extra": 0
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_07.png",
+    "extra": 0
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_02.png",
+    "extra": 0
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_10.png",
+    "extra": 0
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_10.png",
+    "extra": 0
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_04.png",
+    "extra": 0
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_13.png",
+    "extra": 0
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 697,
+    "name": "Beekeeper",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/697_Beekeeper/Beekeeper_14.png",
+    "extra": 0
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_09.png",
+    "extra": 0
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_04.png",
+    "extra": 0
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_06.png",
+    "extra": 0
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_07.png",
+    "extra": 0
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_06.png",
+    "extra": 0
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 352,
+    "name": "Birthday Party",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/352_Birthday_Party/Birthday_Party_05.png",
+    "extra": 0
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_04.png",
+    "extra": 2
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_03.png",
+    "extra": 0
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 465,
+    "name": "Nail Polish",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/465_Nail_Polish/Nail_Polish_14.png",
+    "extra": 0
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_08.png",
+    "extra": 0
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_06.png",
+    "extra": 3
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 351,
+    "name": "Aquarium",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/351_Aquarium/Aquarium_10.png",
+    "extra": 0
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 14,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_14.png",
+    "extra": 3
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_10.png",
+    "extra": 0
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_02.png",
+    "extra": 0
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_11.png",
+    "extra": 0
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_06.png",
+    "extra": 0
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_12.png",
+    "extra": 0
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_07.png",
+    "extra": 0
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_13.png",
+    "extra": 0
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_04.png",
+    "extra": 0
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_03.png",
+    "extra": 0
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_06.png",
+    "extra": 0
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_13.png",
+    "extra": 0
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_03.png",
+    "extra": 0
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 332,
+    "name": "Bald",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/332_Bald/Bald_10.png",
+    "extra": 0
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_10.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 180,
+  "collectors": [
+   {
+    "category": 1178,
+    "name": "Prayer Beads",
+    "need": 10
+   },
+   {
+    "category": 135,
+    "name": "Planets",
+    "need": 12
+   },
+   {
+    "category": 799,
+    "name": "Play ground",
+    "need": 12
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1684 @@
+{
+ "order": 113,
+ "stage_id": 113,
+ "content_id": 113,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 16,
+    "name": "Dairy",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/16_Dairy/Dairy_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 16,
+    "name": "Dairy",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/16_Dairy/Dairy_13.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 672,
+    "name": "Blindfolded",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 16,
+    "name": "Dairy",
+    "variant": 6,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/16_Dairy/Dairy_06.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 605,
+    "name": "Spices",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 16,
+    "name": "Dairy",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/16_Dairy/Dairy_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 7,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_07.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 16,
+    "name": "Dairy",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/16_Dairy/Dairy_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_03.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 16,
+    "name": "Dairy",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/16_Dairy/Dairy_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 16,
+    "name": "Dairy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/16_Dairy/Dairy_10.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_09.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_13.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_06.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_10.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_07.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_13.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 15,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_15.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_09.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_08.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_11.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_09.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 259,
+    "name": "Green Hair Clips",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/259_Green_Hair_Clips/Green_Hair_Clips_03.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_01.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_03.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_10.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_17.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_07.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_13.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_12.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_15.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 259,
+    "name": "Green Hair Clips",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/259_Green_Hair_Clips/Green_Hair_Clips_09.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 259,
+    "name": "Green Hair Clips",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/259_Green_Hair_Clips/Green_Hair_Clips_08.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_00.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_15.png"
+   }
+  ],
+  [
+   {
+    "id": 40,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_05.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_11.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_10.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_04.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_03.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 16,
+    "name": "Dairy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/16_Dairy/Dairy_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_00.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_14.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_08.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_01.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_01.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 12,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/957_Office/Office_12.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 16,
+    "name": "Dairy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/16_Dairy/Dairy_02.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_00.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_03.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_11.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_12.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 10,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_10.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_10.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_04.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_04.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_03.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 259,
+    "name": "Green Hair Clips",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/259_Green_Hair_Clips/Green_Hair_Clips_01.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_03.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 259,
+    "name": "Green Hair Clips",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/259_Green_Hair_Clips/Green_Hair_Clips_04.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_08.png"
+   }
+  ],
+  [
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 825,
+    "name": "Guards",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 182,
+    "name": "Shield",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 957,
+    "name": "Office",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 105,
+    "name": "Balloons",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 348,
+    "name": "Skating Gear",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_01.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 1002,
+    "name": "Laptop",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 806,
+    "name": "Bitter Foods",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_01.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 175,
+    "name": "Princess",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_00.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 912,
+    "name": "Anatomical",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_00.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 1114,
+    "name": "Shellfish",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_00.png"
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 259,
+    "name": "Green Hair Clips",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/259_Green_Hair_Clips/Green_Hair_Clips_00.png"
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 748,
+    "name": "Prisoner",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_01.png"
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 699,
+    "name": "Graffiti",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_00.png"
+   },
+   {
+    "id": 92,
+    "type": "collector",
+    "category": 183,
+    "name": "Ship",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_00.png"
+   }
+  ],
+  [
+   {
+    "id": 118,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_13.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_11.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_12.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_04.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_05.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_10.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 16,
+    "name": "Dairy",
+    "variant": 11,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/16_Dairy/Dairy_11.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_02.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_03.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_07.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_07.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_14.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_15.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_10.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_13.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_06.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_09.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_07.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_17.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_06.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 0,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_00.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_03.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 6,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_06.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_07.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_00.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_00.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_06.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 12,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_12.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 259,
+    "name": "Green Hair Clips",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/259_Green_Hair_Clips/Green_Hair_Clips_06.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_03.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_11.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_04.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_00.png"
+   }
+  ],
+  [
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_00.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_05.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 605,
+    "name": "Spices",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/605_Spices/Spices_13.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_01.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_14.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_08.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_06.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_08.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 806,
+    "name": "Bitter Foods",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/806_Bitter_Foods/Bitter_Foods_14.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_09.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_06.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 8,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_08.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 8,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_08.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_03.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_09.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_09.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_14.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_14.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_02.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 348,
+    "name": "Skating Gear",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/348_Skating_Gear/Skating_Gear_13.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 175,
+    "name": "Princess",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/175_Princess/Princess_02.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 259,
+    "name": "Green Hair Clips",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/259_Green_Hair_Clips/Green_Hair_Clips_13.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_05.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_12.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_05.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_02.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_13.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_01.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 1114,
+    "name": "Shellfish",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1114_Shellfish/Shellfish_07.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_05.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_10.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_13.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_04.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_06.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 748,
+    "name": "Prisoner",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/748_Prisoner/Prisoner_04.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 605,
+    "name": "Spices",
+    "need": 8
+   },
+   {
+    "category": 16,
+    "name": "Dairy",
+    "need": 9
+   },
+   {
+    "category": 672,
+    "name": "Blindfolded",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

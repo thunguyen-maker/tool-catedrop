@@ -1,0 +1,1864 @@
+{
+ "order": 34,
+ "stage_id": 34,
+ "content_id": 10181,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 15,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_15.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 82,
+    "name": "Snowman",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_05.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_05.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 187,
+    "name": "Waiter",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 6,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 15,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_15.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_03.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_14.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_05.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 5,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_12.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_15.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 865,
+    "name": "DeepSea Objects",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/865_DeepSea_Objects/DeepSea_Objects_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_15.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_12.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_06.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_10.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_11.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 930,
+    "name": "Skydiver",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/930_Skydiver/Skydiver_08.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 865,
+    "name": "DeepSea Objects",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/865_DeepSea_Objects/DeepSea_Objects_15.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 930,
+    "name": "Skydiver",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/930_Skydiver/Skydiver_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_05.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 930,
+    "name": "Skydiver",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/930_Skydiver/Skydiver_05.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_05.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_01.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_10.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_05.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_08.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 7,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_07.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 930,
+    "name": "Skydiver",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/930_Skydiver/Skydiver_09.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_12.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_01.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 26,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_26.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_15.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_04.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_08.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_04.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_02.png"
+   }
+  ],
+  [
+   {
+    "id": 52,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_12.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_09.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_09.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_12.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_13.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_03.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_06.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_07.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_02.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_14.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_02.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_06.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_13.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_05.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_07.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_12.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 865,
+    "name": "DeepSea Objects",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/865_DeepSea_Objects/DeepSea_Objects_03.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_07.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_01.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_10.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_11.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_03.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_13.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_12.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_02.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 865,
+    "name": "DeepSea Objects",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/865_DeepSea_Objects/DeepSea_Objects_05.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 930,
+    "name": "Skydiver",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/930_Skydiver/Skydiver_13.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 12,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_12.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_05.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_02.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_06.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_14.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_04.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_07.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_10.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 716,
+    "name": "Foal",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_01.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 111,
+    "name": "Animal Lover",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_01.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 823,
+    "name": "Cyborg",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_01.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 607,
+    "name": "Bell Peppers",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_01.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 865,
+    "name": "DeepSea Objects",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/865_DeepSea_Objects/DeepSea_Objects_01.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 550,
+    "name": "Crowned",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_02.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 43,
+    "name": "Origami",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_01.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 61,
+    "name": "Pink Hair",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_02.png"
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 930,
+    "name": "Skydiver",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/930_Skydiver/Skydiver_01.png"
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 302,
+    "name": "Belts",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_01.png"
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 137,
+    "name": "Student",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_01.png"
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_01.png"
+   },
+   {
+    "id": 115,
+    "type": "collector",
+    "category": 837,
+    "name": "Journalism Tools",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_02.png"
+   },
+   {
+    "id": 116,
+    "type": "collector",
+    "category": 99,
+    "name": "Bathroom",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_01.png"
+   },
+   {
+    "id": 117,
+    "type": "collector",
+    "category": 1218,
+    "name": "Popcorn",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_01.png"
+   }
+  ],
+  [
+   {
+    "id": 154,
+    "type": "card",
+    "category": 187,
+    "name": "Waiter",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/187_Waiter/Waiter_04.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_13.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_03.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_10.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_02.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_10.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_07.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 82,
+    "name": "Snowman",
+    "variant": 4,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/82_Snowman/Snowman_04.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_07.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_07.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 716,
+    "name": "Foal",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/716_Foal/Foal_04.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_04.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 865,
+    "name": "DeepSea Objects",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/865_DeepSea_Objects/DeepSea_Objects_08.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_09.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_02.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_03.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_06.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_13.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_02.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 930,
+    "name": "Skydiver",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/930_Skydiver/Skydiver_07.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_14.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_10.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_12.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 30,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_30.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_11.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_07.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_03.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_07.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_06.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_06.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_10.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 20,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_20.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_04.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_03.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_02.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_07.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_01.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_11.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_09.png"
+   }
+  ],
+  [
+   {
+    "id": 205,
+    "type": "card",
+    "category": 865,
+    "name": "DeepSea Objects",
+    "variant": 10,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/865_DeepSea_Objects/DeepSea_Objects_10.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_04.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_11.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_08.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_09.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_06.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 865,
+    "name": "DeepSea Objects",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/865_DeepSea_Objects/DeepSea_Objects_07.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 111,
+    "name": "Animal Lover",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/111_Animal_Lover/Animal_Lover_11.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_09.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_02.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_07.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 865,
+    "name": "DeepSea Objects",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/865_DeepSea_Objects/DeepSea_Objects_09.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_02.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_10.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_02.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_07.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 865,
+    "name": "DeepSea Objects",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/865_DeepSea_Objects/DeepSea_Objects_04.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_09.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 865,
+    "name": "DeepSea Objects",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/865_DeepSea_Objects/DeepSea_Objects_02.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_09.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_14.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 61,
+    "name": "Pink Hair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/61_Pink_Hair/Pink_Hair_07.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 302,
+    "name": "Belts",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/302_Belts/Belts_01.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_12.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_03.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 137,
+    "name": "Student",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/137_Student/Student_04.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_09.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_15.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_13.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_05.png"
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_10.png"
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 24,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_24.png"
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_14.png"
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_04.png"
+   },
+   {
+    "id": 240,
+    "type": "card",
+    "category": 837,
+    "name": "Journalism Tools",
+    "variant": 18,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/837_Journalism_Tools/Journalism_Tools_18.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 161,
+  "collectors": [
+   {
+    "category": 1151,
+    "name": "Masked Thieves",
+    "need": 10
+   },
+   {
+    "category": 82,
+    "name": "Snowman",
+    "need": 8
+   },
+   {
+    "category": 187,
+    "name": "Waiter",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

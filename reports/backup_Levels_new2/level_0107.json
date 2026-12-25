@@ -1,0 +1,1164 @@
+{
+ "order": 107,
+ "stage_id": 107,
+ "content_id": 40107,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_08.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1531,
+    "name": "Cat Brides",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1531_Cat_Brides/Cat_Brides_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1531,
+    "name": "Cat Brides",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1531_Cat_Brides/Cat_Brides_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1531,
+    "name": "Cat Brides",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1531_Cat_Brides/Cat_Brides_06.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1531,
+    "name": "Cat Brides",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1531_Cat_Brides/Cat_Brides_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_07.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 503,
+    "name": "Straw berry",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 13,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_13.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1531,
+    "name": "Cat Brides",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1531_Cat_Brides/Cat_Brides_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 3,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_10.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 545,
+    "name": "Bags",
+    "need": 6,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 11,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_01.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_03.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_14.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_07.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_15.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_04.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 2,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_02.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_08.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_01.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_15.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 14,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_03.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 9,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_09.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 14,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_14.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 2,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_02.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_17.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_01.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_07.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 9,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_09.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_02.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_04.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 14,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_14.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_08.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_09.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_10.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_02.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 741,
+    "name": "Magic Tools",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_01.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 32,
+    "name": "Cardigan",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_01.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 569,
+    "name": "Galactic Planets",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1383,
+    "name": "Phone Types",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_02.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 1506,
+    "name": "Flower Houses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_02.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 967,
+    "name": "Stadium",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 934,
+    "name": "Manuscript",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1030,
+    "name": "Diva",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_02.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_04.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 3,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_03.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_09.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_10.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_03.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_12.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_06.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_09.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_13.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_06.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_05.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_10.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1506,
+    "name": "Flower Houses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1506_Flower_Houses/Flower_Houses_13.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_12.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_13.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_06.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_12.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_13.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_10.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_09.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_07.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 5,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_05.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_03.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_05.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_05.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_10.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_06.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_12.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_11.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 741,
+    "name": "Magic Tools",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/741_Magic_Tools/Magic_Tools_06.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_11.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_02.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 7,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_07.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_06.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_02.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_02.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1383,
+    "name": "Phone Types",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1383_Phone_Types/Phone_Types_06.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_01.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 934,
+    "name": "Manuscript",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/934_Manuscript/Manuscript_11.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1030,
+    "name": "Diva",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1030_Diva/Diva_06.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1179,
+    "name": "Elves With Braided Hair",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1179_Elves_With_Braided_Hair/Elves_With_Braided_Hair_13.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_09.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 91,
+  "collectors": [
+   {
+    "category": 503,
+    "name": "Straw berry",
+    "need": 8
+   },
+   {
+    "category": 545,
+    "name": "Bags",
+    "need": 6
+   },
+   {
+    "category": 1531,
+    "name": "Cat Brides",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

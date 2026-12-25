@@ -1,0 +1,1724 @@
+{
+ "order": 40,
+ "stage_id": 40,
+ "content_id": 10187,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_08.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 376,
+    "name": "Musicians",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_12.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_15.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 328,
+    "name": "Detective Tools",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 7,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_07.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 674,
+    "name": "Bikers",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_13.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 17,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_17.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 10,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_09.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_15.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_12.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_11.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 6,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_06.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_13.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_01.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_06.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_02.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_10.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_14.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_06.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_07.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1133,
+    "name": "Helmets",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_11.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1133,
+    "name": "Helmets",
+    "variant": 2,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_10.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_06.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_05.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1133,
+    "name": "Helmets",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_03.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_10.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_05.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_13.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_10.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_07.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 7,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_13.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_04.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_05.png"
+   }
+  ],
+  [
+   {
+    "id": 39,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_00.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_00.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_02.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_07.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_11.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_04.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_13.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_08.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_06.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_14.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_00.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_13.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_14.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_00.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_09.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_07.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_11.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_15.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_15.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_12.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 0,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_00.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_00.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 7,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_07.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_01.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_00.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1133,
+    "name": "Helmets",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_10.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1133,
+    "name": "Helmets",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_07.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_06.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1133,
+    "name": "Helmets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_15.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_08.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_08.png"
+   }
+  ],
+  [
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 382,
+    "name": "Vampire",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 190,
+    "name": "Blue hair",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 597,
+    "name": "Planets",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 1165,
+    "name": "House Move",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 784,
+    "name": "Formal Wear",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1211,
+    "name": "Smartphone",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_03.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 139,
+    "name": "Seafood",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 233,
+    "name": "Sun glasses",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 641,
+    "name": "Record Keepers",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_00.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 313,
+    "name": "Dogs",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_00.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 37,
+    "name": "Winter Clothes",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_00.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 1133,
+    "name": "Helmets",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_00.png"
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 829,
+    "name": "Floating",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_00.png"
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_00.png"
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 874,
+    "name": "Spicy",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_00.png"
+   }
+  ],
+  [
+   {
+    "id": 115,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_14.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_02.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_03.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_03.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_04.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_00.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_10.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_01.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_05.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_15.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_15.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 7,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_07.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_09.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_02.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_10.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_02.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_13.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_09.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_13.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_14.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_11.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_00.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_04.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_11.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 11,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_11.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_06.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_09.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_09.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_00.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 1133,
+    "name": "Helmets",
+    "variant": 6,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_06.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_11.png"
+   }
+  ],
+  [
+   {
+    "id": 153,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_09.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 382,
+    "name": "Vampire",
+    "variant": 12,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/382_Vampire/Vampire_12.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_08.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_10.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 784,
+    "name": "Formal Wear",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/784_Formal_Wear/Formal_Wear_03.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_01.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_05.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1133,
+    "name": "Helmets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_12.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_00.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_11.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_04.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 641,
+    "name": "Record Keepers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/641_Record_Keepers/Record_Keepers_01.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_01.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_09.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_12.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1133,
+    "name": "Helmets",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_00.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 233,
+    "name": "Sun glasses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/233_Sun_glasses/Sun_glasses_07.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_03.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_04.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_11.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_01.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 1133,
+    "name": "Helmets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_14.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_06.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_13.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 1133,
+    "name": "Helmets",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1133_Helmets/Helmets_05.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 37,
+    "name": "Winter Clothes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/37_Winter_Clothes/Winter_Clothes_12.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_03.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_00.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_00.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_12.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_04.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_09.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 6,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_06.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 345,
+    "name": "Cats Eating Ice Cream",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/345_Cats_Eating_Ice_Cream/Cats_Eating_Ice_Cream_03.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 829,
+    "name": "Floating",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/829_Floating/Floating_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 147,
+  "collectors": [
+   {
+    "category": 376,
+    "name": "Musicians",
+    "need": 8
+   },
+   {
+    "category": 328,
+    "name": "Detective Tools",
+    "need": 8
+   },
+   {
+    "category": 674,
+    "name": "Bikers",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

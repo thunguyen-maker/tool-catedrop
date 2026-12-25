@@ -1,0 +1,1623 @@
+{
+ "order": 141,
+ "stage_id": 141,
+ "content_id": 141,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_06.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_12.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 56,
+    "name": "Chemical Lab",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_08.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_02.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_10.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 287,
+    "name": "Teapots",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_12.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_07.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_05.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 892,
+    "name": "Red Hat",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_02.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 11,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_11.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_09.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_09.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_13.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_13.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_09.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_03.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_03.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_12.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_05.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_07.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_01.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_15.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_07.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_15.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_09.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_14.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_02.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_10.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_03.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_08.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_02.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_08.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_01.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_08.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_08.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_15.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_15.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_05.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_02.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_05.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_13.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_05.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_02.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_08.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_07.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_13.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_04.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_01.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_04.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_03.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_10.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_09.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_14.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_07.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_03.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_02.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_04.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_06.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_02.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_05.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_09.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_10.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_05.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_13.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_04.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_07.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_15.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_03.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_02.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_09.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_10.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_13.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 944,
+    "name": "Recipe Creator",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_01.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 672,
+    "name": "Blindfolded",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_01.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 980,
+    "name": "Food Badges",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_02.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 22,
+    "name": "Braided Hair",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_01.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 28,
+    "name": "Toys",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_01.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 1047,
+    "name": "Vending Machines",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_01.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 985,
+    "name": "Couple",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_01.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 845,
+    "name": "Drinker",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_01.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_02.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 758,
+    "name": "Eels",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_03.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 810,
+    "name": "Fighter",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 864,
+    "name": "Soft",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_01.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 1251,
+    "name": "Gauntleted",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_03.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_11.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_15.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_13.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_08.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_10.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_15.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_06.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_14.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_05.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_12.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_01.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_09.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_04.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_03.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_12.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_10.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_01.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_08.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_10.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_09.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_12.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_15.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_07.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_09.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_07.png",
+    "extra": 0
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_07.png",
+    "extra": 0
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_02.png",
+    "extra": 0
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_10.png",
+    "extra": 0
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_07.png",
+    "extra": 0
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_13.png",
+    "extra": 0
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_14.png",
+    "extra": 0
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_10.png",
+    "extra": 0
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_14.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_10.png",
+    "extra": 0
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_14.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_04.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_01.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 672,
+    "name": "Blindfolded",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/672_Blindfolded/Blindfolded_11.png",
+    "extra": 0
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_05.png",
+    "extra": 0
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 944,
+    "name": "Recipe Creator",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/944_Recipe_Creator/Recipe_Creator_04.png",
+    "extra": 0
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 980,
+    "name": "Food Badges",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/980_Food_Badges/Food_Badges_11.png",
+    "extra": 0
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_13.png",
+    "extra": 0
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_04.png",
+    "extra": 0
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_10.png",
+    "extra": 0
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_03.png",
+    "extra": 0
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_01.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_04.png",
+    "extra": 0
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_11.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_05.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_07.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_14.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_04.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1047,
+    "name": "Vending Machines",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1047_Vending_Machines/Vending_Machines_06.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 810,
+    "name": "Fighter",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/810_Fighter/Fighter_11.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_06.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_04.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_14.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_03.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 758,
+    "name": "Eels",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/758_Eels/Eels_11.png",
+    "extra": 0
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1565,
+    "name": "Patterned Balloons",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1565_Patterned_Balloons/Patterned_Balloons_14.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 864,
+    "name": "Soft",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/864_Soft/Soft_01.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 137,
+  "collectors": [
+   {
+    "category": 892,
+    "name": "Red Hat",
+    "need": 10
+   },
+   {
+    "category": 56,
+    "name": "Chemical Lab",
+    "need": 7
+   },
+   {
+    "category": 287,
+    "name": "Teapots",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

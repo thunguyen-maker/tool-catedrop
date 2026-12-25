@@ -1,0 +1,1684 @@
+{
+ "order": 140,
+ "stage_id": 140,
+ "content_id": 340140,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_07.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 477,
+    "name": "Snails",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 6,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_11.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 17,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_17.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 670,
+    "name": "Teacher",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_13.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_12.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 3,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 409,
+    "name": "Piglets",
+    "need": 9,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 3,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_12.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_08.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_05.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_12.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_06.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 10,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_10.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 4,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_15.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_09.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_10.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 10,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 5,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_12.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_15.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_09.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 9,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 11,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_08.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 15,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_15.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 8,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_08.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_04.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_08.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_05.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_05.png"
+   }
+  ],
+  [
+   {
+    "id": 40,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 4,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_04.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_03.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_15.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_07.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_11.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_04.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_01.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_01.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_06.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_13.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_06.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_02.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_03.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 7,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_07.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_12.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 4,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_04.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 19,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_19.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_05.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_12.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_03.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_02.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_07.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_13.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 8,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_08.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 12,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_12.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_09.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 1,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_01.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_02.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_02.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_09.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_12.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_08.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_10.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_13.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_13.png"
+   }
+  ],
+  [
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 850,
+    "name": "Judge",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 497,
+    "name": "White Horses",
+    "need": 8,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_02.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 521,
+    "name": "Reptiles",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_01.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 147,
+    "name": "First Aid",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_01.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 989,
+    "name": "Snow Animals",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_01.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 1155,
+    "name": "Photo graphers",
+    "need": 9,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_01.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 685,
+    "name": "Welders",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_01.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 480,
+    "name": "Ducks",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_01.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_01.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_02.png"
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 128,
+    "name": "Pet Cats",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_01.png"
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 713,
+    "name": "Bellhop",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_01.png"
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 624,
+    "name": "Farmers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_01.png"
+   },
+   {
+    "id": 92,
+    "type": "collector",
+    "category": 761,
+    "name": "Butcher",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_01.png"
+   }
+  ],
+  [
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 3,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_03.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 7,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_07.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 670,
+    "name": "Teacher",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/670_Teacher/Teacher_15.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_08.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_09.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_10.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_12.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_11.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_03.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 7,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_07.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_14.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_01.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_07.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_13.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_10.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 9,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_09.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_10.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_13.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_10.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_10.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 6,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_06.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_01.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_14.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 4,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_04.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_11.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_10.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_10.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_07.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_02.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_07.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_09.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_04.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_08.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_01.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_08.png"
+   }
+  ],
+  [
+   {
+    "id": 157,
+    "type": "card",
+    "category": 409,
+    "name": "Piglets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/409_Piglets/Piglets_15.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_14.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_09.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 1,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_01.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 5,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_05.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_07.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 477,
+    "name": "Snails",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/477_Snails/Snails_04.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 497,
+    "name": "White Horses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/497_White_Horses/White_Horses_05.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_04.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 850,
+    "name": "Judge",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/850_Judge/Judge_01.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_12.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_08.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_01.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_13.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_10.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 11,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_11.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 713,
+    "name": "Bellhop",
+    "variant": 15,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/713_Bellhop/Bellhop_15.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_06.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_01.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_08.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_12.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_09.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 761,
+    "name": "Butcher",
+    "variant": 12,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/761_Butcher/Butcher_12.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_04.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 480,
+    "name": "Ducks",
+    "variant": 5,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/480_Ducks/Ducks_05.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_08.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 1511,
+    "name": "Rabbits With Balloons",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1511_Rabbits_With_Balloons/Rabbits_With_Balloons_14.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 14,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_14.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 3,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_03.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_04.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_01.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_15.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 15,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_15.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 670,
+    "name": "Teacher",
+    "need": 8
+   },
+   {
+    "category": 477,
+    "name": "Snails",
+    "need": 9
+   },
+   {
+    "category": 409,
+    "name": "Piglets",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

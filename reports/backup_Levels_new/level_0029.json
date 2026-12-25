@@ -1,0 +1,1467 @@
+{
+ "order": 29,
+ "stage_id": 29,
+ "content_id": 10176,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 562,
+    "name": "Robots",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_07.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1002,
+    "name": "Laptop",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_06.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_00.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1454,
+    "name": "Microorganisms",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_09.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_00.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_02.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_15.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_02.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_13.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_08.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_03.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_03.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_06.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_08.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1238,
+    "name": "Electricians",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1238_Electricians/Electricians_06.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1238,
+    "name": "Electricians",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1238_Electricians/Electricians_11.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_10.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_04.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_03.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_12.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1238,
+    "name": "Electricians",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1238_Electricians/Electricians_02.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1238,
+    "name": "Electricians",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1238_Electricians/Electricians_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_00.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_01.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_02.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_13.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_12.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_02.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_14.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_12.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1002,
+    "name": "Laptop",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1002_Laptop/Laptop_14.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_11.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_09.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_02.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_14.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_04.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_08.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_01.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_00.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_06.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_06.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_10.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_07.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_11.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_05.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_14.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_04.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1238,
+    "name": "Electricians",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1238_Electricians/Electricians_05.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_01.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_10.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1238,
+    "name": "Electricians",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1238_Electricians/Electricians_07.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_06.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_09.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 647,
+    "name": "Battery",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_01.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 1400,
+    "name": "Phone Holders",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_00.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 1213,
+    "name": "Atom",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_00.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 709,
+    "name": "Echo locators",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 723,
+    "name": "Cyberpunk",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_02.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 692,
+    "name": "Viruses",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 56,
+    "name": "Chemical Lab",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 515,
+    "name": "Chemists",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 1238,
+    "name": "Electricians",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1238_Electricians/Electricians_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 823,
+    "name": "Cyborg",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 50,
+    "name": "Measure Tools",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 912,
+    "name": "Anatomical",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_00.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_00.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_05.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_03.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_10.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_08.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_07.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_04.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_10.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1213,
+    "name": "Atom",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1213_Atom/Atom_04.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_05.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_12.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_07.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_11.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_15.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_14.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_05.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_09.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_02.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1238,
+    "name": "Electricians",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1238_Electricians/Electricians_00.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1238,
+    "name": "Electricians",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1238_Electricians/Electricians_15.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_13.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_04.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_04.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_10.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_11.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_13.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1238,
+    "name": "Electricians",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1238_Electricians/Electricians_08.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_09.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_05.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_02.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_02.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_01.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_06.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_04.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_09.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 562,
+    "name": "Robots",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/562_Robots/Robots_07.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_07.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_04.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_00.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1400,
+    "name": "Phone Holders",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1400_Phone_Holders/Phone_Holders_03.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_12.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_08.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_07.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 56,
+    "name": "Chemical Lab",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/56_Chemical_Lab/Chemical_Lab_01.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_06.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_02.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_12.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_09.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_00.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_01.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_15.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_06.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_07.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_12.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1238,
+    "name": "Electricians",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1238_Electricians/Electricians_03.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_05.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_01.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_13.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1391,
+    "name": "Computer Equipment",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1391_Computer_Equipment/Computer_Equipment_05.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_00.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_00.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 50,
+    "name": "Measure Tools",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/50_Measure_Tools/Measure_Tools_03.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_07.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 137,
+  "collectors": [
+   {
+    "category": 562,
+    "name": "Robots",
+    "need": 10
+   },
+   {
+    "category": 1454,
+    "name": "Microorganisms",
+    "need": 7
+   },
+   {
+    "category": 1002,
+    "name": "Laptop",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

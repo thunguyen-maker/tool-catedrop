@@ -1,0 +1,1294 @@
+{
+ "order": 49,
+ "stage_id": 49,
+ "content_id": 10196,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_02.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 387,
+    "name": "Spinning Things",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_03.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 545,
+    "name": "Bags",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_10.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 597,
+    "name": "Planets",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_13.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_09.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_14.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_12.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_07.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_10.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 210,
+    "name": "Relaxed Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/210_Relaxed_Animals/Relaxed_Animals_03.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_08.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_07.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_07.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_08.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_10.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_09.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_04.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_06.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_01.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_10.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_08.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_11.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_01.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_04.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_13.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_08.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 210,
+    "name": "Relaxed Animals",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/210_Relaxed_Animals/Relaxed_Animals_08.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_12.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_05.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 210,
+    "name": "Relaxed Animals",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/210_Relaxed_Animals/Relaxed_Animals_15.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 18,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_18.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_01.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_06.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_03.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_04.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_03.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_05.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_08.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 630,
+    "name": "Flower Crowns",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1325,
+    "name": "Rings",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 654,
+    "name": "Street Performers",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 267,
+    "name": "Students",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 498,
+    "name": "Monsters",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_02.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 210,
+    "name": "Relaxed Animals",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/210_Relaxed_Animals/Relaxed_Animals_03.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 308,
+    "name": "Sports Balls",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 839,
+    "name": "Truck",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_03.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 685,
+    "name": "Welders",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_01.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 786,
+    "name": "Robo Pet",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_02.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_01.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 1358,
+    "name": "Winter",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_01.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_06.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_07.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_12.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_12.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_07.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_10.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_04.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_09.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_11.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_06.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_08.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_15.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_05.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_01.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_12.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_10.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_12.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_14.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_09.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_01.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_11.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_07.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_02.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_01.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 545,
+    "name": "Bags",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/545_Bags/Bags_03.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_09.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_13.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_05.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_03.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_12.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1325,
+    "name": "Rings",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1325_Rings/Rings_05.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_02.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_10.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1519,
+    "name": "Types Of Paint",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1519_Types_Of_Paint/Types_Of_Paint_09.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 498,
+    "name": "Monsters",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/498_Monsters/Monsters_12.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_05.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_03.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_15.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_09.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_06.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_09.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_03.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_03.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 308,
+    "name": "Sports Balls",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/308_Sports_Balls/Sports_Balls_05.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_13.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 685,
+    "name": "Welders",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/685_Welders/Welders_06.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 597,
+    "name": "Planets",
+    "need": 7
+   },
+   {
+    "category": 387,
+    "name": "Spinning Things",
+    "need": 7
+   },
+   {
+    "category": 545,
+    "name": "Bags",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

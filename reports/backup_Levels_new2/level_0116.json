@@ -1,0 +1,1863 @@
+{
+ "order": 116,
+ "stage_id": 116,
+ "content_id": 340116,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_08.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_01.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1313,
+    "name": "Headband Women",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1313_Headband_Women/Headband_Women_03.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_02.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_02.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_14.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1490,
+    "name": "Aquaparks",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_02.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1215,
+    "name": "Landmarks",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1215_Landmarks/Landmarks_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_12.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_13.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 682,
+    "name": "Meditation",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_13.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_08.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_07.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_06.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1313,
+    "name": "Headband Women",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1313_Headband_Women/Headband_Women_08.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1215,
+    "name": "Landmarks",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1215_Landmarks/Landmarks_06.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 682,
+    "name": "Meditation",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/682_Meditation/Meditation_10.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1313,
+    "name": "Headband Women",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1313_Headband_Women/Headband_Women_10.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1215,
+    "name": "Landmarks",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1215_Landmarks/Landmarks_10.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1313,
+    "name": "Headband Women",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1313_Headband_Women/Headband_Women_03.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_04.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_03.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_12.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_10.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1215,
+    "name": "Landmarks",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1215_Landmarks/Landmarks_14.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1313,
+    "name": "Headband Women",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1313_Headband_Women/Headband_Women_04.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1215,
+    "name": "Landmarks",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1215_Landmarks/Landmarks_11.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1313,
+    "name": "Headband Women",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1313_Headband_Women/Headband_Women_12.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_10.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_08.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_12.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_09.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_09.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_01.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_02.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_12.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_06.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_02.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_09.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_01.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_13.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_03.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_06.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_13.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_11.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_03.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_03.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_13.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_07.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1201,
+    "name": "Ghosts",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_02.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1201,
+    "name": "Ghosts",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_06.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_09.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1201,
+    "name": "Ghosts",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_13.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1201,
+    "name": "Ghosts",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_10.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1201,
+    "name": "Ghosts",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_07.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_02.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_05.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_13.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_15.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_09.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_06.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_11.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_05.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_01.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_10.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_02.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_13.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_01.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_14.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_06.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_11.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_08.png",
+    "extra": 0
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_12.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_07.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_10.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_09.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_11.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_07.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_02.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_13.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_14.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_04.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_01.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_08.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_15.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_02.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_06.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_08.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_03.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 1215,
+    "name": "Landmarks",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1215_Landmarks/Landmarks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 53,
+    "name": "Heels",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_01.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 1582,
+    "name": "Season",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_02.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 292,
+    "name": "Candles",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_01.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 1112,
+    "name": "Hygiene",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_01.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 1081,
+    "name": "Banking",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_01.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 93,
+    "name": "Magician",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_01.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 1019,
+    "name": "Mango Kids",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_01.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_01.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 675,
+    "name": "Animal Homes",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 427,
+    "name": "Brushes",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 665,
+    "name": "Gamer",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_01.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "collector",
+    "category": 463,
+    "name": "Rocking Horses",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_01.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "collector",
+    "category": 1201,
+    "name": "Ghosts",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_01.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "collector",
+    "category": 1104,
+    "name": "Circulatory System",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_07.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1313,
+    "name": "Headband Women",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1313_Headband_Women/Headband_Women_05.png",
+    "extra": 0
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1313,
+    "name": "Headband Women",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1313_Headband_Women/Headband_Women_09.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_09.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_10.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1313,
+    "name": "Headband Women",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1313_Headband_Women/Headband_Women_06.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_04.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_02.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_11.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_03.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_10.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_03.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_15.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_07.png",
+    "extra": 0
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_09.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_02.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_05.png",
+    "extra": 0
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_06.png",
+    "extra": 0
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_12.png",
+    "extra": 0
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_14.png",
+    "extra": 0
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_01.png",
+    "extra": 0
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1201,
+    "name": "Ghosts",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_14.png",
+    "extra": 0
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_04.png",
+    "extra": 0
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_04.png",
+    "extra": 0
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_14.png",
+    "extra": 0
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_11.png",
+    "extra": 0
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 1201,
+    "name": "Ghosts",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_04.png",
+    "extra": 0
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_09.png",
+    "extra": 0
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_08.png",
+    "extra": 0
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_10.png",
+    "extra": 0
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_15.png",
+    "extra": 0
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_15.png",
+    "extra": 0
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1201,
+    "name": "Ghosts",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_11.png",
+    "extra": 0
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_05.png",
+    "extra": 0
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 1201,
+    "name": "Ghosts",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_08.png",
+    "extra": 0
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_05.png",
+    "extra": 0
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 463,
+    "name": "Rocking Horses",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/463_Rocking_Horses/Rocking_Horses_07.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 205,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_14.png",
+    "extra": 0
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 1313,
+    "name": "Headband Women",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1313_Headband_Women/Headband_Women_07.png",
+    "extra": 0
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_04.png",
+    "extra": 0
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1215,
+    "name": "Landmarks",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1215_Landmarks/Landmarks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_07.png",
+    "extra": 0
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_11.png",
+    "extra": 0
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 1313,
+    "name": "Headband Women",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1313_Headband_Women/Headband_Women_13.png",
+    "extra": 0
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_07.png",
+    "extra": 0
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_01.png",
+    "extra": 0
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 1215,
+    "name": "Landmarks",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1215_Landmarks/Landmarks_15.png",
+    "extra": 0
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 1215,
+    "name": "Landmarks",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1215_Landmarks/Landmarks_12.png",
+    "extra": 0
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_04.png",
+    "extra": 0
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_06.png",
+    "extra": 0
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_08.png",
+    "extra": 0
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_10.png",
+    "extra": 0
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_03.png",
+    "extra": 0
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_14.png",
+    "extra": 0
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 93,
+    "name": "Magician",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/93_Magician/Magician_04.png",
+    "extra": 0
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_09.png",
+    "extra": 0
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_09.png",
+    "extra": 0
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_07.png",
+    "extra": 0
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 292,
+    "name": "Candles",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/292_Candles/Candles_04.png",
+    "extra": 0
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 1019,
+    "name": "Mango Kids",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1019_Mango_Kids/Mango_Kids_03.png",
+    "extra": 0
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_11.png",
+    "extra": 0
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 1112,
+    "name": "Hygiene",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1112_Hygiene/Hygiene_06.png",
+    "extra": 0
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 1042,
+    "name": "Hair Straightner",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1042_Hair_Straightner/Hair_Straightner_08.png",
+    "extra": 0
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_01.png",
+    "extra": 0
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_05.png",
+    "extra": 0
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 1201,
+    "name": "Ghosts",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_15.png",
+    "extra": 0
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_08.png",
+    "extra": 0
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_15.png",
+    "extra": 0
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 675,
+    "name": "Animal Homes",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/675_Animal_Homes/Animal_Homes_12.png",
+    "extra": 0
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 1201,
+    "name": "Ghosts",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1201_Ghosts/Ghosts_12.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 161,
+  "collectors": [
+   {
+    "category": 1313,
+    "name": "Headband Women",
+    "need": 10
+   },
+   {
+    "category": 1490,
+    "name": "Aquaparks",
+    "need": 8
+   },
+   {
+    "category": 682,
+    "name": "Meditation",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

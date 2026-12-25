@@ -1,0 +1,2334 @@
+{
+ "order": 157,
+ "stage_id": 157,
+ "content_id": 157,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_15.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_09.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "need": 8,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 14,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_14.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 2,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_02.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 787,
+    "name": "Turbaned",
+    "need": 6,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_13.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_14.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_08.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 447,
+    "name": "Boots",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_10.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_01.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 11,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_11.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_10.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_13.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 5,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_03.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_09.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_02.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_06.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 8,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_08.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_09.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_13.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 7,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_01.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_02.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_03.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_11.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 2,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_02.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_03.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_01.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 6,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_06.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_04.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 3,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_03.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_13.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_10.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_07.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_15.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_10.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_08.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 12,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_12.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 6,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_06.png"
+   }
+  ],
+  [
+   {
+    "id": 62,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_01.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_03.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 8,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_08.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_11.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_01.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_01.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_03.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 10,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_10.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_10.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 3,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_03.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_07.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_09.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_10.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_02.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_07.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_04.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_14.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_06.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_08.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_04.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_06.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_02.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 9,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_09.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_03.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_13.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 4,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_04.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_05.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_10.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_07.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 13,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_13.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_15.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_04.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 2,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_02.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_06.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_13.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_03.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 10,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_10.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_07.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_14.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_11.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_07.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_09.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_05.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_04.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_12.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_07.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_11.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_12.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_14.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_06.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_05.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_01.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_02.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_10.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_15.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_13.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 7,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_07.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_12.png"
+   }
+  ],
+  [
+   {
+    "id": 123,
+    "type": "collector",
+    "category": 43,
+    "name": "Origami",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_01.png"
+   },
+   {
+    "id": 124,
+    "type": "collector",
+    "category": 964,
+    "name": "Kitchen",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_01.png"
+   },
+   {
+    "id": 125,
+    "type": "collector",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_01.png"
+   },
+   {
+    "id": 126,
+    "type": "collector",
+    "category": 1165,
+    "name": "House Move",
+    "need": 11,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_01.png"
+   },
+   {
+    "id": 127,
+    "type": "collector",
+    "category": 543,
+    "name": "Journalist",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_01.png"
+   },
+   {
+    "id": 128,
+    "type": "collector",
+    "category": 969,
+    "name": "Construction Worker",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_01.png"
+   },
+   {
+    "id": 129,
+    "type": "collector",
+    "category": 654,
+    "name": "Street Performers",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_01.png"
+   },
+   {
+    "id": 130,
+    "type": "collector",
+    "category": 607,
+    "name": "Bell Peppers",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_01.png"
+   },
+   {
+    "id": 131,
+    "type": "collector",
+    "category": 841,
+    "name": "Diagrams",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_01.png"
+   },
+   {
+    "id": 132,
+    "type": "collector",
+    "category": 1103,
+    "name": "Elections",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_01.png"
+   },
+   {
+    "id": 133,
+    "type": "collector",
+    "category": 674,
+    "name": "Bikers",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_01.png"
+   },
+   {
+    "id": 134,
+    "type": "collector",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_01.png"
+   },
+   {
+    "id": 135,
+    "type": "collector",
+    "category": 669,
+    "name": "Zookeeper",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_01.png"
+   },
+   {
+    "id": 136,
+    "type": "collector",
+    "category": 760,
+    "name": "Puffer fish",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_01.png"
+   },
+   {
+    "id": 137,
+    "type": "collector",
+    "category": 294,
+    "name": "Clergy",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_01.png"
+   },
+   {
+    "id": 138,
+    "type": "collector",
+    "category": 890,
+    "name": "Crowns",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_01.png"
+   }
+  ],
+  [
+   {
+    "id": 184,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_06.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_09.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 12,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_12.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_03.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_12.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_13.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 787,
+    "name": "Turbaned",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/787_Turbaned/Turbaned_05.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_04.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_04.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_12.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_12.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_14.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_05.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_04.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_05.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_06.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 3,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_03.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_07.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_11.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_02.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_04.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 12,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_12.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 7,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_07.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_11.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_14.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_14.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_12.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_06.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_06.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_01.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_02.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_14.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_08.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_09.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 1,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_01.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_03.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_09.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_11.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_04.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_13.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_10.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_11.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_09.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 3,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_03.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_02.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_03.png"
+   }
+  ],
+  [
+   {
+    "id": 245,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_04.png"
+   },
+   {
+    "id": 246,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_08.png"
+   },
+   {
+    "id": 247,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 10,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_10.png"
+   },
+   {
+    "id": 248,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_01.png"
+   },
+   {
+    "id": 249,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_08.png"
+   },
+   {
+    "id": 250,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_15.png"
+   },
+   {
+    "id": 251,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 11,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_11.png"
+   },
+   {
+    "id": 252,
+    "type": "card",
+    "category": 1173,
+    "name": "Mystical Creatures",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1173_Mystical_Creatures/Mystical_Creatures_05.png"
+   },
+   {
+    "id": 253,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_15.png"
+   },
+   {
+    "id": 254,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 3,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_03.png"
+   },
+   {
+    "id": 255,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_08.png"
+   },
+   {
+    "id": 256,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_01.png"
+   },
+   {
+    "id": 257,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_05.png"
+   },
+   {
+    "id": 258,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_10.png"
+   },
+   {
+    "id": 259,
+    "type": "card",
+    "category": 543,
+    "name": "Journalist",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/543_Journalist/Journalist_05.png"
+   },
+   {
+    "id": 260,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_07.png"
+   },
+   {
+    "id": 261,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_13.png"
+   },
+   {
+    "id": 262,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_05.png"
+   },
+   {
+    "id": 263,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_09.png"
+   },
+   {
+    "id": 264,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_11.png"
+   },
+   {
+    "id": 265,
+    "type": "card",
+    "category": 654,
+    "name": "Street Performers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/654_Street_Performers/Street_Performers_12.png"
+   },
+   {
+    "id": 266,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_10.png"
+   },
+   {
+    "id": 267,
+    "type": "card",
+    "category": 969,
+    "name": "Construction Worker",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/969_Construction_Worker/Construction_Worker_11.png"
+   },
+   {
+    "id": 268,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_05.png"
+   },
+   {
+    "id": 269,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 8,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_08.png"
+   },
+   {
+    "id": 270,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_06.png"
+   },
+   {
+    "id": 271,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_08.png"
+   },
+   {
+    "id": 272,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_05.png"
+   },
+   {
+    "id": 273,
+    "type": "card",
+    "category": 841,
+    "name": "Diagrams",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/841_Diagrams/Diagrams_05.png"
+   },
+   {
+    "id": 274,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_04.png"
+   },
+   {
+    "id": 275,
+    "type": "card",
+    "category": 1103,
+    "name": "Elections",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1103_Elections/Elections_14.png"
+   },
+   {
+    "id": 276,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 2,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_02.png"
+   },
+   {
+    "id": 277,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_15.png"
+   },
+   {
+    "id": 278,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_04.png"
+   },
+   {
+    "id": 279,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_05.png"
+   },
+   {
+    "id": 280,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_15.png"
+   },
+   {
+    "id": 281,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 6,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_06.png"
+   },
+   {
+    "id": 282,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_05.png"
+   },
+   {
+    "id": 283,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_13.png"
+   },
+   {
+    "id": 284,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_05.png"
+   },
+   {
+    "id": 285,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_11.png"
+   },
+   {
+    "id": 286,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_07.png"
+   },
+   {
+    "id": 287,
+    "type": "card",
+    "category": 674,
+    "name": "Bikers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/674_Bikers/Bikers_12.png"
+   },
+   {
+    "id": 288,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_05.png"
+   },
+   {
+    "id": 289,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_08.png"
+   },
+   {
+    "id": 290,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 10,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 208,
+  "collectors": [
+   {
+    "category": 787,
+    "name": "Turbaned",
+    "need": 6
+   },
+   {
+    "category": 855,
+    "name": "Lab Apparatus",
+    "need": 8
+   },
+   {
+    "category": 447,
+    "name": "Boots",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 19,
+  "collector_balanced": true
+ }
+}

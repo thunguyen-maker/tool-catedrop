@@ -1,0 +1,1144 @@
+{
+ "order": 79,
+ "stage_id": 79,
+ "content_id": 10226,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 6,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_03.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "need": 8,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 1,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_06.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 725,
+    "name": "Kite",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 8,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_03.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 3,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1012,
+    "name": "Caged Animals",
+    "need": 7,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 2,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_14.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 6,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_06.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 11,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_10.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_11.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 14,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_14.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_08.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 165,
+    "name": "Mummy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/165_Mummy/Mummy_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 6,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 4,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_04.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 14,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_14.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_09.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_03.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_14.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_06.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 695,
+    "name": "Baker",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/695_Baker/Baker_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 695,
+    "name": "Baker",
+    "variant": 3,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/695_Baker/Baker_03.png"
+   }
+  ],
+  [
+   {
+    "id": 29,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_02.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_07.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_01.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 165,
+    "name": "Mummy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/165_Mummy/Mummy_07.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1012,
+    "name": "Caged Animals",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1012_Caged_Animals/Caged_Animals_15.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_04.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 1,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_01.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_02.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_02.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 165,
+    "name": "Mummy",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/165_Mummy/Mummy_11.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_11.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_03.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 15,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_15.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_10.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_04.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_10.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_04.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_15.png"
+   }
+  ],
+  [
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 830,
+    "name": "Gas",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 165,
+    "name": "Mummy",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/165_Mummy/Mummy_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 985,
+    "name": "Couple",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 221,
+    "name": "Red Neckties",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 695,
+    "name": "Baker",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/695_Baker/Baker_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_03.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_04.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 108,
+    "name": "Romans",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_01.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 1104,
+    "name": "Circulatory System",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_01.png"
+   }
+  ],
+  [
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_08.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_09.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_15.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_07.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 13,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_13.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_05.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 13,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_13.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 165,
+    "name": "Mummy",
+    "variant": 8,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/165_Mummy/Mummy_08.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 165,
+    "name": "Mummy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/165_Mummy/Mummy_05.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_12.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_04.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 165,
+    "name": "Mummy",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/165_Mummy/Mummy_09.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 695,
+    "name": "Baker",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/695_Baker/Baker_14.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_03.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 695,
+    "name": "Baker",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/695_Baker/Baker_08.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_08.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_08.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_02.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 695,
+    "name": "Baker",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/695_Baker/Baker_15.png"
+   }
+  ],
+  [
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_05.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_09.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_11.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_05.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 394,
+    "name": "Green-haired Babies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/394_Green_haired_Babies/Green_haired_Babies_03.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 830,
+    "name": "Gas",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/830_Gas/Gas_04.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_15.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_11.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_10.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_08.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_08.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_05.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 695,
+    "name": "Baker",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/695_Baker/Baker_05.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1496,
+    "name": "Astronaut Cats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1496_Astronaut_Cats/Astronaut_Cats_06.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 695,
+    "name": "Baker",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/695_Baker/Baker_02.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 221,
+    "name": "Red Neckties",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/221_Red_Neckties/Red_Neckties_03.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_02.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 108,
+    "name": "Romans",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/108_Romans/Romans_09.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 442,
+    "name": "Bearded Pilots",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/442_Bearded_Pilots/Bearded_Pilots_09.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_09.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 89,
+  "collectors": [
+   {
+    "category": 1012,
+    "name": "Caged Animals",
+    "need": 7
+   },
+   {
+    "category": 725,
+    "name": "Kite",
+    "need": 6
+   },
+   {
+    "category": 1065,
+    "name": "Wicker Trays",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

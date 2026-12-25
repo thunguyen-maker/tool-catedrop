@@ -1,0 +1,2334 @@
+{
+ "order": 47,
+ "stage_id": 47,
+ "content_id": 10194,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 14,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_14.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 12,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 1,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_00.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 387,
+    "name": "Spinning Things",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_06.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1038,
+    "name": "Minotaur",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_09.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_06.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_11.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_06.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 9,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_09.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_07.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 4,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1488_Chocolate_Cakes/Chocolate_Cakes_03.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_09.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_09.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_12.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_07.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_13.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 0,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 1,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_10.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_11.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_03.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_11.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_02.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_00.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_09.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_14.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_03.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_03.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_11.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_10.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_12.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 20,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_20.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_14.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_14.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_02.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_13.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_10.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_09.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_12.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_12.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_02.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_05.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 28,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_28.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_14.png"
+   }
+  ],
+  [
+   {
+    "id": 62,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_11.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_10.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_03.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_06.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_15.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_13.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_03.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_05.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_09.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_14.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_01.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_12.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_04.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_07.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_08.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 8,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_08.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_13.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 0,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_00.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_07.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_11.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_03.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_06.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_05.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_10.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_09.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_13.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_06.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_12.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 10,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_10.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_13.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_01.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_02.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_05.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_10.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_10.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_04.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 13,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_13.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_12.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_04.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_00.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_10.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_00.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_07.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_15.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_04.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_08.png"
+   }
+  ],
+  [
+   {
+    "id": 123,
+    "type": "collector",
+    "category": 626,
+    "name": "Green Fruits",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_00.png"
+   },
+   {
+    "id": 124,
+    "type": "collector",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_00.png"
+   },
+   {
+    "id": 125,
+    "type": "collector",
+    "category": 539,
+    "name": "Cats",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_00.png"
+   },
+   {
+    "id": 126,
+    "type": "collector",
+    "category": 985,
+    "name": "Couple",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_00.png"
+   },
+   {
+    "id": 127,
+    "type": "collector",
+    "category": 363,
+    "name": "Balloons",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_00.png"
+   },
+   {
+    "id": 128,
+    "type": "collector",
+    "category": 637,
+    "name": "Beach",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_00.png"
+   },
+   {
+    "id": 129,
+    "type": "collector",
+    "category": 590,
+    "name": "Astronauts",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_00.png"
+   },
+   {
+    "id": 130,
+    "type": "collector",
+    "category": 1153,
+    "name": "Shooting",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_00.png"
+   },
+   {
+    "id": 131,
+    "type": "collector",
+    "category": 64,
+    "name": "Violinists",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_00.png"
+   },
+   {
+    "id": 132,
+    "type": "collector",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_00.png"
+   },
+   {
+    "id": 133,
+    "type": "collector",
+    "category": 1259,
+    "name": "Turtleneck",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_01.png"
+   },
+   {
+    "id": 134,
+    "type": "collector",
+    "category": 550,
+    "name": "Crowned",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_00.png"
+   },
+   {
+    "id": 135,
+    "type": "collector",
+    "category": 952,
+    "name": "Tunnels",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_00.png"
+   },
+   {
+    "id": 136,
+    "type": "collector",
+    "category": 910,
+    "name": "Striped Animals",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_00.png"
+   },
+   {
+    "id": 137,
+    "type": "collector",
+    "category": 1010,
+    "name": "Storm",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_00.png"
+   },
+   {
+    "id": 138,
+    "type": "collector",
+    "category": 736,
+    "name": "Hip Hop",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_00.png"
+   }
+  ],
+  [
+   {
+    "id": 184,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_06.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 387,
+    "name": "Spinning Things",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/387_Spinning_Things/Spinning_Things_05.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_13.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_01.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_13.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_04.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_00.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_07.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_11.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_02.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_01.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_04.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_00.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_09.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_12.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_09.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_04.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_12.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_05.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_01.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_12.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_14.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_01.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_14.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_02.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 6,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_06.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_08.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_04.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_12.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_06.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_04.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_06.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 13,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_13.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 26,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_26.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_08.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_16.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_08.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_12.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_04.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 24,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_24.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_11.png"
+   }
+  ],
+  [
+   {
+    "id": 245,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_00.png"
+   },
+   {
+    "id": 246,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_03.png"
+   },
+   {
+    "id": 247,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 14,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_14.png"
+   },
+   {
+    "id": 248,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 2,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_02.png"
+   },
+   {
+    "id": 249,
+    "type": "card",
+    "category": 1038,
+    "name": "Minotaur",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1038_Minotaur/Minotaur_05.png"
+   },
+   {
+    "id": 250,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_11.png"
+   },
+   {
+    "id": 251,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_10.png"
+   },
+   {
+    "id": 252,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_08.png"
+   },
+   {
+    "id": 253,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_14.png"
+   },
+   {
+    "id": 254,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_07.png"
+   },
+   {
+    "id": 255,
+    "type": "card",
+    "category": 985,
+    "name": "Couple",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/985_Couple/Couple_03.png"
+   },
+   {
+    "id": 256,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_08.png"
+   },
+   {
+    "id": 257,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_00.png"
+   },
+   {
+    "id": 258,
+    "type": "card",
+    "category": 780,
+    "name": "Yellow Clothes",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/780_Yellow_Clothes/Yellow_Clothes_06.png"
+   },
+   {
+    "id": 259,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_06.png"
+   },
+   {
+    "id": 260,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 6,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_06.png"
+   },
+   {
+    "id": 261,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_10.png"
+   },
+   {
+    "id": 262,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_14.png"
+   },
+   {
+    "id": 263,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_15.png"
+   },
+   {
+    "id": 264,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_11.png"
+   },
+   {
+    "id": 265,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_10.png"
+   },
+   {
+    "id": 266,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_01.png"
+   },
+   {
+    "id": 267,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_00.png"
+   },
+   {
+    "id": 268,
+    "type": "card",
+    "category": 637,
+    "name": "Beach",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/637_Beach/Beach_01.png"
+   },
+   {
+    "id": 269,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 15,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_15.png"
+   },
+   {
+    "id": 270,
+    "type": "card",
+    "category": 1153,
+    "name": "Shooting",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1153_Shooting/Shooting_07.png"
+   },
+   {
+    "id": 271,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_02.png"
+   },
+   {
+    "id": 272,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_04.png"
+   },
+   {
+    "id": 273,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_09.png"
+   },
+   {
+    "id": 274,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_15.png"
+   },
+   {
+    "id": 275,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_10.png"
+   },
+   {
+    "id": 276,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 0,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_00.png"
+   },
+   {
+    "id": 277,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 11,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_11.png"
+   },
+   {
+    "id": 278,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_08.png"
+   },
+   {
+    "id": 279,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 1,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_01.png"
+   },
+   {
+    "id": 280,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_15.png"
+   },
+   {
+    "id": 281,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_11.png"
+   },
+   {
+    "id": 282,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_14.png"
+   },
+   {
+    "id": 283,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_07.png"
+   },
+   {
+    "id": 284,
+    "type": "card",
+    "category": 1063,
+    "name": "Coffee Drinks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1063_Coffee_Drinks/Coffee_Drinks_05.png"
+   },
+   {
+    "id": 285,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 4,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_04.png"
+   },
+   {
+    "id": 286,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_01.png"
+   },
+   {
+    "id": 287,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_00.png"
+   },
+   {
+    "id": 288,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_04.png"
+   },
+   {
+    "id": 289,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_07.png"
+   },
+   {
+    "id": 290,
+    "type": "card",
+    "category": 1259,
+    "name": "Turtleneck",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1259_Turtleneck/Turtleneck_02.png"
+   },
+   {
+    "id": 291,
+    "type": "card",
+    "category": 550,
+    "name": "Crowned",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/550_Crowned/Crowned_15.png"
+   },
+   {
+    "id": 292,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_00.png"
+   },
+   {
+    "id": 293,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_10.png"
+   },
+   {
+    "id": 294,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_02.png"
+   },
+   {
+    "id": 295,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_15.png"
+   },
+   {
+    "id": 296,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_09.png"
+   },
+   {
+    "id": 297,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_07.png"
+   },
+   {
+    "id": 298,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_15.png"
+   },
+   {
+    "id": 299,
+    "type": "card",
+    "category": 952,
+    "name": "Tunnels",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/952_Tunnels/Tunnels_13.png"
+   },
+   {
+    "id": 300,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_03.png"
+   },
+   {
+    "id": 301,
+    "type": "card",
+    "category": 910,
+    "name": "Striped Animals",
+    "variant": 30,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/910_Striped_Animals/Striped_Animals_30.png"
+   },
+   {
+    "id": 302,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_06.png"
+   },
+   {
+    "id": 303,
+    "type": "card",
+    "category": 736,
+    "name": "Hip Hop",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/736_Hip_Hop/Hip_Hop_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 208,
+  "collectors": [
+   {
+    "category": 1488,
+    "name": "Chocolate Cakes",
+    "need": 6
+   },
+   {
+    "category": 387,
+    "name": "Spinning Things",
+    "need": 8
+   },
+   {
+    "category": 1038,
+    "name": "Minotaur",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 19,
+  "collector_balanced": true
+ }
+}

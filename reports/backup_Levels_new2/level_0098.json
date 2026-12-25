@@ -1,0 +1,1284 @@
+{
+ "order": 98,
+ "stage_id": 98,
+ "content_id": 40098,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_09.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 119,
+    "name": "Mountain",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1344,
+    "name": "Screw Caps",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1344_Screw_Caps/Screw_Caps_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_03.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1344,
+    "name": "Screw Caps",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1344_Screw_Caps/Screw_Caps_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1344,
+    "name": "Screw Caps",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1344_Screw_Caps/Screw_Caps_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_07.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 9,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_09.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 91,
+    "name": "Shells",
+    "need": 10,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 11,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_11.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1344,
+    "name": "Screw Caps",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1344_Screw_Caps/Screw_Caps_01.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_03.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_02.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_12.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_06.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1182,
+    "name": "Frowns With Glasses",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1182_Frowns_With_Glasses/Frowns_With_Glasses_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_09.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_02.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_09.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_07.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1182,
+    "name": "Frowns With Glasses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1182_Frowns_With_Glasses/Frowns_With_Glasses_09.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1182,
+    "name": "Frowns With Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1182_Frowns_With_Glasses/Frowns_With_Glasses_06.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_10.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 301,
+    "name": "Camels",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/301_Camels/Camels_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 301,
+    "name": "Camels",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/301_Camels/Camels_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_07.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_01.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_09.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_05.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_11.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_10.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_07.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1344,
+    "name": "Screw Caps",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1344_Screw_Caps/Screw_Caps_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_06.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_06.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_11.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1182,
+    "name": "Frowns With Glasses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1182_Frowns_With_Glasses/Frowns_With_Glasses_10.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_12.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_06.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_12.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_02.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 4,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_04.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_05.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 301,
+    "name": "Camels",
+    "variant": 14,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/301_Camels/Camels_14.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_09.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_06.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_13.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_10.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_03.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_07.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1006,
+    "name": "Maps",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_06.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_14.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 376,
+    "name": "Musicians",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 903,
+    "name": "Cryptids",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "need": 7,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 1182,
+    "name": "Frowns With Glasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1182_Frowns_With_Glasses/Frowns_With_Glasses_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1168,
+    "name": "Pens",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 423,
+    "name": "Monitors",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 597,
+    "name": "Planets",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1006,
+    "name": "Maps",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1006_Maps/Maps_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 413,
+    "name": "Baby Items",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 301,
+    "name": "Camels",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/301_Camels/Camels_02.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 926,
+    "name": "Plants",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 912,
+    "name": "Anatomical",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_01.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_05.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1344,
+    "name": "Screw Caps",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1344_Screw_Caps/Screw_Caps_10.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_01.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_03.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_15.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_03.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1182,
+    "name": "Frowns With Glasses",
+    "variant": 8,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1182_Frowns_With_Glasses/Frowns_With_Glasses_08.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_09.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 1,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_01.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 15,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_15.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_03.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_04.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_07.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_05.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_02.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 301,
+    "name": "Camels",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/301_Camels/Camels_15.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 11,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_11.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_01.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_08.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_10.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_09.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_02.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_10.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 91,
+    "name": "Shells",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/91_Shells/Shells_12.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_14.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1344,
+    "name": "Screw Caps",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1344_Screw_Caps/Screw_Caps_04.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1182,
+    "name": "Frowns With Glasses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1182_Frowns_With_Glasses/Frowns_With_Glasses_05.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_11.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_12.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_05.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_06.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 597,
+    "name": "Planets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/597_Planets/Planets_12.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_08.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 903,
+    "name": "Cryptids",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/903_Cryptids/Cryptids_05.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_11.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 301,
+    "name": "Camels",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/301_Camels/Camels_02.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 301,
+    "name": "Camels",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/301_Camels/Camels_05.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 301,
+    "name": "Camels",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/301_Camels/Camels_09.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_04.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_10.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 912,
+    "name": "Anatomical",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/912_Anatomical/Anatomical_05.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_15.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 103,
+  "collectors": [
+   {
+    "category": 91,
+    "name": "Shells",
+    "need": 10
+   },
+   {
+    "category": 119,
+    "name": "Mountain",
+    "need": 7
+   },
+   {
+    "category": 1344,
+    "name": "Screw Caps",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

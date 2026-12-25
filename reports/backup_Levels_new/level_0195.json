@@ -1,0 +1,1234 @@
+{
+ "order": 195,
+ "stage_id": 195,
+ "content_id": 195,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_05.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 69,
+    "name": "Music Notes",
+    "need": 6,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_08.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "need": 8,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_00.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 13,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_13.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 0,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_00.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 603,
+    "name": "Fruit Trees",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 6,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_01.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_15.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_10.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1479_Ancient_Egyptian_Culture/Ancient_Egyptian_Culture_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_15.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_09.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 276,
+    "name": "King",
+    "variant": 4,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/276_King/King_04.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_12.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_15.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 7,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_12.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 276,
+    "name": "King",
+    "variant": 15,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/276_King/King_15.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 14,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_14.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_09.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 4,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_04.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 28,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_28.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 30,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_30.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_11.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_08.png"
+   }
+  ],
+  [
+   {
+    "id": 24,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_05.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 69,
+    "name": "Music Notes",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/69_Music_Notes/Music_Notes_15.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 12,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_12.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 11,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_11.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1258,
+    "name": "Hamster",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1258_Hamster/Hamster_12.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1258,
+    "name": "Hamster",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1258_Hamster/Hamster_15.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 8,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_08.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1258,
+    "name": "Hamster",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1258_Hamster/Hamster_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 276,
+    "name": "King",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/276_King/King_10.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_03.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_12.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_10.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 1,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_01.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_16.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_14.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 276,
+    "name": "King",
+    "variant": 0,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/276_King/King_00.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_10.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_09.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 0,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_00.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 9,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_09.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_03.png"
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 258,
+    "name": "Red HairClip",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_00.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 1258,
+    "name": "Hamster",
+    "need": 5,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1258_Hamster/Hamster_00.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 18,
+    "name": "Snacks",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_01.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 802,
+    "name": "Traffic Cop",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1155,
+    "name": "Photo graphers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 107,
+    "name": "Locks",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 276,
+    "name": "King",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/276_King/King_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 32,
+    "name": "Cardigan",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 896,
+    "name": "Bites",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 462,
+    "name": "Hoodies",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 751,
+    "name": "Empresses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_02.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1216,
+    "name": "Underground",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_00.png"
+   }
+  ],
+  [
+   {
+    "id": 70,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 0,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_00.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1258,
+    "name": "Hamster",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1258_Hamster/Hamster_03.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 5,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_05.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_03.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 9,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_09.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1258,
+    "name": "Hamster",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1258_Hamster/Hamster_00.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_05.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 4,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_04.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 3,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_03.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_11.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_01.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_09.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_03.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_08.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_00.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_14.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 10,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_10.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 14,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_14.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 4,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_04.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 26,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_26.png"
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 12,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_12.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_05.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_04.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 258,
+    "name": "Red HairClip",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/258_Red_HairClip/Red_HairClip_12.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_05.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1155,
+    "name": "Photo graphers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1155_Photo_graphers/Photo_graphers_10.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 1,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_01.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_08.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 18,
+    "name": "Snacks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/18_Snacks/Snacks_02.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 6,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_06.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 276,
+    "name": "King",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/276_King/King_07.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_04.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_14.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 276,
+    "name": "King",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/276_King/King_02.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 276,
+    "name": "King",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/276_King/King_13.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_01.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_15.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_10.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 276,
+    "name": "King",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/276_King/King_09.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 462,
+    "name": "Hoodies",
+    "variant": 25,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/462_Hoodies/Hoodies_25.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_07.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1216,
+    "name": "Underground",
+    "variant": 19,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1216_Underground/Underground_19.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 896,
+    "name": "Bites",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/896_Bites/Bites_12.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 98,
+  "collectors": [
+   {
+    "category": 1479,
+    "name": "Ancient Egyptian Culture",
+    "need": 8
+   },
+   {
+    "category": 69,
+    "name": "Music Notes",
+    "need": 6
+   },
+   {
+    "category": 603,
+    "name": "Fruit Trees",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

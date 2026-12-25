@@ -1,0 +1,1654 @@
+{
+ "order": 155,
+ "stage_id": 155,
+ "content_id": 155,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 4,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1193,
+    "name": "Football Players",
+    "need": 12,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 7,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 14,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_14.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 12,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_12.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 673,
+    "name": "Archers",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 8,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_15.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 135,
+    "name": "Planets",
+    "need": 10,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 12,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_12.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 11,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_11.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_15.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 9,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_06.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_13.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 11,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_11.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 691,
+    "name": "Winter Sports",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/691_Winter_Sports/Winter_Sports_04.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 691,
+    "name": "Winter Sports",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/691_Winter_Sports/Winter_Sports_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_04.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_14.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_14.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 4,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_04.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 9,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_09.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_15.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_04.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_11.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 1,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_15.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_07.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_14.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_04.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_08.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_04.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_09.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 16,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_16.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_01.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 2,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_02.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_09.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_05.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 691,
+    "name": "Winter Sports",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/691_Winter_Sports/Winter_Sports_08.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 1,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_08.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_05.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_02.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 11,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_11.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_08.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_12.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_05.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_01.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_09.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_03.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_13.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_02.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 11,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_11.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_02.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_07.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_05.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 5,
+    "name": "Chess",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_01.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_02.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 531,
+    "name": "Game Controller",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_01.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 402,
+    "name": "Picnic Items",
+    "need": 8,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_01.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 691,
+    "name": "Winter Sports",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/691_Winter_Sports/Winter_Sports_01.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 836,
+    "name": "Effigies",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_01.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 182,
+    "name": "Shield",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_01.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 307,
+    "name": "Sea Animals",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_01.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 551,
+    "name": "Princesses",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/551_Princesses/Princesses_03.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 461,
+    "name": "Hooded Figures",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_01.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 590,
+    "name": "Astronauts",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 5,
+    "name": "Chess",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/5_Chess/Chess_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1161,
+    "name": "Glasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_01.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 630,
+    "name": "Flower Crowns",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_01.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 60,
+    "name": "Pink Cats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_02.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 1096,
+    "name": "Construction",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_02.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_09.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_10.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_07.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 551,
+    "name": "Princesses",
+    "variant": 7,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/551_Princesses/Princesses_07.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 673,
+    "name": "Archers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/673_Archers/Archers_08.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_09.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_08.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 11,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_11.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_06.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_05.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_13.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 836,
+    "name": "Effigies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/836_Effigies/Effigies_03.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 7,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_07.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_02.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_01.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_02.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_06.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_14.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 551,
+    "name": "Princesses",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/551_Princesses/Princesses_14.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 551,
+    "name": "Princesses",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/551_Princesses/Princesses_04.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_02.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_12.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_11.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_10.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 3,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_03.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_15.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_06.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 3,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_03.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 1,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_01.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_13.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_11.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_05.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_12.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_08.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_02.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_07.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_09.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1193,
+    "name": "Football Players",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1193_Football_Players/Football_Players_03.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_07.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_10.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_04.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 402,
+    "name": "Picnic Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/402_Picnic_Items/Picnic_Items_08.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 691,
+    "name": "Winter Sports",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/691_Winter_Sports/Winter_Sports_05.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 6,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_06.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 9,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_09.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 6,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_06.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 691,
+    "name": "Winter Sports",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/691_Winter_Sports/Winter_Sports_02.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_13.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 691,
+    "name": "Winter Sports",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/691_Winter_Sports/Winter_Sports_12.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 182,
+    "name": "Shield",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/182_Shield/Shield_03.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 551,
+    "name": "Princesses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/551_Princesses/Princesses_05.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 5,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_05.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 12,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_12.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 551,
+    "name": "Princesses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/551_Princesses/Princesses_12.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_13.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 551,
+    "name": "Princesses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/551_Princesses/Princesses_09.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_13.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 9,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_09.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_03.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_09.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 551,
+    "name": "Princesses",
+    "variant": 6,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/551_Princesses/Princesses_06.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 590,
+    "name": "Astronauts",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/590_Astronauts/Astronauts_10.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_09.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_05.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 551,
+    "name": "Princesses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/551_Princesses/Princesses_03.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 60,
+    "name": "Pink Cats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/60_Pink_Cats/Pink_Cats_06.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 140,
+  "collectors": [
+   {
+    "category": 673,
+    "name": "Archers",
+    "need": 8
+   },
+   {
+    "category": 1193,
+    "name": "Football Players",
+    "need": 12
+   },
+   {
+    "category": 135,
+    "name": "Planets",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

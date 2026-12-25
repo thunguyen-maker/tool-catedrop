@@ -1,0 +1,1684 @@
+{
+ "order": 50,
+ "stage_id": 50,
+ "content_id": 10197,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 8,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_10.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 126,
+    "name": "Arctic",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_09.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 4,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 950,
+    "name": "Wind Vanes",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_10.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 378,
+    "name": "Firefighter",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_04.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_01.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 495,
+    "name": "Snow Globes",
+    "variant": 1,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/495_Snow_Globes/Snow_Globes_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_11.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_05.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 504,
+    "name": "Child Pilots",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/504_Child_Pilots/Child_Pilots_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 504,
+    "name": "Child Pilots",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/504_Child_Pilots/Child_Pilots_08.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 12,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_12.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_13.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_07.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_09.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 13,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_13.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_06.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_10.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_09.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_03.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_13.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 686,
+    "name": "Civil Engineers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/686_Civil_Engineers/Civil_Engineers_12.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_10.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_09.png"
+   }
+  ],
+  [
+   {
+    "id": 40,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_04.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 504,
+    "name": "Child Pilots",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/504_Child_Pilots/Child_Pilots_12.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 504,
+    "name": "Child Pilots",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/504_Child_Pilots/Child_Pilots_05.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_09.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_01.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_04.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_14.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 686,
+    "name": "Civil Engineers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/686_Civil_Engineers/Civil_Engineers_01.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_10.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_02.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 504,
+    "name": "Child Pilots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/504_Child_Pilots/Child_Pilots_03.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 686,
+    "name": "Civil Engineers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/686_Civil_Engineers/Civil_Engineers_02.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_04.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_06.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_13.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 686,
+    "name": "Civil Engineers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/686_Civil_Engineers/Civil_Engineers_03.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_10.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_13.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_10.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 3,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_03.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_01.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_01.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_07.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_10.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_06.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_04.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 495,
+    "name": "Snow Globes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/495_Snow_Globes/Snow_Globes_02.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_13.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 495,
+    "name": "Snow Globes",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/495_Snow_Globes/Snow_Globes_13.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_03.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 8,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_08.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_04.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_11.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 495,
+    "name": "Snow Globes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/495_Snow_Globes/Snow_Globes_11.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_10.png"
+   }
+  ],
+  [
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 1014,
+    "name": "Sun",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 504,
+    "name": "Child Pilots",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/504_Child_Pilots/Child_Pilots_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 152,
+    "name": "Fisherman",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_02.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 718,
+    "name": "Nurse",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_01.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 603,
+    "name": "Fruit Trees",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_01.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 686,
+    "name": "Civil Engineers",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/686_Civil_Engineers/Civil_Engineers_01.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_01.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 515,
+    "name": "Chemists",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_01.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 593,
+    "name": "Sunsets",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_01.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 619,
+    "name": "Drivers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_01.png"
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 926,
+    "name": "Plants",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_01.png"
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 894,
+    "name": "Horologist",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_01.png"
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 802,
+    "name": "Traffic Cop",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_01.png"
+   },
+   {
+    "id": 92,
+    "type": "collector",
+    "category": 495,
+    "name": "Snow Globes",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/495_Snow_Globes/Snow_Globes_01.png"
+   }
+  ],
+  [
+   {
+    "id": 118,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_02.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_03.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_04.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_12.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 686,
+    "name": "Civil Engineers",
+    "variant": 11,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/686_Civil_Engineers/Civil_Engineers_11.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 504,
+    "name": "Child Pilots",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/504_Child_Pilots/Child_Pilots_02.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_03.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 504,
+    "name": "Child Pilots",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/504_Child_Pilots/Child_Pilots_01.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_15.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_08.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 686,
+    "name": "Civil Engineers",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/686_Civil_Engineers/Civil_Engineers_05.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_08.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_11.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 686,
+    "name": "Civil Engineers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/686_Civil_Engineers/Civil_Engineers_06.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_08.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_07.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_07.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_08.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_04.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_12.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_08.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_11.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 495,
+    "name": "Snow Globes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/495_Snow_Globes/Snow_Globes_05.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_01.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 8,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_08.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_11.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_05.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_02.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_08.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_04.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_13.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_01.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_12.png"
+   }
+  ],
+  [
+   {
+    "id": 157,
+    "type": "card",
+    "category": 686,
+    "name": "Civil Engineers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/686_Civil_Engineers/Civil_Engineers_14.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_06.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_05.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_13.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 504,
+    "name": "Child Pilots",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/504_Child_Pilots/Child_Pilots_07.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_09.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_07.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_10.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1588,
+    "name": "Baskets With Purple Flowers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1588_Baskets_With_Purple_Flowers/Baskets_With_Purple_Flowers_02.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_14.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 152,
+    "name": "Fisherman",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/152_Fisherman/Fisherman_15.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_02.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_15.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_05.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 686,
+    "name": "Civil Engineers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/686_Civil_Engineers/Civil_Engineers_07.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_12.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 15,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_15.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 8,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_08.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_15.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 603,
+    "name": "Fruit Trees",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/603_Fruit_Trees/Fruit_Trees_02.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 515,
+    "name": "Chemists",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/515_Chemists/Chemists_12.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_02.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_02.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 495,
+    "name": "Snow Globes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/495_Snow_Globes/Snow_Globes_10.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 495,
+    "name": "Snow Globes",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/495_Snow_Globes/Snow_Globes_03.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_14.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_11.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_04.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 619,
+    "name": "Drivers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/619_Drivers/Drivers_02.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 802,
+    "name": "Traffic Cop",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/802_Traffic_Cop/Traffic_Cop_06.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 495,
+    "name": "Snow Globes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/495_Snow_Globes/Snow_Globes_08.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_01.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 495,
+    "name": "Snow Globes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/495_Snow_Globes/Snow_Globes_07.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_15.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 894,
+    "name": "Horologist",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/894_Horologist/Horologist_12.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 126,
+    "name": "Arctic",
+    "need": 8
+   },
+   {
+    "category": 378,
+    "name": "Firefighter",
+    "need": 9
+   },
+   {
+    "category": 950,
+    "name": "Wind Vanes",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

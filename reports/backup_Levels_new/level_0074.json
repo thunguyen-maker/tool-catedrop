@@ -1,0 +1,1684 @@
+{
+ "order": 74,
+ "stage_id": 74,
+ "content_id": 10221,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_08.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 727,
+    "name": "Adventure Sport",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/727_Adventure_Sport/Adventure_Sport_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 11,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 10,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_10.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_05.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 99,
+    "name": "Bathroom",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_13.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_13.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1000,
+    "name": "Circus",
+    "need": 9,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_15.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_12.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 8,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_09.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_09.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_07.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_02.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1254,
+    "name": "Heating Gadgets",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1254_Heating_Gadgets/Heating_Gadgets_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_12.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_12.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_00.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_03.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 6,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_06.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_09.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 13,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_13.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_12.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_09.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 4,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_04.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_15.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_10.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 1,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_08.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_10.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_03.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_09.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_14.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 11,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_11.png"
+   }
+  ],
+  [
+   {
+    "id": 40,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 2,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_02.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_09.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 727,
+    "name": "Adventure Sport",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/727_Adventure_Sport/Adventure_Sport_15.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_01.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_01.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1254,
+    "name": "Heating Gadgets",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1254_Heating_Gadgets/Heating_Gadgets_06.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_03.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_08.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_08.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1254,
+    "name": "Heating Gadgets",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1254_Heating_Gadgets/Heating_Gadgets_03.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1254,
+    "name": "Heating Gadgets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1254_Heating_Gadgets/Heating_Gadgets_14.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_06.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_05.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 10,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_10.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_12.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_08.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 6,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_06.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_15.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_08.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 2,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_02.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_00.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_05.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_03.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 8,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_08.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_02.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_10.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_04.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_11.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_03.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_07.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_01.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 15,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_15.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_09.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_14.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_13.png"
+   }
+  ],
+  [
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 1077,
+    "name": "Mammal",
+    "need": 12,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "need": 8,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1254,
+    "name": "Heating Gadgets",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1254_Heating_Gadgets/Heating_Gadgets_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 139,
+    "name": "Seafood",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 59,
+    "name": "Blonde Hair",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 754,
+    "name": "Zombie",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_00.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 712,
+    "name": "Totems",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_00.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 1454,
+    "name": "Microorganisms",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_00.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 1483,
+    "name": "Towers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_00.png"
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 964,
+    "name": "Kitchen",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_00.png"
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 1239,
+    "name": "Dispos able",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_00.png"
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 751,
+    "name": "Empresses",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_02.png"
+   },
+   {
+    "id": 92,
+    "type": "collector",
+    "category": 27,
+    "name": "Painting",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_00.png"
+   }
+  ],
+  [
+   {
+    "id": 118,
+    "type": "card",
+    "category": 727,
+    "name": "Adventure Sport",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/727_Adventure_Sport/Adventure_Sport_09.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1000,
+    "name": "Circus",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1000_Circus/Circus_10.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_10.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_13.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 727,
+    "name": "Adventure Sport",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/727_Adventure_Sport/Adventure_Sport_08.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_01.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1077,
+    "name": "Mammal",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1077_Mammal/Mammal_15.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 727,
+    "name": "Adventure Sport",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/727_Adventure_Sport/Adventure_Sport_05.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_14.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 727,
+    "name": "Adventure Sport",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/727_Adventure_Sport/Adventure_Sport_13.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 12,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_12.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1254,
+    "name": "Heating Gadgets",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1254_Heating_Gadgets/Heating_Gadgets_09.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 99,
+    "name": "Bathroom",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/99_Bathroom/Bathroom_05.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1254,
+    "name": "Heating Gadgets",
+    "variant": 12,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1254_Heating_Gadgets/Heating_Gadgets_12.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1254,
+    "name": "Heating Gadgets",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1254_Heating_Gadgets/Heating_Gadgets_02.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_13.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_04.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_03.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 11,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_11.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 0,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_00.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_07.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 6,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_06.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_00.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_09.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_12.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 0,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_00.png"
+   }
+  ],
+  [
+   {
+    "id": 157,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 9,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_09.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_00.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_02.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 727,
+    "name": "Adventure Sport",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/727_Adventure_Sport/Adventure_Sport_11.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 139,
+    "name": "Seafood",
+    "variant": 2,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/139_Seafood/Seafood_02.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 727,
+    "name": "Adventure Sport",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/727_Adventure_Sport/Adventure_Sport_03.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 727,
+    "name": "Adventure Sport",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/727_Adventure_Sport/Adventure_Sport_12.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 7,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_07.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1254,
+    "name": "Heating Gadgets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1254_Heating_Gadgets/Heating_Gadgets_15.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1254,
+    "name": "Heating Gadgets",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1254_Heating_Gadgets/Heating_Gadgets_10.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1507,
+    "name": "Gumball Machines",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1507_Gumball_Machines/Gumball_Machines_10.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_13.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 59,
+    "name": "Blonde Hair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/59_Blonde_Hair/Blonde_Hair_07.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_03.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_13.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_04.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_01.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 0,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_00.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_02.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_11.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 1167,
+    "name": "Sleep Gear",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1167_Sleep_Gear/Sleep_Gear_05.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 1483,
+    "name": "Towers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1483_Towers/Towers_04.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_08.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 712,
+    "name": "Totems",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/712_Totems/Totems_04.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 3,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_03.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 1454,
+    "name": "Microorganisms",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1454_Microorganisms/Microorganisms_14.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 13,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_13.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_09.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_03.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_01.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 751,
+    "name": "Empresses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/751_Empresses/Empresses_02.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_15.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 964,
+    "name": "Kitchen",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/964_Kitchen/Kitchen_06.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 6,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_06.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 1239,
+    "name": "Dispos able",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1239_Dispos_able/Dispos_able_08.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 727,
+    "name": "Adventure Sport",
+    "need": 8
+   },
+   {
+    "category": 99,
+    "name": "Bathroom",
+    "need": 9
+   },
+   {
+    "category": 1000,
+    "name": "Circus",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

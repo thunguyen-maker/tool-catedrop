@@ -1,0 +1,1542 @@
+{
+ "order": 111,
+ "stage_id": 111,
+ "content_id": 340111,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_09.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 140,
+    "name": "Listener",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_07.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 8,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 156,
+    "name": "Pharaoh",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_10.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_01.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_11.png",
+    "extra": 2
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1018,
+    "name": "Joker",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 0,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_04.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_13.png",
+    "extra": 11
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_05.png",
+    "extra": 12
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_12.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_12.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 474,
+    "name": "Cupcakes",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/474_Cupcakes/Cupcakes_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 474,
+    "name": "Cupcakes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/474_Cupcakes/Cupcakes_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_02.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 474,
+    "name": "Cupcakes",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/474_Cupcakes/Cupcakes_10.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 0,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_00.png",
+    "extra": 11
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_06.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_06.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 396,
+    "name": "Pink-haired Cats",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/396_Pink_haired_Cats/Pink_haired_Cats_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_12.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_04.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_00.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/267_Students/Students_06.png",
+    "extra": 5
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_14.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_09.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_14.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_12.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 396,
+    "name": "Pink-haired Cats",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/396_Pink_haired_Cats/Pink_haired_Cats_12.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_13.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_15.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_04.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_11.png",
+    "extra": 3
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 140,
+    "name": "Listener",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/140_Listener/Listener_06.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_11.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_02.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_09.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_09.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_02.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_14.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 404,
+    "name": "Characters With Ties And Glasses",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/404_Characters_With_Ties_And_Glasses/Characters_With_Ties_And_Glasses_10.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1395,
+    "name": "Watch Types",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1395_Watch_Types/Watch_Types_03.png",
+    "extra": 8
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_05.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_01.png",
+    "extra": 2
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 474,
+    "name": "Cupcakes",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/474_Cupcakes/Cupcakes_02.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_04.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_07.png",
+    "extra": 9
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_13.png",
+    "extra": 10
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_15.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_12.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 474,
+    "name": "Cupcakes",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/474_Cupcakes/Cupcakes_06.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_12.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_14.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 396,
+    "name": "Pink-haired Cats",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/396_Pink_haired_Cats/Pink_haired_Cats_14.png",
+    "extra": 10
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_08.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/267_Students/Students_09.png",
+    "extra": 8
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_05.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 0,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_00.png",
+    "extra": 9
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_08.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_02.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_01.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 788,
+    "name": "Hippo",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_01.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 404,
+    "name": "Characters With Ties And Glasses",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/404_Characters_With_Ties_And_Glasses/Characters_With_Ties_And_Glasses_00.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 474,
+    "name": "Cupcakes",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/474_Cupcakes/Cupcakes_01.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 266,
+    "name": "Children's Doors",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 443,
+    "name": "Sand castles",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 1191,
+    "name": "American Football",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 666,
+    "name": "Otters",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 832,
+    "name": "Holes",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 1395,
+    "name": "Watch Types",
+    "need": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1395_Watch_Types/Watch_Types_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 155,
+    "name": "Fairy",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 396,
+    "name": "Pink-haired Cats",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/396_Pink_haired_Cats/Pink_haired_Cats_01.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 157,
+    "name": "Windmill",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 267,
+    "name": "Students",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 766,
+    "name": "Stingray",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_00.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_07.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_14.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 404,
+    "name": "Characters With Ties And Glasses",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/404_Characters_With_Ties_And_Glasses/Characters_With_Ties_And_Glasses_05.png",
+    "extra": 8
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 404,
+    "name": "Characters With Ties And Glasses",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/404_Characters_With_Ties_And_Glasses/Characters_With_Ties_And_Glasses_02.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_09.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_15.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_06.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_15.png",
+    "extra": 12
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 474,
+    "name": "Cupcakes",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/474_Cupcakes/Cupcakes_07.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_02.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_10.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_00.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_10.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_12.png",
+    "extra": 4
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_07.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_02.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_03.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_15.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_12.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1395,
+    "name": "Watch Types",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1395_Watch_Types/Watch_Types_08.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1395,
+    "name": "Watch Types",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1395_Watch_Types/Watch_Types_00.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_05.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1395,
+    "name": "Watch Types",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1395_Watch_Types/Watch_Types_14.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/267_Students/Students_03.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 396,
+    "name": "Pink-haired Cats",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/396_Pink_haired_Cats/Pink_haired_Cats_08.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_05.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 396,
+    "name": "Pink-haired Cats",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/396_Pink_haired_Cats/Pink_haired_Cats_06.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 396,
+    "name": "Pink-haired Cats",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/396_Pink_haired_Cats/Pink_haired_Cats_03.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_05.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_10.png",
+    "extra": 10
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_09.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_04.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_13.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_04.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_03.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 404,
+    "name": "Characters With Ties And Glasses",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/404_Characters_With_Ties_And_Glasses/Characters_With_Ties_And_Glasses_00.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 474,
+    "name": "Cupcakes",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/474_Cupcakes/Cupcakes_14.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 788,
+    "name": "Hippo",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/788_Hippo/Hippo_03.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 404,
+    "name": "Characters With Ties And Glasses",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/404_Characters_With_Ties_And_Glasses/Characters_With_Ties_And_Glasses_06.png",
+    "extra": 6
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_06.png",
+    "extra": 5
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_08.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 404,
+    "name": "Characters With Ties And Glasses",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/404_Characters_With_Ties_And_Glasses/Characters_With_Ties_And_Glasses_07.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 443,
+    "name": "Sand castles",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/443_Sand_castles/Sand_castles_02.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 474,
+    "name": "Cupcakes",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/474_Cupcakes/Cupcakes_03.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_14.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_03.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 474,
+    "name": "Cupcakes",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/474_Cupcakes/Cupcakes_12.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 266,
+    "name": "Children's Doors",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/266_Childrens_Doors/Childrens_Doors_00.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 666,
+    "name": "Otters",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/666_Otters/Otters_04.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_06.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_11.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1191,
+    "name": "American Football",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1191_American_Football/American_Football_09.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_02.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_08.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_00.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 832,
+    "name": "Holes",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/832_Holes/Holes_12.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 396,
+    "name": "Pink-haired Cats",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/396_Pink_haired_Cats/Pink_haired_Cats_10.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 267,
+    "name": "Students",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/267_Students/Students_07.png",
+    "extra": 6
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_13.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 396,
+    "name": "Pink-haired Cats",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/396_Pink_haired_Cats/Pink_haired_Cats_11.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 157,
+    "name": "Windmill",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/157_Windmill/Windmill_14.png",
+    "extra": 9
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 396,
+    "name": "Pink-haired Cats",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/396_Pink_haired_Cats/Pink_haired_Cats_07.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 396,
+    "name": "Pink-haired Cats",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/396_Pink_haired_Cats/Pink_haired_Cats_01.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 1018,
+    "name": "Joker",
+    "need": 10
+   },
+   {
+    "category": 156,
+    "name": "Pharaoh",
+    "need": 7
+   },
+   {
+    "category": 140,
+    "name": "Listener",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1604 @@
+{
+ "order": 189,
+ "stage_id": 189,
+ "content_id": 189,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 13,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_13.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 81,
+    "name": "Sleigh",
+    "need": 8,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 15,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_15.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 11,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_11.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "need": 12,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 13,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_13.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1005,
+    "name": "Scrunchie Girls",
+    "variant": 9,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1005_Scrunchie_Girls/Scrunchie_Girls_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 5,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_06.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1105,
+    "name": "Condiment",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_15.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 1,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 1,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_01.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1005,
+    "name": "Scrunchie Girls",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1005_Scrunchie_Girls/Scrunchie_Girls_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 5,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_05.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 7,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_07.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_10.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_15.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 1,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1005,
+    "name": "Scrunchie Girls",
+    "variant": 4,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1005_Scrunchie_Girls/Scrunchie_Girls_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1005,
+    "name": "Scrunchie Girls",
+    "variant": 12,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1005_Scrunchie_Girls/Scrunchie_Girls_12.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1005,
+    "name": "Scrunchie Girls",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1005_Scrunchie_Girls/Scrunchie_Girls_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1005,
+    "name": "Scrunchie Girls",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1005_Scrunchie_Girls/Scrunchie_Girls_08.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_06.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 1,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_01.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_13.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_02.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_02.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_04.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_06.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_11.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_15.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_14.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 11,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_11.png"
+   }
+  ],
+  [
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_02.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_12.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_11.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_09.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_07.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 6,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_06.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_05.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 11,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_11.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_13.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_01.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 10,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_10.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_04.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_02.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_03.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_04.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_05.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_10.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 3,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_03.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_08.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_15.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_09.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_03.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_12.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1005,
+    "name": "Scrunchie Girls",
+    "variant": 11,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1005_Scrunchie_Girls/Scrunchie_Girls_11.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_05.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_04.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 3,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_03.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_12.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_13.png"
+   }
+  ],
+  [
+   {
+    "id": 123,
+    "type": "collector",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_01.png"
+   },
+   {
+    "id": 124,
+    "type": "collector",
+    "category": 1190,
+    "name": "Measuring Item",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_01.png"
+   },
+   {
+    "id": 125,
+    "type": "collector",
+    "category": 378,
+    "name": "Firefighter",
+    "need": 6,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_01.png"
+   },
+   {
+    "id": 126,
+    "type": "collector",
+    "category": 881,
+    "name": "Knitting",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_01.png"
+   },
+   {
+    "id": 127,
+    "type": "collector",
+    "category": 765,
+    "name": "Light house",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_01.png"
+   },
+   {
+    "id": 128,
+    "type": "collector",
+    "category": 1555,
+    "name": "Dog Brides",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_01.png"
+   },
+   {
+    "id": 129,
+    "type": "collector",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_02.png"
+   },
+   {
+    "id": 130,
+    "type": "collector",
+    "category": 583,
+    "name": "Graduation",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_01.png"
+   },
+   {
+    "id": 131,
+    "type": "collector",
+    "category": 546,
+    "name": "Apron",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_01.png"
+   },
+   {
+    "id": 132,
+    "type": "collector",
+    "category": 1085,
+    "name": "Biomes",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_01.png"
+   },
+   {
+    "id": 133,
+    "type": "collector",
+    "category": 667,
+    "name": "Baby Walker",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_01.png"
+   },
+   {
+    "id": 134,
+    "type": "collector",
+    "category": 1005,
+    "name": "Scrunchie Girls",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1005_Scrunchie_Girls/Scrunchie_Girls_01.png"
+   }
+  ],
+  [
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_03.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 7,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_07.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_03.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_04.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_08.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_06.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_15.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_09.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_08.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_09.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_06.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_08.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 1005,
+    "name": "Scrunchie Girls",
+    "variant": 10,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1005_Scrunchie_Girls/Scrunchie_Girls_10.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_03.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_10.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_05.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 11,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_11.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_07.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 8,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_08.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 1005,
+    "name": "Scrunchie Girls",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1005_Scrunchie_Girls/Scrunchie_Girls_15.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_10.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_14.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 1005,
+    "name": "Scrunchie Girls",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1005_Scrunchie_Girls/Scrunchie_Girls_02.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_04.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_09.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_07.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_05.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_14.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_05.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_07.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 8,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_08.png"
+   }
+  ],
+  [
+   {
+    "id": 245,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 10,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_10.png"
+   },
+   {
+    "id": 246,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_14.png"
+   },
+   {
+    "id": 247,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_09.png"
+   },
+   {
+    "id": 248,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_02.png"
+   },
+   {
+    "id": 249,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_12.png"
+   },
+   {
+    "id": 250,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_06.png"
+   },
+   {
+    "id": 251,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 15,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_15.png"
+   },
+   {
+    "id": 252,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_01.png"
+   },
+   {
+    "id": 253,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_04.png"
+   },
+   {
+    "id": 254,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_07.png"
+   },
+   {
+    "id": 255,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_11.png"
+   },
+   {
+    "id": 256,
+    "type": "card",
+    "category": 1210,
+    "name": "Antenna Heads",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1210_Antenna_Heads/Antenna_Heads_05.png"
+   },
+   {
+    "id": 257,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_12.png"
+   },
+   {
+    "id": 258,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_08.png"
+   },
+   {
+    "id": 259,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_11.png"
+   },
+   {
+    "id": 260,
+    "type": "card",
+    "category": 765,
+    "name": "Light house",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/765_Light_house/Light_house_05.png"
+   },
+   {
+    "id": 261,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 4,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_04.png"
+   },
+   {
+    "id": 262,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_10.png"
+   },
+   {
+    "id": 263,
+    "type": "card",
+    "category": 378,
+    "name": "Firefighter",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/378_Firefighter/Firefighter_06.png"
+   },
+   {
+    "id": 264,
+    "type": "card",
+    "category": 602,
+    "name": "Hat Skeletons",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/602_Hat_Skeletons/Hat_Skeletons_11.png"
+   },
+   {
+    "id": 265,
+    "type": "card",
+    "category": 1555,
+    "name": "Dog Brides",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1555_Dog_Brides/Dog_Brides_12.png"
+   },
+   {
+    "id": 266,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_01.png"
+   },
+   {
+    "id": 267,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_13.png"
+   },
+   {
+    "id": 268,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 6,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_06.png"
+   },
+   {
+    "id": 269,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_03.png"
+   },
+   {
+    "id": 270,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_06.png"
+   },
+   {
+    "id": 271,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_10.png"
+   },
+   {
+    "id": 272,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_05.png"
+   },
+   {
+    "id": 273,
+    "type": "card",
+    "category": 667,
+    "name": "Baby Walker",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/667_Baby_Walker/Baby_Walker_04.png"
+   },
+   {
+    "id": 274,
+    "type": "card",
+    "category": 546,
+    "name": "Apron",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/546_Apron/Apron_09.png"
+   },
+   {
+    "id": 275,
+    "type": "card",
+    "category": 1085,
+    "name": "Biomes",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1085_Biomes/Biomes_08.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 135,
+  "collectors": [
+   {
+    "category": 81,
+    "name": "Sleigh",
+    "need": 8
+   },
+   {
+    "category": 1105,
+    "name": "Condiment",
+    "need": 11
+   },
+   {
+    "category": 1210,
+    "name": "Antenna Heads",
+    "need": 12
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1234 @@
+{
+ "order": 60,
+ "stage_id": 60,
+ "content_id": 10207,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 4,
+    "name": "Jacket",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 10,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_09.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 346,
+    "name": "Hats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 14,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_06.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_04.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 307,
+    "name": "Sea Animals",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_11.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_05.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 307,
+    "name": "Sea Animals",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/307_Sea_Animals/Sea_Animals_03.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_08.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_11.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_15.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_03.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_14.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_13.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_08.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 4,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_08.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_14.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 536,
+    "name": "Pirate Ships",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/536_Pirate_Ships/Pirate_Ships_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_10.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_05.png"
+   }
+  ],
+  [
+   {
+    "id": 24,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_05.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 346,
+    "name": "Hats",
+    "variant": 10,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/346_Hats/Hats_10.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1043,
+    "name": "Makeup Kit",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1043_Makeup_Kit/Makeup_Kit_14.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1043,
+    "name": "Makeup Kit",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1043_Makeup_Kit/Makeup_Kit_11.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 368,
+    "name": "Grooms",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_11.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 368,
+    "name": "Grooms",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_08.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_08.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 368,
+    "name": "Grooms",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_05.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_08.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_07.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1043,
+    "name": "Makeup Kit",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1043_Makeup_Kit/Makeup_Kit_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_15.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 536,
+    "name": "Pirate Ships",
+    "variant": 11,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/536_Pirate_Ships/Pirate_Ships_11.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_06.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 536,
+    "name": "Pirate Ships",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/536_Pirate_Ships/Pirate_Ships_12.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_06.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_14.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_13.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_11.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 536,
+    "name": "Pirate Ships",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/536_Pirate_Ships/Pirate_Ships_06.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_09.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 536,
+    "name": "Pirate Ships",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/536_Pirate_Ships/Pirate_Ships_13.png"
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 22,
+    "name": "Braided Hair",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_01.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 368,
+    "name": "Grooms",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_01.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1446,
+    "name": "Fabrics",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_05.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1043,
+    "name": "Makeup Kit",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1043_Makeup_Kit/Makeup_Kit_01.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 448,
+    "name": "Fishing",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 770,
+    "name": "Plankton",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 447,
+    "name": "Boots",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 392,
+    "name": "Eye Masks",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_01.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 585,
+    "name": "Shell Hiders",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 536,
+    "name": "Pirate Ships",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/536_Pirate_Ships/Pirate_Ships_02.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1024,
+    "name": "Handbag",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1265,
+    "name": "Anchors",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_03.png"
+   }
+  ],
+  [
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1043,
+    "name": "Makeup Kit",
+    "variant": 8,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1043_Makeup_Kit/Makeup_Kit_08.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 368,
+    "name": "Grooms",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_06.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1043,
+    "name": "Makeup Kit",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1043_Makeup_Kit/Makeup_Kit_05.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_07.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_10.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 368,
+    "name": "Grooms",
+    "variant": 3,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_03.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_06.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_04.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_05.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_14.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_05.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_15.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_08.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1043,
+    "name": "Makeup Kit",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1043_Makeup_Kit/Makeup_Kit_02.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_06.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_01.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_13.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_08.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_02.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_05.png"
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_12.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 5,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_05.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 7,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_07.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 22,
+    "name": "Braided Hair",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/22_Braided_Hair/Braided_Hair_12.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 4,
+    "name": "Jacket",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/4_Jacket/Jacket_10.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 448,
+    "name": "Fishing",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/448_Fishing/Fishing_13.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1043,
+    "name": "Makeup Kit",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1043_Makeup_Kit/Makeup_Kit_06.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 770,
+    "name": "Plankton",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/770_Plankton/Plankton_03.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_13.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1043,
+    "name": "Makeup Kit",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1043_Makeup_Kit/Makeup_Kit_03.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_04.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_01.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 536,
+    "name": "Pirate Ships",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/536_Pirate_Ships/Pirate_Ships_03.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_07.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_03.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_03.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_06.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_06.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 447,
+    "name": "Boots",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/447_Boots/Boots_06.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 536,
+    "name": "Pirate Ships",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/536_Pirate_Ships/Pirate_Ships_10.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1024,
+    "name": "Handbag",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1024_Handbag/Handbag_12.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1265,
+    "name": "Anchors",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1265_Anchors/Anchors_03.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 585,
+    "name": "Shell Hiders",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/585_Shell_Hiders/Shell_Hiders_03.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 98,
+  "collectors": [
+   {
+    "category": 307,
+    "name": "Sea Animals",
+    "need": 8
+   },
+   {
+    "category": 346,
+    "name": "Hats",
+    "need": 6
+   },
+   {
+    "category": 4,
+    "name": "Jacket",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1294 @@
+{
+ "order": 93,
+ "stage_id": 93,
+ "content_id": 40093,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_12.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 2,
+    "name": "Royal Family",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_08.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_07.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 178,
+    "name": "Gumball",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_04.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 1,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_13.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 127,
+    "name": "Wild Cats",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 11,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_11.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 9,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 509,
+    "name": "Baseball",
+    "variant": 15,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/509_Baseball/Baseball_15.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_14.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 705,
+    "name": "Airport",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/705_Airport/Airport_02.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 705,
+    "name": "Airport",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/705_Airport/Airport_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_02.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_04.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_06.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_01.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_08.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_05.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1064,
+    "name": "Creative Minds",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1064_Creative_Minds/Creative_Minds_12.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_08.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_03.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_06.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_10.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_01.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_13.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_02.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_15.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 509,
+    "name": "Baseball",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/509_Baseball/Baseball_09.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_11.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_09.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_05.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_01.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_10.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_04.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 705,
+    "name": "Airport",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/705_Airport/Airport_13.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_03.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_02.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_07.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_01.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_13.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1064,
+    "name": "Creative Minds",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1064_Creative_Minds/Creative_Minds_09.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1064,
+    "name": "Creative Minds",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1064_Creative_Minds/Creative_Minds_10.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_09.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1064,
+    "name": "Creative Minds",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1064_Creative_Minds/Creative_Minds_07.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 147,
+    "name": "First Aid",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 705,
+    "name": "Airport",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/705_Airport/Airport_02.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 92,
+    "name": "Swimmers",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 254,
+    "name": "Wishing Wells",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 509,
+    "name": "Baseball",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/509_Baseball/Baseball_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 148,
+    "name": "Charm",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 1455,
+    "name": "Slippers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_02.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 1064,
+    "name": "Creative Minds",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1064_Creative_Minds/Creative_Minds_01.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 535,
+    "name": "Head phones",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_01.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_02.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 1050,
+    "name": "Black White",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_01.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_03.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 2,
+    "name": "Royal Family",
+    "variant": 10,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/2_Royal_Family/Royal_Family_10.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_04.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_04.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 509,
+    "name": "Baseball",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/509_Baseball/Baseball_01.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 705,
+    "name": "Airport",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/705_Airport/Airport_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_11.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_06.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_03.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 509,
+    "name": "Baseball",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/509_Baseball/Baseball_04.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1244,
+    "name": "Mosaic Wearers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1244_Mosaic_Wearers/Mosaic_Wearers_10.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 509,
+    "name": "Baseball",
+    "variant": 11,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/509_Baseball/Baseball_11.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_10.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_02.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1064,
+    "name": "Creative Minds",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1064_Creative_Minds/Creative_Minds_14.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1455,
+    "name": "Slippers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_04.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_03.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1064,
+    "name": "Creative Minds",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1064_Creative_Minds/Creative_Minds_04.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1455,
+    "name": "Slippers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_07.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_06.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1455,
+    "name": "Slippers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_14.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_02.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_11.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1455,
+    "name": "Slippers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_06.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 178,
+    "name": "Gumball",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/178_Gumball/Gumball_04.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 127,
+    "name": "Wild Cats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/127_Wild_Cats/Wild_Cats_06.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_02.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 705,
+    "name": "Airport",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/705_Airport/Airport_10.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 509,
+    "name": "Baseball",
+    "variant": 14,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/509_Baseball/Baseball_14.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_01.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 705,
+    "name": "Airport",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/705_Airport/Airport_15.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_10.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_05.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_13.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 509,
+    "name": "Baseball",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/509_Baseball/Baseball_02.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_07.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_14.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 13,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_13.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_07.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_08.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1064,
+    "name": "Creative Minds",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1064_Creative_Minds/Creative_Minds_11.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_05.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1455,
+    "name": "Slippers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_09.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1455,
+    "name": "Slippers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1455_Slippers/Slippers_03.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_06.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1064,
+    "name": "Creative Minds",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1064_Creative_Minds/Creative_Minds_01.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 178,
+    "name": "Gumball",
+    "need": 7
+   },
+   {
+    "category": 2,
+    "name": "Royal Family",
+    "need": 7
+   },
+   {
+    "category": 127,
+    "name": "Wild Cats",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

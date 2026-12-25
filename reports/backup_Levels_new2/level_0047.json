@@ -1,0 +1,2334 @@
+{
+ "order": 47,
+ "stage_id": 47,
+ "content_id": 10194,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/653_Security/Security_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 965,
+    "name": "Anthropoids",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/653_Security/Security_01.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 503,
+    "name": "Straw berry",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_04.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_01.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1018,
+    "name": "Joker",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_02.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_11.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_15.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_13.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_12.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_08.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_05.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_02.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_06.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 12,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_12.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_04.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_11.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_04.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_11.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_01.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_03.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_08.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_13.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_04.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_04.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_14.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_11.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_04.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_01.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_01.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_11.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_05.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_02.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_11.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 1,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_01.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 1,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_01.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 2,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_02.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_02.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_14.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_05.png"
+   }
+  ],
+  [
+   {
+    "id": 62,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 17,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_17.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_09.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_11.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_04.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_08.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_07.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_01.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_11.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_15.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_04.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_08.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_01.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_05.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_11.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_05.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_01.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_08.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_05.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_08.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_08.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_05.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 6,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_06.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_12.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 2,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_02.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_03.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_01.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_15.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_12.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_05.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_01.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_04.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_08.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_01.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 6,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_06.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_08.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_12.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_03.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_09.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 15,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_15.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_15.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_12.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_12.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_15.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 3,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_03.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_05.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_14.png"
+   }
+  ],
+  [
+   {
+    "id": 123,
+    "type": "collector",
+    "category": 653,
+    "name": "Security",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_01.png"
+   },
+   {
+    "id": 124,
+    "type": "collector",
+    "category": 339,
+    "name": "Hockey Gear",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_01.png"
+   },
+   {
+    "id": 125,
+    "type": "collector",
+    "category": 539,
+    "name": "Cats",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_01.png"
+   },
+   {
+    "id": 126,
+    "type": "collector",
+    "category": 1084,
+    "name": "Ancient City",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_01.png"
+   },
+   {
+    "id": 127,
+    "type": "collector",
+    "category": 800,
+    "name": "Sailors",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_01.png"
+   },
+   {
+    "id": 128,
+    "type": "collector",
+    "category": 710,
+    "name": "Paparazzi",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_01.png"
+   },
+   {
+    "id": 129,
+    "type": "collector",
+    "category": 265,
+    "name": "Fastfood",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_01.png"
+   },
+   {
+    "id": 130,
+    "type": "collector",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_01.png"
+   },
+   {
+    "id": 131,
+    "type": "collector",
+    "category": 113,
+    "name": "Cowboy",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_01.png"
+   },
+   {
+    "id": 132,
+    "type": "collector",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_01.png"
+   },
+   {
+    "id": 133,
+    "type": "collector",
+    "category": 1199,
+    "name": "Baby Room",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_01.png"
+   },
+   {
+    "id": 134,
+    "type": "collector",
+    "category": 987,
+    "name": "Gear Relics",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_01.png"
+   },
+   {
+    "id": 135,
+    "type": "collector",
+    "category": 644,
+    "name": "Hunters",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_01.png"
+   },
+   {
+    "id": 136,
+    "type": "collector",
+    "category": 1168,
+    "name": "Pens",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_01.png"
+   },
+   {
+    "id": 137,
+    "type": "collector",
+    "category": 759,
+    "name": "Florists",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_01.png"
+   },
+   {
+    "id": 138,
+    "type": "collector",
+    "category": 424,
+    "name": "Sports Balls",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_01.png"
+   }
+  ],
+  [
+   {
+    "id": 184,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/653_Security/Security_13.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 503,
+    "name": "Straw berry",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/503_Straw_berry/Straw_berry_07.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 13,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_13.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_05.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_12.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_13.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_01.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_03.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 12,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_12.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_12.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_02.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_02.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_12.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_02.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_09.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_09.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_06.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_11.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_05.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_12.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_09.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_02.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_09.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 14,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_14.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_15.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_10.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_09.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_08.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_13.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_12.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_06.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_05.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_02.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_06.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_06.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_09.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_08.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_10.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_10.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 8,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_08.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_04.png"
+   }
+  ],
+  [
+   {
+    "id": 245,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_10.png"
+   },
+   {
+    "id": 246,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_07.png"
+   },
+   {
+    "id": 247,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_02.png"
+   },
+   {
+    "id": 248,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_09.png"
+   },
+   {
+    "id": 249,
+    "type": "card",
+    "category": 1018,
+    "name": "Joker",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1018_Joker/Joker_10.png"
+   },
+   {
+    "id": 250,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_13.png"
+   },
+   {
+    "id": 251,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_13.png"
+   },
+   {
+    "id": 252,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_10.png"
+   },
+   {
+    "id": 253,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_03.png"
+   },
+   {
+    "id": 254,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_06.png"
+   },
+   {
+    "id": 255,
+    "type": "card",
+    "category": 1084,
+    "name": "Ancient City",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1084_Ancient_City/Ancient_City_14.png"
+   },
+   {
+    "id": 256,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_09.png"
+   },
+   {
+    "id": 257,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_10.png"
+   },
+   {
+    "id": 258,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_10.png"
+   },
+   {
+    "id": 259,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_07.png"
+   },
+   {
+    "id": 260,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_06.png"
+   },
+   {
+    "id": 261,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 8,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_08.png"
+   },
+   {
+    "id": 262,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_03.png"
+   },
+   {
+    "id": 263,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_10.png"
+   },
+   {
+    "id": 264,
+    "type": "card",
+    "category": 539,
+    "name": "Cats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/539_Cats/Cats_06.png"
+   },
+   {
+    "id": 265,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_13.png"
+   },
+   {
+    "id": 266,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_10.png"
+   },
+   {
+    "id": 267,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_14.png"
+   },
+   {
+    "id": 268,
+    "type": "card",
+    "category": 710,
+    "name": "Paparazzi",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/710_Paparazzi/Paparazzi_07.png"
+   },
+   {
+    "id": 269,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_15.png"
+   },
+   {
+    "id": 270,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_12.png"
+   },
+   {
+    "id": 271,
+    "type": "card",
+    "category": 265,
+    "name": "Fastfood",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/265_Fastfood/Fastfood_07.png"
+   },
+   {
+    "id": 272,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_10.png"
+   },
+   {
+    "id": 273,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_02.png"
+   },
+   {
+    "id": 274,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_11.png"
+   },
+   {
+    "id": 275,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_09.png"
+   },
+   {
+    "id": 276,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_07.png"
+   },
+   {
+    "id": 277,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_05.png"
+   },
+   {
+    "id": 278,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_13.png"
+   },
+   {
+    "id": 279,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 7,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_07.png"
+   },
+   {
+    "id": 280,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_08.png"
+   },
+   {
+    "id": 281,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_01.png"
+   },
+   {
+    "id": 282,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_13.png"
+   },
+   {
+    "id": 283,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_03.png"
+   },
+   {
+    "id": 284,
+    "type": "card",
+    "category": 227,
+    "name": "Luxury Makeup",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/227_Luxury_Makeup/Luxury_Makeup_05.png"
+   },
+   {
+    "id": 285,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_02.png"
+   },
+   {
+    "id": 286,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_09.png"
+   },
+   {
+    "id": 287,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_11.png"
+   },
+   {
+    "id": 288,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_07.png"
+   },
+   {
+    "id": 289,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_06.png"
+   },
+   {
+    "id": 290,
+    "type": "card",
+    "category": 1199,
+    "name": "Baby Room",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1199_Baby_Room/Baby_Room_04.png"
+   },
+   {
+    "id": 291,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_14.png"
+   },
+   {
+    "id": 292,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 14,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_14.png"
+   },
+   {
+    "id": 293,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_13.png"
+   },
+   {
+    "id": 294,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_12.png"
+   },
+   {
+    "id": 295,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_13.png"
+   },
+   {
+    "id": 296,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_08.png"
+   },
+   {
+    "id": 297,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_15.png"
+   },
+   {
+    "id": 298,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_10.png"
+   },
+   {
+    "id": 299,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_07.png"
+   },
+   {
+    "id": 300,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_10.png"
+   },
+   {
+    "id": 301,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_07.png"
+   },
+   {
+    "id": 302,
+    "type": "card",
+    "category": 759,
+    "name": "Florists",
+    "variant": 4,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/759_Florists/Florists_04.png"
+   },
+   {
+    "id": 303,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 208,
+  "collectors": [
+   {
+    "category": 965,
+    "name": "Anthropoids",
+    "need": 6
+   },
+   {
+    "category": 503,
+    "name": "Straw berry",
+    "need": 8
+   },
+   {
+    "category": 1018,
+    "name": "Joker",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 19,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1524 @@
+{
+ "order": 179,
+ "stage_id": 179,
+ "content_id": 340179,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_05.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 823,
+    "name": "Cyborg",
+    "need": 6,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_07.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 1,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 965,
+    "name": "Anthropoids",
+    "need": 6,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_10.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_14.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 4,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_04.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 766,
+    "name": "Stingray",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 5,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_05.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 7,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 4,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_04.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 10,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_10.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_01.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_15.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_10.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_07.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_04.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_15.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_10.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_14.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 6,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_10.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 1,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_11.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_14.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_11.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_07.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_11.png"
+   }
+  ],
+  [
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_13.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_04.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_14.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_02.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_12.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_08.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_10.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_05.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_05.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_01.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_04.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_08.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_15.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_06.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_05.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_02.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_07.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_05.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 14,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_14.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 14,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_14.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_08.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 5,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_05.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_15.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_07.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_04.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_04.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_13.png"
+   }
+  ],
+  [
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1300,
+    "name": "Surfboards",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 414,
+    "name": "Lamps",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 1039,
+    "name": "Moon",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_02.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 949,
+    "name": "Ruin Marks",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_03.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 576,
+    "name": "Amusement Park",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_01.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 177,
+    "name": "Prince",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_01.png"
+   },
+   {
+    "id": 68,
+    "type": "collector",
+    "category": 1422,
+    "name": "Lawyers",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_01.png"
+   },
+   {
+    "id": 69,
+    "type": "collector",
+    "category": 648,
+    "name": "Hair Bun",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_01.png"
+   },
+   {
+    "id": 70,
+    "type": "collector",
+    "category": 381,
+    "name": "Unicorns",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_01.png"
+   },
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 490,
+    "name": "Costumes",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_01.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 27,
+    "name": "Painting",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_01.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 21,
+    "name": "Poisonous",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_01.png"
+   }
+  ],
+  [
+   {
+    "id": 91,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_05.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_02.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_12.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 823,
+    "name": "Cyborg",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/823_Cyborg/Cyborg_09.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_10.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_06.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_11.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_02.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_01.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_14.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_09.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_08.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_12.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_03.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 8,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_08.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 2,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_02.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 949,
+    "name": "Ruin Marks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/949_Ruin_Marks/Ruin_Marks_03.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_06.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_08.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_01.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_05.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_06.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_02.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_01.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_08.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_10.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_08.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_05.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_09.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 6,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_06.png"
+   }
+  ],
+  [
+   {
+    "id": 121,
+    "type": "card",
+    "category": 965,
+    "name": "Anthropoids",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/965_Anthropoids/Anthropoids_11.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 766,
+    "name": "Stingray",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/766_Stingray/Stingray_03.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_08.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1300,
+    "name": "Surfboards",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1300_Surfboards/Surfboards_09.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 12,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_12.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_12.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 414,
+    "name": "Lamps",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/414_Lamps/Lamps_15.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_09.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1554,
+    "name": "Bicycle Parts",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1554_Bicycle_Parts/Bicycle_Parts_03.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_01.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_07.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1039,
+    "name": "Moon",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1039_Moon/Moon_12.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_09.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_14.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_06.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_13.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_06.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_12.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 1422,
+    "name": "Lawyers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1422_Lawyers/Lawyers_03.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_02.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_12.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_04.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 3,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_03.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_13.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 490,
+    "name": "Costumes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/490_Costumes/Costumes_06.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_03.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 27,
+    "name": "Painting",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/27_Painting/Painting_08.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 648,
+    "name": "Hair Bun",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/648_Hair_Bun/Hair_Bun_09.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 21,
+    "name": "Poisonous",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/21_Poisonous/Poisonous_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 127,
+  "collectors": [
+   {
+    "category": 766,
+    "name": "Stingray",
+    "need": 8
+   },
+   {
+    "category": 965,
+    "name": "Anthropoids",
+    "need": 6
+   },
+   {
+    "category": 823,
+    "name": "Cyborg",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

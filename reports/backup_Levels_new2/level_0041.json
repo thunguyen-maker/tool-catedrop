@@ -1,0 +1,2164 @@
+{
+ "order": 41,
+ "stage_id": 41,
+ "content_id": 10188,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 185,
+    "name": "Lounge Chair",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/185_Lounge_Chair/Lounge_Chair_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_12.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 692,
+    "name": "Viruses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 185,
+    "name": "Lounge Chair",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/185_Lounge_Chair/Lounge_Chair_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 185,
+    "name": "Lounge Chair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/185_Lounge_Chair/Lounge_Chair_07.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 185,
+    "name": "Lounge Chair",
+    "variant": 11,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/185_Lounge_Chair/Lounge_Chair_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 624,
+    "name": "Farmers",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 12,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_12.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 185,
+    "name": "Lounge Chair",
+    "variant": 4,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/185_Lounge_Chair/Lounge_Chair_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 185,
+    "name": "Lounge Chair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/185_Lounge_Chair/Lounge_Chair_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 185,
+    "name": "Lounge Chair",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/185_Lounge_Chair/Lounge_Chair_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_04.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 185,
+    "name": "Lounge Chair",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/185_Lounge_Chair/Lounge_Chair_08.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 10,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_10.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 185,
+    "name": "Lounge Chair",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/185_Lounge_Chair/Lounge_Chair_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_04.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_02.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_15.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_02.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 185,
+    "name": "Lounge Chair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/185_Lounge_Chair/Lounge_Chair_14.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 185,
+    "name": "Lounge Chair",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/185_Lounge_Chair/Lounge_Chair_10.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_12.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_01.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_04.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_11.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_03.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_06.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_04.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_01.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_01.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_15.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_05.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_05.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_01.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_08.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_11.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_08.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 2,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_02.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_09.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_08.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_01.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_04.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_11.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_07.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 11,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_11.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_03.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_12.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_04.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_01.png"
+   }
+  ],
+  [
+   {
+    "id": 47,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_05.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_09.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_06.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_14.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_17.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_12.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_02.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_16.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_02.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_01.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_05.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_15.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_05.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_06.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_08.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_03.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_01.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_09.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_02.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_01.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_12.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_11.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_13.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_08.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_08.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_02.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_09.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_15.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_12.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_11.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_01.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_10.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_01.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_03.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_08.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_13.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_02.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_15.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_11.png"
+   }
+  ],
+  [
+   {
+    "id": 93,
+    "type": "collector",
+    "category": 531,
+    "name": "Game Controller",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_01.png"
+   },
+   {
+    "id": 94,
+    "type": "collector",
+    "category": 1124,
+    "name": "Energy Sources",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_01.png"
+   },
+   {
+    "id": 95,
+    "type": "collector",
+    "category": 645,
+    "name": "Robbers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_01.png"
+   },
+   {
+    "id": 96,
+    "type": "collector",
+    "category": 1233,
+    "name": "Mail",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_01.png"
+   },
+   {
+    "id": 97,
+    "type": "collector",
+    "category": 155,
+    "name": "Fairy",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_01.png"
+   },
+   {
+    "id": 98,
+    "type": "collector",
+    "category": 520,
+    "name": "Mermaid",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_01.png"
+   },
+   {
+    "id": 99,
+    "type": "collector",
+    "category": 284,
+    "name": "Closed Eyes",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_01.png"
+   },
+   {
+    "id": 100,
+    "type": "collector",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_01.png"
+   },
+   {
+    "id": 101,
+    "type": "collector",
+    "category": 186,
+    "name": "Spartan",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_01.png"
+   },
+   {
+    "id": 102,
+    "type": "collector",
+    "category": 760,
+    "name": "Puffer fish",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_01.png"
+   },
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 54,
+    "name": "Churches",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_01.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 887,
+    "name": "Cricket",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_01.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 64,
+    "name": "Violinists",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_01.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 502,
+    "name": "Green Food",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_01.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_01.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 313,
+    "name": "Dogs",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_01.png"
+   }
+  ],
+  [
+   {
+    "id": 139,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_12.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_08.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_13.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_07.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_11.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 10,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_10.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_14.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_06.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_02.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_13.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_05.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_07.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_11.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 3,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_03.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_11.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_13.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_14.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_03.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_02.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 13,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_13.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_10.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 10,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_10.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_13.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_03.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_07.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 10,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_10.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_03.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_10.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_13.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_03.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_04.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_10.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_13.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_09.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_07.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 15,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_15.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_12.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_13.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_06.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_08.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_14.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_03.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_05.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_12.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_02.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_02.png"
+   }
+  ],
+  [
+   {
+    "id": 185,
+    "type": "card",
+    "category": 692,
+    "name": "Viruses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/692_Viruses/Viruses_14.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_03.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 531,
+    "name": "Game Controller",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/531_Game_Controller/Game_Controller_13.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_01.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_01.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_09.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 645,
+    "name": "Robbers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/645_Robbers/Robbers_14.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 155,
+    "name": "Fairy",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/155_Fairy/Fairy_14.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_12.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_07.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 1124,
+    "name": "Energy Sources",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1124_Energy_Sources/Energy_Sources_09.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 520,
+    "name": "Mermaid",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/520_Mermaid/Mermaid_14.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_10.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_11.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_07.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_05.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_07.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 1132,
+    "name": "Carpenter Items",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1132_Carpenter_Items/Carpenter_Items_14.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 186,
+    "name": "Spartan",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/186_Spartan/Spartan_07.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_04.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_10.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_01.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_05.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_10.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 760,
+    "name": "Puffer fish",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/760_Puffer_fish/Puffer_fish_02.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_04.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_08.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_05.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 54,
+    "name": "Churches",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/54_Churches/Churches_03.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_07.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 284,
+    "name": "Closed Eyes",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/284_Closed_Eyes/Closed_Eyes_14.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_11.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_14.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 502,
+    "name": "Green Food",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/502_Green_Food/Green_Food_06.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_13.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_12.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 887,
+    "name": "Cricket",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/887_Cricket/Cricket_14.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_03.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_10.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_03.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 6,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_06.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_07.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 257,
+    "name": "Celebrity Kids Club",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/257_Celebrity_Kids_Club/Celebrity_Kids_Club_14.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 313,
+    "name": "Dogs",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/313_Dogs/Dogs_09.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 191,
+  "collectors": [
+   {
+    "category": 624,
+    "name": "Farmers",
+    "need": 10
+   },
+   {
+    "category": 692,
+    "name": "Viruses",
+    "need": 6
+   },
+   {
+    "category": 185,
+    "name": "Lounge Chair",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 19,
+  "collector_balanced": true
+ }
+}

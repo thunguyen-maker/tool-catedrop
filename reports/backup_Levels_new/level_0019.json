@@ -1,0 +1,1074 @@
+{
+ "order": 19,
+ "stage_id": 19,
+ "content_id": 347019,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 115,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 124,
+    "name": "Vase",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_05.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_10.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_07.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 866,
+    "name": "Dancing",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_00.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_02.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/286_Bun_Hairstyle/Bun_Hairstyle_12.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_01.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_14.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_11.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_15.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_08.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_11.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_00.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_03.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_03.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_02.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_01.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_00.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_02.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_09.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_05.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_06.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_12.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_01.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_13.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_00.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_07.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_03.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_00.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 1021,
+    "name": "Eye Lash",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1222,
+    "name": "Light Weight",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 904,
+    "name": "Bad Smell",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 884,
+    "name": "Rusty",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 874,
+    "name": "Spicy",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_03.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 976,
+    "name": "Soldier",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1264,
+    "name": "Pauldron",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 665,
+    "name": "Gamer",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 392,
+    "name": "Eye Masks",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_00.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_15.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_00.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_03.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_04.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_12.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_10.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_03.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_01.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1222,
+    "name": "Light Weight",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1222_Light_Weight/Light_Weight_03.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_08.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_08.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_14.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_15.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_00.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_00.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_04.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_05.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_08.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_05.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1021,
+    "name": "Eye Lash",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1021_Eye_Lash/Eye_Lash_06.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_02.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_01.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 866,
+    "name": "Dancing",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/866_Dancing/Dancing_12.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 884,
+    "name": "Rusty",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/884_Rusty/Rusty_05.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_03.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_07.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_00.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_10.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_02.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_03.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_02.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_02.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_06.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1264,
+    "name": "Pauldron",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1264_Pauldron/Pauldron_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_05.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_01.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_04.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 392,
+    "name": "Eye Masks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/392_Eye_Masks/Eye_Masks_03.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_04.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 82,
+  "collectors": [
+   {
+    "category": 866,
+    "name": "Dancing",
+    "need": 6
+   },
+   {
+    "category": 286,
+    "name": "Bun Hairstyle",
+    "need": 6
+   },
+   {
+    "category": 124,
+    "name": "Vase",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

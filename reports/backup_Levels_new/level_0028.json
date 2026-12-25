@@ -1,0 +1,1684 @@
+{
+ "order": 28,
+ "stage_id": 28,
+ "content_id": 10175,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_02.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 341,
+    "name": "Camping",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 679,
+    "name": "Amusement Park",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_14.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_10.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 66,
+    "name": "Egypt",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_10.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_02.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_09.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_00.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_14.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_00.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_12.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_07.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_07.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_11.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_07.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_09.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_05.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_14.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1080,
+    "name": "Ancient Greece",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1080_Ancient_Greece/Ancient_Greece_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1080,
+    "name": "Ancient Greece",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1080_Ancient_Greece/Ancient_Greece_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_11.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_14.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_12.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_15.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_09.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_01.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1080,
+    "name": "Ancient Greece",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1080_Ancient_Greece/Ancient_Greece_10.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_09.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_07.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_08.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_06.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_04.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_09.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_11.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_02.png"
+   }
+  ],
+  [
+   {
+    "id": 40,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_14.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_11.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_15.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_14.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_09.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_00.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_10.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_02.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_10.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_06.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_12.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_01.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_03.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_05.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_13.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_08.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_10.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_01.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_01.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_15.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_02.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_09.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_00.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_02.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_13.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_08.png"
+   }
+  ],
+  [
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 924,
+    "name": "Star Maps",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1060,
+    "name": "Capital Cities",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 573,
+    "name": "Castles",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 355,
+    "name": "Airports",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 1490,
+    "name": "Aquaparks",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 1082,
+    "name": "Island",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_00.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 963,
+    "name": "Metro",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_00.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 1080,
+    "name": "Ancient Greece",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1080_Ancient_Greece/Ancient_Greece_00.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 52,
+    "name": "Road Signs",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_00.png"
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 953,
+    "name": "Mansion",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_00.png"
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 20,
+    "name": "Beach",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_00.png"
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 967,
+    "name": "Stadium",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_00.png"
+   },
+   {
+    "id": 92,
+    "type": "collector",
+    "category": 1444,
+    "name": "Museum",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_00.png"
+   }
+  ],
+  [
+   {
+    "id": 118,
+    "type": "card",
+    "category": 341,
+    "name": "Camping",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/341_Camping/Camping_00.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_01.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_12.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_09.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_14.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_05.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_08.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_01.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_04.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_06.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_11.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_04.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_00.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_10.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_03.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_01.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_13.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_07.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_06.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_02.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_00.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_12.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_10.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_00.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_07.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1080,
+    "name": "Ancient Greece",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1080_Ancient_Greece/Ancient_Greece_05.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_06.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_01.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_02.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_08.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_03.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1080,
+    "name": "Ancient Greece",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1080_Ancient_Greece/Ancient_Greece_00.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_14.png"
+   }
+  ],
+  [
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_04.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_05.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 66,
+    "name": "Egypt",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/66_Egypt/Egypt_05.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_03.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 924,
+    "name": "Star Maps",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/924_Star_Maps/Star_Maps_04.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_10.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_14.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 596,
+    "name": "Lunar Rovers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/596_Lunar_Rovers/Lunar_Rovers_07.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1082,
+    "name": "Island",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1082_Island/Island_04.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_04.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_15.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 573,
+    "name": "Castles",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/573_Castles/Castles_09.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_16.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_10.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_06.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_13.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_08.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 1080,
+    "name": "Ancient Greece",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1080_Ancient_Greece/Ancient_Greece_03.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1080,
+    "name": "Ancient Greece",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1080_Ancient_Greece/Ancient_Greece_04.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_05.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 963,
+    "name": "Metro",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/963_Metro/Metro_10.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_03.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1080,
+    "name": "Ancient Greece",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1080_Ancient_Greece/Ancient_Greece_02.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_15.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_04.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_04.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_00.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_09.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 52,
+    "name": "Road Signs",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/52_Road_Signs/Road_Signs_02.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 967,
+    "name": "Stadium",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/967_Stadium/Stadium_02.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_05.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_05.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 1444,
+    "name": "Museum",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1444_Museum/Museum_01.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_03.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_00.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 143,
+  "collectors": [
+   {
+    "category": 66,
+    "name": "Egypt",
+    "need": 8
+   },
+   {
+    "category": 679,
+    "name": "Amusement Park",
+    "need": 9
+   },
+   {
+    "category": 341,
+    "name": "Camping",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

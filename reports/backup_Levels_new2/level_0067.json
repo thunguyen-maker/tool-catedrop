@@ -1,0 +1,1204 @@
+{
+ "order": 67,
+ "stage_id": 67,
+ "content_id": 10214,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 468,
+    "name": "Grocery Bags",
+    "variant": 17,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/468_Grocery_Bags/Grocery_Bags_17.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 468,
+    "name": "Grocery Bags",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/468_Grocery_Bags/Grocery_Bags_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 862,
+    "name": "Sigil",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 2,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 6,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_06.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 6,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_13.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 812,
+    "name": "Evil Nun",
+    "need": 6,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 4,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_03.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1305,
+    "name": "Beach Toys",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1305_Beach_Toys/Beach_Toys_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 468,
+    "name": "Grocery Bags",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/468_Grocery_Bags/Grocery_Bags_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 468,
+    "name": "Grocery Bags",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/468_Grocery_Bags/Grocery_Bags_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 468,
+    "name": "Grocery Bags",
+    "variant": 15,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/468_Grocery_Bags/Grocery_Bags_15.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 7,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_07.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_11.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 468,
+    "name": "Grocery Bags",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/468_Grocery_Bags/Grocery_Bags_12.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1186,
+    "name": "Graduates",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1186_Graduates/Graduates_06.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 5,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 468,
+    "name": "Grocery Bags",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/468_Grocery_Bags/Grocery_Bags_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 15,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_15.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1186,
+    "name": "Graduates",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1186_Graduates/Graduates_14.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_11.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 4,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 1,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_05.png"
+   }
+  ],
+  [
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 6,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_06.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_12.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1305,
+    "name": "Beach Toys",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1305_Beach_Toys/Beach_Toys_01.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_15.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 12,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_12.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1305,
+    "name": "Beach Toys",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1305_Beach_Toys/Beach_Toys_07.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1186,
+    "name": "Graduates",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1186_Graduates/Graduates_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_07.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_07.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_13.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_03.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_10.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_02.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_14.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_09.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_14.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_07.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_11.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_03.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_13.png"
+   }
+  ],
+  [
+   {
+    "id": 45,
+    "type": "collector",
+    "category": 922,
+    "name": "Mechanic",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_01.png"
+   },
+   {
+    "id": 46,
+    "type": "collector",
+    "category": 1081,
+    "name": "Banking",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_01.png"
+   },
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 1305,
+    "name": "Beach Toys",
+    "need": 5,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1305_Beach_Toys/Beach_Toys_01.png"
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 1427,
+    "name": "Koala",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_02.png"
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1186,
+    "name": "Graduates",
+    "need": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1186_Graduates/Graduates_02.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_01.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_03.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 1156,
+    "name": "Sing",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 848,
+    "name": "Dwarf",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 328,
+    "name": "Detective Tools",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_02.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 916,
+    "name": "Pediatric ian",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_02.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 505,
+    "name": "Sauces",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1141,
+    "name": "Rabbits",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_01.png"
+   }
+  ],
+  [
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1186,
+    "name": "Graduates",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1186_Graduates/Graduates_02.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_08.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_11.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_09.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_05.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_02.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 12,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_12.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_03.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_08.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_15.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_09.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_08.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_01.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_01.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_01.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_08.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_04.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_05.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_12.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_05.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 5,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_05.png"
+   }
+  ],
+  [
+   {
+    "id": 89,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_14.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1305,
+    "name": "Beach Toys",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1305_Beach_Toys/Beach_Toys_15.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 984,
+    "name": "Hair Clip Girls",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/984_Hair_Clip_Girls/Hair_Clip_Girls_02.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_11.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_05.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1305,
+    "name": "Beach Toys",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1305_Beach_Toys/Beach_Toys_04.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_04.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 922,
+    "name": "Mechanic",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/922_Mechanic/Mechanic_02.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1427,
+    "name": "Koala",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1427_Koala/Koala_07.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_02.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_12.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_09.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_09.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 328,
+    "name": "Detective Tools",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/328_Detective_Tools/Detective_Tools_07.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_12.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_03.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1468,
+    "name": "Vintage Furniture",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1468_Vintage_Furniture/Vintage_Furniture_05.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 9,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_09.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_04.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 505,
+    "name": "Sauces",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/505_Sauces/Sauces_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 95,
+  "collectors": [
+   {
+    "category": 862,
+    "name": "Sigil",
+    "need": 6
+   },
+   {
+    "category": 468,
+    "name": "Grocery Bags",
+    "need": 6
+   },
+   {
+    "category": 812,
+    "name": "Evil Nun",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

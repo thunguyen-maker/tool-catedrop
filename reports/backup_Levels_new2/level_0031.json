@@ -1,0 +1,1303 @@
+{
+ "order": 31,
+ "stage_id": 31,
+ "content_id": 10178,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_07.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 600,
+    "name": "Mexican Hat Crew",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/600_Mexican_Hat_Crew/Mexican_Hat_Crew_04.png",
+    "extra": 3
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 535,
+    "name": "Head phones",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_05.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 298,
+    "name": "Cupcakes",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/298_Cupcakes/Cupcakes_15.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_06.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 298,
+    "name": "Cupcakes",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/298_Cupcakes/Cupcakes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 298,
+    "name": "Cupcakes",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/298_Cupcakes/Cupcakes_14.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 600,
+    "name": "Mexican Hat Crew",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/600_Mexican_Hat_Crew/Mexican_Hat_Crew_10.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_08.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_05.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1096,
+    "name": "Construction",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_02.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_12.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_02.png",
+    "extra": 2
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 600,
+    "name": "Mexican Hat Crew",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/600_Mexican_Hat_Crew/Mexican_Hat_Crew_06.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1096,
+    "name": "Construction",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1096_Construction/Construction_13.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 600,
+    "name": "Mexican Hat Crew",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/600_Mexican_Hat_Crew/Mexican_Hat_Crew_05.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_15.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 600,
+    "name": "Mexican Hat Crew",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/600_Mexican_Hat_Crew/Mexican_Hat_Crew_08.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_03.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_14.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_03.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_10.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_01.png",
+    "extra": 3
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_13.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_14.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_02.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_04.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_15.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_03.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_03.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_14.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_05.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_08.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_07.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_06.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_10.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_14.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_10.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 600,
+    "name": "Mexican Hat Crew",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/600_Mexican_Hat_Crew/Mexican_Hat_Crew_09.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 298,
+    "name": "Cupcakes",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/298_Cupcakes/Cupcakes_06.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 298,
+    "name": "Cupcakes",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/298_Cupcakes/Cupcakes_08.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 535,
+    "name": "Head phones",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/535_Head_phones/Head_phones_12.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_04.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_03.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_03.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_07.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_05.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_15.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_01.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_08.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_07.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_09.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_02.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_01.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_02.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_07.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_02.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_12.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_08.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 600,
+    "name": "Mexican Hat Crew",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/600_Mexican_Hat_Crew/Mexican_Hat_Crew_04.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 575,
+    "name": "Polka Dots",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_01.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 690,
+    "name": "Tailors",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_01.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 563,
+    "name": "Aliens",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_01.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_01.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_02.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_01.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 669,
+    "name": "Zookeeper",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_01.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 726,
+    "name": "Raver",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_01.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_02.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 163,
+    "name": "Vampire",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_01.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_01.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 777,
+    "name": "Red Boat",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_01.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 600,
+    "name": "Mexican Hat Crew",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/600_Mexican_Hat_Crew/Mexican_Hat_Crew_15.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_09.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 298,
+    "name": "Cupcakes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/298_Cupcakes/Cupcakes_05.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_13.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_11.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_09.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_11.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_13.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_10.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_04.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_01.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_05.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_05.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_01.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_01.png",
+    "extra": 3
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_03.png",
+    "extra": 0
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_03.png",
+    "extra": 0
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_10.png",
+    "extra": 3
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_09.png",
+    "extra": 0
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_05.png",
+    "extra": 0
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_12.png",
+    "extra": 0
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_02.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_13.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_11.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 726,
+    "name": "Raver",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/726_Raver/Raver_04.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 298,
+    "name": "Cupcakes",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/298_Cupcakes/Cupcakes_03.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 575,
+    "name": "Polka Dots",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/575_Polka_Dots/Polka_Dots_13.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_08.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_02.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_06.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_02.png",
+    "extra": 0
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_02.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_06.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_11.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_06.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_06.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1148,
+    "name": "Walkie Talkies",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1148_Walkie_Talkies/Walkie_Talkies_10.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1272,
+    "name": "Messages In Bottles",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1272_Messages_In_Bottles/Messages_In_Bottles_13.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_09.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 669,
+    "name": "Zookeeper",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/669_Zookeeper/Zookeeper_05.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_03.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_13.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_06.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 777,
+    "name": "Red Boat",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/777_Red_Boat/Red_Boat_09.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_01.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1119,
+    "name": "Tarot Cards",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1119_Tarot_Cards/Tarot_Cards_11.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_06.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_09.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 105,
+  "collectors": [
+   {
+    "category": 535,
+    "name": "Head phones",
+    "need": 6
+   },
+   {
+    "category": 1096,
+    "name": "Construction",
+    "need": 7
+   },
+   {
+    "category": 298,
+    "name": "Cupcakes",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

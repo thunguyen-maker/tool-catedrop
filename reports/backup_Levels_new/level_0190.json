@@ -1,0 +1,804 @@
+{
+ "order": 190,
+ "stage_id": 190,
+ "content_id": 340190,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1122,
+    "name": "Rare Animals",
+    "variant": 0,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1122_Rare_Animals/Rare_Animals_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_06.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 304,
+    "name": "Water Sports",
+    "variant": 4,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 6,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_06.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1122,
+    "name": "Rare Animals",
+    "need": 5,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1122_Rare_Animals/Rare_Animals_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_00.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 304,
+    "name": "Water Sports",
+    "variant": 8,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 304,
+    "name": "Water Sports",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1122,
+    "name": "Rare Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1122_Rare_Animals/Rare_Animals_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "need": 6,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1122,
+    "name": "Rare Animals",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1122_Rare_Animals/Rare_Animals_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 359,
+    "name": "Green Bow Ties",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/359_Green_Bow_Ties/Green_Bow_Ties_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_07.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1122,
+    "name": "Rare Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1122_Rare_Animals/Rare_Animals_04.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_10.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 9,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_09.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 359,
+    "name": "Green Bow Ties",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/359_Green_Bow_Ties/Green_Bow_Ties_04.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1045,
+    "name": "Mohawk",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1045_Mohawk/Mohawk_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 359,
+    "name": "Green Bow Ties",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/359_Green_Bow_Ties/Green_Bow_Ties_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 269,
+    "name": "Swimmers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/269_Swimmers/Swimmers_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_14.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_14.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_00.png"
+   }
+  ],
+  [
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "variant": 12,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_12.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 359,
+    "name": "Green Bow Ties",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/359_Green_Bow_Ties/Green_Bow_Ties_07.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1045,
+    "name": "Mohawk",
+    "variant": 8,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1045_Mohawk/Mohawk_08.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_15.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 304,
+    "name": "Water Sports",
+    "variant": 12,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_12.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 269,
+    "name": "Swimmers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/269_Swimmers/Swimmers_13.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_16.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1230,
+    "name": "Hatted Women",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1230_Hatted_Women/Hatted_Women_04.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_08.png"
+   }
+  ],
+  [
+   {
+    "id": 33,
+    "type": "collector",
+    "category": 734,
+    "name": "Talismans",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_00.png"
+   },
+   {
+    "id": 34,
+    "type": "collector",
+    "category": 359,
+    "name": "Green Bow Ties",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/359_Green_Bow_Ties/Green_Bow_Ties_00.png"
+   },
+   {
+    "id": 35,
+    "type": "collector",
+    "category": 304,
+    "name": "Water Sports",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_01.png"
+   },
+   {
+    "id": 36,
+    "type": "collector",
+    "category": 1230,
+    "name": "Hatted Women",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1230_Hatted_Women/Hatted_Women_02.png"
+   },
+   {
+    "id": 37,
+    "type": "collector",
+    "category": 1376,
+    "name": "Cats In Boxes",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1376_Cats_In_Boxes/Cats_In_Boxes_00.png"
+   },
+   {
+    "id": 38,
+    "type": "collector",
+    "category": 1221,
+    "name": "Hair dressing",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_00.png"
+   },
+   {
+    "id": 39,
+    "type": "collector",
+    "category": 1045,
+    "name": "Mohawk",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1045_Mohawk/Mohawk_05.png"
+   },
+   {
+    "id": 40,
+    "type": "collector",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_02.png"
+   },
+   {
+    "id": 41,
+    "type": "collector",
+    "category": 183,
+    "name": "Ship",
+    "need": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_00.png"
+   },
+   {
+    "id": 42,
+    "type": "collector",
+    "category": 269,
+    "name": "Swimmers",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/269_Swimmers/Swimmers_02.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 269,
+    "name": "Swimmers",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/269_Swimmers/Swimmers_05.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1122,
+    "name": "Rare Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1122_Rare_Animals/Rare_Animals_10.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 11,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_11.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 15,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_15.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 359,
+    "name": "Green Bow Ties",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/359_Green_Bow_Ties/Green_Bow_Ties_05.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 14,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_14.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_00.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 734,
+    "name": "Talismans",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/734_Talismans/Talismans_00.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_10.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_03.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 5,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_05.png"
+   }
+  ],
+  [
+   {
+    "id": 65,
+    "type": "card",
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/537_Butterfly_Life_Cycle/Butterfly_Life_Cycle_08.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 359,
+    "name": "Green Bow Ties",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/359_Green_Bow_Ties/Green_Bow_Ties_02.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_13.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_03.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1045,
+    "name": "Mohawk",
+    "variant": 7,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1045_Mohawk/Mohawk_07.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1230,
+    "name": "Hatted Women",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1230_Hatted_Women/Hatted_Women_07.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1230,
+    "name": "Hatted Women",
+    "variant": 12,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1230_Hatted_Women/Hatted_Women_12.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 10,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_10.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 304,
+    "name": "Water Sports",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/304_Water_Sports/Water_Sports_01.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 1,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_01.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1045,
+    "name": "Mohawk",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1045_Mohawk/Mohawk_06.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 183,
+    "name": "Ship",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/183_Ship/Ship_07.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 55,
+  "collectors": [
+   {
+    "category": 1032,
+    "name": "Pajama Girls",
+    "need": 6
+   },
+   {
+    "category": 1122,
+    "name": "Rare Animals",
+    "need": 5
+   },
+   {
+    "category": 537,
+    "name": "Butterfly Life Cycle",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 13,
+  "collector_balanced": true
+ }
+}

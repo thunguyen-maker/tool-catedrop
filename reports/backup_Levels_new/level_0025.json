@@ -1,0 +1,1044 @@
+{
+ "order": 25,
+ "stage_id": 25,
+ "content_id": 347025,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_02.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 593,
+    "name": "Sunsets",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 895,
+    "name": "Mushrooms",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/895_Mushrooms/Mushrooms_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_03.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 895,
+    "name": "Mushrooms",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/895_Mushrooms/Mushrooms_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_04.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_06.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 926,
+    "name": "Plants",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_01.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 895,
+    "name": "Mushrooms",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/895_Mushrooms/Mushrooms_08.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_15.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_14.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_11.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_06.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_07.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1116,
+    "name": "Lake",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1116_Lake/Lake_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_05.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_13.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_10.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_12.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_05.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_07.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_08.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1116,
+    "name": "Lake",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1116_Lake/Lake_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_11.png"
+   }
+  ],
+  [
+   {
+    "id": 19,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_15.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_00.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_10.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_07.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_08.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_11.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_07.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_09.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_04.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1116,
+    "name": "Lake",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1116_Lake/Lake_07.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_14.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_14.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_00.png"
+   }
+  ],
+  [
+   {
+    "id": 37,
+    "type": "collector",
+    "category": 132,
+    "name": "Gardening",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_00.png"
+   },
+   {
+    "id": 38,
+    "type": "collector",
+    "category": 574,
+    "name": "Windmills",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_00.png"
+   },
+   {
+    "id": 39,
+    "type": "collector",
+    "category": 1053,
+    "name": "Nature Life",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_00.png"
+   },
+   {
+    "id": 40,
+    "type": "collector",
+    "category": 1014,
+    "name": "Sun",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_00.png"
+   },
+   {
+    "id": 41,
+    "type": "collector",
+    "category": 1073,
+    "name": "River",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_00.png"
+   },
+   {
+    "id": 42,
+    "type": "collector",
+    "category": 608,
+    "name": "Palm Trees",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_00.png"
+   },
+   {
+    "id": 43,
+    "type": "collector",
+    "category": 958,
+    "name": "Spore Clouds",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_00.png"
+   },
+   {
+    "id": 44,
+    "type": "collector",
+    "category": 1116,
+    "name": "Lake",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1116_Lake/Lake_00.png"
+   },
+   {
+    "id": 45,
+    "type": "collector",
+    "category": 364,
+    "name": "Flower",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_01.png"
+   },
+   {
+    "id": 46,
+    "type": "collector",
+    "category": 493,
+    "name": "Snowflakes",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_01.png"
+   },
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 1582,
+    "name": "Season",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_00.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_10.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 593,
+    "name": "Sunsets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/593_Sunsets/Sunsets_08.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_04.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 895,
+    "name": "Mushrooms",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/895_Mushrooms/Mushrooms_07.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_10.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1014,
+    "name": "Sun",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1014_Sun/Sun_02.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_04.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_08.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_01.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_01.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_02.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_10.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_11.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_11.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_10.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1116,
+    "name": "Lake",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1116_Lake/Lake_14.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_15.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_09.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 574,
+    "name": "Windmills",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/574_Windmills/Windmills_05.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_11.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_08.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 132,
+    "name": "Gardening",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/132_Gardening/Gardening_05.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1073,
+    "name": "River",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1073_River/River_02.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 926,
+    "name": "Plants",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/926_Plants/Plants_11.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1116,
+    "name": "Lake",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1116_Lake/Lake_09.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 958,
+    "name": "Spore Clouds",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/958_Spore_Clouds/Spore_Clouds_09.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1053,
+    "name": "Nature Life",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1053_Nature_Life/Nature_Life_15.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 608,
+    "name": "Palm Trees",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/608_Palm_Trees/Palm_Trees_14.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_03.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1116,
+    "name": "Lake",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1116_Lake/Lake_05.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_09.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 364,
+    "name": "Flower",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/364_Flower/Flower_05.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 493,
+    "name": "Snowflakes",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/493_Snowflakes/Snowflakes_09.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1582,
+    "name": "Season",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1582_Season/Season_12.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 79,
+  "collectors": [
+   {
+    "category": 926,
+    "name": "Plants",
+    "need": 5
+   },
+   {
+    "category": 895,
+    "name": "Mushrooms",
+    "need": 3
+   },
+   {
+    "category": 593,
+    "name": "Sunsets",
+    "need": 3
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

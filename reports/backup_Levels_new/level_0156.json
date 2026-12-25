@@ -1,0 +1,1824 @@
+{
+ "order": 156,
+ "stage_id": 156,
+ "content_id": 340156,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 1,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_09.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 612,
+    "name": "Mimes",
+    "need": 6,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_11.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_05.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/959_Library/Library_10.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 9,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_04.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 576,
+    "name": "Amusement Park",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_09.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 7,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_07.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_05.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_07.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_15.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_13.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_00.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_08.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_03.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 15,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/959_Library/Library_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_04.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 1,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_11.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_06.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_00.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_15.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_15.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_04.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 1,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_01.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_15.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_09.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_10.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_12.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_08.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_00.png"
+   }
+  ],
+  [
+   {
+    "id": 37,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_00.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_08.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_06.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_01.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_02.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_11.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_06.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_02.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_04.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_03.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_06.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_10.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_13.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_02.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_04.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_15.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_12.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 9,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_09.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_10.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_11.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_00.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_01.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_11.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 12,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_12.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_10.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 9,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_09.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_14.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_09.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_08.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 0,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_00.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_02.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_07.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_14.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_09.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_13.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_06.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 547,
+    "name": "Caution",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_00.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "need": 6,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 544,
+    "name": "Protester",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 690,
+    "name": "Tailors",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 610,
+    "name": "Hot Chips",
+    "need": 7,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_01.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 1099,
+    "name": "Sushi",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1292,
+    "name": "Long Haired Goths",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1292_Long_Haired_Goths/Long_Haired_Goths_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 9,
+    "name": "Leather Jacket",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 959,
+    "name": "Library",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 87,
+    "name": "Keys",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_00.png"
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 1526,
+    "name": "Towels",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_00.png"
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_00.png"
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 790,
+    "name": "Frisbee",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_00.png"
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 607,
+    "name": "Bell Peppers",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_00.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_10.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 612,
+    "name": "Mimes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/612_Mimes/Mimes_08.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_07.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_04.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_05.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_06.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_04.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_13.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_02.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_00.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_02.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_05.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_06.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_04.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_00.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1292,
+    "name": "Long Haired Goths",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1292_Long_Haired_Goths/Long_Haired_Goths_00.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1292,
+    "name": "Long Haired Goths",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1292_Long_Haired_Goths/Long_Haired_Goths_05.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1292,
+    "name": "Long Haired Goths",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1292_Long_Haired_Goths/Long_Haired_Goths_07.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_08.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_00.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_13.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 2,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_02.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 13,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_13.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_04.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_02.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_14.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_13.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_06.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 11,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_11.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_02.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_15.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_13.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_11.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_06.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_03.png"
+   }
+  ],
+  [
+   {
+    "id": 145,
+    "type": "card",
+    "category": 576,
+    "name": "Amusement Park",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/576_Amusement_Park/Amusement_Park_07.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_03.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_00.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_05.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_07.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_04.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 610,
+    "name": "Hot Chips",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/610_Hot_Chips/Hot_Chips_01.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_15.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_05.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_09.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1089,
+    "name": "Citrus Fruits",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1089_Citrus_Fruits/Citrus_Fruits_01.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1099,
+    "name": "Sushi",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1099_Sushi/Sushi_10.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_08.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_12.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 855,
+    "name": "Lab Apparatus",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/855_Lab_Apparatus/Lab_Apparatus_10.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1292,
+    "name": "Long Haired Goths",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1292_Long_Haired_Goths/Long_Haired_Goths_11.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1292,
+    "name": "Long Haired Goths",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1292_Long_Haired_Goths/Long_Haired_Goths_09.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1292,
+    "name": "Long Haired Goths",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1292_Long_Haired_Goths/Long_Haired_Goths_06.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_00.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 3,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_03.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_05.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 959,
+    "name": "Library",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/959_Library/Library_12.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 9,
+    "name": "Leather Jacket",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/9_Leather_Jacket/Leather_Jacket_05.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_05.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_01.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_01.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_05.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 260,
+    "name": "Blue Necktie Characters",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/260_Blue_Necktie_Characters/Blue_Necktie_Characters_08.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1526,
+    "name": "Towels",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1526_Towels/Towels_03.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 14,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_14.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_05.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_05.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_07.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 607,
+    "name": "Bell Peppers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/607_Bell_Peppers/Bell_Peppers_03.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 790,
+    "name": "Frisbee",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/790_Frisbee/Frisbee_13.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 157,
+  "collectors": [
+   {
+    "category": 763,
+    "name": "Hatted Fairy",
+    "need": 6
+   },
+   {
+    "category": 576,
+    "name": "Amusement Park",
+    "need": 6
+   },
+   {
+    "category": 612,
+    "name": "Mimes",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 19,
+  "collector_balanced": true
+ }
+}

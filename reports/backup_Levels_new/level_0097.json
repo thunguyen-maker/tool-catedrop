@@ -1,0 +1,1304 @@
+{
+ "order": 97,
+ "stage_id": 97,
+ "content_id": 40097,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_15.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 750,
+    "name": "Emperors",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/750_Emperors/Emperors_00.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1504,
+    "name": "Book Readers With Glasses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1504_Book_Readers_With_Glasses/Book_Readers_With_Glasses_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 12,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1504,
+    "name": "Book Readers With Glasses",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1504_Book_Readers_With_Glasses/Book_Readers_With_Glasses_09.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1504,
+    "name": "Book Readers With Glasses",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1504_Book_Readers_With_Glasses/Book_Readers_With_Glasses_11.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 29,
+    "name": "Clock",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 750,
+    "name": "Emperors",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/750_Emperors/Emperors_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 750,
+    "name": "Emperors",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/750_Emperors/Emperors_12.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_04.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 750,
+    "name": "Emperors",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/750_Emperors/Emperors_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 750,
+    "name": "Emperors",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/750_Emperors/Emperors_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_14.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 750,
+    "name": "Emperors",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/750_Emperors/Emperors_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_05.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 750,
+    "name": "Emperors",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/750_Emperors/Emperors_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 750,
+    "name": "Emperors",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/750_Emperors/Emperors_11.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1504,
+    "name": "Book Readers With Glasses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1504_Book_Readers_With_Glasses/Book_Readers_With_Glasses_08.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_09.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_15.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 636,
+    "name": "Absorbent",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/636_Absorbent/Absorbent_00.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 636,
+    "name": "Absorbent",
+    "variant": 2,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/636_Absorbent/Absorbent_02.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_09.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_11.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_11.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 636,
+    "name": "Absorbent",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/636_Absorbent/Absorbent_04.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 636,
+    "name": "Absorbent",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/636_Absorbent/Absorbent_15.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 4,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 456,
+    "name": "Greek Gods",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/456_Greek_Gods/Greek_Gods_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 981,
+    "name": "Has Feather",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/981_Has_Feather/Has_Feather_09.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 981,
+    "name": "Has Feather",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/981_Has_Feather/Has_Feather_08.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_13.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_08.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_04.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_07.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1504,
+    "name": "Book Readers With Glasses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1504_Book_Readers_With_Glasses/Book_Readers_With_Glasses_10.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_09.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_10.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_12.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_03.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_02.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_00.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 5,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_05.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 636,
+    "name": "Absorbent",
+    "variant": 6,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/636_Absorbent/Absorbent_06.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 636,
+    "name": "Absorbent",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/636_Absorbent/Absorbent_14.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_13.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_04.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_00.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_02.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_04.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 981,
+    "name": "Has Feather",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/981_Has_Feather/Has_Feather_00.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_11.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_08.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1108,
+    "name": "Whales",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 880,
+    "name": "Healthy People",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 117,
+    "name": "Viking",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 67,
+    "name": "Raincoat",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 611,
+    "name": "Keychain",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1138,
+    "name": "Rodents",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_02.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 636,
+    "name": "Absorbent",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/636_Absorbent/Absorbent_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 892,
+    "name": "Red Hat",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 12,
+    "name": "Insects",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 616,
+    "name": "Superbowl",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 981,
+    "name": "Has Feather",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/981_Has_Feather/Has_Feather_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 456,
+    "name": "Greek Gods",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/456_Greek_Gods/Greek_Gods_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_00.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_13.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1504,
+    "name": "Book Readers With Glasses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1504_Book_Readers_With_Glasses/Book_Readers_With_Glasses_14.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1504,
+    "name": "Book Readers With Glasses",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1504_Book_Readers_With_Glasses/Book_Readers_With_Glasses_01.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_02.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_10.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_03.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_04.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_12.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_13.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_01.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_00.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_12.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 117,
+    "name": "Viking",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/117_Viking/Viking_15.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_12.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_05.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_12.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 892,
+    "name": "Red Hat",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/892_Red_Hat/Red_Hat_10.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 981,
+    "name": "Has Feather",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/981_Has_Feather/Has_Feather_12.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 981,
+    "name": "Has Feather",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/981_Has_Feather/Has_Feather_01.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 456,
+    "name": "Greek Gods",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/456_Greek_Gods/Greek_Gods_03.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_05.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 456,
+    "name": "Greek Gods",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/456_Greek_Gods/Greek_Gods_01.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1108,
+    "name": "Whales",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1108_Whales/Whales_10.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 14,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_14.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_10.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_01.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_09.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_07.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_04.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_03.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_09.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_00.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 880,
+    "name": "Healthy People",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/880_Healthy_People/Healthy_People_14.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_13.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_11.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 616,
+    "name": "Superbowl",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/616_Superbowl/Superbowl_05.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 456,
+    "name": "Greek Gods",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/456_Greek_Gods/Greek_Gods_04.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 456,
+    "name": "Greek Gods",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/456_Greek_Gods/Greek_Gods_02.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_07.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 981,
+    "name": "Has Feather",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/981_Has_Feather/Has_Feather_07.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_10.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 8,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_08.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 456,
+    "name": "Greek Gods",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/456_Greek_Gods/Greek_Gods_05.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 105,
+  "collectors": [
+   {
+    "category": 29,
+    "name": "Clock",
+    "need": 6
+   },
+   {
+    "category": 750,
+    "name": "Emperors",
+    "need": 7
+   },
+   {
+    "category": 1504,
+    "name": "Book Readers With Glasses",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1614 @@
+{
+ "order": 52,
+ "stage_id": 52,
+ "content_id": 10199,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 8,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_12.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_10.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 911,
+    "name": "Meerkat",
+    "variant": 8,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 911,
+    "name": "Meerkat",
+    "variant": 15,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_15.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 252,
+    "name": "Bald Men With Ties",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/252_Bald_Men_With_Ties/Bald_Men_With_Ties_14.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 252,
+    "name": "Bald Men With Ties",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/252_Bald_Men_With_Ties/Bald_Men_With_Ties_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 252,
+    "name": "Bald Men With Ties",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/252_Bald_Men_With_Ties/Bald_Men_With_Ties_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_01.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 3,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 252,
+    "name": "Bald Men With Ties",
+    "variant": 15,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/252_Bald_Men_With_Ties/Bald_Men_With_Ties_15.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1187,
+    "name": "Baby Bibs",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1187_Baby_Bibs/Baby_Bibs_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 252,
+    "name": "Bald Men With Ties",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/252_Bald_Men_With_Ties/Bald_Men_With_Ties_12.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_01.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_15.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 252,
+    "name": "Bald Men With Ties",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/252_Bald_Men_With_Ties/Bald_Men_With_Ties_11.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 16,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_16.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_09.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 911,
+    "name": "Meerkat",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 911,
+    "name": "Meerkat",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_12.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_01.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_15.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_13.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_12.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_08.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 911,
+    "name": "Meerkat",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_12.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_14.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_12.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 911,
+    "name": "Meerkat",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_06.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_11.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_09.png"
+   }
+  ],
+  [
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_03.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 9,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_09.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_10.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_06.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_06.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 911,
+    "name": "Meerkat",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_03.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_13.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_01.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_03.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_08.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 911,
+    "name": "Meerkat",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_10.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_15.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_05.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_10.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_05.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_07.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_02.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_06.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_12.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_04.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_09.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_11.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_05.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_13.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_14.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_04.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 6,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_06.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_02.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_01.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_05.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_12.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_03.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 3,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_03.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_11.png"
+   }
+  ],
+  [
+   {
+    "id": 69,
+    "type": "collector",
+    "category": 107,
+    "name": "Locks",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_01.png"
+   },
+   {
+    "id": 70,
+    "type": "collector",
+    "category": 486,
+    "name": "Desserts",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_01.png"
+   },
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 911,
+    "name": "Meerkat",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_02.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 450,
+    "name": "Colorful Fish",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_01.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 190,
+    "name": "Blue hair",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_01.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 854,
+    "name": "Block Heads",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_01.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 840,
+    "name": "Architect",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_01.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 1467,
+    "name": "Buckets",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_02.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 87,
+    "name": "Keys",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_01.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 1044,
+    "name": "Circus Tents",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_01.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 1451,
+    "name": "Body Parts",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1451_Body_Parts/Body_Parts_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 626,
+    "name": "Green Fruits",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 325,
+    "name": "Wizards",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_01.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_10.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_02.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_07.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 911,
+    "name": "Meerkat",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_07.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_03.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_14.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_03.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_06.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_15.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 14,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_14.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_09.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 7,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_07.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_04.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_10.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 911,
+    "name": "Meerkat",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_14.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_14.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_02.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_02.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1451,
+    "name": "Body Parts",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1451_Body_Parts/Body_Parts_05.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_04.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_01.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_06.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1451,
+    "name": "Body Parts",
+    "variant": 1,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1451_Body_Parts/Body_Parts_01.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 3,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_03.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1451,
+    "name": "Body Parts",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1451_Body_Parts/Body_Parts_12.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_07.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 13,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_13.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_07.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1451,
+    "name": "Body Parts",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1451_Body_Parts/Body_Parts_14.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_05.png"
+   }
+  ],
+  [
+   {
+    "id": 137,
+    "type": "card",
+    "category": 252,
+    "name": "Bald Men With Ties",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/252_Bald_Men_With_Ties/Bald_Men_With_Ties_05.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_07.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_14.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1040,
+    "name": "Beach Outfit",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1040_Beach_Outfit/Beach_Outfit_11.png"
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_14.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 252,
+    "name": "Bald Men With Ties",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/252_Bald_Men_With_Ties/Bald_Men_With_Ties_08.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 107,
+    "name": "Locks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/107_Locks/Locks_04.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_04.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_11.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 450,
+    "name": "Colorful Fish",
+    "variant": 6,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/450_Colorful_Fish/Colorful_Fish_06.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 486,
+    "name": "Desserts",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/486_Desserts/Desserts_11.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 190,
+    "name": "Blue hair",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/190_Blue_hair/Blue_hair_04.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 911,
+    "name": "Meerkat",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/911_Meerkat/Meerkat_04.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_10.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_09.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_07.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_01.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_14.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_04.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_12.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_12.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_04.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_02.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1467,
+    "name": "Buckets",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1467_Buckets/Buckets_03.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_14.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_07.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1451,
+    "name": "Body Parts",
+    "variant": 11,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1451_Body_Parts/Body_Parts_11.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_02.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_09.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 87,
+    "name": "Keys",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/87_Keys/Keys_04.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_12.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_04.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_09.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 325,
+    "name": "Wizards",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/325_Wizards/Wizards_07.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 136,
+  "collectors": [
+   {
+    "category": 1040,
+    "name": "Beach Outfit",
+    "need": 10
+   },
+   {
+    "category": 252,
+    "name": "Bald Men With Ties",
+    "need": 7
+   },
+   {
+    "category": 1187,
+    "name": "Baby Bibs",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

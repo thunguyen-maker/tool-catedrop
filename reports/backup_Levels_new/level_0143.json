@@ -1,0 +1,1304 @@
+{
+ "order": 143,
+ "stage_id": 143,
+ "content_id": 143,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 4,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_04.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 907,
+    "name": "Construction Worker",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_11.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_01.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 512,
+    "name": "Mexico",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_10.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_05.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_12.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 287,
+    "name": "Teapots",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_00.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_07.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 287,
+    "name": "Teapots",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/287_Teapots/Teapots_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 16,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_16.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_12.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_09.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_03.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_08.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 6,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_06.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_09.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_08.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_05.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1386,
+    "name": "Cats With Books",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_13.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 14,
+    "name": "Vehicle",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/14_Vehicle/Vehicle_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 6,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_06.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_13.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 2,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_02.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_00.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 512,
+    "name": "Mexico",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/512_Mexico/Mexico_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 15,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_15.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_13.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_13.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_07.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_05.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_04.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_03.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_09.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_03.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_00.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1386,
+    "name": "Cats With Books",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_01.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_04.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 14,
+    "name": "Vehicle",
+    "variant": 15,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/14_Vehicle/Vehicle_15.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 14,
+    "name": "Vehicle",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/14_Vehicle/Vehicle_04.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_08.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_08.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_00.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1172,
+    "name": "Angels",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 421,
+    "name": "Basketball",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1078,
+    "name": "Pig Injured",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 144,
+    "name": "Bride",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 839,
+    "name": "Truck",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 472,
+    "name": "Wheels & Tires",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/472_Wheels_and_Tires/Wheels_and_Tires_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 135,
+    "name": "Planets",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1152,
+    "name": "Butterflies",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1386,
+    "name": "Cats With Books",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 14,
+    "name": "Vehicle",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/14_Vehicle/Vehicle_01.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 828,
+    "name": "Caps",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 724,
+    "name": "Pool Floats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_00.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1172,
+    "name": "Angels",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1172_Angels/Angels_04.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_08.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_08.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_06.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_09.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_14.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_04.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 6,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_06.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_15.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_05.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_08.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_01.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 11,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_11.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_14.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_15.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_01.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 7,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_07.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1386,
+    "name": "Cats With Books",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_11.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_15.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_06.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_01.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_11.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 14,
+    "name": "Vehicle",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/14_Vehicle/Vehicle_13.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_08.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_09.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 907,
+    "name": "Construction Worker",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/907_Construction_Worker/Construction_Worker_13.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 421,
+    "name": "Basketball",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/421_Basketball/Basketball_10.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_05.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_05.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_10.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_00.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_00.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_02.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_14.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_02.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_09.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 389,
+    "name": "Chinese Princesses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/389_Chinese_Princesses/Chinese_Princesses_12.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 839,
+    "name": "Truck",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/839_Truck/Truck_03.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_13.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_00.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1386,
+    "name": "Cats With Books",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_03.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1152,
+    "name": "Butterflies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1152_Butterflies/Butterflies_04.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_03.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 828,
+    "name": "Caps",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/828_Caps/Caps_03.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 14,
+    "name": "Vehicle",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/14_Vehicle/Vehicle_09.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 14,
+    "name": "Vehicle",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/14_Vehicle/Vehicle_08.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1386,
+    "name": "Cats With Books",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_04.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1386,
+    "name": "Cats With Books",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1386_Cats_With_Books/Cats_With_Books_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 105,
+  "collectors": [
+   {
+    "category": 512,
+    "name": "Mexico",
+    "need": 6
+   },
+   {
+    "category": 287,
+    "name": "Teapots",
+    "need": 7
+   },
+   {
+    "category": 907,
+    "name": "Construction Worker",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

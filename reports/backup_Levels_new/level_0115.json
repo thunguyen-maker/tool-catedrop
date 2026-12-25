@@ -1,0 +1,2214 @@
+{
+ "order": 115,
+ "stage_id": 115,
+ "content_id": 115,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 862,
+    "name": "Sigil",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 13,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 2,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 8,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_00.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 118,
+    "name": "Helmet",
+    "need": 9,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1569,
+    "name": "Snow Globes",
+    "variant": 9,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1569_Snow_Globes/Snow_Globes_09.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_04.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_06.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 83,
+    "name": "Socks",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_02.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 7,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_07.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_02.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 15,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_15.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 1,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 6,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 5,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_13.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_00.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_09.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 815,
+    "name": "Sitting",
+    "variant": 1,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/815_Sitting/Sitting_01.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_11.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_06.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_08.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 4,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 815,
+    "name": "Sitting",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/815_Sitting/Sitting_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 11,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 815,
+    "name": "Sitting",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/815_Sitting/Sitting_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_11.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_09.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 5,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_05.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_10.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_04.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_06.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 58,
+    "name": "Wonders",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/58_Wonders/Wonders_11.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_01.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_08.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 58,
+    "name": "Wonders",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/58_Wonders/Wonders_02.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 0,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_00.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 58,
+    "name": "Wonders",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/58_Wonders/Wonders_14.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 58,
+    "name": "Wonders",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/58_Wonders/Wonders_06.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 58,
+    "name": "Wonders",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/58_Wonders/Wonders_13.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_03.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 3,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_09.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 15,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_15.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_10.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_14.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_08.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_12.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_13.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_10.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 13,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_13.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_04.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 8,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_08.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_14.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_06.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_12.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_10.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 6,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_06.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_07.png"
+   }
+  ],
+  [
+   {
+    "id": 54,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_07.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_07.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 7,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_07.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_01.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_08.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_05.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_09.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_05.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_15.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_12.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_14.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 815,
+    "name": "Sitting",
+    "variant": 10,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/815_Sitting/Sitting_10.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_02.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1569,
+    "name": "Snow Globes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1569_Snow_Globes/Snow_Globes_01.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1569,
+    "name": "Snow Globes",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1569_Snow_Globes/Snow_Globes_15.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_13.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 8,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_08.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_03.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_14.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 815,
+    "name": "Sitting",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/815_Sitting/Sitting_02.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 815,
+    "name": "Sitting",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/815_Sitting/Sitting_13.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 1535,
+    "name": "Space Shuttles",
+    "variant": 2,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1535_Space_Shuttles/Space_Shuttles_02.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_00.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_04.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_01.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_06.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_15.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_06.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_08.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 4,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_04.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 1,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_01.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 58,
+    "name": "Wonders",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/58_Wonders/Wonders_09.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 7,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_07.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_06.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_03.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_04.png"
+   }
+  ],
+  [
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 244,
+    "name": "Beards With Berets",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_00.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 1141,
+    "name": "Rabbits",
+    "need": 12,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_00.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 1569,
+    "name": "Snow Globes",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1569_Snow_Globes/Snow_Globes_01.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 647,
+    "name": "Battery",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_01.png"
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 815,
+    "name": "Sitting",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/815_Sitting/Sitting_00.png"
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 1535,
+    "name": "Space Shuttles",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1535_Space_Shuttles/Space_Shuttles_00.png"
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 624,
+    "name": "Farmers",
+    "need": 6,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_00.png"
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 10,
+    "name": "Hoodie",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_08.png"
+   },
+   {
+    "id": 115,
+    "type": "collector",
+    "category": 283,
+    "name": "Alien",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_00.png"
+   },
+   {
+    "id": 116,
+    "type": "collector",
+    "category": 1257,
+    "name": "Repairers",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_00.png"
+   },
+   {
+    "id": 117,
+    "type": "collector",
+    "category": 893,
+    "name": "Tie",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_00.png"
+   },
+   {
+    "id": 118,
+    "type": "collector",
+    "category": 58,
+    "name": "Wonders",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/58_Wonders/Wonders_00.png"
+   },
+   {
+    "id": 119,
+    "type": "collector",
+    "category": 45,
+    "name": "Makeup",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_00.png"
+   },
+   {
+    "id": 120,
+    "type": "collector",
+    "category": 106,
+    "name": "Gems",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_00.png"
+   },
+   {
+    "id": 121,
+    "type": "collector",
+    "category": 120,
+    "name": "Volcano",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_00.png"
+   },
+   {
+    "id": 122,
+    "type": "collector",
+    "category": 246,
+    "name": "Desert Items",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_00.png"
+   },
+   {
+    "id": 123,
+    "type": "collector",
+    "category": 376,
+    "name": "Musicians",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_00.png"
+   },
+   {
+    "id": 124,
+    "type": "collector",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_00.png"
+   },
+   {
+    "id": 125,
+    "type": "collector",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_00.png"
+   }
+  ],
+  [
+   {
+    "id": 160,
+    "type": "card",
+    "category": 815,
+    "name": "Sitting",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/815_Sitting/Sitting_12.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_04.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_12.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_10.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_13.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_14.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_13.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_08.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_15.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1569,
+    "name": "Snow Globes",
+    "variant": 11,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1569_Snow_Globes/Snow_Globes_11.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 815,
+    "name": "Sitting",
+    "variant": 0,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/815_Sitting/Sitting_00.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 58,
+    "name": "Wonders",
+    "variant": 0,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/58_Wonders/Wonders_00.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 12,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_12.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 11,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_11.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_07.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 1535,
+    "name": "Space Shuttles",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1535_Space_Shuttles/Space_Shuttles_01.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_01.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_04.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_10.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 7,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_07.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_09.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 8,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_08.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 58,
+    "name": "Wonders",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/58_Wonders/Wonders_05.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_07.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 0,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_00.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 1257,
+    "name": "Repairers",
+    "variant": 13,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1257_Repairers/Repairers_13.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_10.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_07.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 58,
+    "name": "Wonders",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/58_Wonders/Wonders_12.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_10.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_01.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_02.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_02.png"
+   },
+   {
+    "id": 193,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_03.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 17,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_17.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_03.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_04.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_13.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_00.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_06.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_07.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_07.png"
+   }
+  ],
+  [
+   {
+    "id": 213,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_05.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_00.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_00.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 118,
+    "name": "Helmet",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/118_Helmet/Helmet_12.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_11.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 862,
+    "name": "Sigil",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/862_Sigil/Sigil_09.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_03.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 244,
+    "name": "Beards With Berets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/244_Beards_With_Berets/Beards_With_Berets_01.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_11.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 1535,
+    "name": "Space Shuttles",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1535_Space_Shuttles/Space_Shuttles_09.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 5,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_05.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 815,
+    "name": "Sitting",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/815_Sitting/Sitting_05.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_09.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 647,
+    "name": "Battery",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/647_Battery/Battery_10.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_10.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 83,
+    "name": "Socks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/83_Socks/Socks_02.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_14.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_03.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 0,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_00.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 11,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_11.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 1535,
+    "name": "Space Shuttles",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1535_Space_Shuttles/Space_Shuttles_05.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_08.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 624,
+    "name": "Farmers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/624_Farmers/Farmers_06.png"
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 10,
+    "name": "Hoodie",
+    "variant": 13,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/10_Hoodie/Hoodie_13.png"
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_05.png"
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_05.png"
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 5,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_05.png"
+   },
+   {
+    "id": 240,
+    "type": "card",
+    "category": 1535,
+    "name": "Space Shuttles",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1535_Space_Shuttles/Space_Shuttles_07.png"
+   },
+   {
+    "id": 241,
+    "type": "card",
+    "category": 1535,
+    "name": "Space Shuttles",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1535_Space_Shuttles/Space_Shuttles_00.png"
+   },
+   {
+    "id": 242,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 8,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_08.png"
+   },
+   {
+    "id": 243,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_09.png"
+   },
+   {
+    "id": 244,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 15,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_15.png"
+   },
+   {
+    "id": 245,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_12.png"
+   },
+   {
+    "id": 246,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_09.png"
+   },
+   {
+    "id": 247,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_09.png"
+   },
+   {
+    "id": 248,
+    "type": "card",
+    "category": 120,
+    "name": "Volcano",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/120_Volcano/Volcano_01.png"
+   },
+   {
+    "id": 249,
+    "type": "card",
+    "category": 376,
+    "name": "Musicians",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/376_Musicians/Musicians_03.png"
+   },
+   {
+    "id": 250,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 11,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_11.png"
+   },
+   {
+    "id": 251,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_04.png"
+   },
+   {
+    "id": 252,
+    "type": "card",
+    "category": 106,
+    "name": "Gems",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/106_Gems/Gems_14.png"
+   },
+   {
+    "id": 253,
+    "type": "card",
+    "category": 45,
+    "name": "Makeup",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/45_Makeup/Makeup_09.png"
+   },
+   {
+    "id": 254,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 8,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_08.png"
+   },
+   {
+    "id": 255,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_12.png"
+   },
+   {
+    "id": 256,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_00.png"
+   },
+   {
+    "id": 257,
+    "type": "card",
+    "category": 843,
+    "name": "Lunar NewYear",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/843_Lunar_NewYear/Lunar_NewYear_02.png"
+   },
+   {
+    "id": 258,
+    "type": "card",
+    "category": 246,
+    "name": "Desert Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/246_Desert_Items/Desert_Items_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 196,
+  "collectors": [
+   {
+    "category": 862,
+    "name": "Sigil",
+    "need": 9
+   },
+   {
+    "category": 83,
+    "name": "Socks",
+    "need": 12
+   },
+   {
+    "category": 118,
+    "name": "Helmet",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 22,
+  "collector_balanced": true
+ }
+}

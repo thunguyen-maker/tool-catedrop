@@ -1,0 +1,1104 @@
+{
+ "order": 193,
+ "stage_id": 193,
+ "content_id": 193,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 437,
+    "name": "Penguins",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/437_Penguins/Penguins_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 437,
+    "name": "Penguins",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/437_Penguins/Penguins_00.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 437,
+    "name": "Penguins",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/437_Penguins/Penguins_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 1,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_01.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 7,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 13,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_13.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 473,
+    "name": "Ice Cream",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 437,
+    "name": "Penguins",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/437_Penguins/Penguins_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 437,
+    "name": "Penguins",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/437_Penguins/Penguins_09.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 4,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_01.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 470,
+    "name": "White Clothes",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/470_White_Clothes/White_Clothes_10.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 13,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_13.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_06.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_03.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_00.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 470,
+    "name": "White Clothes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/470_White_Clothes/White_Clothes_08.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_12.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1371,
+    "name": "Zombies In Stripes",
+    "variant": 10,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1371_Zombies_In_Stripes/Zombies_In_Stripes_10.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_07.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_06.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 0,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_00.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_01.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 794,
+    "name": "Root Vegetables",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/794_Root_Vegetables/Root_Vegetables_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 794,
+    "name": "Root Vegetables",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/794_Root_Vegetables/Root_Vegetables_15.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 794,
+    "name": "Root Vegetables",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/794_Root_Vegetables/Root_Vegetables_05.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1371,
+    "name": "Zombies In Stripes",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1371_Zombies_In_Stripes/Zombies_In_Stripes_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 794,
+    "name": "Root Vegetables",
+    "variant": 6,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/794_Root_Vegetables/Root_Vegetables_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_00.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_06.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_05.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_07.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_06.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 0,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_00.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_02.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_01.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_05.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_10.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_01.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_00.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 9,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_09.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_01.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 12,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_12.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_09.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_04.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 800,
+    "name": "Sailors",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_00.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 318,
+    "name": "Scarf Weares",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 805,
+    "name": "Repair",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 470,
+    "name": "White Clothes",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/470_White_Clothes/White_Clothes_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 424,
+    "name": "Sports Balls",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 43,
+    "name": "Origami",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 794,
+    "name": "Root Vegetables",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/794_Root_Vegetables/Root_Vegetables_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 494,
+    "name": "Secret Agents",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1139,
+    "name": "Time Management",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1371,
+    "name": "Zombies In Stripes",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1371_Zombies_In_Stripes/Zombies_In_Stripes_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_00.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_03.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 318,
+    "name": "Scarf Weares",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/318_Scarf_Weares/Scarf_Weares_09.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_02.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_05.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_03.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 14,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_14.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_05.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_12.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_00.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_12.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1371,
+    "name": "Zombies In Stripes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1371_Zombies_In_Stripes/Zombies_In_Stripes_06.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_10.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 794,
+    "name": "Root Vegetables",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/794_Root_Vegetables/Root_Vegetables_14.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_09.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 572,
+    "name": "Green-haired Clowns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/572_Green_haired_Clowns/Green_haired_Clowns_02.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_00.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 43,
+    "name": "Origami",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/43_Origami/Origami_05.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 794,
+    "name": "Root Vegetables",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/794_Root_Vegetables/Root_Vegetables_11.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 494,
+    "name": "Secret Agents",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/494_Secret_Agents/Secret_Agents_02.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_07.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_06.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_12.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_08.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_10.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 473,
+    "name": "Ice Cream",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/473_Ice_Cream/Ice_Cream_02.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 1371,
+    "name": "Zombies In Stripes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1371_Zombies_In_Stripes/Zombies_In_Stripes_07.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_04.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_04.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1283,
+    "name": "Shipwrecks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1283_Shipwrecks/Shipwrecks_09.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 805,
+    "name": "Repair",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/805_Repair/Repair_10.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_11.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 470,
+    "name": "White Clothes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/470_White_Clothes/White_Clothes_04.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 763,
+    "name": "Hatted Fairy",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/763_Hatted_Fairy/Hatted_Fairy_12.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_02.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 470,
+    "name": "White Clothes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/470_White_Clothes/White_Clothes_06.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 470,
+    "name": "White Clothes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/470_White_Clothes/White_Clothes_00.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 794,
+    "name": "Root Vegetables",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/794_Root_Vegetables/Root_Vegetables_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 85,
+  "collectors": [
+   {
+    "category": 473,
+    "name": "Ice Cream",
+    "need": 7
+   },
+   {
+    "category": 1283,
+    "name": "Shipwrecks",
+    "need": 6
+   },
+   {
+    "category": 437,
+    "name": "Penguins",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

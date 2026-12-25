@@ -1,0 +1,984 @@
+{
+ "order": 100,
+ "stage_id": 100,
+ "content_id": 40100,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_05.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 80,
+    "name": "Reindeer",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 7,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 13,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_13.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_12.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 15,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_15.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 15,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_15.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 12,
+    "name": "Insects",
+    "need": 4,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 1,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 3,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_03.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 15,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_15.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_13.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_02.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_13.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1475,
+    "name": "Maracas",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1475_Maracas/Maracas_01.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 15,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_15.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1475,
+    "name": "Maracas",
+    "variant": 5,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1475_Maracas/Maracas_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_10.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1475,
+    "name": "Maracas",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1475_Maracas/Maracas_12.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_10.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_15.png"
+   }
+  ],
+  [
+   {
+    "id": 17,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_10.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 1,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_01.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_02.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_10.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_09.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1475,
+    "name": "Maracas",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1475_Maracas/Maracas_09.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1475,
+    "name": "Maracas",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1475_Maracas/Maracas_13.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_04.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_12.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_07.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_02.png"
+   }
+  ],
+  [
+   {
+    "id": 33,
+    "type": "collector",
+    "category": 521,
+    "name": "Reptiles",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_01.png"
+   },
+   {
+    "id": 34,
+    "type": "collector",
+    "category": 1044,
+    "name": "Circus Tents",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_01.png"
+   },
+   {
+    "id": 35,
+    "type": "collector",
+    "category": 142,
+    "name": "Painting",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_01.png"
+   },
+   {
+    "id": 36,
+    "type": "collector",
+    "category": 70,
+    "name": "Singers",
+    "need": 6,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_01.png"
+   },
+   {
+    "id": 37,
+    "type": "collector",
+    "category": 1475,
+    "name": "Maracas",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1475_Maracas/Maracas_01.png"
+   },
+   {
+    "id": 38,
+    "type": "collector",
+    "category": 1087,
+    "name": "Yarn",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_01.png"
+   },
+   {
+    "id": 39,
+    "type": "collector",
+    "category": 1049,
+    "name": "Panda",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_01.png"
+   },
+   {
+    "id": 40,
+    "type": "collector",
+    "category": 1138,
+    "name": "Rodents",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_02.png"
+   },
+   {
+    "id": 41,
+    "type": "collector",
+    "category": 128,
+    "name": "Pet Cats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_01.png"
+   },
+   {
+    "id": 42,
+    "type": "collector",
+    "category": 1078,
+    "name": "Pig Injured",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_02.png"
+   },
+   {
+    "id": 43,
+    "type": "collector",
+    "category": 688,
+    "name": "Dancers",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_01.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_13.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_10.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_05.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_10.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_07.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 10,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_10.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_07.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1044,
+    "name": "Circus Tents",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1044_Circus_Tents/Circus_Tents_08.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_07.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 7,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_07.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_15.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_02.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 13,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_13.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_02.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1087,
+    "name": "Yarn",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1087_Yarn/Yarn_14.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_06.png"
+   }
+  ],
+  [
+   {
+    "id": 65,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_03.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 80,
+    "name": "Reindeer",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/80_Reindeer/Reindeer_08.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 401,
+    "name": "Party-hat Horses",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/401_Party_hat_Horses/Party_hat_Horses_04.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_08.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 9,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_09.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_04.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1475,
+    "name": "Maracas",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1475_Maracas/Maracas_03.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_14.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 15,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_15.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_12.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_01.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_08.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_06.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1138,
+    "name": "Rodents",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1138_Rodents/Rodents_13.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_06.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 688,
+    "name": "Dancers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/688_Dancers/Dancers_08.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 73,
+  "collectors": [
+   {
+    "category": 12,
+    "name": "Insects",
+    "need": 4
+   },
+   {
+    "category": 80,
+    "name": "Reindeer",
+    "need": 6
+   },
+   {
+    "category": 401,
+    "name": "Party-hat Horses",
+    "need": 5
+   }
+  ],
+  "distinct_categories": 14,
+  "collector_balanced": true
+ }
+}

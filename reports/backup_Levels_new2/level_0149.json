@@ -1,0 +1,1803 @@
+{
+ "order": 149,
+ "stage_id": 149,
+ "content_id": 149,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_07.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_14.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1142,
+    "name": "Curtains",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_11.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_01.png",
+    "extra": 6
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_15.png",
+    "extra": 4
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_12.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 966,
+    "name": "Signal Towers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_05.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_15.png",
+    "extra": 8
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_05.png",
+    "extra": 9
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_12.png",
+    "extra": 7
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 732,
+    "name": "Spotboys",
+    "need": 11,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_07.png",
+    "extra": 4
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_02.png",
+    "extra": 11
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_06.png",
+    "extra": 12
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_07.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_02.png",
+    "extra": 10
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_12.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_08.png",
+    "extra": 10
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_11.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_10.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_13.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_06.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_07.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_13.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_04.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_09.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_03.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_03.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_11.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_13.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_02.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_01.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_15.png",
+    "extra": 5
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_09.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_13.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_10.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_04.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_01.png",
+    "extra": 11
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_01.png",
+    "extra": 4
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_04.png",
+    "extra": 2
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_04.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_07.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_01.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_04.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_11.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_14.png",
+    "extra": 8
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_03.png",
+    "extra": 2
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_14.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_09.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_01.png",
+    "extra": 8
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_07.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_03.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_05.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_06.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_14.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_07.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_08.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_03.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_03.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_15.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_01.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_01.png",
+    "extra": 7
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_13.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_11.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_05.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_11.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_15.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_04.png",
+    "extra": 9
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_01.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_10.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_08.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_15.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_12.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_01.png",
+    "extra": 2
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_08.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_06.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_08.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_05.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_15.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_09.png",
+    "extra": 2
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_03.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_05.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_02.png",
+    "extra": 2
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_01.png",
+    "extra": 4
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 570,
+    "name": "Space ships",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_01.png",
+    "extra": 0
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 90,
+    "name": "Blue Aliens",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_01.png",
+    "extra": 0
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 913,
+    "name": "Great Dane",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_01.png",
+    "extra": 2
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 1207,
+    "name": "Bandaged",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_01.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 699,
+    "name": "Graffiti",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_01.png",
+    "extra": 0
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 92,
+    "name": "Swimmers",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 620,
+    "name": "Orcs",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_01.png",
+    "extra": 0
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 883,
+    "name": "Caped",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_01.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 373,
+    "name": "Brides",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_01.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 544,
+    "name": "Protester",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_01.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 702,
+    "name": "Artifacts",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_07.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_12.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_05.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_12.png",
+    "extra": 5
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_02.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_09.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_07.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_09.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_08.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_10.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_12.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_08.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_03.png",
+    "extra": 4
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_09.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_13.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_11.png",
+    "extra": 0
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_12.png",
+    "extra": 4
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_10.png",
+    "extra": 0
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_02.png",
+    "extra": 5
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_13.png",
+    "extra": 0
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_08.png",
+    "extra": 0
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_14.png",
+    "extra": 0
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_09.png",
+    "extra": 0
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_06.png",
+    "extra": 0
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_11.png",
+    "extra": 0
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_05.png",
+    "extra": 0
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_13.png",
+    "extra": 0
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_10.png",
+    "extra": 0
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_02.png",
+    "extra": 0
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_05.png",
+    "extra": 0
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_06.png",
+    "extra": 0
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_11.png",
+    "extra": 0
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_08.png",
+    "extra": 0
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_04.png",
+    "extra": 0
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_12.png",
+    "extra": 0
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_06.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 205,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_14.png",
+    "extra": 4
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_06.png",
+    "extra": 0
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_07.png",
+    "extra": 0
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 1142,
+    "name": "Curtains",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1142_Curtains/Curtains_09.png",
+    "extra": 0
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 732,
+    "name": "Spotboys",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/732_Spotboys/Spotboys_10.png",
+    "extra": 0
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_02.png",
+    "extra": 0
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_06.png",
+    "extra": 0
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_14.png",
+    "extra": 8
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_03.png",
+    "extra": 0
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 1101,
+    "name": "Roller Coaster",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1101_Roller_Coaster/Roller_Coaster_10.png",
+    "extra": 0
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_14.png",
+    "extra": 0
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_01.png",
+    "extra": 0
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_03.png",
+    "extra": 0
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 570,
+    "name": "Space ships",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/570_Space_ships/Space_ships_10.png",
+    "extra": 0
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 90,
+    "name": "Blue Aliens",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/90_Blue_Aliens/Blue_Aliens_04.png",
+    "extra": 0
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_04.png",
+    "extra": 10
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_11.png",
+    "extra": 0
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_06.png",
+    "extra": 0
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_03.png",
+    "extra": 0
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_15.png",
+    "extra": 0
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 913,
+    "name": "Great Dane",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/913_Great_Dane/Great_Dane_12.png",
+    "extra": 0
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_07.png",
+    "extra": 0
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 699,
+    "name": "Graffiti",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/699_Graffiti/Graffiti_10.png",
+    "extra": 0
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_15.png",
+    "extra": 4
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_02.png",
+    "extra": 0
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_14.png",
+    "extra": 0
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_01.png",
+    "extra": 0
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 373,
+    "name": "Brides",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/373_Brides/Brides_06.png",
+    "extra": 10
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 620,
+    "name": "Orcs",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/620_Orcs/Orcs_12.png",
+    "extra": 0
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 92,
+    "name": "Swimmers",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/92_Swimmers/Swimmers_07.png",
+    "extra": 0
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_05.png",
+    "extra": 0
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 544,
+    "name": "Protester",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/544_Protester/Protester_04.png",
+    "extra": 0
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 883,
+    "name": "Caped",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/883_Caped/Caped_06.png",
+    "extra": 0
+   },
+   {
+    "id": 240,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_02.png",
+    "extra": 0
+   },
+   {
+    "id": 241,
+    "type": "card",
+    "category": 702,
+    "name": "Artifacts",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/702_Artifacts/Artifacts_07.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 155,
+  "collectors": [
+   {
+    "category": 966,
+    "name": "Signal Towers",
+    "need": 6
+   },
+   {
+    "category": 1142,
+    "name": "Curtains",
+    "need": 12
+   },
+   {
+    "category": 732,
+    "name": "Spotboys",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

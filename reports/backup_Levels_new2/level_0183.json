@@ -1,0 +1,1743 @@
+{
+ "order": 183,
+ "stage_id": 183,
+ "content_id": 183,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_15.png",
+    "extra": 10
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_01.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 281,
+    "name": "Dragons",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_02.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_07.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1541,
+    "name": "English Breakfast",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1541_English_Breakfast/English_Breakfast_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_03.png",
+    "extra": 1
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 8,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_08.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1074,
+    "name": "Seabed",
+    "need": 11,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_01.png",
+    "extra": 1
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_15.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_08.png",
+    "extra": 1
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_01.png",
+    "extra": 5
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_05.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_05.png",
+    "extra": 2
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_12.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_09.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 10,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_10.png",
+    "extra": 1
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_06.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 920,
+    "name": "Perfume Bottle",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/920_Perfume_Bottle/Perfume_Bottle_01.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_02.png",
+    "extra": 10
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 920,
+    "name": "Perfume Bottle",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/920_Perfume_Bottle/Perfume_Bottle_08.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_11.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_15.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_11.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_12.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_05.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_12.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1541,
+    "name": "English Breakfast",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1541_English_Breakfast/English_Breakfast_05.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_01.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_01.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_02.png",
+    "extra": 4
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_11.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_08.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_15.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_01.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_01.png",
+    "extra": 12
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1541,
+    "name": "English Breakfast",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1541_English_Breakfast/English_Breakfast_11.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_03.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_08.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_09.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_05.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_08.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_01.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_08.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_08.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_14.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_05.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_11.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_11.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 39,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_06.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_03.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_08.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 920,
+    "name": "Perfume Bottle",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/920_Perfume_Bottle/Perfume_Bottle_15.png",
+    "extra": 12
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_14.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_11.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 920,
+    "name": "Perfume Bottle",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/920_Perfume_Bottle/Perfume_Bottle_05.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 920,
+    "name": "Perfume Bottle",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/920_Perfume_Bottle/Perfume_Bottle_12.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_13.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_05.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_14.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_13.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_09.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_02.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 920,
+    "name": "Perfume Bottle",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/920_Perfume_Bottle/Perfume_Bottle_09.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_06.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 920,
+    "name": "Perfume Bottle",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/920_Perfume_Bottle/Perfume_Bottle_06.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_08.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_12.png",
+    "extra": 1
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_05.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_05.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_08.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_12.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_12.png",
+    "extra": 9
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_02.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_09.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 9,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_09.png",
+    "extra": 5
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_01.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_02.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_12.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_07.png",
+    "extra": 0
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_02.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_04.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 920,
+    "name": "Perfume Bottle",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/920_Perfume_Bottle/Perfume_Bottle_01.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 962,
+    "name": "Garage",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_01.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_03.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 1358,
+    "name": "Winter",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_01.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1013,
+    "name": "Businesswomen",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_01.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1541,
+    "name": "English Breakfast",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1541_English_Breakfast/English_Breakfast_01.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 15,
+    "name": "Baking",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_01.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 79,
+    "name": "Gifts",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_01.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 825,
+    "name": "Guards",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_01.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 1067,
+    "name": "Musician",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_01.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 1251,
+    "name": "Gauntleted",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_02.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 725,
+    "name": "Kite",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_01.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_04.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_06.png",
+    "extra": 1
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_12.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_01.png",
+    "extra": 9
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_13.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 920,
+    "name": "Perfume Bottle",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/920_Perfume_Bottle/Perfume_Bottle_03.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_09.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_06.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_03.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1541,
+    "name": "English Breakfast",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1541_English_Breakfast/English_Breakfast_08.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_09.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_07.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_06.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_13.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_10.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_06.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_07.png",
+    "extra": 5
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_06.png",
+    "extra": 0
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_13.png",
+    "extra": 0
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_06.png",
+    "extra": 0
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_03.png",
+    "extra": 5
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 6,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_06.png",
+    "extra": 11
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_08.png",
+    "extra": 0
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_07.png",
+    "extra": 0
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_03.png",
+    "extra": 0
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_14.png",
+    "extra": 0
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_10.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_13.png",
+    "extra": 0
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_08.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_14.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_12.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_03.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 153,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_07.png",
+    "extra": 12
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_02.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 14,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_14.png",
+    "extra": 4
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_04.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1074,
+    "name": "Seabed",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1074_Seabed/Seabed_11.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_03.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 962,
+    "name": "Garage",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/962_Garage/Garage_07.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_12.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_05.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 281,
+    "name": "Dragons",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/281_Dragons/Dragons_09.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_04.png",
+    "extra": 10
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 920,
+    "name": "Perfume Bottle",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/920_Perfume_Bottle/Perfume_Bottle_14.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_14.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1541,
+    "name": "English Breakfast",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1541_English_Breakfast/English_Breakfast_01.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 920,
+    "name": "Perfume Bottle",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/920_Perfume_Bottle/Perfume_Bottle_04.png",
+    "extra": 0
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_07.png",
+    "extra": 7
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1144,
+    "name": "Stained Glasses",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1144_Stained_Glasses/Stained_Glasses_08.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_07.png",
+    "extra": 1
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1319,
+    "name": "Pink Clothed With Hats",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1319_Pink_Clothed_With_Hats/Pink_Clothed_With_Hats_04.png",
+    "extra": 0
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_07.png",
+    "extra": 0
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1358,
+    "name": "Winter",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1358_Winter/Winter_11.png",
+    "extra": 0
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_14.png",
+    "extra": 0
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_04.png",
+    "extra": 0
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_04.png",
+    "extra": 0
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 79,
+    "name": "Gifts",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/79_Gifts/Gifts_11.png",
+    "extra": 0
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_11.png",
+    "extra": 0
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1013,
+    "name": "Businesswomen",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1013_Businesswomen/Businesswomen_04.png",
+    "extra": 0
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_13.png",
+    "extra": 0
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_11.png",
+    "extra": 0
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_04.png",
+    "extra": 0
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 735,
+    "name": "Anthropomorphic",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/735_Anthropomorphic/Anthropomorphic_04.png",
+    "extra": 0
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_04.png",
+    "extra": 0
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_04.png",
+    "extra": 0
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 825,
+    "name": "Guards",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/825_Guards/Guards_11.png",
+    "extra": 0
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_12.png",
+    "extra": 0
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_05.png",
+    "extra": 0
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 725,
+    "name": "Kite",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/725_Kite/Kite_06.png",
+    "extra": 0
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 1067,
+    "name": "Musician",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1067_Musician/Musician_03.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 149,
+  "collectors": [
+   {
+    "category": 281,
+    "name": "Dragons",
+    "need": 10
+   },
+   {
+    "category": 1144,
+    "name": "Stained Glasses",
+    "need": 12
+   },
+   {
+    "category": 1074,
+    "name": "Seabed",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

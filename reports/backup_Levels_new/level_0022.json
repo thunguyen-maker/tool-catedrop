@@ -1,0 +1,1374 @@
+{
+ "order": 22,
+ "stage_id": 22,
+ "content_id": 10169,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_10.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1137,
+    "name": "Digestion",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_01.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_05.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_02.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 752,
+    "name": "Microbes",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_04.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_15.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_12.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 858,
+    "name": "Coughing",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_04.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_00.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_14.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_10.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_12.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_05.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_06.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_03.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_11.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 541,
+    "name": "Gym",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/541_Gym/Gym_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 857,
+    "name": "Organs",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/857_Organs/Organs_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_11.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_14.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_02.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_15.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_09.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_08.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_08.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_06.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_03.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_04.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_09.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_04.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_07.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_03.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_03.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_11.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_04.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 541,
+    "name": "Gym",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/541_Gym/Gym_05.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_04.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_00.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_07.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 793,
+    "name": "Fit People",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/793_Fit_People/Fit_People_00.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_10.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 857,
+    "name": "Organs",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/857_Organs/Organs_07.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1137,
+    "name": "Digestion",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1137_Digestion/Digestion_02.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 793,
+    "name": "Fit People",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/793_Fit_People/Fit_People_02.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_07.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 793,
+    "name": "Fit People",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/793_Fit_People/Fit_People_06.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_00.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_00.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 541,
+    "name": "Gym",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/541_Gym/Gym_11.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 541,
+    "name": "Gym",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/541_Gym/Gym_08.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_10.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_03.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_15.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_08.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_07.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_13.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_08.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 869,
+    "name": "Exercising",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 857,
+    "name": "Organs",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/857_Organs/Organs_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 867,
+    "name": "Unhealthy",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 793,
+    "name": "Fit People",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/793_Fit_People/Fit_People_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 133,
+    "name": "Biohazard",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 916,
+    "name": "Pediatric ian",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 541,
+    "name": "Gym",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/541_Gym/Gym_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 621,
+    "name": "Obese",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 871,
+    "name": "Stretching",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 1104,
+    "name": "Circulatory System",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_01.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 147,
+    "name": "First Aid",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_01.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 718,
+    "name": "Nurse",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_01.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 1207,
+    "name": "Bandaged",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_00.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 857,
+    "name": "Organs",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/857_Organs/Organs_15.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 857,
+    "name": "Organs",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/857_Organs/Organs_01.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_00.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_02.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_03.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 793,
+    "name": "Fit People",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/793_Fit_People/Fit_People_04.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_10.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 869,
+    "name": "Exercising",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/869_Exercising/Exercising_14.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_06.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_11.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_08.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_13.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_09.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 793,
+    "name": "Fit People",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/793_Fit_People/Fit_People_15.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 793,
+    "name": "Fit People",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/793_Fit_People/Fit_People_14.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 541,
+    "name": "Gym",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/541_Gym/Gym_14.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_04.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_15.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_01.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_12.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_14.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_10.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_06.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_09.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_06.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 857,
+    "name": "Organs",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/857_Organs/Organs_06.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_08.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_00.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_03.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 867,
+    "name": "Unhealthy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/867_Unhealthy/Unhealthy_01.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_11.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 858,
+    "name": "Coughing",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/858_Coughing/Coughing_07.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 857,
+    "name": "Organs",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/857_Organs/Organs_13.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_01.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 541,
+    "name": "Gym",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/541_Gym/Gym_02.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_01.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 133,
+    "name": "Biohazard",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/133_Biohazard/Biohazard_02.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1104,
+    "name": "Circulatory System",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1104_Circulatory_System/Circulatory_System_01.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 916,
+    "name": "Pediatric ian",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/916_Pediatric_ian/Pediatric_ian_04.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_12.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_06.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_00.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_10.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_02.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_00.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 147,
+    "name": "First Aid",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/147_First_Aid/First_Aid_04.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1207,
+    "name": "Bandaged",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1207_Bandaged/Bandaged_09.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 871,
+    "name": "Stretching",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/871_Stretching/Stretching_02.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 112,
+  "collectors": [
+   {
+    "category": 752,
+    "name": "Microbes",
+    "need": 12
+   },
+   {
+    "category": 858,
+    "name": "Coughing",
+    "need": 9
+   },
+   {
+    "category": 1137,
+    "name": "Digestion",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

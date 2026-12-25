@@ -1,0 +1,1074 @@
+{
+ "order": 169,
+ "stage_id": 169,
+ "content_id": 169,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_11.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 3,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_03.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 81,
+    "name": "Sleigh",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 0,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_08.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_13.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_12.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 128,
+    "name": "Pet Cats",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_07.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 0,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_15.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 987,
+    "name": "Gear Relics",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 13,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_13.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_04.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_03.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_09.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_08.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1290,
+    "name": "Insectivores",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1290_Insectivores/Insectivores_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 4,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1290,
+    "name": "Insectivores",
+    "variant": 3,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1290_Insectivores/Insectivores_03.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_15.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_12.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_01.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_06.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_02.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_09.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_06.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_09.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_00.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1290,
+    "name": "Insectivores",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1290_Insectivores/Insectivores_00.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 20,
+    "name": "Beach",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_07.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 128,
+    "name": "Pet Cats",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/128_Pet_Cats/Pet_Cats_06.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_07.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_13.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_04.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_10.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1290,
+    "name": "Insectivores",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1290_Insectivores/Insectivores_05.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_03.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_05.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_14.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_00.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 1,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_01.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_07.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 207,
+    "name": "Animals",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_00.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1290,
+    "name": "Insectivores",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1290_Insectivores/Insectivores_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 20,
+    "name": "Beach",
+    "need": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/20_Beach/Beach_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 1505,
+    "name": "Glass Jars",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 754,
+    "name": "Zombie",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_03.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 126,
+    "name": "Arctic",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 950,
+    "name": "Wind Vanes",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_00.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_05.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_06.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_02.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_13.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 5,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_05.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_10.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_10.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_05.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_06.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_09.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1290,
+    "name": "Insectivores",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1290_Insectivores/Insectivores_08.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_07.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_14.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_13.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_06.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_05.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_03.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 6,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_06.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_11.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_04.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_11.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_10.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_14.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_04.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 81,
+    "name": "Sleigh",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/81_Sleigh/Sleigh_11.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_06.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_01.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_04.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 207,
+    "name": "Animals",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/207_Animals/Animals_09.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_08.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 754,
+    "name": "Zombie",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/754_Zombie/Zombie_09.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_07.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 12,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_12.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_00.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1290,
+    "name": "Insectivores",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1290_Insectivores/Insectivores_14.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 2,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_02.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 950,
+    "name": "Wind Vanes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/950_Wind_Vanes/Wind_Vanes_00.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_14.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 126,
+    "name": "Arctic",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/126_Arctic/Arctic_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1008,
+    "name": "Dark Symbols",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1008_Dark_Symbols/Dark_Symbols_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 82,
+  "collectors": [
+   {
+    "category": 81,
+    "name": "Sleigh",
+    "need": 11
+   },
+   {
+    "category": 128,
+    "name": "Pet Cats",
+    "need": 7
+   },
+   {
+    "category": 987,
+    "name": "Gear Relics",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 11,
+  "collector_balanced": true
+ }
+}

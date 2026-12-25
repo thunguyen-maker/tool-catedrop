@@ -1,0 +1,1203 @@
+{
+ "order": 168,
+ "stage_id": 168,
+ "content_id": 340168,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_01.png",
+    "extra": 2
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_02.png",
+    "extra": 1
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 413,
+    "name": "Baby Items",
+    "need": 6,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_01.png",
+    "extra": 2
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_04.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_15.png",
+    "extra": 10
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_08.png",
+    "extra": 3
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_02.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1260,
+    "name": "Petrol Pump",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1260_Petrol_Pump/Petrol_Pump_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 264,
+    "name": "Celebrity",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_01.png",
+    "extra": 10
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 193,
+    "name": "Doctors",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/193_Doctors/Doctors_01.png",
+    "extra": 2
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1260,
+    "name": "Petrol Pump",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1260_Petrol_Pump/Petrol_Pump_01.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_05.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_13.png",
+    "extra": 2
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_03.png",
+    "extra": 6
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1260,
+    "name": "Petrol Pump",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1260_Petrol_Pump/Petrol_Pump_02.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_07.png",
+    "extra": 2
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1260,
+    "name": "Petrol Pump",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1260_Petrol_Pump/Petrol_Pump_10.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_10.png",
+    "extra": 11
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_04.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_11.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1260,
+    "name": "Petrol Pump",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1260_Petrol_Pump/Petrol_Pump_13.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_11.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_05.png",
+    "extra": 2
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1163,
+    "name": "Courtroom Items",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1163_Courtroom_Items/Courtroom_Items_06.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 684,
+    "name": "Light Sources",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/684_Light_Sources/Light_Sources_13.png",
+    "extra": 2
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1163,
+    "name": "Courtroom Items",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1163_Courtroom_Items/Courtroom_Items_07.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 5,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_05.png",
+    "extra": 10
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_07.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_01.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 684,
+    "name": "Light Sources",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/684_Light_Sources/Light_Sources_10.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 193,
+    "name": "Doctors",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/193_Doctors/Doctors_02.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_07.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 996,
+    "name": "Book Holders",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/996_Book_Holders/Book_Holders_11.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 193,
+    "name": "Doctors",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/193_Doctors/Doctors_11.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_04.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 996,
+    "name": "Book Holders",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/996_Book_Holders/Book_Holders_04.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_01.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 193,
+    "name": "Doctors",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/193_Doctors/Doctors_06.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 23,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_13.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 264,
+    "name": "Celebrity",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_05.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_15.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_10.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_10.png",
+    "extra": 11
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 264,
+    "name": "Celebrity",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_06.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1163,
+    "name": "Courtroom Items",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1163_Courtroom_Items/Courtroom_Items_01.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_03.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_08.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 193,
+    "name": "Doctors",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/193_Doctors/Doctors_09.png",
+    "extra": 1
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_02.png",
+    "extra": 1
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_11.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1163,
+    "name": "Courtroom Items",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1163_Courtroom_Items/Courtroom_Items_15.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_09.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 996,
+    "name": "Book Holders",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/996_Book_Holders/Book_Holders_09.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 684,
+    "name": "Light Sources",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/684_Light_Sources/Light_Sources_14.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_10.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 193,
+    "name": "Doctors",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/193_Doctors/Doctors_07.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 684,
+    "name": "Light Sources",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/684_Light_Sources/Light_Sources_04.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 996,
+    "name": "Book Holders",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/996_Book_Holders/Book_Holders_10.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 45,
+    "type": "collector",
+    "category": 1054,
+    "name": "Curly",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_01.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "collector",
+    "category": 1163,
+    "name": "Courtroom Items",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1163_Courtroom_Items/Courtroom_Items_01.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "collector",
+    "category": 264,
+    "name": "Celebrity",
+    "need": 5,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_01.png",
+    "extra": 1
+   },
+   {
+    "id": 48,
+    "type": "collector",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_02.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "need": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_01.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 1303,
+    "name": "Coffee",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_01.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1078,
+    "name": "Pig Injured",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_02.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 193,
+    "name": "Doctors",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/193_Doctors/Doctors_01.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 948,
+    "name": "Butterflies",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_01.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 1505,
+    "name": "Glass Jars",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_01.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 960,
+    "name": "Spore Beings",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_01.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 996,
+    "name": "Book Holders",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/996_Book_Holders/Book_Holders_01.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 684,
+    "name": "Light Sources",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/684_Light_Sources/Light_Sources_02.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_06.png",
+    "extra": 2
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 413,
+    "name": "Baby Items",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/413_Baby_Items/Baby_Items_12.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 264,
+    "name": "Celebrity",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_11.png",
+    "extra": 0
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1260,
+    "name": "Petrol Pump",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1260_Petrol_Pump/Petrol_Pump_03.png",
+    "extra": 5
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_11.png",
+    "extra": 0
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 264,
+    "name": "Celebrity",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/264_Celebrity/Celebrity_08.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 1,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_01.png",
+    "extra": 10
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_02.png",
+    "extra": 0
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 193,
+    "name": "Doctors",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/193_Doctors/Doctors_12.png",
+    "extra": 0
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_12.png",
+    "extra": 0
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_12.png",
+    "extra": 4
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_04.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_09.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_11.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_02.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1078,
+    "name": "Pig Injured",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1078_Pig_Injured/Pig_Injured_15.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 948,
+    "name": "Butterflies",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/948_Butterflies/Butterflies_09.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 193,
+    "name": "Doctors",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/193_Doctors/Doctors_03.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 960,
+    "name": "Spore Beings",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/960_Spore_Beings/Spore_Beings_13.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 193,
+    "name": "Doctors",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/193_Doctors/Doctors_05.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 996,
+    "name": "Book Holders",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/996_Book_Holders/Book_Holders_14.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_07.png",
+    "extra": 8
+   }
+  ],
+  [
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_08.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_12.png",
+    "extra": 0
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 1054,
+    "name": "Curly",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1054_Curly/Curly_09.png",
+    "extra": 0
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_02.png",
+    "extra": 0
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1260,
+    "name": "Petrol Pump",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1260_Petrol_Pump/Petrol_Pump_12.png",
+    "extra": 0
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1267,
+    "name": "Treasure Chests",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1267_Treasure_Chests/Treasure_Chests_01.png",
+    "extra": 0
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_05.png",
+    "extra": 2
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 1485,
+    "name": "Mexican Culture",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1485_Mexican_Culture/Mexican_Culture_02.png",
+    "extra": 0
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1163,
+    "name": "Courtroom Items",
+    "variant": 12,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1163_Courtroom_Items/Courtroom_Items_12.png",
+    "extra": 2
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_06.png",
+    "extra": 1
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_07.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_04.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1163,
+    "name": "Courtroom Items",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1163_Courtroom_Items/Courtroom_Items_02.png",
+    "extra": 0
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_06.png",
+    "extra": 0
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1303,
+    "name": "Coffee",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1303_Coffee/Coffee_12.png",
+    "extra": 0
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 684,
+    "name": "Light Sources",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/684_Light_Sources/Light_Sources_11.png",
+    "extra": 1
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 996,
+    "name": "Book Holders",
+    "variant": 2,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/996_Book_Holders/Book_Holders_02.png",
+    "extra": 8
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 684,
+    "name": "Light Sources",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/684_Light_Sources/Light_Sources_02.png",
+    "extra": 0
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1505,
+    "name": "Glass Jars",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1505_Glass_Jars/Glass_Jars_08.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 95,
+  "collectors": [
+   {
+    "category": 1260,
+    "name": "Petrol Pump",
+    "need": 6
+   },
+   {
+    "category": 1267,
+    "name": "Treasure Chests",
+    "need": 6
+   },
+   {
+    "category": 413,
+    "name": "Baby Items",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

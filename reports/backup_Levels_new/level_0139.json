@@ -1,0 +1,1294 @@
+{
+ "order": 139,
+ "stage_id": 139,
+ "content_id": 139,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 11,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_11.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1284,
+    "name": "Rays",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_03.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 7,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 2,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_02.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 53,
+    "name": "Heels",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 279,
+    "name": "Round",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/279_Round/Round_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_12.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_00.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 657,
+    "name": "Sleepy",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 3,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_04.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 14,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_03.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_00.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_05.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 279,
+    "name": "Round",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/279_Round/Round_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 1,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_01.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 279,
+    "name": "Round",
+    "variant": 1,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/279_Round/Round_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_13.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1343,
+    "name": "Explosive Items",
+    "variant": 8,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1343_Explosive_Items/Explosive_Items_08.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_08.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1372,
+    "name": "Kitchen Items",
+    "variant": 0,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1372_Kitchen_Items/Kitchen_Items_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1343,
+    "name": "Explosive Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1343_Explosive_Items/Explosive_Items_04.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 403,
+    "name": "Bows",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/403_Bows/Bows_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 279,
+    "name": "Round",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/279_Round/Round_14.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_14.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_14.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_11.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_05.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_10.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_07.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_12.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_01.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_02.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_06.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_09.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_05.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 9,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_09.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_03.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1343,
+    "name": "Explosive Items",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1343_Explosive_Items/Explosive_Items_15.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_10.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_15.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1372,
+    "name": "Kitchen Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1372_Kitchen_Items/Kitchen_Items_02.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_02.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_01.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_06.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 403,
+    "name": "Bows",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/403_Bows/Bows_07.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 403,
+    "name": "Bows",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/403_Bows/Bows_10.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_13.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 403,
+    "name": "Bows",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/403_Bows/Bows_08.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_02.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 432,
+    "name": "Water Sports",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 279,
+    "name": "Round",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/279_Round/Round_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 416,
+    "name": "Green Hats",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 245,
+    "name": "People With Necklaces",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1343,
+    "name": "Explosive Items",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1343_Explosive_Items/Explosive_Items_04.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 785,
+    "name": "Banana Heads",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 1490,
+    "name": "Aquaparks",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 403,
+    "name": "Bows",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/403_Bows/Bows_00.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 1372,
+    "name": "Kitchen Items",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1372_Kitchen_Items/Kitchen_Items_00.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 621,
+    "name": "Obese",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_00.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 521,
+    "name": "Reptiles",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_01.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_02.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_07.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_09.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 2,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_02.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_04.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_13.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 279,
+    "name": "Round",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/279_Round/Round_04.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_11.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1372,
+    "name": "Kitchen Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1372_Kitchen_Items/Kitchen_Items_01.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_05.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 279,
+    "name": "Round",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/279_Round/Round_00.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_06.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_10.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_08.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_14.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1372,
+    "name": "Kitchen Items",
+    "variant": 12,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1372_Kitchen_Items/Kitchen_Items_12.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_02.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 403,
+    "name": "Bows",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/403_Bows/Bows_01.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1372,
+    "name": "Kitchen Items",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1372_Kitchen_Items/Kitchen_Items_15.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_02.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_06.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 521,
+    "name": "Reptiles",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/521_Reptiles/Reptiles_04.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 403,
+    "name": "Bows",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/403_Bows/Bows_00.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_04.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1284,
+    "name": "Rays",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1284_Rays/Rays_08.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 657,
+    "name": "Sleepy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/657_Sleepy/Sleepy_06.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_01.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_10.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_03.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_07.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 262,
+    "name": "Magic Wands And Cherry Blossoms",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/262_Magic_Wands_And_Cherry_Blossoms/Magic_Wands_And_Cherry_Blossoms_09.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 245,
+    "name": "People With Necklaces",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/245_People_With_Necklaces/People_With_Necklaces_12.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_07.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_00.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 416,
+    "name": "Green Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/416_Green_Hats/Green_Hats_04.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1243,
+    "name": "Deflated Objects",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1243_Deflated_Objects/Deflated_Objects_14.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 279,
+    "name": "Round",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/279_Round/Round_03.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 279,
+    "name": "Round",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/279_Round/Round_07.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 403,
+    "name": "Bows",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/403_Bows/Bows_09.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_01.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1372,
+    "name": "Kitchen Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1372_Kitchen_Items/Kitchen_Items_04.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 403,
+    "name": "Bows",
+    "variant": 6,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/403_Bows/Bows_06.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_03.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_09.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_05.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1490,
+    "name": "Aquaparks",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1490_Aquaparks/Aquaparks_00.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_14.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 785,
+    "name": "Banana Heads",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/785_Banana_Heads/Banana_Heads_04.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 1284,
+    "name": "Rays",
+    "need": 7
+   },
+   {
+    "category": 657,
+    "name": "Sleepy",
+    "need": 7
+   },
+   {
+    "category": 53,
+    "name": "Heels",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

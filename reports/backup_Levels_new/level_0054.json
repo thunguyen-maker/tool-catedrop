@@ -1,0 +1,1284 @@
+{
+ "order": 54,
+ "stage_id": 54,
+ "content_id": 10201,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 15,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_15.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1062,
+    "name": "Launges",
+    "need": 6,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 329,
+    "name": "Mafia",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/329_Mafia/Mafia_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_05.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_14.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 135,
+    "name": "Planets",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 11,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_11.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 0,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_00.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_02.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 419,
+    "name": "Glass Items",
+    "need": 7,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_10.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_04.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_13.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_09.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_05.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_03.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 329,
+    "name": "Mafia",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/329_Mafia/Mafia_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 174,
+    "name": "Witch",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/174_Witch/Witch_03.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_09.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_12.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_07.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_13.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 329,
+    "name": "Mafia",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/329_Mafia/Mafia_11.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 329,
+    "name": "Mafia",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/329_Mafia/Mafia_10.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 742,
+    "name": "IceCream Fans",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/742_IceCream_Fans/IceCream_Fans_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_02.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_04.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 742,
+    "name": "IceCream Fans",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/742_IceCream_Fans/IceCream_Fans_14.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 742,
+    "name": "IceCream Fans",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/742_IceCream_Fans/IceCream_Fans_03.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 742,
+    "name": "IceCream Fans",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/742_IceCream_Fans/IceCream_Fans_08.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_14.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_11.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_04.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_07.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_00.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 329,
+    "name": "Mafia",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/329_Mafia/Mafia_04.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 174,
+    "name": "Witch",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/174_Witch/Witch_01.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 329,
+    "name": "Mafia",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/329_Mafia/Mafia_03.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_16.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_00.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_08.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_10.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_04.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 174,
+    "name": "Witch",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/174_Witch/Witch_15.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 174,
+    "name": "Witch",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/174_Witch/Witch_00.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 742,
+    "name": "IceCream Fans",
+    "variant": 10,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/742_IceCream_Fans/IceCream_Fans_10.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_03.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_11.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_02.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_07.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_02.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_11.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_01.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 742,
+    "name": "IceCream Fans",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/742_IceCream_Fans/IceCream_Fans_12.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 742,
+    "name": "IceCream Fans",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/742_IceCream_Fans/IceCream_Fans_11.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 1050,
+    "name": "Black White",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 1233,
+    "name": "Mail",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 329,
+    "name": "Mafia",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/329_Mafia/Mafia_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 174,
+    "name": "Witch",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/174_Witch/Witch_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 724,
+    "name": "Pool Floats",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 890,
+    "name": "Crowns",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1081,
+    "name": "Banking",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 742,
+    "name": "IceCream Fans",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/742_IceCream_Fans/IceCream_Fans_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 563,
+    "name": "Aliens",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_01.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 15,
+    "name": "Baking",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 622,
+    "name": "Referees",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 453,
+    "name": "Card Suits",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_00.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_02.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_15.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_09.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_00.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 174,
+    "name": "Witch",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/174_Witch/Witch_07.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_08.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_09.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_05.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 890,
+    "name": "Crowns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/890_Crowns/Crowns_02.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_14.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_15.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_05.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 14,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_14.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_10.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_15.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_01.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_10.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 724,
+    "name": "Pool Floats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/724_Pool_Floats/Pool_Floats_02.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_03.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_14.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 1050,
+    "name": "Black White",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1050_Black_White/Black_White_03.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1062,
+    "name": "Launges",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1062_Launges/Launges_10.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_01.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 419,
+    "name": "Glass Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/419_Glass_Items/Glass_Items_01.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 135,
+    "name": "Planets",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/135_Planets/Planets_03.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_04.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 174,
+    "name": "Witch",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/174_Witch/Witch_10.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 329,
+    "name": "Mafia",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/329_Mafia/Mafia_07.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 1,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_01.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 9,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_09.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_03.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_04.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1081,
+    "name": "Banking",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1081_Banking/Banking_02.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_02.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 15,
+    "name": "Baking",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/15_Baking/Baking_12.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 1,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_01.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_12.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 622,
+    "name": "Referees",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/622_Referees/Referees_08.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_05.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_07.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 453,
+    "name": "Card Suits",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/453_Card_Suits/Card_Suits_12.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 103,
+  "collectors": [
+   {
+    "category": 135,
+    "name": "Planets",
+    "need": 10
+   },
+   {
+    "category": 419,
+    "name": "Glass Items",
+    "need": 7
+   },
+   {
+    "category": 1062,
+    "name": "Launges",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1284 @@
+{
+ "order": 175,
+ "stage_id": 175,
+ "content_id": 175,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 851,
+    "name": "Stewardess",
+    "variant": 4,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/851_Stewardess/Stewardess_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 851,
+    "name": "Stewardess",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/851_Stewardess/Stewardess_10.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 957,
+    "name": "Office",
+    "need": 10,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/957_Office/Office_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 851,
+    "name": "Stewardess",
+    "variant": 11,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/851_Stewardess/Stewardess_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 851,
+    "name": "Stewardess",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/851_Stewardess/Stewardess_01.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 9,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/957_Office/Office_09.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1049,
+    "name": "Panda",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_01.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 354,
+    "name": "Bandana Characters",
+    "need": 7,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 361,
+    "name": "Fruits",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/361_Fruits/Fruits_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 10,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_10.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_07.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_07.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_07.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 851,
+    "name": "Stewardess",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/851_Stewardess/Stewardess_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_04.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_04.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 2,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 851,
+    "name": "Stewardess",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/851_Stewardess/Stewardess_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 361,
+    "name": "Fruits",
+    "variant": 14,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/361_Fruits/Fruits_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_02.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_05.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 361,
+    "name": "Fruits",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/361_Fruits/Fruits_13.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 361,
+    "name": "Fruits",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/361_Fruits/Fruits_09.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 8,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_08.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1562,
+    "name": "Dog Items",
+    "variant": 2,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1562_Dog_Items/Dog_Items_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1562,
+    "name": "Dog Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1562_Dog_Items/Dog_Items_09.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1562,
+    "name": "Dog Items",
+    "variant": 6,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1562_Dog_Items/Dog_Items_06.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_01.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_02.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 10,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_10.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_09.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 5,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 851,
+    "name": "Stewardess",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/851_Stewardess/Stewardess_08.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_09.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 9,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_09.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 361,
+    "name": "Fruits",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/361_Fruits/Fruits_07.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 361,
+    "name": "Fruits",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/361_Fruits/Fruits_04.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_06.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 10,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_10.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_07.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 4,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_04.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 3,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_03.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_10.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_15.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 6,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_06.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_02.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_08.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_04.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_02.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_01.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1562,
+    "name": "Dog Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1562_Dog_Items/Dog_Items_03.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_08.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_03.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 220,
+    "name": "Tattooed",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_05.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 851,
+    "name": "Stewardess",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/851_Stewardess/Stewardess_01.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 163,
+    "name": "Vampire",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_01.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 361,
+    "name": "Fruits",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/361_Fruits/Fruits_01.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 956,
+    "name": "Bells",
+    "need": 6,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_03.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 156,
+    "name": "Pharaoh",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 363,
+    "name": "Balloons",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_01.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 24,
+    "name": "Birds",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_01.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 220,
+    "name": "Tattooed",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/220_Tattooed/Tattooed_01.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 615,
+    "name": "Pilgrims",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_02.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 621,
+    "name": "Obese",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_01.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1562,
+    "name": "Dog Items",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1562_Dog_Items/Dog_Items_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 973,
+    "name": "Mystic Key",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_01.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_06.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 1,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/957_Office/Office_01.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_13.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_01.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_05.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_10.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_01.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 4,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_04.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 363,
+    "name": "Balloons",
+    "variant": 6,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/363_Balloons/Balloons_06.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_01.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_14.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_08.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_08.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 8,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_08.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_03.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_12.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_15.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 156,
+    "name": "Pharaoh",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/156_Pharaoh/Pharaoh_05.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 5,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_05.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1562,
+    "name": "Dog Items",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1562_Dog_Items/Dog_Items_10.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 851,
+    "name": "Stewardess",
+    "variant": 3,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/851_Stewardess/Stewardess_03.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 1049,
+    "name": "Panda",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1049_Panda/Panda_02.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_08.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 354,
+    "name": "Bandana Characters",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/354_Bandana_Characters/Bandana_Characters_02.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 957,
+    "name": "Office",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/957_Office/Office_12.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 163,
+    "name": "Vampire",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/163_Vampire/Vampire_12.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 956,
+    "name": "Bells",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/956_Bells/Bells_12.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 361,
+    "name": "Fruits",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/361_Fruits/Fruits_06.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 11,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_11.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 14,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_14.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 2,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_02.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_13.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 24,
+    "name": "Birds",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/24_Birds/Birds_09.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_11.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 10,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_10.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 621,
+    "name": "Obese",
+    "variant": 7,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/621_Obese/Obese_07.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1562,
+    "name": "Dog Items",
+    "variant": 4,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1562_Dog_Items/Dog_Items_04.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1562,
+    "name": "Dog Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1562_Dog_Items/Dog_Items_08.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1562,
+    "name": "Dog Items",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1562_Dog_Items/Dog_Items_15.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_14.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 615,
+    "name": "Pilgrims",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/615_Pilgrims/Pilgrims_03.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 973,
+    "name": "Mystic Key",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/973_Mystic_Key/Mystic_Key_12.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 103,
+  "collectors": [
+   {
+    "category": 957,
+    "name": "Office",
+    "need": 10
+   },
+   {
+    "category": 354,
+    "name": "Bandana Characters",
+    "need": 7
+   },
+   {
+    "category": 1049,
+    "name": "Panda",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

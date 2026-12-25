@@ -1,0 +1,1864 @@
+{
+ "order": 145,
+ "stage_id": 145,
+ "content_id": 145,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_13.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 32,
+    "name": "Cardigan",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 10,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 3,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_03.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_07.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_11.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 678,
+    "name": "Slow Animal",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 1,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_01.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_12.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 908,
+    "name": "Armore",
+    "need": 9,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_07.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 10,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_10.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 2,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_02.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_04.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 4,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_11.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_14.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_12.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_11.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_08.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1333,
+    "name": "Musicians",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_04.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 6,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_06.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_09.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_09.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 12,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_12.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_05.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_03.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 6,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_06.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_08.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_07.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 368,
+    "name": "Grooms",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_13.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_04.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_06.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 3,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_03.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_10.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_08.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_05.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_04.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 7,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_07.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 1,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_01.png"
+   }
+  ],
+  [
+   {
+    "id": 52,
+    "type": "card",
+    "category": 908,
+    "name": "Armore",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/908_Armore/Armore_09.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_12.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_03.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_08.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_05.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_09.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 13,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_13.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_14.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_15.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_01.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_07.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_10.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 7,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_07.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 12,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_12.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 4,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_04.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 13,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_13.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 368,
+    "name": "Grooms",
+    "variant": 14,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_14.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 4,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_04.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_11.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_06.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_15.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 7,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_07.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_07.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_11.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_11.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 368,
+    "name": "Grooms",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_08.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_09.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_05.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_02.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_14.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_08.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_09.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_12.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_02.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_08.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_06.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_06.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_15.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_12.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 1105,
+    "name": "Condiment",
+    "need": 8,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_01.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 271,
+    "name": "Sun Loungers",
+    "need": 10,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_01.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 856,
+    "name": "Marble Holder",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_01.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 877,
+    "name": "Eating",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_01.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_02.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 1333,
+    "name": "Musicians",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_03.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 119,
+    "name": "Mountain",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_01.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 254,
+    "name": "Wishing Wells",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_01.png"
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 565,
+    "name": "Characters With Horns",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_01.png"
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_01.png"
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 368,
+    "name": "Grooms",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_01.png"
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 449,
+    "name": "Board Games",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_01.png"
+   },
+   {
+    "id": 115,
+    "type": "collector",
+    "category": 177,
+    "name": "Prince",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_01.png"
+   },
+   {
+    "id": 116,
+    "type": "collector",
+    "category": 1139,
+    "name": "Time Management",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_01.png"
+   },
+   {
+    "id": 117,
+    "type": "collector",
+    "category": 1212,
+    "name": "Book",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_01.png"
+   }
+  ],
+  [
+   {
+    "id": 154,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_04.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_09.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 11,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_11.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_04.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_14.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_08.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_14.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_05.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_07.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_08.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_12.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1105,
+    "name": "Condiment",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1105_Condiment/Condiment_05.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 6,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_06.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_03.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 7,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_07.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1333,
+    "name": "Musicians",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_07.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 11,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_11.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1333,
+    "name": "Musicians",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_03.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 1,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_01.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1333,
+    "name": "Musicians",
+    "variant": 11,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_11.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_08.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_01.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 15,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_15.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 14,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_14.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 1,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_01.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_13.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_10.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 2,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_02.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 368,
+    "name": "Grooms",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_07.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 368,
+    "name": "Grooms",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_03.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 9,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_09.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 12,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_12.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_14.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_10.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 14,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_14.png"
+   }
+  ],
+  [
+   {
+    "id": 205,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_02.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_13.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_11.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 1,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_01.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 856,
+    "name": "Marble Holder",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/856_Marble_Holder/Marble_Holder_05.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 32,
+    "name": "Cardigan",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/32_Cardigan/Cardigan_06.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 3,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_03.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 1333,
+    "name": "Musicians",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_08.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_06.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_02.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 271,
+    "name": "Sun Loungers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/271_Sun_Loungers/Sun_Loungers_11.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 119,
+    "name": "Mountain",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/119_Mountain/Mountain_03.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 1333,
+    "name": "Musicians",
+    "variant": 13,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1333_Musicians/Musicians_13.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 7,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_07.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 1151,
+    "name": "Masked Thieves",
+    "variant": 6,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1151_Masked_Thieves/Masked_Thieves_06.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_12.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_13.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 11,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_11.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_02.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 877,
+    "name": "Eating",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/877_Eating/Eating_03.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_02.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_05.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 368,
+    "name": "Grooms",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/368_Grooms/Grooms_06.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 254,
+    "name": "Wishing Wells",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/254_Wishing_Wells/Wishing_Wells_11.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_02.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_08.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_01.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 565,
+    "name": "Characters With Horns",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/565_Characters_With_Horns/Characters_With_Horns_09.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_04.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 1212,
+    "name": "Book",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1212_Book/Book_05.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_03.png"
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_07.png"
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_10.png"
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 449,
+    "name": "Board Games",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/449_Board_Games/Board_Games_13.png"
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 1139,
+    "name": "Time Management",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1139_Time_Management/Time_Management_03.png"
+   },
+   {
+    "id": 240,
+    "type": "card",
+    "category": 1209,
+    "name": "Lantern Bearers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1209_Lantern_Bearers/Lantern_Bearers_01.png"
+   },
+   {
+    "id": 241,
+    "type": "card",
+    "category": 177,
+    "name": "Prince",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/177_Prince/Prince_06.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 161,
+  "collectors": [
+   {
+    "category": 32,
+    "name": "Cardigan",
+    "need": 10
+   },
+   {
+    "category": 678,
+    "name": "Slow Animal",
+    "need": 8
+   },
+   {
+    "category": 908,
+    "name": "Armore",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

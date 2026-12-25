@@ -1,0 +1,1243 @@
+{
+ "order": 164,
+ "stage_id": 164,
+ "content_id": 340164,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_06.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_05.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_01.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_04.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_04.png",
+    "extra": 5
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 7,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_07.png",
+    "extra": 3
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_02.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 800,
+    "name": "Sailors",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_10.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_05.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_03.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 720,
+    "name": "Crowd Control",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_15.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_02.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 7,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_07.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_06.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_03.png",
+    "extra": 2
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_07.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_06.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_07.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_11.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_12.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 16,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_16.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_15.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_01.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_06.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_01.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_05.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_12.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_12.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_12.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_03.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_02.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_06.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 15,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_15.png",
+    "extra": 2
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 469,
+    "name": "Checkout Items",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/469_Checkout_Items/Checkout_Items_01.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_07.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_09.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_14.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_11.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_03.png",
+    "extra": 11
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_08.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_02.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_08.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 3,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_03.png",
+    "extra": 12
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_03.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_11.png",
+    "extra": 0
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 440,
+    "name": "Winter Wear",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/440_Winter_Wear/Winter_Wear_12.png",
+    "extra": 0
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_13.png",
+    "extra": 0
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_05.png",
+    "extra": 0
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_02.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_10.png",
+    "extra": 11
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 440,
+    "name": "Winter Wear",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/440_Winter_Wear/Winter_Wear_06.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 469,
+    "name": "Checkout Items",
+    "variant": 11,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/469_Checkout_Items/Checkout_Items_11.png",
+    "extra": 2
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 440,
+    "name": "Winter Wear",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/440_Winter_Wear/Winter_Wear_03.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 469,
+    "name": "Checkout Items",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/469_Checkout_Items/Checkout_Items_08.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 469,
+    "name": "Checkout Items",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/469_Checkout_Items/Checkout_Items_03.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_08.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_04.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 440,
+    "name": "Winter Wear",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/440_Winter_Wear/Winter_Wear_14.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 440,
+    "name": "Winter Wear",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/440_Winter_Wear/Winter_Wear_11.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_06.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 123,
+    "name": "Camera Crew",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_03.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 280,
+    "name": "Zodiac",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_01.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1149,
+    "name": "Engineers",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_01.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 1010,
+    "name": "Storm",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_01.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1141,
+    "name": "Rabbits",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_01.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 1168,
+    "name": "Pens",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_01.png",
+    "extra": 0
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 112,
+    "name": "Clown",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_02.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 440,
+    "name": "Winter Wear",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/440_Winter_Wear/Winter_Wear_01.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 812,
+    "name": "Evil Nun",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_01.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 469,
+    "name": "Checkout Items",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/469_Checkout_Items/Checkout_Items_01.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 64,
+    "name": "Violinists",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 800,
+    "name": "Sailors",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/800_Sailors/Sailors_11.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_11.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_14.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 4,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_04.png",
+    "extra": 11
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_02.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_03.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_01.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 440,
+    "name": "Winter Wear",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/440_Winter_Wear/Winter_Wear_01.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 280,
+    "name": "Zodiac",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/280_Zodiac/Zodiac_11.png",
+    "extra": 0
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_09.png",
+    "extra": 0
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_01.png",
+    "extra": 0
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 469,
+    "name": "Checkout Items",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/469_Checkout_Items/Checkout_Items_09.png",
+    "extra": 0
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_04.png",
+    "extra": 0
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 10,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_10.png",
+    "extra": 2
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_14.png",
+    "extra": 0
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_01.png",
+    "extra": 0
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_05.png",
+    "extra": 0
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_11.png",
+    "extra": 0
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 812,
+    "name": "Evil Nun",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/812_Evil_Nun/Evil_Nun_04.png",
+    "extra": 0
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_14.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_01.png",
+    "extra": 0
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 13,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_13.png",
+    "extra": 4
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_14.png",
+    "extra": 0
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 720,
+    "name": "Crowd Control",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/720_Crowd_Control/Crowd_Control_12.png",
+    "extra": 0
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_09.png",
+    "extra": 0
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1178,
+    "name": "Prayer Beads",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1178_Prayer_Beads/Prayer_Beads_07.png",
+    "extra": 0
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 123,
+    "name": "Camera Crew",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/123_Camera_Crew/Camera_Crew_12.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 440,
+    "name": "Winter Wear",
+    "variant": 8,
+    "flag": 2,
+    "art": "Art/Catedrop/Cards/440_Winter_Wear/Winter_Wear_08.png",
+    "extra": 9
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1149,
+    "name": "Engineers",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1149_Engineers/Engineers_15.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_07.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1141,
+    "name": "Rabbits",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1141_Rabbits/Rabbits_15.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_11.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 1317,
+    "name": "Ninja Tools",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1317_Ninja_Tools/Ninja_Tools_04.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_14.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_06.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_04.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 440,
+    "name": "Winter Wear",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/440_Winter_Wear/Winter_Wear_15.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_01.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 112,
+    "name": "Clown",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/112_Clown/Clown_02.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 64,
+    "name": "Violinists",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/64_Violinists/Violinists_06.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1168,
+    "name": "Pens",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1168_Pens/Pens_08.png",
+    "extra": 0
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 469,
+    "name": "Checkout Items",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/469_Checkout_Items/Checkout_Items_12.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 99,
+  "collectors": [
+   {
+    "category": 1178,
+    "name": "Prayer Beads",
+    "need": 6
+   },
+   {
+    "category": 720,
+    "name": "Crowd Control",
+    "need": 9
+   },
+   {
+    "category": 800,
+    "name": "Sailors",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 15,
+  "collector_balanced": true
+ }
+}

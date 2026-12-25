@@ -1,0 +1,1483 @@
+{
+ "order": 142,
+ "stage_id": 142,
+ "content_id": 340142,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_01.png",
+    "extra": 4
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_01.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 67,
+    "name": "Raincoat",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_11.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_05.png",
+    "extra": 4
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_04.png",
+    "extra": 4
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 12,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_12.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 789,
+    "name": "Assassin",
+    "need": 7,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_01.png",
+    "extra": 4
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_15.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_09.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 653,
+    "name": "Security",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_13.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 789,
+    "name": "Assassin",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/789_Assassin/Assassin_03.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_11.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_11.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_02.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_11.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_08.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_04.png",
+    "extra": 2
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_05.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_11.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_12.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_01.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_08.png",
+    "extra": 4
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_08.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_04.png",
+    "extra": 1
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_01.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_11.png",
+    "extra": 1
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_01.png",
+    "extra": 2
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_08.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_11.png",
+    "extra": 2
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_01.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_08.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_05.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_05.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_01.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_02.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_05.png"
+   }
+  ],
+  [
+   {
+    "id": 35,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_09.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_01.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_08.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_15.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_08.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_06.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_05.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_15.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_08.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_09.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_05.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_12.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_15.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_11.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_05.png",
+    "extra": 1
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_01.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_12.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_08.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_15.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_02.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_02.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_08.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_02.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_05.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_09.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_12.png",
+    "extra": 2
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 563,
+    "name": "Aliens",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_03.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_02.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_06.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_09.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_06.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 918,
+    "name": "Tribal People",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/918_Tribal_People/Tribal_People_08.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_13.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 918,
+    "name": "Tribal People",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/918_Tribal_People/Tribal_People_15.png"
+   }
+  ],
+  [
+   {
+    "id": 69,
+    "type": "collector",
+    "category": 70,
+    "name": "Singers",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_01.png"
+   },
+   {
+    "id": 70,
+    "type": "collector",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_01.png",
+    "extra": 2
+   },
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 370,
+    "name": "Baby Products",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_01.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 381,
+    "name": "Unicorns",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_01.png",
+    "extra": 0
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_01.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "need": 8,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_01.png",
+    "extra": 1
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 1235,
+    "name": "Money",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_01.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_02.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 679,
+    "name": "Amusement Park",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_01.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_01.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 563,
+    "name": "Aliens",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/563_Aliens/Aliens_01.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 55,
+    "name": "Board Games",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_01.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 918,
+    "name": "Tribal People",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/918_Tribal_People/Tribal_People_02.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_09.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_12.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 67,
+    "name": "Raincoat",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/67_Raincoat/Raincoat_03.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_02.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_06.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_06.png",
+    "extra": 4
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_12.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_06.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_05.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_12.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_13.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_03.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_03.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_10.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_09.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_06.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_09.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_13.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_03.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_03.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_10.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_09.png",
+    "extra": 2
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_13.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 381,
+    "name": "Unicorns",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/381_Unicorns/Unicorns_14.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_10.png"
+   }
+  ],
+  [
+   {
+    "id": 137,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_07.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_07.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 653,
+    "name": "Security",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/653_Security/Security_14.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_03.png",
+    "extra": 4
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_09.png",
+    "extra": 4
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_03.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_14.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_05.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 70,
+    "name": "Singers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/70_Singers/Singers_14.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_12.png",
+    "extra": 2
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_14.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_02.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_06.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_03.png",
+    "extra": 1
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_10.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_13.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_12.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_02.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_03.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 390,
+    "name": "Shrines And Lanterns",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/390_Shrines_And_Lanterns/Shrines_And_Lanterns_14.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1235,
+    "name": "Money",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1235_Money/Money_14.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_07.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_06.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 679,
+    "name": "Amusement Park",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/679_Amusement_Park/Amusement_Park_14.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 13,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_13.png",
+    "extra": 1
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_03.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 55,
+    "name": "Board Games",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/55_Board_Games/Board_Games_03.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 918,
+    "name": "Tribal People",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/918_Tribal_People/Tribal_People_05.png",
+    "extra": 1
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 918,
+    "name": "Tribal People",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/918_Tribal_People/Tribal_People_12.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 918,
+    "name": "Tribal People",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/918_Tribal_People/Tribal_People_02.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 506,
+    "name": "Bearded Vikings",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/506_Bearded_Vikings/Bearded_Vikings_07.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_07.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 918,
+    "name": "Tribal People",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/918_Tribal_People/Tribal_People_07.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_14.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 136,
+  "collectors": [
+   {
+    "category": 653,
+    "name": "Security",
+    "need": 10
+   },
+   {
+    "category": 67,
+    "name": "Raincoat",
+    "need": 7
+   },
+   {
+    "category": 789,
+    "name": "Assassin",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

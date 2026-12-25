@@ -1,0 +1,1489 @@
+{
+ "order": 114,
+ "stage_id": 114,
+ "content_id": 340114,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 13,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_13.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 781,
+    "name": "Blue hair",
+    "need": 7,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_00.png",
+    "extra": 3
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_09.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_10.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_01.png",
+    "extra": 3
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1027,
+    "name": "Gym Kids",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_12.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_12.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 1,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_04.png",
+    "extra": 3
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_00.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_15.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_03.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_02.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_06.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_15.png",
+    "extra": 2
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_09.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_05.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_08.png",
+    "extra": 2
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_09.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_11.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1123,
+    "name": "Slow Animals",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1123_Slow_Animals/Slow_Animals_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_08.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1123,
+    "name": "Slow Animals",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1123_Slow_Animals/Slow_Animals_05.png",
+    "extra": 3
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_03.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_15.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_06.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1123,
+    "name": "Slow Animals",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1123_Slow_Animals/Slow_Animals_04.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_06.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_00.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "variant": 8,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_08.png",
+    "extra": 2
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_14.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_09.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_06.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_11.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_12.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_00.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_04.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_10.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_06.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_12.png",
+    "extra": 3
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_04.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_15.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_04.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_03.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1027,
+    "name": "Gym Kids",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1027_Gym_Kids/Gym_Kids_00.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_12.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_01.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_05.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_09.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_14.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_03.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_13.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_04.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_09.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_10.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_11.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_09.png",
+    "extra": 3
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1123,
+    "name": "Slow Animals",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1123_Slow_Animals/Slow_Animals_03.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_01.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1123,
+    "name": "Slow Animals",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1123_Slow_Animals/Slow_Animals_12.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1123,
+    "name": "Slow Animals",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1123_Slow_Animals/Slow_Animals_09.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_01.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_06.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_07.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_09.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_14.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1123,
+    "name": "Slow Animals",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1123_Slow_Animals/Slow_Animals_11.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 547,
+    "name": "Caution",
+    "need": 10,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_00.png",
+    "extra": 2
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_01.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 987,
+    "name": "Gear Relics",
+    "need": 9,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_00.png",
+    "extra": 0
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 881,
+    "name": "Knitting",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 786,
+    "name": "Robo Pet",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 845,
+    "name": "Drinker",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 644,
+    "name": "Hunters",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 1123,
+    "name": "Slow Animals",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1123_Slow_Animals/Slow_Animals_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 427,
+    "name": "Brushes",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 557,
+    "name": "Soldiers",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 153,
+    "name": "Aquatic",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_01.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_03.png",
+    "extra": 3
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 781,
+    "name": "Blue hair",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/781_Blue_hair/Blue_hair_09.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 5,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_05.png",
+    "extra": 2
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_07.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_00.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_07.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_01.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_11.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_14.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_05.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_12.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_08.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_13.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_10.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_15.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_00.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_11.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_06.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_05.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_03.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_06.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_02.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_15.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1123,
+    "name": "Slow Animals",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1123_Slow_Animals/Slow_Animals_10.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_03.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 1123,
+    "name": "Slow Animals",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1123_Slow_Animals/Slow_Animals_06.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_10.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_04.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_05.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 4,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_04.png",
+    "extra": 2
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_15.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_02.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_00.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_04.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 547,
+    "name": "Caution",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/547_Caution/Caution_07.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1437_Puzzle_Piece/Puzzle_Piece_08.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_02.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_02.png",
+    "extra": 0
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_11.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_06.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 786,
+    "name": "Robo Pet",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/786_Robo_Pet/Robo_Pet_07.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_11.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_15.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 644,
+    "name": "Hunters",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/644_Hunters/Hunters_15.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_01.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_01.png",
+    "extra": 2
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 845,
+    "name": "Drinker",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/845_Drinker/Drinker_00.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 0,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_00.png",
+    "extra": 3
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_07.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_07.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_00.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_10.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_04.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1123,
+    "name": "Slow Animals",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1123_Slow_Animals/Slow_Animals_08.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 557,
+    "name": "Soldiers",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/557_Soldiers/Soldiers_04.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_04.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_03.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_08.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_05.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_11.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 153,
+    "name": "Aquatic",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/153_Aquatic/Aquatic_03.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_13.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 1295,
+    "name": "Pirates With Bow Ties",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1295_Pirates_With_Bow_Ties/Pirates_With_Bow_Ties_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 137,
+  "collectors": [
+   {
+    "category": 1437,
+    "name": "Puzzle Piece",
+    "need": 10
+   },
+   {
+    "category": 781,
+    "name": "Blue hair",
+    "need": 7
+   },
+   {
+    "category": 1027,
+    "name": "Gym Kids",
+    "need": 11
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

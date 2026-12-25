@@ -1,0 +1,1723 @@
+{
+ "order": 181,
+ "stage_id": 181,
+ "content_id": 181,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 2,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_02.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_10.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 591,
+    "name": "Picnic Tables",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_02.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 15,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_15.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_05.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_04.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_04.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 53,
+    "name": "Heels",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_03.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 14,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_14.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_10.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 749,
+    "name": "Sub marine",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_01.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_05.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_09.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1090,
+    "name": "Hollywood",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1090_Hollywood/Hollywood_08.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_06.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 4,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_04.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 6,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_06.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_14.png",
+    "extra": 0
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_15.png",
+    "extra": 0
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_02.png",
+    "extra": 0
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_03.png",
+    "extra": 0
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_06.png",
+    "extra": 0
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_06.png",
+    "extra": 0
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_02.png",
+    "extra": 0
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_05.png",
+    "extra": 0
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_08.png",
+    "extra": 0
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_06.png",
+    "extra": 0
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_06.png",
+    "extra": 0
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_06.png",
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_09.png",
+    "extra": 0
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_13.png",
+    "extra": 0
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_14.png",
+    "extra": 0
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_12.png",
+    "extra": 0
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_11.png",
+    "extra": 0
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 47,
+    "name": "Angry",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/47_Angry/Angry_09.png",
+    "extra": 0
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_08.png",
+    "extra": 0
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 17,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_17.png",
+    "extra": 0
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_04.png",
+    "extra": 0
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_05.png",
+    "extra": 0
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_12.png",
+    "extra": 0
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_13.png",
+    "extra": 0
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_03.png",
+    "extra": 0
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_06.png",
+    "extra": 0
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_13.png",
+    "extra": 0
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_03.png",
+    "extra": 0
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_02.png",
+    "extra": 0
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_01.png",
+    "extra": 0
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_15.png",
+    "extra": 0
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 47,
+    "name": "Angry",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/47_Angry/Angry_02.png",
+    "extra": 0
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_04.png",
+    "extra": 0
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_07.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 39,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_02.png",
+    "extra": 0
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_07.png",
+    "extra": 0
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_02.png",
+    "extra": 0
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_15.png",
+    "extra": 0
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_09.png",
+    "extra": 0
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_11.png",
+    "extra": 0
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_11.png",
+    "extra": 0
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_05.png",
+    "extra": 0
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_05.png",
+    "extra": 0
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_13.png",
+    "extra": 0
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1090,
+    "name": "Hollywood",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1090_Hollywood/Hollywood_07.png",
+    "extra": 0
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_03.png",
+    "extra": 0
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_03.png",
+    "extra": 0
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_07.png",
+    "extra": 0
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_10.png",
+    "extra": 0
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_13.png",
+    "extra": 0
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_07.png",
+    "extra": 0
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1090,
+    "name": "Hollywood",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1090_Hollywood/Hollywood_02.png",
+    "extra": 0
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_14.png",
+    "extra": 0
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_04.png",
+    "extra": 0
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_14.png",
+    "extra": 0
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_03.png",
+    "extra": 0
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_11.png",
+    "extra": 0
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_04.png",
+    "extra": 0
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_05.png",
+    "extra": 0
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_11.png",
+    "extra": 0
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_02.png",
+    "extra": 0
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_08.png",
+    "extra": 0
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_11.png",
+    "extra": 0
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 47,
+    "name": "Angry",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/47_Angry/Angry_11.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 1051,
+    "name": "Halloween",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_01.png",
+    "extra": 0
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 752,
+    "name": "Microbes",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_02.png",
+    "extra": 0
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 704,
+    "name": "Soft Item",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_01.png",
+    "extra": 0
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 582,
+    "name": "Graduate",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_01.png",
+    "extra": 0
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1194,
+    "name": "Pink Cats",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_01.png",
+    "extra": 0
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1090,
+    "name": "Hollywood",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1090_Hollywood/Hollywood_01.png",
+    "extra": 0
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 718,
+    "name": "Nurse",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_01.png",
+    "extra": 0
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 427,
+    "name": "Brushes",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_01.png",
+    "extra": 0
+   },
+   {
+    "id": 85,
+    "type": "collector",
+    "category": 423,
+    "name": "Monitors",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_01.png",
+    "extra": 0
+   },
+   {
+    "id": 86,
+    "type": "collector",
+    "category": 483,
+    "name": "Party Drinks",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_01.png",
+    "extra": 0
+   },
+   {
+    "id": 87,
+    "type": "collector",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_01.png",
+    "extra": 0
+   },
+   {
+    "id": 88,
+    "type": "collector",
+    "category": 848,
+    "name": "Dwarf",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_01.png",
+    "extra": 0
+   },
+   {
+    "id": 89,
+    "type": "collector",
+    "category": 690,
+    "name": "Tailors",
+    "need": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_01.png",
+    "extra": 0
+   },
+   {
+    "id": 90,
+    "type": "collector",
+    "category": 569,
+    "name": "Galactic Planets",
+    "need": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_01.png",
+    "extra": 0
+   },
+   {
+    "id": 91,
+    "type": "collector",
+    "category": 47,
+    "name": "Angry",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/47_Angry/Angry_01.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_02.png",
+    "extra": 0
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_11.png",
+    "extra": 0
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_03.png",
+    "extra": 0
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_01.png",
+    "extra": 0
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 591,
+    "name": "Picnic Tables",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/591_Picnic_Tables/Picnic_Tables_02.png",
+    "extra": 0
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_01.png",
+    "extra": 0
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 749,
+    "name": "Sub marine",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/749_Sub_marine/Sub_marine_13.png",
+    "extra": 0
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_07.png",
+    "extra": 0
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_12.png",
+    "extra": 0
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_13.png",
+    "extra": 0
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_04.png",
+    "extra": 0
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_09.png",
+    "extra": 0
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_05.png",
+    "extra": 0
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_09.png",
+    "extra": 0
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_01.png",
+    "extra": 0
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_07.png",
+    "extra": 0
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 1090,
+    "name": "Hollywood",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1090_Hollywood/Hollywood_14.png",
+    "extra": 0
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_14.png",
+    "extra": 0
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_15.png",
+    "extra": 0
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_01.png",
+    "extra": 0
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_05.png",
+    "extra": 0
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_14.png",
+    "extra": 0
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_14.png",
+    "extra": 0
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_07.png",
+    "extra": 0
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_01.png",
+    "extra": 0
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_12.png",
+    "extra": 0
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_02.png",
+    "extra": 0
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_01.png",
+    "extra": 0
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_07.png",
+    "extra": 0
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_12.png",
+    "extra": 0
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_12.png",
+    "extra": 0
+   }
+  ],
+  [
+   {
+    "id": 153,
+    "type": "card",
+    "category": 53,
+    "name": "Heels",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/53_Heels/Heels_08.png",
+    "extra": 0
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_15.png",
+    "extra": 0
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_14.png",
+    "extra": 0
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_12.png",
+    "extra": 0
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 752,
+    "name": "Microbes",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/752_Microbes/Microbes_09.png",
+    "extra": 0
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 1090,
+    "name": "Hollywood",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1090_Hollywood/Hollywood_01.png",
+    "extra": 0
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 704,
+    "name": "Soft Item",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/704_Soft_Item/Soft_Item_05.png",
+    "extra": 0
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_04.png",
+    "extra": 0
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1194,
+    "name": "Pink Cats",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1194_Pink_Cats/Pink_Cats_05.png",
+    "extra": 0
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_09.png",
+    "extra": 0
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_02.png",
+    "extra": 0
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_05.png",
+    "extra": 0
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_01.png",
+    "extra": 0
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1090,
+    "name": "Hollywood",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1090_Hollywood/Hollywood_05.png",
+    "extra": 0
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_04.png",
+    "extra": 0
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 718,
+    "name": "Nurse",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/718_Nurse/Nurse_12.png",
+    "extra": 0
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_08.png",
+    "extra": 0
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 423,
+    "name": "Monitors",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/423_Monitors/Monitors_03.png",
+    "extra": 0
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_03.png",
+    "extra": 0
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_06.png",
+    "extra": 0
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_15.png",
+    "extra": 0
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_09.png",
+    "extra": 0
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 483,
+    "name": "Party Drinks",
+    "variant": 16,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/483_Party_Drinks/Party_Drinks_16.png",
+    "extra": 0
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_05.png",
+    "extra": 0
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 848,
+    "name": "Dwarf",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/848_Dwarf/Dwarf_06.png",
+    "extra": 0
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_13.png",
+    "extra": 0
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 1066,
+    "name": "Wooden Toys",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1066_Wooden_Toys/Wooden_Toys_15.png",
+    "extra": 0
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_05.png",
+    "extra": 0
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 47,
+    "name": "Angry",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/47_Angry/Angry_06.png",
+    "extra": 0
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_13.png",
+    "extra": 0
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 47,
+    "name": "Angry",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/47_Angry/Angry_01.png",
+    "extra": 0
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_10.png",
+    "extra": 0
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 690,
+    "name": "Tailors",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/690_Tailors/Tailors_12.png",
+    "extra": 0
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 569,
+    "name": "Galactic Planets",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/569_Galactic_Planets/Galactic_Planets_06.png",
+    "extra": 0
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 47,
+    "name": "Angry",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/47_Angry/Angry_08.png",
+    "extra": 0
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 147,
+  "collectors": [
+   {
+    "category": 591,
+    "name": "Picnic Tables",
+    "need": 8
+   },
+   {
+    "category": 749,
+    "name": "Sub marine",
+    "need": 8
+   },
+   {
+    "category": 53,
+    "name": "Heels",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

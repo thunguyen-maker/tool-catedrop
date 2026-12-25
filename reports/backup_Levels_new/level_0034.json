@@ -1,0 +1,1864 @@
+{
+ "order": 34,
+ "stage_id": 34,
+ "content_id": 10181,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_00.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1251,
+    "name": "Gauntleted",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1246,
+    "name": "Mossy Body",
+    "variant": 1,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1246_Mossy_Body/Mossy_Body_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1246,
+    "name": "Mossy Body",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1246_Mossy_Body/Mossy_Body_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_04.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1246,
+    "name": "Mossy Body",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1246_Mossy_Body/Mossy_Body_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1246,
+    "name": "Mossy Body",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1246_Mossy_Body/Mossy_Body_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1246,
+    "name": "Mossy Body",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1246_Mossy_Body/Mossy_Body_02.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 6,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_06.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_01.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 461,
+    "name": "Hooded Figures",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1246,
+    "name": "Mossy Body",
+    "variant": 10,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/1246_Mossy_Body/Mossy_Body_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_07.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_14.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1246,
+    "name": "Mossy Body",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1246_Mossy_Body/Mossy_Body_08.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1246,
+    "name": "Mossy Body",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1246_Mossy_Body/Mossy_Body_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1246,
+    "name": "Mossy Body",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1246_Mossy_Body/Mossy_Body_12.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_10.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_01.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1237,
+    "name": "Chained",
+    "variant": 15,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1237_Chained/Chained_15.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_13.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1061,
+    "name": "Composers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1061_Composers/Composers_00.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_14.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_09.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_11.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_13.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1061,
+    "name": "Composers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1061_Composers/Composers_06.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_07.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_13.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 0,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_00.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_15.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_06.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_03.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_08.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_15.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_12.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_03.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_02.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_05.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_01.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_08.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_06.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_11.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_15.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_02.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_07.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_13.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_13.png"
+   }
+  ],
+  [
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_10.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_02.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_09.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_15.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_14.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_02.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_12.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_08.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1237,
+    "name": "Chained",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1237_Chained/Chained_05.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_13.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_09.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_01.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 1237,
+    "name": "Chained",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1237_Chained/Chained_10.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 5,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_05.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_07.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1061,
+    "name": "Composers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1061_Composers/Composers_04.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_05.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 1061,
+    "name": "Composers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1061_Composers/Composers_03.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_06.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 1061,
+    "name": "Composers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1061_Composers/Composers_02.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_06.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_00.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_05.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_01.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_13.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_12.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_14.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_15.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_00.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_04.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_11.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_06.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_03.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_07.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_10.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 1076,
+    "name": "Pizza",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_00.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 668,
+    "name": "Polo",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_01.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 1237,
+    "name": "Chained",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1237_Chained/Chained_02.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 665,
+    "name": "Gamer",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_00.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 194,
+    "name": "Police Officers",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_00.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 1061,
+    "name": "Composers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1061_Composers/Composers_00.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 1221,
+    "name": "Hair dressing",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_00.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_00.png"
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_00.png"
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 875,
+    "name": "Dart",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_00.png"
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 632,
+    "name": "Amphibian",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_00.png"
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 1164,
+    "name": "Locked Items",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_00.png"
+   },
+   {
+    "id": 115,
+    "type": "collector",
+    "category": 582,
+    "name": "Graduate",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_01.png"
+   },
+   {
+    "id": 116,
+    "type": "collector",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_00.png"
+   },
+   {
+    "id": 117,
+    "type": "collector",
+    "category": 424,
+    "name": "Sports Balls",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_00.png"
+   }
+  ],
+  [
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1246,
+    "name": "Mossy Body",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1246_Mossy_Body/Mossy_Body_13.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_03.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 8,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_08.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_11.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_08.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1237,
+    "name": "Chained",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1237_Chained/Chained_02.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1237,
+    "name": "Chained",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1237_Chained/Chained_03.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1251,
+    "name": "Gauntleted",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1251_Gauntleted/Gauntleted_07.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_13.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_08.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1076,
+    "name": "Pizza",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1076_Pizza/Pizza_14.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 461,
+    "name": "Hooded Figures",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/461_Hooded_Figures/Hooded_Figures_15.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_10.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_03.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_10.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_05.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_02.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 12,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_12.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_15.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1032,
+    "name": "Pajama Girls",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1032_Pajama_Girls/Pajama_Girls_03.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_00.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_04.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_08.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 5,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_05.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_02.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_06.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_05.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_09.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_01.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_14.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_04.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_09.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_12.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_14.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_08.png"
+   },
+   {
+    "id": 189,
+    "type": "card",
+    "category": 424,
+    "name": "Sports Balls",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/424_Sports_Balls/Sports_Balls_01.png"
+   },
+   {
+    "id": 190,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_13.png"
+   },
+   {
+    "id": 191,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_01.png"
+   },
+   {
+    "id": 192,
+    "type": "card",
+    "category": 594,
+    "name": "Picnic Baskets",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/594_Picnic_Baskets/Picnic_Baskets_00.png"
+   }
+  ],
+  [
+   {
+    "id": 205,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 11,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_11.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 1237,
+    "name": "Chained",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1237_Chained/Chained_06.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_10.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_03.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_04.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_04.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_04.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 668,
+    "name": "Polo",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/668_Polo/Polo_01.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_13.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_09.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 665,
+    "name": "Gamer",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/665_Gamer/Gamer_02.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_07.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 1061,
+    "name": "Composers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1061_Composers/Composers_01.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_07.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_15.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_00.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_08.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_10.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 194,
+    "name": "Police Officers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/194_Police_Officers/Police_Officers_00.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_15.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_05.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 588,
+    "name": "Elderly Knitters",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/588_Elderly_Knitters/Elderly_Knitters_09.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_09.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_01.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 1221,
+    "name": "Hair dressing",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1221_Hair_dressing/Hair_dressing_02.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 632,
+    "name": "Amphibian",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/632_Amphibian/Amphibian_09.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_13.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_07.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_01.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_00.png"
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_08.png"
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_02.png"
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_12.png"
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 15,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_15.png"
+   },
+   {
+    "id": 240,
+    "type": "card",
+    "category": 582,
+    "name": "Graduate",
+    "variant": 11,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/582_Graduate/Graduate_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 161,
+  "collectors": [
+   {
+    "category": 461,
+    "name": "Hooded Figures",
+    "need": 10
+   },
+   {
+    "category": 1251,
+    "name": "Gauntleted",
+    "need": 8
+   },
+   {
+    "category": 1246,
+    "name": "Mossy Body",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1480 @@
+{
+ "order": 142,
+ "stage_id": 142,
+ "content_id": 340142,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_00.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 5,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_05.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 300,
+    "name": "Pink Cats",
+    "need": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_04.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 7,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_07.png",
+    "extra": 1
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 9,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_09.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1226,
+    "name": "Mechanisms",
+    "need": 7,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_00.png",
+    "extra": 1
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_00.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 116,
+    "name": "Glassware",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/116_Glassware/Glassware_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1226,
+    "name": "Mechanisms",
+    "variant": 10,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/1226_Mechanisms/Mechanisms_10.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 6,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_06.png",
+    "extra": 1
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_15.png",
+    "extra": 1
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 116,
+    "name": "Glassware",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/116_Glassware/Glassware_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 3,
+    "flag": 1,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_03.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_13.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_05.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 116,
+    "name": "Glassware",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/116_Glassware/Glassware_10.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 116,
+    "name": "Glassware",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/116_Glassware/Glassware_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_10.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_09.png",
+    "extra": 2
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_03.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_03.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_13.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_12.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_02.png",
+    "extra": 1
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_09.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 0,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_00.png",
+    "extra": 3
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_11.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_09.png",
+    "extra": 3
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1083,
+    "name": "Landform",
+    "variant": 1,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1083_Landform/Landform_01.png",
+    "extra": 3
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_03.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_09.png",
+    "extra": 2
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_10.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1083,
+    "name": "Landform",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1083_Landform/Landform_00.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_14.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_04.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1083,
+    "name": "Landform",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1083_Landform/Landform_15.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_04.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_06.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_12.png"
+   }
+  ],
+  [
+   {
+    "id": 35,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_08.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_00.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_01.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 116,
+    "name": "Glassware",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/116_Glassware/Glassware_09.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_10.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_02.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_12.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_08.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_09.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_00.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_04.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_01.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_00.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_06.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 15,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_15.png",
+    "extra": 2
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_00.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_07.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_03.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_05.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_13.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_01.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_01.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_02.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_06.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_15.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1083,
+    "name": "Landform",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1083_Landform/Landform_02.png",
+    "extra": 2
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_04.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 1083,
+    "name": "Landform",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1083_Landform/Landform_10.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 1083,
+    "name": "Landform",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1083_Landform/Landform_08.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_04.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_08.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_15.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_05.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_02.png"
+   }
+  ],
+  [
+   {
+    "id": 69,
+    "type": "collector",
+    "category": 1009,
+    "name": "Flower",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_00.png"
+   },
+   {
+    "id": 70,
+    "type": "collector",
+    "category": 875,
+    "name": "Dart",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_00.png",
+    "extra": 2
+   },
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 11,
+    "name": "Juice",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_00.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 709,
+    "name": "Echo locators",
+    "need": 12,
+    "flag": 4,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_00.png",
+    "extra": 3
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 1229,
+    "name": "Hatted",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_00.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 1010,
+    "name": "Storm",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "need": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 1190,
+    "name": "Measuring Item",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_00.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 192,
+    "name": "Queens",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 1164,
+    "name": "Locked Items",
+    "need": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 904,
+    "name": "Bad Smell",
+    "need": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 1083,
+    "name": "Landform",
+    "need": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1083_Landform/Landform_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 78,
+    "name": "Fireplace",
+    "need": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_00.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_14.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 116,
+    "name": "Glassware",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/116_Glassware/Glassware_05.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_07.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 116,
+    "name": "Glassware",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/116_Glassware/Glassware_07.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_09.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_11.png",
+    "extra": 1
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_03.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 116,
+    "name": "Glassware",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/116_Glassware/Glassware_11.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_14.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_12.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 9,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_09.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_05.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 116,
+    "name": "Glassware",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/116_Glassware/Glassware_02.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_10.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_01.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 11,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_11.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_10.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_13.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_12.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_05.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_15.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 11,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_11.png",
+    "extra": 2
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_13.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 709,
+    "name": "Echo locators",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/709_Echo_locators/Echo_locators_02.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_00.png"
+   }
+  ],
+  [
+   {
+    "id": 137,
+    "type": "card",
+    "category": 116,
+    "name": "Glassware",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/116_Glassware/Glassware_01.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_08.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 116,
+    "name": "Glassware",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/116_Glassware/Glassware_00.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1229,
+    "name": "Hatted",
+    "variant": 9,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1229_Hatted/Hatted_09.png",
+    "extra": 1
+   },
+   {
+    "id": 141,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 0,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_00.png",
+    "extra": 1
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_08.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 875,
+    "name": "Dart",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/875_Dart/Dart_02.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_07.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 1009,
+    "name": "Flower",
+    "variant": 3,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1009_Flower/Flower_03.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_02.png",
+    "extra": 2
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 11,
+    "name": "Juice",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/11_Juice/Juice_02.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 10,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_10.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_08.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 2,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_02.png",
+    "extra": 3
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_08.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_15.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 15,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_15.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 2,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_02.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_01.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 6,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_06.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1150,
+    "name": "Helmets Wearers",
+    "variant": 14,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1150_Helmets_Wearers/Helmets_Wearers_14.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_05.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_00.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 12,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_12.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1083,
+    "name": "Landform",
+    "variant": 12,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/1083_Landform/Landform_12.png",
+    "extra": 3
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_13.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1083,
+    "name": "Landform",
+    "variant": 13,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1083_Landform/Landform_13.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 3,
+    "flag": 3,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_03.png",
+    "extra": 3
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 4,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_04.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 0,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_00.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1190,
+    "name": "Measuring Item",
+    "variant": 5,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1190_Measuring_Item/Measuring_Item_05.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 7,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_07.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 78,
+    "name": "Fireplace",
+    "variant": 8,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/78_Fireplace/Fireplace_08.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1164,
+    "name": "Locked Items",
+    "variant": 1,
+    "flag": 0,
+    "art": "Art/Catedrop/Cards/1164_Locked_Items/Locked_Items_01.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 136,
+  "collectors": [
+   {
+    "category": 116,
+    "name": "Glassware",
+    "need": 10
+   },
+   {
+    "category": 300,
+    "name": "Pink Cats",
+    "need": 7
+   },
+   {
+    "category": 1226,
+    "name": "Mechanisms",
+    "need": 7
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

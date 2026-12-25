@@ -1,0 +1,1864 @@
+{
+ "order": 177,
+ "stage_id": 177,
+ "content_id": 177,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_06.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_12.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 987,
+    "name": "Gear Relics",
+    "need": 10,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_01.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 1,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_01.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_01.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_11.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "need": 8,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_01.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 10,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_13.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 192,
+    "name": "Queens",
+    "need": 9,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 12,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_12.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_12.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 3,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_03.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_04.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_10.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 192,
+    "name": "Queens",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/192_Queens/Queens_15.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_11.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 15,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_15.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_12.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 6,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_02.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_09.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_13.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_03.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 1,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_03.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_11.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_08.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 8,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_08.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_08.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_06.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_15.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_07.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_08.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_03.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_02.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 11,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_11.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_09.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_15.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_03.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_09.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_01.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_08.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_05.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_15.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_05.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 12,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_12.png"
+   }
+  ],
+  [
+   {
+    "id": 52,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 15,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_15.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_07.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_08.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_10.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_15.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_07.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_12.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 12,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_12.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_04.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_09.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_14.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_02.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_08.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_09.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_05.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_11.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_09.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_01.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_06.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_10.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 3,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_03.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_14.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_11.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_04.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_02.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_04.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_04.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_01.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_13.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_12.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_06.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_02.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_01.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 14,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_14.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_07.png"
+   }
+  ],
+  [
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 1031,
+    "name": "Lips",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_01.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 876,
+    "name": "Grow",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_01.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 300,
+    "name": "Pink Cats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_01.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_01.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_01.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 1446,
+    "name": "Fabrics",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_05.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 105,
+    "name": "Balloons",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_01.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 611,
+    "name": "Keychain",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_01.png"
+   },
+   {
+    "id": 111,
+    "type": "collector",
+    "category": 1091,
+    "name": "Earth quake",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_01.png"
+   },
+   {
+    "id": 112,
+    "type": "collector",
+    "category": 41,
+    "name": "Reading",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_01.png"
+   },
+   {
+    "id": 113,
+    "type": "collector",
+    "category": 206,
+    "name": "Pirates",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_01.png"
+   },
+   {
+    "id": 114,
+    "type": "collector",
+    "category": 989,
+    "name": "Snow Animals",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_01.png"
+   },
+   {
+    "id": 115,
+    "type": "collector",
+    "category": 874,
+    "name": "Spicy",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_01.png"
+   },
+   {
+    "id": 116,
+    "type": "collector",
+    "category": 1095,
+    "name": "Sea Predators",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_01.png"
+   },
+   {
+    "id": 117,
+    "type": "collector",
+    "category": 142,
+    "name": "Painting",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_01.png"
+   }
+  ],
+  [
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_06.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_13.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_13.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_07.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_06.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_03.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 6,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_06.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_07.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_09.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_03.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_04.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 1031,
+    "name": "Lips",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1031_Lips/Lips_11.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_05.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_07.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_14.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_07.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_03.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_15.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 10,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_10.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_13.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_13.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_07.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_06.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_08.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 2,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_02.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 7,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_07.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_01.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 9,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_09.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 3,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_03.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_02.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_02.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_13.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_03.png"
+   },
+   {
+    "id": 187,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_13.png"
+   },
+   {
+    "id": 188,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 9,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_09.png"
+   }
+  ],
+  [
+   {
+    "id": 205,
+    "type": "card",
+    "category": 1242,
+    "name": "Hybrid Human",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1242_Hybrid_Human/Hybrid_Human_11.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_02.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_07.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 3,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_03.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 300,
+    "name": "Pink Cats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/300_Pink_Cats/Pink_Cats_04.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 987,
+    "name": "Gear Relics",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/987_Gear_Relics/Gear_Relics_03.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_04.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_06.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_02.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_04.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_11.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 105,
+    "name": "Balloons",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/105_Balloons/Balloons_07.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 1446,
+    "name": "Fabrics",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1446_Fabrics/Fabrics_05.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_12.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 747,
+    "name": "Drink Holders With Hats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/747_Drink_Holders_With_Hats/Drink_Holders_With_Hats_11.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_13.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 9,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_09.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 14,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_14.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_13.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 405,
+    "name": "Long-haired Samurai With Glasses",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/405_Long_haired_Samurai_With_Glasses/Long_haired_Samurai_With_Glasses_11.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_14.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 3,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_03.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 206,
+    "name": "Pirates",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/206_Pirates/Pirates_01.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 611,
+    "name": "Keychain",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/611_Keychain/Keychain_10.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_01.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_03.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_07.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_06.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_14.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 142,
+    "name": "Painting",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/142_Painting/Painting_11.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_13.png"
+   },
+   {
+    "id": 236,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_04.png"
+   },
+   {
+    "id": 237,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_14.png"
+   },
+   {
+    "id": 238,
+    "type": "card",
+    "category": 989,
+    "name": "Snow Animals",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/989_Snow_Animals/Snow_Animals_05.png"
+   },
+   {
+    "id": 239,
+    "type": "card",
+    "category": 1095,
+    "name": "Sea Predators",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1095_Sea_Predators/Sea_Predators_11.png"
+   },
+   {
+    "id": 240,
+    "type": "card",
+    "category": 41,
+    "name": "Reading",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/41_Reading/Reading_06.png"
+   },
+   {
+    "id": 241,
+    "type": "card",
+    "category": 874,
+    "name": "Spicy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/874_Spicy/Spicy_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 161,
+  "collectors": [
+   {
+    "category": 987,
+    "name": "Gear Relics",
+    "need": 10
+   },
+   {
+    "category": 1242,
+    "name": "Hybrid Human",
+    "need": 8
+   },
+   {
+    "category": 192,
+    "name": "Queens",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 18,
+  "collector_balanced": true
+ }
+}

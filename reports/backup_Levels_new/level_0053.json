@@ -1,0 +1,1304 @@
+{
+ "order": 53,
+ "stage_id": 53,
+ "content_id": 10200,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_03.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 683,
+    "name": "Mirrors",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_12.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_04.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 19,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_19.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 148,
+    "name": "Charm",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 349,
+    "name": "Characters With Bangs",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/349_Characters_With_Bangs/Characters_With_Bangs_03.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_06.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 349,
+    "name": "Characters With Bangs",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/349_Characters_With_Bangs/Characters_With_Bangs_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_11.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 349,
+    "name": "Characters With Bangs",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/349_Characters_With_Bangs/Characters_With_Bangs_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 15,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_15.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 21,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_21.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_05.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 683,
+    "name": "Mirrors",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/683_Mirrors/Mirrors_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 3,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_03.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_10.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1220,
+    "name": "Written Works",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_14.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 349,
+    "name": "Characters With Bangs",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/349_Characters_With_Bangs/Characters_With_Bangs_14.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_15.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_08.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 559,
+    "name": "Military Officers",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 559,
+    "name": "Military Officers",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_14.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_08.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_07.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_07.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_11.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 457,
+    "name": "Scarecrow",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/457_Scarecrow/Scarecrow_14.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 457,
+    "name": "Scarecrow",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/457_Scarecrow/Scarecrow_11.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_06.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 5,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_05.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_07.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_06.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_05.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 457,
+    "name": "Scarecrow",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/457_Scarecrow/Scarecrow_07.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 457,
+    "name": "Scarecrow",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/457_Scarecrow/Scarecrow_05.png"
+   }
+  ],
+  [
+   {
+    "id": 26,
+    "type": "card",
+    "category": 349,
+    "name": "Characters With Bangs",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/349_Characters_With_Bangs/Characters_With_Bangs_06.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1220,
+    "name": "Written Works",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_01.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_03.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_00.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_11.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 559,
+    "name": "Military Officers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_03.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_12.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 559,
+    "name": "Military Officers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_02.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_11.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_03.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_03.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 559,
+    "name": "Military Officers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_06.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_11.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_15.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1156,
+    "name": "Sing",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_05.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 1,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_01.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_12.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_04.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_02.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_09.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_00.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_07.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_06.png"
+   }
+  ],
+  [
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 529,
+    "name": "Skateboards",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 1220,
+    "name": "Written Works",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 583,
+    "name": "Graduation",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 559,
+    "name": "Military Officers",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_02.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 630,
+    "name": "Flower Crowns",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 854,
+    "name": "Block Heads",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1156,
+    "name": "Sing",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1156_Sing/Sing_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 457,
+    "name": "Scarecrow",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/457_Scarecrow/Scarecrow_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 1091,
+    "name": "Earth quake",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 339,
+    "name": "Hockey Gear",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_00.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 881,
+    "name": "Knitting",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 678,
+    "name": "Slow Animal",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_00.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 71,
+    "name": "Detectives",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_00.png"
+   }
+  ],
+  [
+   {
+    "id": 76,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_14.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_05.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_00.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_08.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 1220,
+    "name": "Written Works",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_09.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 559,
+    "name": "Military Officers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/559_Military_Officers/Military_Officers_04.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_14.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_02.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_11.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1220,
+    "name": "Written Works",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_02.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 1220,
+    "name": "Written Works",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_07.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 630,
+    "name": "Flower Crowns",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/630_Flower_Crowns/Flower_Crowns_13.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 14,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_14.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_05.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_15.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_01.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_11.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 14,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_14.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_07.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_08.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_08.png"
+   }
+  ],
+  [
+   {
+    "id": 101,
+    "type": "card",
+    "category": 529,
+    "name": "Skateboards",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/529_Skateboards/Skateboards_11.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 349,
+    "name": "Characters With Bangs",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/349_Characters_With_Bangs/Characters_With_Bangs_05.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 349,
+    "name": "Characters With Bangs",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/349_Characters_With_Bangs/Characters_With_Bangs_11.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 148,
+    "name": "Charm",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/148_Charm/Charm_01.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_02.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_00.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1220,
+    "name": "Written Works",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1220_Written_Works/Written_Works_00.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 583,
+    "name": "Graduation",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/583_Graduation/Graduation_09.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_00.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_04.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_12.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 854,
+    "name": "Block Heads",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/854_Block_Heads/Block_Heads_09.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1065,
+    "name": "Wicker Trays",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1065_Wicker_Trays/Wicker_Trays_14.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 457,
+    "name": "Scarecrow",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/457_Scarecrow/Scarecrow_00.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1091,
+    "name": "Earth quake",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1091_Earth_quake/Earth_quake_01.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 339,
+    "name": "Hockey Gear",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/339_Hockey_Gear/Hockey_Gear_10.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 457,
+    "name": "Scarecrow",
+    "variant": 9,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/457_Scarecrow/Scarecrow_09.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 2,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_02.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 881,
+    "name": "Knitting",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/881_Knitting/Knitting_03.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_03.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 71,
+    "name": "Detectives",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/71_Detectives/Detectives_01.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 678,
+    "name": "Slow Animal",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/678_Slow_Animal/Slow_Animal_00.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 105,
+  "collectors": [
+   {
+    "category": 148,
+    "name": "Charm",
+    "need": 6
+   },
+   {
+    "category": 683,
+    "name": "Mirrors",
+    "need": 7
+   },
+   {
+    "category": 349,
+    "name": "Characters With Bangs",
+    "need": 6
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

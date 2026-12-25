@@ -1,0 +1,1964 @@
+{
+ "order": 123,
+ "stage_id": 123,
+ "content_id": 340123,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_02.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1198,
+    "name": "Rabbits",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_02.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 15,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_15.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 13,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_13.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_06.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 311,
+    "name": "Reading",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_04.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 953,
+    "name": "Mansion",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_09.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_08.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 3,
+    "flag": 2,
+    "extra": 7,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_03.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_04.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_05.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 6,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_06.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_06.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_15.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_14.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_10.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 5,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_05.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_02.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 6,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_06.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_04.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_01.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_04.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_03.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_13.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_07.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_07.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_02.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 10,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_10.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_14.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_10.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 721,
+    "name": "American Football",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_08.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 3,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_03.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_13.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_02.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 721,
+    "name": "American Football",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_05.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_01.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 721,
+    "name": "American Football",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_12.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_09.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_08.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_06.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_01.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_08.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_09.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_02.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_02.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 14,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_14.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_01.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_08.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_02.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_13.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_04.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_15.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_14.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_10.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_10.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_06.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_03.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_10.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_05.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_06.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_07.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_11.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_02.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_13.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_11.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_01.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_08.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_02.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_03.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 2,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_02.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_03.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_10.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 721,
+    "name": "American Football",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_02.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_06.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_08.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_08.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_02.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_05.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_01.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_03.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "collector",
+    "category": 1020,
+    "name": "Baby",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_01.png"
+   },
+   {
+    "id": 98,
+    "type": "collector",
+    "category": 151,
+    "name": "Nocturnal",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_01.png"
+   },
+   {
+    "id": 99,
+    "type": "collector",
+    "category": 893,
+    "name": "Tie",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_01.png"
+   },
+   {
+    "id": 100,
+    "type": "collector",
+    "category": 744,
+    "name": "Barrel",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_01.png"
+   },
+   {
+    "id": 101,
+    "type": "collector",
+    "category": 492,
+    "name": "Snowmen",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_01.png"
+   },
+   {
+    "id": 102,
+    "type": "collector",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_01.png"
+   },
+   {
+    "id": 103,
+    "type": "collector",
+    "category": 1218,
+    "name": "Popcorn",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_01.png"
+   },
+   {
+    "id": 104,
+    "type": "collector",
+    "category": 990,
+    "name": "Spoiled",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_01.png"
+   },
+   {
+    "id": 105,
+    "type": "collector",
+    "category": 721,
+    "name": "American Football",
+    "need": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_01.png"
+   },
+   {
+    "id": 106,
+    "type": "collector",
+    "category": 1200,
+    "name": "Elves",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_01.png"
+   },
+   {
+    "id": 107,
+    "type": "collector",
+    "category": 840,
+    "name": "Architect",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_01.png"
+   },
+   {
+    "id": 108,
+    "type": "collector",
+    "category": 3,
+    "name": "Zombie",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_01.png"
+   },
+   {
+    "id": 109,
+    "type": "collector",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_01.png"
+   },
+   {
+    "id": 110,
+    "type": "collector",
+    "category": 723,
+    "name": "Cyberpunk",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_02.png"
+   }
+  ],
+  [
+   {
+    "id": 145,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_03.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_04.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_10.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 953,
+    "name": "Mansion",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/953_Mansion/Mansion_15.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_07.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_08.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1020,
+    "name": "Baby",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1020_Baby/Baby_09.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_05.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_14.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_09.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_03.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 4,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_04.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_12.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_05.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_08.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_02.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 10,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_10.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_14.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_12.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_07.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_06.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_04.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 11,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_11.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 721,
+    "name": "American Football",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_06.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 721,
+    "name": "American Football",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_13.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_07.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_10.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_11.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_12.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 721,
+    "name": "American Football",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_03.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 6,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_06.png"
+   },
+   {
+    "id": 176,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_13.png"
+   },
+   {
+    "id": 177,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_14.png"
+   },
+   {
+    "id": 178,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_05.png"
+   },
+   {
+    "id": 179,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_04.png"
+   },
+   {
+    "id": 180,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_07.png"
+   },
+   {
+    "id": 181,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_13.png"
+   },
+   {
+    "id": 182,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 13,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_13.png"
+   },
+   {
+    "id": 183,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_12.png"
+   },
+   {
+    "id": 184,
+    "type": "card",
+    "category": 721,
+    "name": "American Football",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_10.png"
+   },
+   {
+    "id": 185,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_01.png"
+   },
+   {
+    "id": 186,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_04.png"
+   }
+  ],
+  [
+   {
+    "id": 193,
+    "type": "card",
+    "category": 1198,
+    "name": "Rabbits",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1198_Rabbits/Rabbits_11.png"
+   },
+   {
+    "id": 194,
+    "type": "card",
+    "category": 311,
+    "name": "Reading",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/311_Reading/Reading_01.png"
+   },
+   {
+    "id": 195,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_11.png"
+   },
+   {
+    "id": 196,
+    "type": "card",
+    "category": 151,
+    "name": "Nocturnal",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/151_Nocturnal/Nocturnal_01.png"
+   },
+   {
+    "id": 197,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_01.png"
+   },
+   {
+    "id": 198,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_09.png"
+   },
+   {
+    "id": 199,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_13.png"
+   },
+   {
+    "id": 200,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_09.png"
+   },
+   {
+    "id": 201,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 6,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_06.png"
+   },
+   {
+    "id": 202,
+    "type": "card",
+    "category": 744,
+    "name": "Barrel",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/744_Barrel/Barrel_11.png"
+   },
+   {
+    "id": 203,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_07.png"
+   },
+   {
+    "id": 204,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_08.png"
+   },
+   {
+    "id": 205,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 2,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_02.png"
+   },
+   {
+    "id": 206,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_11.png"
+   },
+   {
+    "id": 207,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 11,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_11.png"
+   },
+   {
+    "id": 208,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_14.png"
+   },
+   {
+    "id": 209,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_09.png"
+   },
+   {
+    "id": 210,
+    "type": "card",
+    "category": 721,
+    "name": "American Football",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_07.png"
+   },
+   {
+    "id": 211,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_01.png"
+   },
+   {
+    "id": 212,
+    "type": "card",
+    "category": 721,
+    "name": "American Football",
+    "variant": 4,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_04.png"
+   },
+   {
+    "id": 213,
+    "type": "card",
+    "category": 1218,
+    "name": "Popcorn",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1218_Popcorn/Popcorn_07.png"
+   },
+   {
+    "id": 214,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_09.png"
+   },
+   {
+    "id": 215,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_06.png"
+   },
+   {
+    "id": 216,
+    "type": "card",
+    "category": 721,
+    "name": "American Football",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/721_American_Football/American_Football_01.png"
+   },
+   {
+    "id": 217,
+    "type": "card",
+    "category": 1100,
+    "name": "Cooking Methods",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1100_Cooking_Methods/Cooking_Methods_15.png"
+   },
+   {
+    "id": 218,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_03.png"
+   },
+   {
+    "id": 219,
+    "type": "card",
+    "category": 492,
+    "name": "Snowmen",
+    "variant": 1,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/492_Snowmen/Snowmen_01.png"
+   },
+   {
+    "id": 220,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_11.png"
+   },
+   {
+    "id": 221,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 9,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_09.png"
+   },
+   {
+    "id": 222,
+    "type": "card",
+    "category": 990,
+    "name": "Spoiled",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/990_Spoiled/Spoiled_01.png"
+   },
+   {
+    "id": 223,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_09.png"
+   },
+   {
+    "id": 224,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_10.png"
+   },
+   {
+    "id": 225,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_06.png"
+   },
+   {
+    "id": 226,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_11.png"
+   },
+   {
+    "id": 227,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 13,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_13.png"
+   },
+   {
+    "id": 228,
+    "type": "card",
+    "category": 1200,
+    "name": "Elves",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1200_Elves/Elves_15.png"
+   },
+   {
+    "id": 229,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_07.png"
+   },
+   {
+    "id": 230,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 4,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_04.png"
+   },
+   {
+    "id": 231,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_03.png"
+   },
+   {
+    "id": 232,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_10.png"
+   },
+   {
+    "id": 233,
+    "type": "card",
+    "category": 247,
+    "name": "People Wearing Hats",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/247_People_Wearing_Hats/People_Wearing_Hats_14.png"
+   },
+   {
+    "id": 234,
+    "type": "card",
+    "category": 3,
+    "name": "Zombie",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/3_Zombie/Zombie_14.png"
+   },
+   {
+    "id": 235,
+    "type": "card",
+    "category": 723,
+    "name": "Cyberpunk",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/723_Cyberpunk/Cyberpunk_11.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 171,
+  "collectors": [
+   {
+    "category": 1198,
+    "name": "Rabbits",
+    "need": 7
+   },
+   {
+    "category": 953,
+    "name": "Mansion",
+    "need": 6
+   },
+   {
+    "category": 311,
+    "name": "Reading",
+    "need": 9
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

@@ -1,0 +1,1654 @@
+{
+ "order": 155,
+ "stage_id": 155,
+ "content_id": 155,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 9,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_07.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1234,
+    "name": "Vault",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_09.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 2,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 13,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_13.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 5,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_05.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 1185,
+    "name": "Calengars",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 8,
+    "flag": 2,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_08.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_15.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 10,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_10.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_05.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 1165,
+    "name": "House Move",
+    "need": 10,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 7,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_07.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 1,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_01.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_08.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 13,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_13.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_12.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 8,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_08.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_02.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_13.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 2,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_02.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_04.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_14.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_15.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_15.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_14.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_09.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_10.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_04.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_05.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_06.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_13.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_03.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_05.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 15,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_15.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_01.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_00.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_13.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 1,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_01.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 14,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_14.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 491,
+    "name": "Fireplaces",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/491_Fireplaces/Fireplaces_03.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_05.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 491,
+    "name": "Fireplaces",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/491_Fireplaces/Fireplaces_00.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 491,
+    "name": "Fireplaces",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/491_Fireplaces/Fireplaces_11.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 1165,
+    "name": "House Move",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1165_House_Move/House_Move_12.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_12.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 1,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_01.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 7,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_07.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_03.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_07.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_14.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_03.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_11.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_11.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_02.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 1,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_01.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_08.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 1,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_01.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 15,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_15.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 9,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_09.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_04.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_03.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 7,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_07.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 3,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_03.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_08.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_07.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_07.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_13.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_09.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 491,
+    "name": "Fireplaces",
+    "variant": 5,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/491_Fireplaces/Fireplaces_05.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 283,
+    "name": "Alien",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_05.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 491,
+    "name": "Fireplaces",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/491_Fireplaces/Fireplaces_15.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 1233,
+    "name": "Mail",
+    "need": 8,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_00.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 921,
+    "name": "Supearmen",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_02.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 124,
+    "name": "Vase",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_01.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 1051,
+    "name": "Halloween",
+    "need": 10,
+    "flag": 4,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 28,
+    "name": "Toys",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_01.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_02.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_01.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 853,
+    "name": "Vlogger",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 283,
+    "name": "Alien",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/283_Alien/Alien_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 1161,
+    "name": "Glasses",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 491,
+    "name": "Fireplaces",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/491_Fireplaces/Fireplaces_00.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_06.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_01.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_09.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_02.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1185,
+    "name": "Calengars",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1185_Calengars/Calengars_11.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_13.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_04.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_12.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 12,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_12.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_09.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_04.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1051,
+    "name": "Halloween",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1051_Halloween/Halloween_10.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 1,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_01.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_11.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_11.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 8,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_08.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 6,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_06.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 9,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_09.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_03.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_12.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 8,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_08.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_02.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_05.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_12.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 10,
+    "flag": 2,
+    "extra": 6,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_10.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_03.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 491,
+    "name": "Fireplaces",
+    "variant": 1,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/491_Fireplaces/Fireplaces_01.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 491,
+    "name": "Fireplaces",
+    "variant": 9,
+    "flag": 2,
+    "extra": 8,
+    "art": "Art/Catedrop/Cards/491_Fireplaces/Fireplaces_09.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_01.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 15,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_15.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_04.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 8,
+    "flag": 2,
+    "extra": 10,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_08.png"
+   },
+   {
+    "id": 138,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_09.png"
+   },
+   {
+    "id": 139,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_05.png"
+   },
+   {
+    "id": 140,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_15.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_02.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_17.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 1234,
+    "name": "Vault",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1234_Vault/Vault_10.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_06.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_09.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1233,
+    "name": "Mail",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1233_Mail/Mail_11.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 921,
+    "name": "Supearmen",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/921_Supearmen/Supearmen_05.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_06.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 422,
+    "name": "People Wearing Hoodies",
+    "variant": 12,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/422_People_Wearing_Hoodies/People_Wearing_Hoodies_12.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 10,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_10.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 12,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_12.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_02.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_00.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 124,
+    "name": "Vase",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/124_Vase/Vase_08.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 28,
+    "name": "Toys",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/28_Toys/Toys_01.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_14.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_12.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_04.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_06.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_00.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_04.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_07.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 1161,
+    "name": "Glasses",
+    "variant": 4,
+    "flag": 3,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/1161_Glasses/Glasses_04.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 564,
+    "name": "Ice-cream Zombies",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/564_Ice_cream_Zombies/Ice_cream_Zombies_02.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_13.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_09.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 853,
+    "name": "Vlogger",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/853_Vlogger/Vlogger_08.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_12.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_01.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 642,
+    "name": "Arboreal Animals",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/642_Arboreal_Animals/Arboreal_Animals_11.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 1522,
+    "name": "Blue Haired Women With Hats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1522_Blue_Haired_Women_With_Hats/Blue_Haired_Women_With_Hats_02.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 1466,
+    "name": "Pumpkin Cars",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1466_Pumpkin_Cars/Pumpkin_Cars_05.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 140,
+  "collectors": [
+   {
+    "category": 1185,
+    "name": "Calengars",
+    "need": 8
+   },
+   {
+    "category": 1234,
+    "name": "Vault",
+    "need": 12
+   },
+   {
+    "category": 1165,
+    "name": "House Move",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

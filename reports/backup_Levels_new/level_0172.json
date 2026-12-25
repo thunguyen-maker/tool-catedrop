@@ -1,0 +1,1294 @@
+{
+ "order": 172,
+ "stage_id": 172,
+ "content_id": 340172,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 12,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_12.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_11.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 1010,
+    "name": "Storm",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_13.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_05.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_15.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_08.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 6,
+    "name": "Drinks",
+    "need": 7,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1223,
+    "name": "Tusked Animals",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1223_Tusked_Animals/Tusked_Animals_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_12.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_12.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 432,
+    "name": "Water Sports",
+    "need": 8,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_01.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_04.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 3,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1223,
+    "name": "Tusked Animals",
+    "variant": 7,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/1223_Tusked_Animals/Tusked_Animals_07.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_00.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_04.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_07.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_06.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 1223,
+    "name": "Tusked Animals",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1223_Tusked_Animals/Tusked_Animals_09.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1223,
+    "name": "Tusked Animals",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1223_Tusked_Animals/Tusked_Animals_10.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_15.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_02.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1223,
+    "name": "Tusked Animals",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1223_Tusked_Animals/Tusked_Animals_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 485,
+    "name": "Disco Balls",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/485_Disco_Balls/Disco_Balls_02.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1223,
+    "name": "Tusked Animals",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1223_Tusked_Animals/Tusked_Animals_12.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_15.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 485,
+    "name": "Disco Balls",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/485_Disco_Balls/Disco_Balls_01.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_13.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 804,
+    "name": "Plant Raiser",
+    "variant": 15,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/804_Plant_Raiser/Plant_Raiser_15.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_07.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_15.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_13.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 804,
+    "name": "Plant Raiser",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/804_Plant_Raiser/Plant_Raiser_11.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_07.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_09.png"
+   }
+  ],
+  [
+   {
+    "id": 28,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_04.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_02.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_05.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_05.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_10.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_08.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 1223,
+    "name": "Tusked Animals",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1223_Tusked_Animals/Tusked_Animals_01.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 4,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_04.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 11,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_11.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 485,
+    "name": "Disco Balls",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/485_Disco_Balls/Disco_Balls_04.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_05.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_14.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_07.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_09.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_13.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 804,
+    "name": "Plant Raiser",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/804_Plant_Raiser/Plant_Raiser_06.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_05.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_03.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_06.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_08.png"
+   }
+  ],
+  [
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 1542,
+    "name": "Native Accessories",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_01.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 1046,
+    "name": "Tree House",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_00.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 208,
+    "name": "Superheroes",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 1223,
+    "name": "Tusked Animals",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1223_Tusked_Animals/Tusked_Animals_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 263,
+    "name": "Earrings",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_00.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 316,
+    "name": "Cat Supplies",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 485,
+    "name": "Disco Balls",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/485_Disco_Balls/Disco_Balls_01.png"
+   },
+   {
+    "id": 62,
+    "type": "collector",
+    "category": 904,
+    "name": "Bad Smell",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_00.png"
+   },
+   {
+    "id": 63,
+    "type": "collector",
+    "category": 370,
+    "name": "Baby Products",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_01.png"
+   },
+   {
+    "id": 64,
+    "type": "collector",
+    "category": 966,
+    "name": "Signal Towers",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_00.png"
+   },
+   {
+    "id": 65,
+    "type": "collector",
+    "category": 1211,
+    "name": "Smartphone",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_03.png"
+   },
+   {
+    "id": 66,
+    "type": "collector",
+    "category": 804,
+    "name": "Plant Raiser",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/804_Plant_Raiser/Plant_Raiser_00.png"
+   },
+   {
+    "id": 67,
+    "type": "collector",
+    "category": 840,
+    "name": "Architect",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_00.png"
+   }
+  ],
+  [
+   {
+    "id": 82,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_15.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_02.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 1,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_01.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_07.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 17,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_17.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_10.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_11.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_03.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 9,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_09.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 15,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_15.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_01.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_07.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_12.png"
+   },
+   {
+    "id": 95,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_00.png"
+   },
+   {
+    "id": 96,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_04.png"
+   },
+   {
+    "id": 97,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_03.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_14.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_01.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_06.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_05.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_08.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 840,
+    "name": "Architect",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/840_Architect/Architect_12.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_00.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 804,
+    "name": "Plant Raiser",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/804_Plant_Raiser/Plant_Raiser_05.png"
+   }
+  ],
+  [
+   {
+    "id": 109,
+    "type": "card",
+    "category": 6,
+    "name": "Drinks",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/6_Drinks/Drinks_05.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 1010,
+    "name": "Storm",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1010_Storm/Storm_04.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 432,
+    "name": "Water Sports",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/432_Water_Sports/Water_Sports_11.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_01.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 2,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_02.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 1046,
+    "name": "Tree House",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1046_Tree_House/Tree_House_00.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 1542,
+    "name": "Native Accessories",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1542_Native_Accessories/Native_Accessories_03.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 263,
+    "name": "Earrings",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/263_Earrings/Earrings_08.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1223,
+    "name": "Tusked Animals",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1223_Tusked_Animals/Tusked_Animals_08.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_08.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 1223,
+    "name": "Tusked Animals",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1223_Tusked_Animals/Tusked_Animals_11.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 316,
+    "name": "Cat Supplies",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/316_Cat_Supplies/Cat_Supplies_12.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_04.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 208,
+    "name": "Superheroes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/208_Superheroes/Superheroes_00.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_10.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_00.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 1211,
+    "name": "Smartphone",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1211_Smartphone/Smartphone_11.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 966,
+    "name": "Signal Towers",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/966_Signal_Towers/Signal_Towers_02.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_11.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_12.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_02.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 370,
+    "name": "Baby Products",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/370_Baby_Products/Baby_Products_08.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 804,
+    "name": "Plant Raiser",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/804_Plant_Raiser/Plant_Raiser_00.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 904,
+    "name": "Bad Smell",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/904_Bad_Smell/Bad_Smell_12.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 6,
+    "name": "Drinks",
+    "need": 7
+   },
+   {
+    "category": 1010,
+    "name": "Storm",
+    "need": 7
+   },
+   {
+    "category": 432,
+    "name": "Water Sports",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}

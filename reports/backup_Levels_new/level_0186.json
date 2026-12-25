@@ -1,0 +1,1654 @@
+{
+ "order": 186,
+ "stage_id": 186,
+ "content_id": 340186,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_14.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 893,
+    "name": "Tie",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_10.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_03.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 3,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_03.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 746,
+    "name": "Dress code",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_02.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_01.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_08.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_06.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "need": 10,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_13.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 9,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_09.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 15,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_15.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_04.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/743_Celebrities_With_Mustaches/Celebrities_With_Mustaches_05.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_13.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_06.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_03.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_15.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_02.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_06.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_00.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_15.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_11.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_02.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 11,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_11.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_03.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_01.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_08.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_04.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_06.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 9,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_09.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_06.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_13.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 757,
+    "name": "Lifeboat",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/757_Lifeboat/Lifeboat_07.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_00.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 757,
+    "name": "Lifeboat",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/757_Lifeboat/Lifeboat_08.png"
+   }
+  ],
+  [
+   {
+    "id": 36,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_02.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 7,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_07.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_04.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_10.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_01.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_00.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_12.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_12.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_03.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_02.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_14.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 8,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_08.png"
+   },
+   {
+    "id": 48,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_01.png"
+   },
+   {
+    "id": 49,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_15.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_13.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_10.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_12.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_14.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_12.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 12,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_12.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_04.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_11.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_00.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_03.png"
+   },
+   {
+    "id": 60,
+    "type": "card",
+    "category": 833,
+    "name": "Electrical Items",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_09.png"
+   },
+   {
+    "id": 61,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 0,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_00.png"
+   },
+   {
+    "id": 62,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_14.png"
+   },
+   {
+    "id": 63,
+    "type": "card",
+    "category": 757,
+    "name": "Lifeboat",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/757_Lifeboat/Lifeboat_02.png"
+   },
+   {
+    "id": 64,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_11.png"
+   },
+   {
+    "id": 65,
+    "type": "card",
+    "category": 757,
+    "name": "Lifeboat",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/757_Lifeboat/Lifeboat_00.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 757,
+    "name": "Lifeboat",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/757_Lifeboat/Lifeboat_15.png"
+   }
+  ],
+  [
+   {
+    "id": 71,
+    "type": "collector",
+    "category": 144,
+    "name": "Bride",
+    "need": 8,
+    "flag": 4,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_00.png"
+   },
+   {
+    "id": 72,
+    "type": "collector",
+    "category": 113,
+    "name": "Cowboy",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_00.png"
+   },
+   {
+    "id": 73,
+    "type": "collector",
+    "category": 1060,
+    "name": "Capital Cities",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_00.png"
+   },
+   {
+    "id": 74,
+    "type": "collector",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "need": 10,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_00.png"
+   },
+   {
+    "id": 75,
+    "type": "collector",
+    "category": 933,
+    "name": "Vampire",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_00.png"
+   },
+   {
+    "id": 76,
+    "type": "collector",
+    "category": 1418,
+    "name": "Music Studio",
+    "need": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_01.png"
+   },
+   {
+    "id": 77,
+    "type": "collector",
+    "category": 355,
+    "name": "Airports",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_00.png"
+   },
+   {
+    "id": 78,
+    "type": "collector",
+    "category": 427,
+    "name": "Brushes",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_00.png"
+   },
+   {
+    "id": 79,
+    "type": "collector",
+    "category": 294,
+    "name": "Clergy",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_00.png"
+   },
+   {
+    "id": 80,
+    "type": "collector",
+    "category": 833,
+    "name": "Electrical Items",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/833_Electrical_Items/Electrical_Items_00.png"
+   },
+   {
+    "id": 81,
+    "type": "collector",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_00.png"
+   },
+   {
+    "id": 82,
+    "type": "collector",
+    "category": 121,
+    "name": "Carriage",
+    "need": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_00.png"
+   },
+   {
+    "id": 83,
+    "type": "collector",
+    "category": 196,
+    "name": "Cats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_00.png"
+   },
+   {
+    "id": 84,
+    "type": "collector",
+    "category": 757,
+    "name": "Lifeboat",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/757_Lifeboat/Lifeboat_00.png"
+   }
+  ],
+  [
+   {
+    "id": 106,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_10.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_00.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_07.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_14.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_02.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_02.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_06.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_08.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 427,
+    "name": "Brushes",
+    "variant": 5,
+    "flag": 3,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/427_Brushes/Brushes_05.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_06.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_04.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_00.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_10.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 1060,
+    "name": "Capital Cities",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1060_Capital_Cities/Capital_Cities_10.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_08.png"
+   },
+   {
+    "id": 121,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 16,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_16.png"
+   },
+   {
+    "id": 122,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_10.png"
+   },
+   {
+    "id": 123,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_01.png"
+   },
+   {
+    "id": 124,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_10.png"
+   },
+   {
+    "id": 125,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_09.png"
+   },
+   {
+    "id": 126,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_13.png"
+   },
+   {
+    "id": 127,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_10.png"
+   },
+   {
+    "id": 128,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 12,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_12.png"
+   },
+   {
+    "id": 129,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_02.png"
+   },
+   {
+    "id": 130,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_14.png"
+   },
+   {
+    "id": 131,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_05.png"
+   },
+   {
+    "id": 132,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_05.png"
+   },
+   {
+    "id": 133,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_03.png"
+   },
+   {
+    "id": 134,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_02.png"
+   },
+   {
+    "id": 135,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_00.png"
+   },
+   {
+    "id": 136,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_08.png"
+   },
+   {
+    "id": 137,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_07.png"
+   }
+  ],
+  [
+   {
+    "id": 141,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_05.png"
+   },
+   {
+    "id": 142,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_05.png"
+   },
+   {
+    "id": 143,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_12.png"
+   },
+   {
+    "id": 144,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 7,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_07.png"
+   },
+   {
+    "id": 145,
+    "type": "card",
+    "category": 746,
+    "name": "Dress code",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/746_Dress_code/Dress_code_11.png"
+   },
+   {
+    "id": 146,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_06.png"
+   },
+   {
+    "id": 147,
+    "type": "card",
+    "category": 893,
+    "name": "Tie",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/893_Tie/Tie_11.png"
+   },
+   {
+    "id": 148,
+    "type": "card",
+    "category": 144,
+    "name": "Bride",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/144_Bride/Bride_09.png"
+   },
+   {
+    "id": 149,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_09.png"
+   },
+   {
+    "id": 150,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_11.png"
+   },
+   {
+    "id": 151,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_04.png"
+   },
+   {
+    "id": 152,
+    "type": "card",
+    "category": 1492,
+    "name": "Drinks With Straws",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1492_Drinks_With_Straws/Drinks_With_Straws_05.png"
+   },
+   {
+    "id": 153,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 4,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_04.png"
+   },
+   {
+    "id": 154,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_06.png"
+   },
+   {
+    "id": 155,
+    "type": "card",
+    "category": 113,
+    "name": "Cowboy",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/113_Cowboy/Cowboy_14.png"
+   },
+   {
+    "id": 156,
+    "type": "card",
+    "category": 933,
+    "name": "Vampire",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/933_Vampire/Vampire_07.png"
+   },
+   {
+    "id": 157,
+    "type": "card",
+    "category": 1418,
+    "name": "Music Studio",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1418_Music_Studio/Music_Studio_04.png"
+   },
+   {
+    "id": 158,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_02.png"
+   },
+   {
+    "id": 159,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_02.png"
+   },
+   {
+    "id": 160,
+    "type": "card",
+    "category": 355,
+    "name": "Airports",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/355_Airports/Airports_01.png"
+   },
+   {
+    "id": 161,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_14.png"
+   },
+   {
+    "id": 162,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_02.png"
+   },
+   {
+    "id": 163,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_09.png"
+   },
+   {
+    "id": 164,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_15.png"
+   },
+   {
+    "id": 165,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_04.png"
+   },
+   {
+    "id": 166,
+    "type": "card",
+    "category": 294,
+    "name": "Clergy",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/294_Clergy/Clergy_15.png"
+   },
+   {
+    "id": 167,
+    "type": "card",
+    "category": 757,
+    "name": "Lifeboat",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/757_Lifeboat/Lifeboat_03.png"
+   },
+   {
+    "id": 168,
+    "type": "card",
+    "category": 757,
+    "name": "Lifeboat",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/757_Lifeboat/Lifeboat_04.png"
+   },
+   {
+    "id": 169,
+    "type": "card",
+    "category": 343,
+    "name": "Red-topped Hats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/343_Red_topped_Hats/Red_topped_Hats_10.png"
+   },
+   {
+    "id": 170,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_10.png"
+   },
+   {
+    "id": 171,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_01.png"
+   },
+   {
+    "id": 172,
+    "type": "card",
+    "category": 121,
+    "name": "Carriage",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/121_Carriage/Carriage_01.png"
+   },
+   {
+    "id": 173,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_05.png"
+   },
+   {
+    "id": 174,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_11.png"
+   },
+   {
+    "id": 175,
+    "type": "card",
+    "category": 196,
+    "name": "Cats",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/196_Cats/Cats_00.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 140,
+  "collectors": [
+   {
+    "category": 746,
+    "name": "Dress code",
+    "need": 8
+   },
+   {
+    "category": 893,
+    "name": "Tie",
+    "need": 12
+   },
+   {
+    "category": 743,
+    "name": "Celebrities With Mustaches",
+    "need": 10
+   }
+  ],
+  "distinct_categories": 17,
+  "collector_balanced": true
+ }
+}

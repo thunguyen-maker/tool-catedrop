@@ -1,0 +1,804 @@
+{
+ "order": 190,
+ "stage_id": 190,
+ "content_id": 340190,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 5,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 40,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 897,
+    "name": "Caryatids",
+    "variant": 13,
+    "flag": 2,
+    "extra": 3,
+    "art": "Art/Catedrop/Cards/897_Caryatids/Caryatids_13.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 577,
+    "name": "Candy",
+    "variant": 6,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_06.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 701,
+    "name": "Pegasus",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/701_Pegasus/Pegasus_03.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 577,
+    "name": "Candy",
+    "variant": 3,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_03.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_02.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 9,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_09.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 897,
+    "name": "Caryatids",
+    "need": 5,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/897_Caryatids/Caryatids_01.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_06.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_13.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 897,
+    "name": "Caryatids",
+    "variant": 9,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/897_Caryatids/Caryatids_09.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 310,
+    "name": "Cold Drinks",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_01.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 897,
+    "name": "Caryatids",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/897_Caryatids/Caryatids_05.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 13,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_13.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 6,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_06.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_13.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_01.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 897,
+    "name": "Caryatids",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/897_Caryatids/Caryatids_01.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 701,
+    "name": "Pegasus",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/701_Pegasus/Pegasus_04.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 1,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_01.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_07.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 729,
+    "name": "Centaurs",
+    "variant": 2,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/729_Centaurs/Centaurs_02.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 1369,
+    "name": "Salad Bowls",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1369_Salad_Bowls/Salad_Bowls_14.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_14.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 337,
+    "name": "Magic Door",
+    "variant": 1,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/337_Magic_Door/Magic_Door_01.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 1369,
+    "name": "Salad Bowls",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1369_Salad_Bowls/Salad_Bowls_04.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 1088,
+    "name": "Burger",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_01.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 1369,
+    "name": "Salad Bowls",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1369_Salad_Bowls/Salad_Bowls_08.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 1369,
+    "name": "Salad Bowls",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1369_Salad_Bowls/Salad_Bowls_12.png"
+   }
+  ],
+  [
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1369,
+    "name": "Salad Bowls",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/1369_Salad_Bowls/Salad_Bowls_02.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 701,
+    "name": "Pegasus",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/701_Pegasus/Pegasus_12.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 577,
+    "name": "Candy",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_09.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 4,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_04.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 729,
+    "name": "Centaurs",
+    "variant": 6,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/729_Centaurs/Centaurs_06.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 701,
+    "name": "Pegasus",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/701_Pegasus/Pegasus_06.png"
+   },
+   {
+    "id": 23,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 11,
+    "flag": 2,
+    "extra": 12,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_11.png"
+   },
+   {
+    "id": 24,
+    "type": "card",
+    "category": 337,
+    "name": "Magic Door",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/337_Magic_Door/Magic_Door_02.png"
+   },
+   {
+    "id": 25,
+    "type": "card",
+    "category": 1088,
+    "name": "Burger",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_15.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 362,
+    "name": "Food Stalls",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_02.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 1088,
+    "name": "Burger",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_12.png"
+   }
+  ],
+  [
+   {
+    "id": 33,
+    "type": "collector",
+    "category": 577,
+    "name": "Candy",
+    "need": 5,
+    "flag": 4,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_01.png"
+   },
+   {
+    "id": 34,
+    "type": "collector",
+    "category": 626,
+    "name": "Green Fruits",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_01.png"
+   },
+   {
+    "id": 35,
+    "type": "collector",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_02.png"
+   },
+   {
+    "id": 36,
+    "type": "collector",
+    "category": 362,
+    "name": "Food Stalls",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_02.png"
+   },
+   {
+    "id": 37,
+    "type": "collector",
+    "category": 1369,
+    "name": "Salad Bowls",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1369_Salad_Bowls/Salad_Bowls_02.png"
+   },
+   {
+    "id": 38,
+    "type": "collector",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_01.png"
+   },
+   {
+    "id": 39,
+    "type": "collector",
+    "category": 729,
+    "name": "Centaurs",
+    "need": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/729_Centaurs/Centaurs_02.png"
+   },
+   {
+    "id": 40,
+    "type": "collector",
+    "category": 935,
+    "name": "Ash Creatures",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_01.png"
+   },
+   {
+    "id": 41,
+    "type": "collector",
+    "category": 1088,
+    "name": "Burger",
+    "need": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_01.png"
+   },
+   {
+    "id": 42,
+    "type": "collector",
+    "category": 337,
+    "name": "Magic Door",
+    "need": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/337_Magic_Door/Magic_Door_01.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "card",
+    "category": 337,
+    "name": "Magic Door",
+    "variant": 7,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/337_Magic_Door/Magic_Door_07.png"
+   },
+   {
+    "id": 50,
+    "type": "card",
+    "category": 897,
+    "name": "Caryatids",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/897_Caryatids/Caryatids_03.png"
+   },
+   {
+    "id": 51,
+    "type": "card",
+    "category": 577,
+    "name": "Candy",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_15.png"
+   },
+   {
+    "id": 52,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 4,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_04.png"
+   },
+   {
+    "id": 53,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_03.png"
+   },
+   {
+    "id": 54,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 2,
+    "flag": 3,
+    "extra": 1,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_02.png"
+   },
+   {
+    "id": 55,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_01.png"
+   },
+   {
+    "id": 56,
+    "type": "card",
+    "category": 577,
+    "name": "Candy",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/577_Candy/Candy_02.png"
+   },
+   {
+    "id": 57,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_03.png"
+   },
+   {
+    "id": 58,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_03.png"
+   },
+   {
+    "id": 59,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 10,
+    "flag": 2,
+    "extra": 5,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_10.png"
+   }
+  ],
+  [
+   {
+    "id": 65,
+    "type": "card",
+    "category": 701,
+    "name": "Pegasus",
+    "variant": 7,
+    "flag": 2,
+    "extra": 9,
+    "art": "Art/Catedrop/Cards/701_Pegasus/Pegasus_07.png"
+   },
+   {
+    "id": 66,
+    "type": "card",
+    "category": 626,
+    "name": "Green Fruits",
+    "variant": 2,
+    "flag": 2,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/626_Green_Fruits/Green_Fruits_02.png"
+   },
+   {
+    "id": 67,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_08.png"
+   },
+   {
+    "id": 68,
+    "type": "card",
+    "category": 310,
+    "name": "Cold Drinks",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/310_Cold_Drinks/Cold_Drinks_10.png"
+   },
+   {
+    "id": 69,
+    "type": "card",
+    "category": 729,
+    "name": "Centaurs",
+    "variant": 3,
+    "flag": 2,
+    "extra": 11,
+    "art": "Art/Catedrop/Cards/729_Centaurs/Centaurs_03.png"
+   },
+   {
+    "id": 70,
+    "type": "card",
+    "category": 362,
+    "name": "Food Stalls",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_10.png"
+   },
+   {
+    "id": 71,
+    "type": "card",
+    "category": 362,
+    "name": "Food Stalls",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/362_Food_Stalls/Food_Stalls_07.png"
+   },
+   {
+    "id": 72,
+    "type": "card",
+    "category": 935,
+    "name": "Ash Creatures",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/935_Ash_Creatures/Ash_Creatures_04.png"
+   },
+   {
+    "id": 73,
+    "type": "card",
+    "category": 1159,
+    "name": "Ghosts With Glasses",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1159_Ghosts_With_Glasses/Ghosts_With_Glasses_10.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 275,
+    "name": "Zombies In Uniform",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/275_Zombies_In_Uniform/Zombies_In_Uniform_07.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 729,
+    "name": "Centaurs",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/729_Centaurs/Centaurs_07.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 1088,
+    "name": "Burger",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1088_Burger/Burger_10.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 55,
+  "collectors": [
+   {
+    "category": 310,
+    "name": "Cold Drinks",
+    "need": 6
+   },
+   {
+    "category": 897,
+    "name": "Caryatids",
+    "need": 5
+   },
+   {
+    "category": 701,
+    "name": "Pegasus",
+    "need": 4
+   }
+  ],
+  "distinct_categories": 13,
+  "collector_balanced": true
+ }
+}

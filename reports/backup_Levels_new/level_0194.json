@@ -1,0 +1,1294 @@
+{
+ "order": 194,
+ "stage_id": 194,
+ "content_id": 10287,
+ "cols": 5,
+ "rows": 4,
+ "move_count": 0,
+ "star_count": 7,
+ "move_warn_count": 10,
+ "tutorial_id": 0,
+ "clear_coin_count": 20,
+ "is_repeat": 1,
+ "board_top_down": [
+  [
+   {
+    "id": 4,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_04.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_07.png"
+   },
+   {
+    "id": 12,
+    "type": "collector",
+    "category": 12,
+    "name": "Insects",
+    "need": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_00.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 5,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_05.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_08.png"
+   }
+  ],
+  [
+   {
+    "id": 3,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_00.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_06.png"
+   },
+   {
+    "id": 11,
+    "type": "collector",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "need": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_00.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_06.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 8,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_08.png"
+   }
+  ],
+  [
+   {
+    "id": 2,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 7,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_07.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_03.png"
+   },
+   {
+    "id": 10,
+    "type": "collector",
+    "category": 693,
+    "name": "Summer Sports",
+    "need": 5,
+    "flag": 4,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_00.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_00.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 12,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_12.png"
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 5,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_05.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_05.png"
+   },
+   {
+    "id": 9,
+    "type": "lock",
+    "flag": 0,
+    "extra": 0
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 14,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_14.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 2,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_02.png"
+   }
+  ]
+ ],
+ "reserve_columns": [
+  [
+   {
+    "id": 1,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_10.png"
+   },
+   {
+    "id": 2,
+    "type": "card",
+    "category": 384,
+    "name": "Green Hair",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/384_Green_Hair/Green_Hair_04.png"
+   },
+   {
+    "id": 3,
+    "type": "card",
+    "category": 384,
+    "name": "Green Hair",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/384_Green_Hair/Green_Hair_13.png"
+   },
+   {
+    "id": 4,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 0,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_00.png"
+   },
+   {
+    "id": 5,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_01.png"
+   },
+   {
+    "id": 6,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_11.png"
+   },
+   {
+    "id": 7,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_07.png"
+   },
+   {
+    "id": 8,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_13.png"
+   },
+   {
+    "id": 9,
+    "type": "card",
+    "category": 711,
+    "name": "Ritualist",
+    "variant": 6,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/711_Ritualist/Ritualist_06.png"
+   },
+   {
+    "id": 10,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_10.png"
+   },
+   {
+    "id": 11,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_06.png"
+   },
+   {
+    "id": 12,
+    "type": "card",
+    "category": 846,
+    "name": "Sweet",
+    "variant": 4,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/846_Sweet/Sweet_04.png"
+   },
+   {
+    "id": 13,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_04.png"
+   },
+   {
+    "id": 14,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_09.png"
+   },
+   {
+    "id": 15,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_06.png"
+   },
+   {
+    "id": 16,
+    "type": "card",
+    "category": 1145,
+    "name": "Cookie Jars",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1145_Cookie_Jars/Cookie_Jars_11.png"
+   },
+   {
+    "id": 17,
+    "type": "card",
+    "category": 1145,
+    "name": "Cookie Jars",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1145_Cookie_Jars/Cookie_Jars_08.png"
+   },
+   {
+    "id": 18,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_05.png"
+   },
+   {
+    "id": 19,
+    "type": "card",
+    "category": 711,
+    "name": "Ritualist",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/711_Ritualist/Ritualist_02.png"
+   },
+   {
+    "id": 20,
+    "type": "card",
+    "category": 711,
+    "name": "Ritualist",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/711_Ritualist/Ritualist_04.png"
+   },
+   {
+    "id": 21,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_02.png"
+   },
+   {
+    "id": 22,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_10.png"
+   }
+  ],
+  [
+   {
+    "id": 25,
+    "type": "card",
+    "category": 12,
+    "name": "Insects",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/12_Insects/Insects_00.png"
+   },
+   {
+    "id": 26,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 13,
+    "flag": 3,
+    "extra": 2,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_13.png"
+   },
+   {
+    "id": 27,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_11.png"
+   },
+   {
+    "id": 28,
+    "type": "card",
+    "category": 384,
+    "name": "Green Hair",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/384_Green_Hair/Green_Hair_07.png"
+   },
+   {
+    "id": 29,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 1,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_01.png"
+   },
+   {
+    "id": 30,
+    "type": "card",
+    "category": 384,
+    "name": "Green Hair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/384_Green_Hair/Green_Hair_03.png"
+   },
+   {
+    "id": 31,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_09.png"
+   },
+   {
+    "id": 32,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_01.png"
+   },
+   {
+    "id": 33,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_14.png"
+   },
+   {
+    "id": 34,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_03.png"
+   },
+   {
+    "id": 35,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_15.png"
+   },
+   {
+    "id": 36,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_08.png"
+   },
+   {
+    "id": 37,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_04.png"
+   },
+   {
+    "id": 38,
+    "type": "card",
+    "category": 711,
+    "name": "Ritualist",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/711_Ritualist/Ritualist_14.png"
+   },
+   {
+    "id": 39,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_11.png"
+   },
+   {
+    "id": 40,
+    "type": "card",
+    "category": 1145,
+    "name": "Cookie Jars",
+    "variant": 3,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/1145_Cookie_Jars/Cookie_Jars_03.png"
+   },
+   {
+    "id": 41,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 15,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_15.png"
+   },
+   {
+    "id": 42,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 6,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_06.png"
+   },
+   {
+    "id": 43,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_03.png"
+   },
+   {
+    "id": 44,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_05.png"
+   },
+   {
+    "id": 45,
+    "type": "card",
+    "category": 1145,
+    "name": "Cookie Jars",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1145_Cookie_Jars/Cookie_Jars_07.png"
+   },
+   {
+    "id": 46,
+    "type": "card",
+    "category": 1145,
+    "name": "Cookie Jars",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1145_Cookie_Jars/Cookie_Jars_06.png"
+   },
+   {
+    "id": 47,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_08.png"
+   }
+  ],
+  [
+   {
+    "id": 49,
+    "type": "collector",
+    "category": 42,
+    "name": "Elder",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_01.png"
+   },
+   {
+    "id": 50,
+    "type": "collector",
+    "category": 384,
+    "name": "Green Hair",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/384_Green_Hair/Green_Hair_00.png"
+   },
+   {
+    "id": 51,
+    "type": "collector",
+    "category": 29,
+    "name": "Clock",
+    "need": 7,
+    "flag": 4,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_00.png"
+   },
+   {
+    "id": 52,
+    "type": "collector",
+    "category": 976,
+    "name": "Soldier",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_00.png"
+   },
+   {
+    "id": 53,
+    "type": "collector",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_00.png"
+   },
+   {
+    "id": 54,
+    "type": "collector",
+    "category": 876,
+    "name": "Grow",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_00.png"
+   },
+   {
+    "id": 55,
+    "type": "collector",
+    "category": 932,
+    "name": "Dog Leash",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_00.png"
+   },
+   {
+    "id": 56,
+    "type": "collector",
+    "category": 239,
+    "name": "Aliens",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_02.png"
+   },
+   {
+    "id": 57,
+    "type": "collector",
+    "category": 1145,
+    "name": "Cookie Jars",
+    "need": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1145_Cookie_Jars/Cookie_Jars_00.png"
+   },
+   {
+    "id": 58,
+    "type": "collector",
+    "category": 711,
+    "name": "Ritualist",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/711_Ritualist/Ritualist_00.png"
+   },
+   {
+    "id": 59,
+    "type": "collector",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "need": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_02.png"
+   },
+   {
+    "id": 60,
+    "type": "collector",
+    "category": 863,
+    "name": "Pair",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_00.png"
+   },
+   {
+    "id": 61,
+    "type": "collector",
+    "category": 846,
+    "name": "Sweet",
+    "need": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/846_Sweet/Sweet_00.png"
+   }
+  ],
+  [
+   {
+    "id": 73,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_08.png"
+   },
+   {
+    "id": 74,
+    "type": "card",
+    "category": 384,
+    "name": "Green Hair",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/384_Green_Hair/Green_Hair_00.png"
+   },
+   {
+    "id": 75,
+    "type": "card",
+    "category": 395,
+    "name": "Children's Room Goods",
+    "variant": 4,
+    "flag": 1,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/395_Childrens_Room_Goods/Childrens_Room_Goods_04.png"
+   },
+   {
+    "id": 76,
+    "type": "card",
+    "category": 384,
+    "name": "Green Hair",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/384_Green_Hair/Green_Hair_05.png"
+   },
+   {
+    "id": 77,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_12.png"
+   },
+   {
+    "id": 78,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_14.png"
+   },
+   {
+    "id": 79,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_08.png"
+   },
+   {
+    "id": 80,
+    "type": "card",
+    "category": 976,
+    "name": "Soldier",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/976_Soldier/Soldier_00.png"
+   },
+   {
+    "id": 81,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_12.png"
+   },
+   {
+    "id": 82,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_06.png"
+   },
+   {
+    "id": 83,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 10,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_10.png"
+   },
+   {
+    "id": 84,
+    "type": "card",
+    "category": 1145,
+    "name": "Cookie Jars",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1145_Cookie_Jars/Cookie_Jars_04.png"
+   },
+   {
+    "id": 85,
+    "type": "card",
+    "category": 932,
+    "name": "Dog Leash",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/932_Dog_Leash/Dog_Leash_00.png"
+   },
+   {
+    "id": 86,
+    "type": "card",
+    "category": 846,
+    "name": "Sweet",
+    "variant": 11,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/846_Sweet/Sweet_11.png"
+   },
+   {
+    "id": 87,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_04.png"
+   },
+   {
+    "id": 88,
+    "type": "card",
+    "category": 1145,
+    "name": "Cookie Jars",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1145_Cookie_Jars/Cookie_Jars_14.png"
+   },
+   {
+    "id": 89,
+    "type": "card",
+    "category": 846,
+    "name": "Sweet",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/846_Sweet/Sweet_05.png"
+   },
+   {
+    "id": 90,
+    "type": "card",
+    "category": 846,
+    "name": "Sweet",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/846_Sweet/Sweet_00.png"
+   },
+   {
+    "id": 91,
+    "type": "card",
+    "category": 846,
+    "name": "Sweet",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/846_Sweet/Sweet_02.png"
+   },
+   {
+    "id": 92,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 2,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_02.png"
+   },
+   {
+    "id": 93,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 0,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_00.png"
+   },
+   {
+    "id": 94,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_14.png"
+   }
+  ],
+  [
+   {
+    "id": 97,
+    "type": "card",
+    "category": 693,
+    "name": "Summer Sports",
+    "variant": 9,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/693_Summer_Sports/Summer_Sports_09.png"
+   },
+   {
+    "id": 98,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 1,
+    "flag": 3,
+    "extra": 4,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_01.png"
+   },
+   {
+    "id": 99,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_05.png"
+   },
+   {
+    "id": 100,
+    "type": "card",
+    "category": 42,
+    "name": "Elder",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/42_Elder/Elder_12.png"
+   },
+   {
+    "id": 101,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 6,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_06.png"
+   },
+   {
+    "id": 102,
+    "type": "card",
+    "category": 384,
+    "name": "Green Hair",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/384_Green_Hair/Green_Hair_12.png"
+   },
+   {
+    "id": 103,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 12,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_12.png"
+   },
+   {
+    "id": 104,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_13.png"
+   },
+   {
+    "id": 105,
+    "type": "card",
+    "category": 29,
+    "name": "Clock",
+    "variant": 4,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/29_Clock/Clock_04.png"
+   },
+   {
+    "id": 106,
+    "type": "card",
+    "category": 876,
+    "name": "Grow",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/876_Grow/Grow_03.png"
+   },
+   {
+    "id": 107,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_11.png"
+   },
+   {
+    "id": 108,
+    "type": "card",
+    "category": 239,
+    "name": "Aliens",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/239_Aliens/Aliens_05.png"
+   },
+   {
+    "id": 109,
+    "type": "card",
+    "category": 1145,
+    "name": "Cookie Jars",
+    "variant": 5,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1145_Cookie_Jars/Cookie_Jars_05.png"
+   },
+   {
+    "id": 110,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_01.png"
+   },
+   {
+    "id": 111,
+    "type": "card",
+    "category": 711,
+    "name": "Ritualist",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/711_Ritualist/Ritualist_03.png"
+   },
+   {
+    "id": 112,
+    "type": "card",
+    "category": 846,
+    "name": "Sweet",
+    "variant": 8,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/846_Sweet/Sweet_08.png"
+   },
+   {
+    "id": 113,
+    "type": "card",
+    "category": 306,
+    "name": "Coffee Drinkers",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/306_Coffee_Drinkers/Coffee_Drinkers_07.png"
+   },
+   {
+    "id": 114,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 3,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_03.png"
+   },
+   {
+    "id": 115,
+    "type": "card",
+    "category": 270,
+    "name": "Famous Monsters With Blue Hats",
+    "variant": 11,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/270_Famous_Monsters_With_Blue_Hats/Famous_Monsters_With_Blue_Hats_11.png"
+   },
+   {
+    "id": 116,
+    "type": "card",
+    "category": 863,
+    "name": "Pair",
+    "variant": 14,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/863_Pair/Pair_14.png"
+   },
+   {
+    "id": 117,
+    "type": "card",
+    "category": 846,
+    "name": "Sweet",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/846_Sweet/Sweet_13.png"
+   },
+   {
+    "id": 118,
+    "type": "card",
+    "category": 1145,
+    "name": "Cookie Jars",
+    "variant": 1,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/1145_Cookie_Jars/Cookie_Jars_01.png"
+   },
+   {
+    "id": 119,
+    "type": "card",
+    "category": 711,
+    "name": "Ritualist",
+    "variant": 7,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/711_Ritualist/Ritualist_07.png"
+   },
+   {
+    "id": 120,
+    "type": "card",
+    "category": 711,
+    "name": "Ritualist",
+    "variant": 13,
+    "flag": 0,
+    "extra": 0,
+    "art": "Art/Catedrop/Cards/711_Ritualist/Ritualist_13.png"
+   }
+  ]
+ ],
+ "summary": {
+  "board_cards": 16,
+  "reserve_cards": 104,
+  "collectors": [
+   {
+    "category": 693,
+    "name": "Summer Sports",
+    "need": 5
+   },
+   {
+    "category": 12,
+    "name": "Insects",
+    "need": 5
+   },
+   {
+    "category": 395,
+    "name": "Children's Room Goods",
+    "need": 8
+   }
+  ],
+  "distinct_categories": 16,
+  "collector_balanced": true
+ }
+}
