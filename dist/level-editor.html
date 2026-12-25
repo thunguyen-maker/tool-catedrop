@@ -374,10 +374,9 @@ body.canvas-previewing #stage .board.edit{pointer-events:none}
   <div class="tabs"><button id="tabEdit" class="on">✏️ Chỉnh sửa</button><button id="tabPlay">▶ Chơi thử</button></div>
   <div class="spacer"></div>
   <button id="btnImport" title="Chọn 1 hoặc nhiều file .json">📂 Nhập JSON</button>
-  <button id="btnSaveFile" title="Ghi đè file gốc của level đang chọn (có hỏi lại)">💾 Lưu file</button>
+  <button id="btnSaveFile" title="Ghi đè file đang mở của level này (có hỏi lại). Level chưa có file thì chọn file 1 lần">💾 Lưu file</button>
   <button id="btnExport" class="pri" title="Chọn thư mục + tên file để lưu level này">⬇ Xuất level này</button>
   <button id="btnExportAll" title="Chọn thư mục để lưu tất cả level (mỗi level 1 file)">⬇ Xuất tất cả</button>
-  <button id="btnExportDir" title="Chọn thư mục để xuất level">📁 Chọn thư mục xuất</button>
   <input type="file" id="file" accept=".json,application/json" multiple hidden>
   <input type="file" id="dir" webkitdirectory multiple hidden>
 </header>
@@ -2115,64 +2114,49 @@ async function writeLevelsFile(name,text){
     return true;
   }catch(err){toast('Không ghi được '+name+': '+err.message);return false;}
 }
+/* LƯU FILE = ghi đè file đang mở của level (có hỏi lại). Level chưa gắn với file nào (ví dụ level có sẵn trong tool) thì cho chọn file 1 lần
+ * rồi gắn vào level, các lần bấm sau ghi đè thẳng file đó.
+ * XUẤT = mỗi lần đều hỏi chọn nơi lưu: "Xuất level này" chọn tên/vị trí file, "Xuất tất cả" chọn thư mục.
+ * Trình duyệt không có File System Access API -> tải file xuống. */
+const JSON_TYPES=[{description:'Level JSON',accept:{'application/json':['.json']}}];
+async function writeHandle(h,text){
+  const perm=h.queryPermission?await h.queryPermission({mode:'readwrite'}):'granted';
+  if(perm!=='granted'){const r=await h.requestPermission({mode:'readwrite'});if(r!=='granted')throw new Error('chưa cấp quyền ghi');}
+  const w=await h.createWritable();await w.write(text);await w.close();
+}
 async function saveCurrentFile(){
-  const L=cur(),h=levelFileHandles.get(L);
-  if(!h){toast('Level này chưa có file gốc để ghi đè. Hãy mở file bằng "Nhập JSON" / "Mở nhanh level" (Chrome/Edge) hoặc dùng Xuất level này.');return;}
-  if(!confirm(`Ghi đè file "${h.name||'level'}" bằng nội dung level "${L.name}"?\n\nNội dung cũ của file sẽ bị thay thế và không thể hoàn tác.`))return;
+  const L=cur();let h=levelFileHandles.get(L);const text=catedropText(L,store.cur);
   try{
-    const perm=h.queryPermission?await h.queryPermission({mode:'readwrite'}):'granted';
-    if(perm!=='granted'){
-      const requested=await h.requestPermission({mode:'readwrite'});
-      if(requested!=='granted')throw new Error('chưa cấp quyền ghi');
+    if(h){
+      if(!confirm(`Ghi đè file "${h.name||'level'}" bằng nội dung level "${L.name}"?\n\nNội dung cũ của file sẽ bị thay thế và không thể hoàn tác.`))return;
+    }else{
+      if(!window.showSaveFilePicker){toast('Level này chưa có file đang mở. Hãy mở file bằng "Nhập JSON" / "Mở nhanh level" (Chrome/Edge), hoặc dùng "Xuất level này".');return;}
+      h=await window.showSaveFilePicker({suggestedName:`level_${String(store.cur+1).padStart(4,'0')}.json`,id:'catedrop-save',types:JSON_TYPES});
+      levelFileHandles.set(L,h);   // từ giờ "Lưu file" ghi đè đúng file này
     }
-    const w=await h.createWritable();await w.write(catedropText(L,store.cur));await w.close();
-    markSaved(L);renderLevels();toast('Đã lưu đè file gốc của level');
-  }catch(err){toast('Không lưu được file: '+err.message);}
-}
-/* XUẤT (khác với "💾 Lưu file" – nút đó ghi đè file gốc của level).
- * Lần xuất đầu: chọn 1 thư mục. Thư mục được NHỚ (cả sau khi tải lại trang, lưu handle trong IndexedDB) nên các lần sau
- * "Xuất level này" / "Xuất tất cả" ghi thẳng vào đó, không hỏi lại đường dẫn. Đổi thư mục bằng nút "📁 …" cạnh nút xuất.
- * File đã tồn tại trong thư mục thì hỏi trước khi ghi đè. Trình duyệt không có File System Access API -> tải file xuống như cũ. */
-let exportDirHandle=null;
-const idb=(mode,fn)=>new Promise((ok,no)=>{const r=indexedDB.open('catedrop-tool',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');
-  r.onsuccess=()=>{const tx=r.result.transaction('kv',mode),q=fn(tx.objectStore('kv'));tx.oncomplete=()=>ok(q&&q.result);tx.onerror=()=>no(tx.error);};r.onerror=()=>no(r.error);});
-async function loadExportDir(){try{exportDirHandle=(await idb('readonly',s=>s.get('exportDir')))||null;}catch(e){exportDirHandle=null;}updateExportDirButton();}
-function updateExportDirButton(){const b=$('#btnExportDir');if(!b)return;b.textContent=exportDirHandle?'📁 '+exportDirHandle.name:'📁 Chọn thư mục xuất';b.title=exportDirHandle?'Đang xuất vào thư mục "'+exportDirHandle.name+'". Bấm để đổi thư mục.':'Chọn thư mục để xuất level (được nhớ cho các lần sau)';}
-async function pickExportDir(){
-  const opts={mode:'readwrite',id:'catedrop-export-dir'};const start=exportDirHandle||levelsDirHandle;if(start)opts.startIn=start;
-  const h=await window.showDirectoryPicker(opts);exportDirHandle=h;idb('readwrite',s=>s.put(h,'exportDir')).catch(()=>{});updateExportDirButton();return h;
-}
-/* Trả về thư mục xuất: dùng lại thư mục đã nhớ (xin lại quyền nếu cần), chưa có / bị từ chối thì cho chọn. null = hủy hoặc lỗi. */
-async function ensureExportDir(){
-  try{
-    if(exportDirHandle){
-      let p=await exportDirHandle.queryPermission({mode:'readwrite'});
-      if(p!=='granted')p=await exportDirHandle.requestPermission({mode:'readwrite'});
-      if(p==='granted')return exportDirHandle;
-    }
-    return await pickExportDir();
-  }catch(err){if(err.name!=='AbortError')toast('Không mở được thư mục xuất: '+err.message);return null;}
+    await writeHandle(h,text);
+    markSaved(L);renderLevels();toast(`Đã lưu đè file "${h.name||'level'}"`);
+  }catch(err){if(err.name!=='AbortError')toast('Không lưu được file: '+err.message);}
 }
 const fileExists=async(dir,name)=>{try{await dir.getFileHandle(name);return true;}catch(e){return false;}};
 async function writeInto(dir,name,text){const h=await dir.getFileHandle(name,{create:true}),w=await h.createWritable();await w.write(text);await w.close();}
 async function exportJson(name,text){
-  if(!window.showDirectoryPicker){download(name,text);return true;}
-  const dir=await ensureExportDir();if(!dir)return false;
+  if(!window.showSaveFilePicker){download(name,text);return true;}
   try{
-    if(await fileExists(dir,name)&&!confirm(`File "${name}" đã có trong thư mục "${dir.name}".\n\nGhi đè?`))return false;
-    await writeInto(dir,name,text);toast(`Đã xuất ${name} → ${dir.name}`);return true;
-  }catch(err){toast('Không xuất được '+name+': '+err.message);return false;}
+    const h=await window.showSaveFilePicker({suggestedName:name,id:'catedrop-export',types:JSON_TYPES});   // hộp thoại hệ thống đã hỏi ghi đè nếu file trùng tên
+    await writeHandle(h,text);toast(`Đã xuất ${h.name}`);return true;
+  }catch(err){if(err.name!=='AbortError')toast('Không xuất được '+name+': '+err.message);return false;}
 }
 async function exportAllLevels(levels){
-  const nameOf=i=>`level_${String(i+1).padStart(4,'0')}.json`;
-  if(!window.showDirectoryPicker){levels.forEach((t,i)=>exportJson(nameOf(i),typeof t==='string'?t:JSON.stringify(t,null,1)+'\n'));return true;}
-  const dir=await ensureExportDir();if(!dir)return false;
+  const nameOf=i=>`level_${String(i+1).padStart(4,'0')}.json`,textOf=(t)=>typeof t==='string'?t:JSON.stringify(t,null,1)+'\n';
+  if(!window.showDirectoryPicker){levels.forEach((t,i)=>download(nameOf(i),textOf(t)));return true;}
   try{
+    const dir=await window.showDirectoryPicker({mode:'readwrite',id:'catedrop-export-all'});
     let exist=0;for(let i=0;i<levels.length;i++)if(await fileExists(dir,nameOf(i)))exist++;
     if(exist&&!confirm(`Thư mục "${dir.name}" đã có ${exist}/${levels.length} file trùng tên (level_XXXX.json).\n\nGhi đè các file đó?`))return false;
-    for(let i=0;i<levels.length;i++)await writeInto(dir,nameOf(i),typeof levels[i]==='string'?levels[i]:JSON.stringify(levels[i],null,1)+'\n');
+    for(let i=0;i<levels.length;i++)await writeInto(dir,nameOf(i),textOf(levels[i]));
     toast(`Đã xuất ${levels.length} level vào thư mục "${dir.name}"`);return true;
-  }catch(err){toast('Không xuất được: '+err.message);return false;}
+  }catch(err){if(err.name!=='AbortError')toast('Không xuất được: '+err.message);return false;}
 }
 function exportLevel(L,i){
   return{schema:'card-sort-level/1',level:i+1,name:L.name,moves:L.moves,waitSlots:L.waitSlots,adSlots:L.adSlots,
@@ -2739,12 +2723,16 @@ function queueCell(L,r,H){
   if(r===0&&q.length>H)e.insertAdjacentHTML('beforeend',`<em class="more" title="Còn ${q.length-H} chủ đề nữa trong hàng chờ">+${q.length-H}</em>`);
   return e;
 }
+/* Dồn thẻ của từng cột xuống phía bàn chơi (giữ nguyên thứ tự), ô trống dồn hết lên trên cùng. Dùng sau khi xóa chủ đề/thẻ. Ctrl+Z hoàn tác được. */
+function compactEditSlots(){const L=cur();ensureEditorSlots(L);let moved=0;
+  L.editSlots=L.editSlots.map((col,c)=>{if(c===TCOL)return col;const cards=col.filter(Boolean),out=Array(col.length-cards.length).fill(null).concat(cards);if(out.some((x,i)=>x!==col[i]))moved++;return out;});
+  if(!moved)return toast('Không có ô trống nào cần dồn');selectedEditCell=null;selectedEditCells.clear();changed();toast('Đã dồn thẻ xuống, không còn ô trống giữa các thẻ');}
 function renderEditor(){
   const L=typeof canvasPreviewLevel==='function'?canvasPreviewLevel():cur();editRemember(L);const H=L.hiddenRows;const stage=$('#stage');stage.innerHTML='';
   const wrap=el('div','board edit'+(stackZoom?' stack-zoom':''));
   wrap.append(el('div','hint','Khối xanh = <b>bài úp</b>. Bấm ô để đặt đúng vị trí; kéo thả để đổi chỗ.'));
   const stackTools=el('div','stack-tools');stackTools.innerHTML=`<b>Stack bài úp</b><span class="stack-depth">${H} hàng</span>`;
-  const minus=el('button','sm','−'),plus=el('button','sm pri','＋ Thêm hàng'),zoom=el('button','sm','🔍 Phóng to');zoom.title='Phóng to khu vực stack để chỉnh riêng';zoom.onclick=()=>{stackZoom=!stackZoom;renderEditor();};minus.title='Bớt 1 hàng bài úp';plus.title='Thêm 1 hàng bài úp';minus.disabled=H<=0;minus.onclick=()=>{if(L.hiddenRows>0){L.hiddenRows--;changed();}};plus.onclick=()=>{if(L.hiddenRows<80){L.hiddenRows++;changed();}};stackTools.append(minus,plus,zoom);wrap.append(stackTools);
+  const minus=el('button','sm','−'),plus=el('button','sm pri','＋ Thêm hàng'),zoom=el('button','sm','🔍 Phóng to');zoom.title='Phóng to khu vực stack để chỉnh riêng';zoom.onclick=()=>{stackZoom=!stackZoom;renderEditor();};minus.title='Bớt 1 hàng bài úp';plus.title='Thêm 1 hàng bài úp';minus.disabled=H<=0;minus.onclick=()=>{if(L.hiddenRows>0){L.hiddenRows--;changed();}};plus.onclick=()=>{if(L.hiddenRows<80){L.hiddenRows++;changed();}};const pack=el('button','sm','⬇ Sắp xếp lại');pack.title='Dồn các thẻ xuống sát bàn chơi, không để lại ô trống giữa các thẻ (sau khi xóa chủ đề/thẻ)';pack.onclick=compactEditSlots;stackTools.append(minus,plus,pack,zoom);wrap.append(stackTools);
   if(H>0){const hz=el('div','hzone');for(let r=0;r<H;r++)for(let c=0;c<COLS;c++)hz.append(c===TCOL?queueCell(L,r,H):cardCell(L,c,r,true));wrap.append(hz);requestAnimationFrame(()=>{hz.scrollTop=hz.scrollHeight;});}
   const grid=el('div','grid'),boardTopics=boardTopicIndices(L);
   for(let v=0;v<VIS;v++)for(let c=0;c<COLS;c++){
@@ -3158,6 +3146,8 @@ function renderPlay(){
   playUnlockFx(ph,ufx,kf);
 }
 
+/* Tốc độ bot: thời gian bay của thẻ và khoảng nghỉ giữa 2 nước (ms). Trước đây 520 + 520 ms/nước. */
+const BOT_MOVE_MS=180,BOT_GAP_MS=60,BOT_THINK_MS=5000;   // BOT_THINK_MS: chờ solver tối đa bao lâu trước khi bot tự chơi
 function botSources(){
   const out=[];
   for(let c=0;c<COLS;c++)if(c!==TCOL){const col=P.cols[c],n=col.length;for(let j=Math.max(0,n-visOf(c));j<n;j++)if(!isLocked(col[j]))out.push({type:'board',c,j});}
@@ -3183,8 +3173,12 @@ function botAnimateMove(src,target,apply){
     {transform:'translate(0,0) scale(1) rotate(0deg)',opacity:.9},
     {transform:`translate(${dx*.72}px,${dy*.72}px) scale(1.08) rotate(-3deg)`,opacity:1,offset:.72},
     {transform:`translate(${dx}px,${dy}px) scale(.82) rotate(0deg)`,opacity:.35}],
-    {duration:520,easing:'cubic-bezier(.22,.8,.28,1)',fill:'forwards'});
-  anim.onfinish=()=>{ghost.remove();source.classList.remove('lift');target.classList.remove('hot','drop-hot');if(P){P.botAnimating=false;apply();if(P.botActive&&!P.over&&!P.ad)botTimer=setTimeout(botStep,520);}};
+    {duration:BOT_MOVE_MS,easing:'cubic-bezier(.22,.8,.28,1)',fill:'forwards'});
+  let finished=false;
+  // Hoạt ảnh không chạy khi tab bị ẩn/không focus hoặc trình duyệt giảm chuyển động -> onfinish không bao giờ tới và bot đứng im.
+  // Luôn có timer dự phòng để nước đi vẫn được thực hiện.
+  const finish=()=>{if(finished)return;finished=true;ghost.remove();source.classList.remove('lift');target.classList.remove('hot','drop-hot');if(P){P.botAnimating=false;apply();if(P.botActive&&!P.over&&!P.ad)botTimer=setTimeout(botStep,BOT_GAP_MS);}};
+  anim.onfinish=finish;setTimeout(finish,BOT_MOVE_MS+250);
   return true;
 }
 function botPlanAction(a){
@@ -3227,12 +3221,19 @@ function prepareBotPlan(){
   P.botThinking=true;toast('Bot đang lấy đường giải…');
   const game=P;
   if(game.botStop)game.botStop();
-  game.botStop=startCheck(P.L,({solve:r})=>{
-    if(P!==game||!P.botActive)return;
-    P.botThinking=false;
-    if(r&&r.status==='solved'&&Array.isArray(r.path)&&r.path.length){P.botPlan=r.path;P.botPlanIndex=0;toast('Bot đã tìm được đường giải');botStep();}
-    else {P.botActive=false;toast('Bot chưa tìm được đường giải cho level này');renderPlay();}
-  });
+  // Không có lời giải (solver chưa ra / quá lâu) thì KHÔNG dừng: bot tự chơi theo luật riêng (botTryMove) thay vì đứng im.
+  const fallback=msg=>{if(P!==game||!P.botActive||!P.botThinking)return;clearTimeout(game.botThinkTimer);P.botThinking=false;if(game.botStop)game.botStop();toast(msg);botStep();};
+  // Giải trực tiếp (không dùng Web Worker): mở bằng file:// thì worker tạo từ blob có thể không chạy, làm bot đứng im.
+  const input={waitSlots:P.L.waitSlots,hiddenRows:P.L.hiddenRows,topics:clone(P.L.topics),cols:clone(P.L.cols)};
+  game.botStop=()=>{game.botSolveCancelled=true;};
+  setTimeout(()=>{
+    if(game.botSolveCancelled||P!==game||!P.botActive||!P.botThinking)return;
+    let r=null;try{r=solve(input,{nodes:300000,beam:30});}catch(e){console.warn('bot solve',e);toast('Solver lỗi: '+e.message);}
+    if(P!==game||!P.botActive||!P.botThinking)return;
+    if(r&&r.status==='solved'&&Array.isArray(r.path)&&r.path.length){clearTimeout(game.botThinkTimer);P.botThinking=false;P.botPlan=r.path;P.botPlanIndex=0;toast('Bot đã tìm được đường giải');botStep();}
+    else fallback('Solver chưa tìm được đường giải – bot tự chơi theo luật riêng');
+  },30);
+  game.botThinkTimer=setTimeout(()=>fallback('Solver chạy quá lâu – bot tự chơi theo luật riêng'),BOT_THINK_MS);
   return false;
 }
 function botTryMove(){
@@ -3296,14 +3297,15 @@ function botStep(){
     moved=botTryMove();
   }
   if(!moved){P.botActive=false;renderPlay();return;}
-  if(!P.botAnimating)botTimer=setTimeout(botStep,520);
+  if(!P.botAnimating)botTimer=setTimeout(botStep,BOT_GAP_MS);
 }
 function toggleBot(){
   if(!P)return;
   P.botActive=!P.botActive;clearTimeout(botTimer);
   if(P.botActive){P.botStates=new Set();P.botPlan=null;P.botPlanIndex=0;P.botAnimating=false;P.botReplayOnly=false;prepareBotPlan();}
   renderPlay();
-  if(P.botActive&&!P.botThinking&&!P.botPlan)botTimer=setTimeout(botStep,260);
+  // Kể cả khi đã có sẵn lời giải (từ "Kiểm tra") vẫn phải khởi động bot, nếu không nó bật mà đứng im.
+  if(P.botActive&&!P.botThinking)botTimer=setTimeout(botStep,100);
 }
 
 /* ---- Gimmick: Băng (Ice) + Khóa/Chìa (Lock & Key) ---- */
@@ -3485,7 +3487,6 @@ $('#btnSaveFile').onclick=saveCurrentFile;
 /* Xuất = luôn chọn nơi lưu; "💾 Lưu file" mới là ghi đè file gốc. */
 $('#btnExport').onclick=async()=>{const L=cur();if(await exportJson(`level_${String(store.cur+1).padStart(4,'0')}.json`,catedropText(L,store.cur))){markSaved(L);renderLevels();}};
 $('#btnExportAll').onclick=async()=>{const ls=store.levels.slice();if(await exportAllLevels(ls.map((L,i)=>catedropText(L,i)))){ls.forEach(markSaved);renderLevels();}};
-$('#btnExportDir').onclick=async()=>{if(!window.showDirectoryPicker)return toast('Trình duyệt này không hỗ trợ chọn thư mục – file sẽ được tải xuống.');try{const h=await pickExportDir();toast('Thư mục xuất: '+h.name);}catch(err){if(err.name!=='AbortError')toast('Không chọn được thư mục: '+err.message);}};
 /* Mở file bằng File System Access API (Chrome/Edge) để giữ handle -> nút "💾 Lưu file" ghi đè được đúng file đã mở. Trình duyệt khác: dùng ô chọn file thường (không ghi đè được). */
 $('#btnImport').onclick=async()=>{
   if(!window.showOpenFilePicker)return $('#file').click();
@@ -3544,7 +3545,7 @@ $('#btnGen').onclick=()=>{
 $('#btnShuffle').onclick=()=>{const L=cur();const lens=L.cols.map(c=>c.length);const all=shuffle(L.cols.flat());let p=0;L.cols=lens.map(n=>{const a=all.slice(p,p+n);p+=n;return a;});changed();};
 $('#btnClear').onclick=()=>{if(!confirm('Xóa toàn bộ thẻ trên bàn?'))return;cur().cols=[[],[],[],[],[]];changed();};
 
-load();bindSettings();fullRender();loadExportDir();loadAnalysisDb().then(()=>{renderLevels();if(mode==='edit')renderSolve();});if(loadNote)setTimeout(()=>toast(loadNote),300);
+load();bindSettings();fullRender();loadAnalysisDb().then(()=>{renderLevels();if(mode==='edit')renderSolve();});if(loadNote)setTimeout(()=>toast(loadNote),300);
 
 window.addEventListener('keydown',e=>{
   if(e.target.matches('input,textarea,select')||document.querySelector('dialog[open]'))return;

@@ -103,6 +103,8 @@ function renderPlay(){
   playUnlockFx(ph,ufx,kf);
 }
 
+/* Tốc độ bot: thời gian bay của thẻ và khoảng nghỉ giữa 2 nước (ms). Trước đây 520 + 520 ms/nước. */
+const BOT_MOVE_MS=180,BOT_GAP_MS=60,BOT_THINK_MS=5000;   // BOT_THINK_MS: chờ solver tối đa bao lâu trước khi bot tự chơi
 function botSources(){
   const out=[];
   for(let c=0;c<COLS;c++)if(c!==TCOL){const col=P.cols[c],n=col.length;for(let j=Math.max(0,n-visOf(c));j<n;j++)if(!isLocked(col[j]))out.push({type:'board',c,j});}
@@ -128,8 +130,12 @@ function botAnimateMove(src,target,apply){
     {transform:'translate(0,0) scale(1) rotate(0deg)',opacity:.9},
     {transform:`translate(${dx*.72}px,${dy*.72}px) scale(1.08) rotate(-3deg)`,opacity:1,offset:.72},
     {transform:`translate(${dx}px,${dy}px) scale(.82) rotate(0deg)`,opacity:.35}],
-    {duration:520,easing:'cubic-bezier(.22,.8,.28,1)',fill:'forwards'});
-  anim.onfinish=()=>{ghost.remove();source.classList.remove('lift');target.classList.remove('hot','drop-hot');if(P){P.botAnimating=false;apply();if(P.botActive&&!P.over&&!P.ad)botTimer=setTimeout(botStep,520);}};
+    {duration:BOT_MOVE_MS,easing:'cubic-bezier(.22,.8,.28,1)',fill:'forwards'});
+  let finished=false;
+  // Hoạt ảnh không chạy khi tab bị ẩn/không focus hoặc trình duyệt giảm chuyển động -> onfinish không bao giờ tới và bot đứng im.
+  // Luôn có timer dự phòng để nước đi vẫn được thực hiện.
+  const finish=()=>{if(finished)return;finished=true;ghost.remove();source.classList.remove('lift');target.classList.remove('hot','drop-hot');if(P){P.botAnimating=false;apply();if(P.botActive&&!P.over&&!P.ad)botTimer=setTimeout(botStep,BOT_GAP_MS);}};
+  anim.onfinish=finish;setTimeout(finish,BOT_MOVE_MS+250);
   return true;
 }
 function botPlanAction(a){
@@ -172,12 +178,19 @@ function prepareBotPlan(){
   P.botThinking=true;toast('Bot đang lấy đường giải…');
   const game=P;
   if(game.botStop)game.botStop();
-  game.botStop=startCheck(P.L,({solve:r})=>{
-    if(P!==game||!P.botActive)return;
-    P.botThinking=false;
-    if(r&&r.status==='solved'&&Array.isArray(r.path)&&r.path.length){P.botPlan=r.path;P.botPlanIndex=0;toast('Bot đã tìm được đường giải');botStep();}
-    else {P.botActive=false;toast('Bot chưa tìm được đường giải cho level này');renderPlay();}
-  });
+  // Không có lời giải (solver chưa ra / quá lâu) thì KHÔNG dừng: bot tự chơi theo luật riêng (botTryMove) thay vì đứng im.
+  const fallback=msg=>{if(P!==game||!P.botActive||!P.botThinking)return;clearTimeout(game.botThinkTimer);P.botThinking=false;if(game.botStop)game.botStop();toast(msg);botStep();};
+  // Giải trực tiếp (không dùng Web Worker): mở bằng file:// thì worker tạo từ blob có thể không chạy, làm bot đứng im.
+  const input={waitSlots:P.L.waitSlots,hiddenRows:P.L.hiddenRows,topics:clone(P.L.topics),cols:clone(P.L.cols)};
+  game.botStop=()=>{game.botSolveCancelled=true;};
+  setTimeout(()=>{
+    if(game.botSolveCancelled||P!==game||!P.botActive||!P.botThinking)return;
+    let r=null;try{r=solve(input,{nodes:300000,beam:30});}catch(e){console.warn('bot solve',e);toast('Solver lỗi: '+e.message);}
+    if(P!==game||!P.botActive||!P.botThinking)return;
+    if(r&&r.status==='solved'&&Array.isArray(r.path)&&r.path.length){clearTimeout(game.botThinkTimer);P.botThinking=false;P.botPlan=r.path;P.botPlanIndex=0;toast('Bot đã tìm được đường giải');botStep();}
+    else fallback('Solver chưa tìm được đường giải – bot tự chơi theo luật riêng');
+  },30);
+  game.botThinkTimer=setTimeout(()=>fallback('Solver chạy quá lâu – bot tự chơi theo luật riêng'),BOT_THINK_MS);
   return false;
 }
 function botTryMove(){
@@ -241,14 +254,15 @@ function botStep(){
     moved=botTryMove();
   }
   if(!moved){P.botActive=false;renderPlay();return;}
-  if(!P.botAnimating)botTimer=setTimeout(botStep,520);
+  if(!P.botAnimating)botTimer=setTimeout(botStep,BOT_GAP_MS);
 }
 function toggleBot(){
   if(!P)return;
   P.botActive=!P.botActive;clearTimeout(botTimer);
   if(P.botActive){P.botStates=new Set();P.botPlan=null;P.botPlanIndex=0;P.botAnimating=false;P.botReplayOnly=false;prepareBotPlan();}
   renderPlay();
-  if(P.botActive&&!P.botThinking&&!P.botPlan)botTimer=setTimeout(botStep,260);
+  // Kể cả khi đã có sẵn lời giải (từ "Kiểm tra") vẫn phải khởi động bot, nếu không nó bật mà đứng im.
+  if(P.botActive&&!P.botThinking)botTimer=setTimeout(botStep,100);
 }
 
 /* ---- Gimmick: Băng (Ice) + Khóa/Chìa (Lock & Key) ---- */

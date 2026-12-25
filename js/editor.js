@@ -33,12 +33,16 @@ function queueCell(L,r,H){
   if(r===0&&q.length>H)e.insertAdjacentHTML('beforeend',`<em class="more" title="Còn ${q.length-H} chủ đề nữa trong hàng chờ">+${q.length-H}</em>`);
   return e;
 }
+/* Dồn thẻ của từng cột xuống phía bàn chơi (giữ nguyên thứ tự), ô trống dồn hết lên trên cùng. Dùng sau khi xóa chủ đề/thẻ. Ctrl+Z hoàn tác được. */
+function compactEditSlots(){const L=cur();ensureEditorSlots(L);let moved=0;
+  L.editSlots=L.editSlots.map((col,c)=>{if(c===TCOL)return col;const cards=col.filter(Boolean),out=Array(col.length-cards.length).fill(null).concat(cards);if(out.some((x,i)=>x!==col[i]))moved++;return out;});
+  if(!moved)return toast('Không có ô trống nào cần dồn');selectedEditCell=null;selectedEditCells.clear();changed();toast('Đã dồn thẻ xuống, không còn ô trống giữa các thẻ');}
 function renderEditor(){
   const L=typeof canvasPreviewLevel==='function'?canvasPreviewLevel():cur();editRemember(L);const H=L.hiddenRows;const stage=$('#stage');stage.innerHTML='';
   const wrap=el('div','board edit'+(stackZoom?' stack-zoom':''));
   wrap.append(el('div','hint','Khối xanh = <b>bài úp</b>. Bấm ô để đặt đúng vị trí; kéo thả để đổi chỗ.'));
   const stackTools=el('div','stack-tools');stackTools.innerHTML=`<b>Stack bài úp</b><span class="stack-depth">${H} hàng</span>`;
-  const minus=el('button','sm','−'),plus=el('button','sm pri','＋ Thêm hàng'),zoom=el('button','sm','🔍 Phóng to');zoom.title='Phóng to khu vực stack để chỉnh riêng';zoom.onclick=()=>{stackZoom=!stackZoom;renderEditor();};minus.title='Bớt 1 hàng bài úp';plus.title='Thêm 1 hàng bài úp';minus.disabled=H<=0;minus.onclick=()=>{if(L.hiddenRows>0){L.hiddenRows--;changed();}};plus.onclick=()=>{if(L.hiddenRows<80){L.hiddenRows++;changed();}};stackTools.append(minus,plus,zoom);wrap.append(stackTools);
+  const minus=el('button','sm','−'),plus=el('button','sm pri','＋ Thêm hàng'),zoom=el('button','sm','🔍 Phóng to');zoom.title='Phóng to khu vực stack để chỉnh riêng';zoom.onclick=()=>{stackZoom=!stackZoom;renderEditor();};minus.title='Bớt 1 hàng bài úp';plus.title='Thêm 1 hàng bài úp';minus.disabled=H<=0;minus.onclick=()=>{if(L.hiddenRows>0){L.hiddenRows--;changed();}};plus.onclick=()=>{if(L.hiddenRows<80){L.hiddenRows++;changed();}};const pack=el('button','sm','⬇ Sắp xếp lại');pack.title='Dồn các thẻ xuống sát bàn chơi, không để lại ô trống giữa các thẻ (sau khi xóa chủ đề/thẻ)';pack.onclick=compactEditSlots;stackTools.append(minus,plus,pack,zoom);wrap.append(stackTools);
   if(H>0){const hz=el('div','hzone');for(let r=0;r<H;r++)for(let c=0;c<COLS;c++)hz.append(c===TCOL?queueCell(L,r,H):cardCell(L,c,r,true));wrap.append(hz);requestAnimationFrame(()=>{hz.scrollTop=hz.scrollHeight;});}
   const grid=el('div','grid'),boardTopics=boardTopicIndices(L);
   for(let v=0;v<VIS;v++)for(let c=0;c<COLS;c++){

@@ -33,7 +33,7 @@ for (let n = A; n <= B; n++) {
   }
   const final = won ? won.moves : rk;
   const re = raw ? /"move_count"\s*:\s*\d+/ : /"moves"\s*:\s*\d+/;
-  fs.writeFileSync(f, text.replace(re, raw ? '"move_count":' + final : '"moves": ' + final));
+  fs.writeFileSync(f, text.replace(re, raw ? '"move_count": ' + final : '"moves": ' + final));
   out.push({ level: n, định_dạng: raw ? 'gốc' : 'tool', thẻ: cards, thẻ_úp: hidden, minMoves: solved ? r.minMoves + (r.exact ? '' : '≈') : '-', lượt_cũ: oldMoves, rất_khó: rk, đề_xuất: final, nâng: won ? (won.mult === 1 ? 'không' : 'x' + won.mult) : 'KHÔNG THẮNG x3', lần_chơi: total });
   console.log(JSON.stringify(out[out.length - 1]));
 }

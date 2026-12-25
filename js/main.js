@@ -25,7 +25,6 @@ $('#btnSaveFile').onclick=saveCurrentFile;
 /* Xuất = luôn chọn nơi lưu; "💾 Lưu file" mới là ghi đè file gốc. */
 $('#btnExport').onclick=async()=>{const L=cur();if(await exportJson(`level_${String(store.cur+1).padStart(4,'0')}.json`,catedropText(L,store.cur))){markSaved(L);renderLevels();}};
 $('#btnExportAll').onclick=async()=>{const ls=store.levels.slice();if(await exportAllLevels(ls.map((L,i)=>catedropText(L,i)))){ls.forEach(markSaved);renderLevels();}};
-$('#btnExportDir').onclick=async()=>{if(!window.showDirectoryPicker)return toast('Trình duyệt này không hỗ trợ chọn thư mục – file sẽ được tải xuống.');try{const h=await pickExportDir();toast('Thư mục xuất: '+h.name);}catch(err){if(err.name!=='AbortError')toast('Không chọn được thư mục: '+err.message);}};
 /* Mở file bằng File System Access API (Chrome/Edge) để giữ handle -> nút "💾 Lưu file" ghi đè được đúng file đã mở. Trình duyệt khác: dùng ô chọn file thường (không ghi đè được). */
 $('#btnImport').onclick=async()=>{
   if(!window.showOpenFilePicker)return $('#file').click();
@@ -84,7 +83,7 @@ $('#btnGen').onclick=()=>{
 $('#btnShuffle').onclick=()=>{const L=cur();const lens=L.cols.map(c=>c.length);const all=shuffle(L.cols.flat());let p=0;L.cols=lens.map(n=>{const a=all.slice(p,p+n);p+=n;return a;});changed();};
 $('#btnClear').onclick=()=>{if(!confirm('Xóa toàn bộ thẻ trên bàn?'))return;cur().cols=[[],[],[],[],[]];changed();};
 
-load();bindSettings();fullRender();loadExportDir();loadAnalysisDb().then(()=>{renderLevels();if(mode==='edit')renderSolve();});if(loadNote)setTimeout(()=>toast(loadNote),300);
+load();bindSettings();fullRender();loadAnalysisDb().then(()=>{renderLevels();if(mode==='edit')renderSolve();});if(loadNote)setTimeout(()=>toast(loadNote),300);
 
 window.addEventListener('keydown',e=>{
   if(e.target.matches('input,textarea,select')||document.querySelector('dialog[open]'))return;
