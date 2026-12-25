@@ -20,13 +20,13 @@ button.on{background:#e3edff;border-color:var(--blue);color:var(--blue2)}
 button.sm{padding:1px 7px;font-size:12px}
 button:disabled{opacity:.4;cursor:default}
 .tabs{display:flex;gap:4px;margin-left:16px}
-main{flex:1;display:grid;grid-template-columns:230px 1fr 400px;min-height:0}
+main{flex:1;display:grid;grid-template-columns:var(--lw,230px) minmax(0,1fr) var(--rw,400px);min-height:0;position:relative}
 aside{overflow:auto;padding:10px;background:#f8faff}
 #left{border-right:1px solid var(--line)}
 #right{border-left:1px solid var(--line)}
 #center{overflow:auto;display:flex;align-items:flex-start;padding:18px}
 #stage{margin:0 auto}
-@media (max-width:1150px){main{grid-template-columns:170px 1fr 340px}:root{--cw:64px;--ch:80px}.cell.card{font-size:32px}}
+@media (max-width:1150px){main{grid-template-columns:var(--lw,170px) minmax(0,1fr) var(--rw,340px)}:root{--cw:64px;--ch:80px}.cell.card{font-size:32px}}
 .panel{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:10px;margin-bottom:10px}
 .panel h3{margin:0 0 8px;font-size:13px}
 .panel h3 small{font-weight:400;color:var(--mute)}
@@ -205,6 +205,9 @@ body.canvas-previewing #stage .board.edit{pointer-events:none}
 .transform-result-text{display:flex;flex-direction:column;min-width:0;line-height:1.2}.transform-result-text b{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.transform-result-text small{font-size:10px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
 .level-progress-open{width:100%;margin:6px 0 8px;font-weight:700}.lv-meta{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.lv-theme,.lv-diff{padding:1px 5px;border-radius:5px;font-size:10px;font-weight:700}.lv-theme{background:#edf4ff;color:#245ba8}.lv-diff{background:#eef2f7;color:#536274}.lv-diff.ok{background:#e4f7eb;color:#14723b}.lv-diff.warn{background:#fff2d9;color:#9a6300}.lv-diff.bad{background:#ffe4e4;color:#a62222}.lv-diff.pending{background:#eef2f7;color:#718096}.level-progress-dialog{box-sizing:border-box;width:min(96vw,980px);max-width:calc(100vw - 24px);height:min(90vh,820px);max-height:calc(100vh - 24px);padding:18px;overflow:hidden}.level-progress-dialog[open]{display:flex;flex-direction:column}.level-progress-head{display:flex;gap:12px;align-items:flex-start;border-bottom:1px solid #d5e0ef;padding-bottom:10px}.level-progress-head>div{flex:1}.level-progress-head h3{margin:0;color:var(--blue2)}.level-progress-head p{margin:4px 0 0}.level-progress-summary{padding:8px 0;color:var(--mute);font-size:12px}.level-progress-list,#levelProgressList{min-height:0;overflow:auto;flex:1 1 auto}.level-progress-row{display:grid;grid-template-columns:42px minmax(150px,1fr) 150px 130px 150px;gap:8px;align-items:center;padding:7px 8px;border-bottom:1px solid #e6edf6;font-size:12px}.level-progress-row:nth-child(even){background:#f8fbff}.level-progress-row.current{background:#eaf3ff}.level-progress-row .pnum{font-weight:800;color:var(--blue2)}.level-progress-row .pname{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.progress-theme,.progress-diff,.progress-status{font-size:11px}.progress-theme{color:#245ba8;font-weight:700}.progress-diff{font-weight:800}.progress-status{color:var(--mute)}.progress-status.ok{color:#14723b}.progress-status.warn{color:#9a6300}.progress-status.bad{color:#a62222}@media(max-width:800px){.level-progress-row{grid-template-columns:32px minmax(120px,1fr) 110px 100px}.level-progress-row .progress-status{grid-column:2/-1}}
+
+/* thanh kéo giãn khung (js/layout.js) */
+.splitter{position:absolute;top:0;bottom:0;width:8px;cursor:col-resize;z-index:60;touch-action:none}.splitter::after{content:"";position:absolute;left:3px;top:50%;width:2px;height:44px;margin-top:-22px;border-radius:2px;background:#9fb2cf;opacity:.55}.splitter:hover::after,body.resizing .splitter::after{background:#3b82f6;opacity:1}body.resizing{user-select:none;cursor:col-resize}aside.collapsed{padding:0!important;overflow:hidden!important;min-width:0;border:0}
 </style>
 <style>
 /* ---- board ---- */
@@ -3046,7 +3049,8 @@ let P=null,uidc=0,adTimer=null,botTimer=null;
 function startPlay(levelOverride){
   const L=levelOverride||cur(),total=L.waitSlots+L.adSlots;
   clearInterval(adTimer);clearTimeout(botTimer);
-  P={L:clone(L),previewDraft:!!levelOverride,cols:L.cols.map(col=>col.map(k=>{const o=Object.assign({},k,{revealed:false,uid:++uidc});if(k.element==='ice')o.n=iceLeft(k);if(k.element==='lock')o.open=false;return o;})),
+  let ci=0;   // cid: mã thẻ cố định giữa các lần chơi lại (bot người chơi dùng để nhớ thẻ đã thấy)
+  P={L:clone(L),previewDraft:!!levelOverride,cols:L.cols.map(col=>col.map(k=>{const o=Object.assign({},k,{revealed:false,uid:++uidc,cid:ci++});if(k.element==='ice')o.n=iceLeft(k);if(k.element==='lock')o.open=false;return o;})),
      slots:Array(total).fill(null),locked:Array.from({length:total},(_,i)=>i>=L.waitSlots),ad:null,
      prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set(),topicExtra:0,activeOrder:boardTopicIndices(L),nextTopic:Math.min(MAX_ACTIVE,L.topics.length),
      iceTick:new Set(),iceBreak:new Set(),unlockFx:[],keyFrom:null,swapMode:false,botActive:false,botStates:new Set(),botPlan:null,botPlanIndex:0,botThinking:false,botReplayOnly:false};
@@ -3060,21 +3064,7 @@ function activeIdx(){const limit=MAX_ACTIVE+P.topicExtra;return P.activeOrder.fi
 function fillActiveFromQueue(){const limit=MAX_ACTIVE+P.topicExtra;while(P.activeOrder.length<limit&&P.nextTopic<P.L.topics.length){P.activeOrder.unshift(P.nextTopic++);}}
 function advanceCompletedTopic(ti){const at=P.activeOrder.indexOf(ti);if(at>=0)P.activeOrder.splice(at,1);fillActiveFromQueue();}
 function queuedCount(act){return P.L.topics.filter((t,i)=>P.prog[i]<t.required&&!act.includes(i)).length;}
-function gatherSlots(){
-  if(!P)return;
-  let changed=true;
-  while(changed){
-    changed=false;const act=activeIdx();
-    for(let i=0;i<P.slots.length;i++){
-      const card=P.slots[i];if(!card)continue;
-      const ti=act.find(x=>P.L.topics[x]&&P.L.topics[x].id===card.topic);if(ti===undefined)continue;
-      const tp=P.L.topics[ti];P.slots[i]=null;P.prog[ti]++;P.bump=ti;changed=true;
-      if(P.prog[ti]>=tp.required)advanceCompletedTopic(ti);
-      if(hasKey(tp)&&P.prog[ti]===tp.required)openLocks(lockIdx(tp.key),true);
-    }
-  }
-}
-
+/* Luật game: thẻ trong ô chờ KHÔNG tự bay lên chủ đề – phải kéo lên tay (tốn 1 lượt) như mọi nước đi khác. */
 function renderPlay(){
   const L=P.L,act=activeIdx(),stage=$('#stage');stage.innerHTML='';
   const ph=el('div','phone');
@@ -3134,7 +3124,8 @@ function renderPlay(){
     const r=el('div','row');const b1=el('button','pri','Chơi lại'),b2=el('button','','↶ Undo');b1.onclick=()=>startPlay(P.previewDraft?P.L:null);b2.onclick=undo;r.append(b1,b2);o.append(r);ph.append(o);
   }
   const wrap=el('div');wrap.append(ph);
-  const tools=el('div','ptools');const u=el('button','','↶ Undo'),r=el('button','','⟲ Chơi lại'),sw=el('button',P.swapMode?'pri':'','↔ Swap'),bot=el('button',P.botActive?'pri':'','🤖 Bot tự chơi');u.onclick=undo;r.onclick=()=>startPlay(P.previewDraft?P.L:null);sw.title='Bật Swap, sau đó bấm một thẻ đang hiện trên board để đổi với thẻ dưới cùng của cột úp cùng cột';sw.onclick=()=>{P.swapMode=!P.swapMode;renderPlay();};bot.title='Bot tự chọn và thực hiện các nước đi hợp lệ';bot.onclick=toggleBot;tools.append(u,r,sw,bot);
+  const tools=el('div','ptools');const u=el('button','','↶ Undo'),r=el('button','','⟲ Chơi lại'),sw=el('button',P.swapMode?'pri':'','↔ Swap'),bot=el('button',P.botActive&&!P.botHuman?'pri':'','🤖 Bot tự chơi'),hbot=el('button',P.botActive&&P.botHuman?'pri':'','🧑 Bot người chơi'+(P.botActive&&P.botHuman&&HB?` (lần ${HB.attempt})`:''));hbot.title='Bot chỉ thấy thẻ đang hiện, không biết thẻ úp; thua thì nhớ thẻ đã thấy và chơi lại (tối đa 10 lần)';hbot.onclick=toggleHumanBot;u.onclick=undo;
+  const pz=el('button',P.hbPaused?'pri':'',P.hbPaused?'▶ Tiếp tục':'⏸ Tạm dừng');pz.title='Tạm dừng bot người chơi để tự mở ô chờ / dùng booster, rồi bấm Tiếp tục';pz.onclick=pauseHumanBot;r.onclick=()=>startPlay(P.previewDraft?P.L:null);sw.title='Bật Swap, sau đó bấm một thẻ đang hiện trên board để đổi với thẻ dưới cùng của cột úp cùng cột';sw.onclick=()=>{P.swapMode=!P.swapMode;renderPlay();};bot.title='Bot tự chọn và thực hiện các nước đi hợp lệ';bot.onclick=toggleBot;tools.append(u,r,sw,bot,hbot);if(P.botActive&&P.botHuman)tools.append(pz);
   if(P.previewDraft){const back=el('button','','↩ Về bản nháp');back.title='Quay lại bản nháp để chỉnh sửa trước khi áp dụng';back.onclick=returnToTransformDraft;tools.append(back);}wrap.append(tools);
   stage.append(wrap);
   ph.querySelectorAll('[data-ad]').forEach(e=>e.onclick=()=>startAd(e.dataset.ad));
@@ -3177,7 +3168,7 @@ function botAnimateMove(src,target,apply){
   let finished=false;
   // Hoạt ảnh không chạy khi tab bị ẩn/không focus hoặc trình duyệt giảm chuyển động -> onfinish không bao giờ tới và bot đứng im.
   // Luôn có timer dự phòng để nước đi vẫn được thực hiện.
-  const finish=()=>{if(finished)return;finished=true;ghost.remove();source.classList.remove('lift');target.classList.remove('hot','drop-hot');if(P){P.botAnimating=false;apply();if(P.botActive&&!P.over&&!P.ad)botTimer=setTimeout(botStep,BOT_GAP_MS);}};
+  const finish=()=>{if(finished)return;finished=true;ghost.remove();source.classList.remove('lift');target.classList.remove('hot','drop-hot');if(P){P.botAnimating=false;apply();if(P.botActive&&(P.botHuman||!P.over)&&!P.ad)botTimer=setTimeout(botStep,BOT_GAP_MS);}};
   anim.onfinish=finish;setTimeout(finish,BOT_MOVE_MS+250);
   return true;
 }
@@ -3277,6 +3268,7 @@ function jumpToSolutionPath(path){
 
 function botStep(){
   if(!P||!P.botActive||P.botThinking||P.botAnimating)return;
+  if(P.botHuman)return hbStep();
   if(P.over||P.ad){P.botActive=false;renderPlay();return;}
   const key=botStateKey();
   if(P.botStates.has(key)){P.botActive=false;toast('Bot dừng: phát hiện vòng lặp swap');renderPlay();return;}
@@ -3301,7 +3293,7 @@ function botStep(){
 }
 function toggleBot(){
   if(!P)return;
-  P.botActive=!P.botActive;clearTimeout(botTimer);
+  P.botActive=!P.botActive;clearTimeout(botTimer);P.botHuman=false;
   if(P.botActive){P.botStates=new Set();P.botPlan=null;P.botPlanIndex=0;P.botAnimating=false;P.botReplayOnly=false;prepareBotPlan();}
   renderPlay();
   // Kể cả khi đã có sẵn lời giải (từ "Kiểm tra") vẫn phải khởi động bot, nếu không nó bật mà đứng im.
@@ -3421,7 +3413,7 @@ function applyMove(src,t){
   if(toTopic){const ti=+t.dataset.ti,tp=P.L.topics[ti];P.prog[ti]++;P.bump=ti;
     if(P.prog[ti]>=tp.required)advanceCompletedTopic(ti);
     if(hasKey(tp)&&P.prog[ti]===tp.required){P.keyFrom=t.getBoundingClientRect();openLocks(lockIdx(tp.key),true);}}   // chủ đề mang chìa hoàn thành
-  else {P.slots[+t.dataset.i]=card;gatherSlots();}
+  else P.slots[+t.dataset.i]=card;
   P.moves--;checkEnd();renderPlay();
 }
 function applyWrong(src,t){
@@ -3456,6 +3448,160 @@ function checkEnd(){
   else if(P.moves<=0)P.over='lose';
   else if(rescueLocked())toast('Mọi thẻ đều bị khóa – tự mở các thẻ trên bàn');
   else if(!hasMove()&&!P.locked.includes(true))P.over='stuck';   // còn ô khóa thì vẫn có thể xem QC để mở
+}
+</script>
+<script>
+/* ---- js/humanbot.js ---- */
+/* ================= Bot "người chơi" =================
+ * Khác "🤖 Bot tự chơi" (đọc lời giải của solver, biết hết cả thẻ úp), bot này chỉ biết những gì người chơi thấy:
+ *  - chỉ thấy thẻ đang hiện trên bàn + thẻ trong ô chờ; thẻ úp chưa từng lật ra thì KHÔNG biết là chủ đề nào;
+ *  - nhớ mọi thẻ đã từng thấy; thua (hết lượt / hết nước) thì tự chơi lại và dùng những gì đã nhớ (tối đa HB_MAXA lần);
+ *  - mỗi nước: tìm kiếm chùm (beam) vài bước dựa trên thẻ đã biết, ưu tiên lật thẻ úp chưa biết khi chưa có nước tốt.
+ * Cùng thuật toán với tools/sim_learning.js (dùng để đề xuất số lượt). */
+let HB_SLOTPEN=0;   // điểm phạt mỗi thẻ nằm trong ô chờ: 0 vì đưa thẻ xuống ô chờ không bị phạt gì thêm (chỉ tốn 1 lượt)
+const HB_MAXA=10,HB_BEAM=16,HB_DEPTH=5,HB_EXPLORE=14;
+let HB=null;   // {seen:Set<cid>, attempt, tabu:Set}
+
+function hbModel(){
+  const L=P.L;
+  return {nT:L.topics.length,need:L.topics.map(t=>t.required),
+    keyOf:L.topics.map(t=>hasKey(t)?lockIdx(t.key):-1),
+    maxSlots:P.locked.filter(x=>!x).length,lim:MAX_ACTIVE+P.topicExtra};
+}
+function hbState(){
+  const idx=new Map(P.L.topics.map((t,i)=>[t.id,i]));
+  const conv=k=>{const o={id:k.cid,t:idx.has(k.topic)?idx.get(k.topic):-1,k:0,p:0};
+    if(k.element==='mystery')o.k=k.revealed?0:1;
+    else if(k.element==='ice'){const n=iceLeft(k);if(n>0){o.k=2;o.p=n;}}
+    else if(k.element==='lock'&&!k.open){o.k=3;o.p=lockIdx(k.color);}
+    return o;};
+  return {cols:P.cols.map(c=>c.map(conv)),slots:P.slots.filter(Boolean).map(conv),prog:P.prog.slice()};
+}
+const hbClone=S=>({cols:S.cols.map(c=>c.slice()),slots:S.slots.slice(),prog:S.prog.slice()});
+function hbActives(M,S){const a=[];for(let i=0;i<M.nT&&a.length<M.lim;i++)if(S.prog[i]<M.need[i])a.push(i);return a;}
+const hbDone=(M,S)=>S.prog.every((v,i)=>v>=M.need[i]);
+function hbTickIce(S){for(let c=0;c<COLS;c++){const r=S.cols[c];for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++)if(r[j].k===2){const n=r[j].p-1;r[j]=n<=0?{...r[j],k:0,p:0}:{...r[j],p:n};}}}
+function hbScore(M,S,t){
+  S.prog[t]++;
+  if(M.keyOf[t]>=0&&S.prog[t]===M.need[t])for(const r of S.cols)for(let j=0;j<r.length;j++)if(r[j].k===3&&r[j].p===M.keyOf[t])r[j]={...r[j],k:0,p:0};
+}
+function hbReveal(S,c,j){
+  neighborCells(c,j,cc=>S.cols[cc].length).forEach(([cc,jj])=>{if(S.cols[cc][jj].k===1)S.cols[cc][jj]={...S.cols[cc][jj],k:0};});
+}
+function hbMoves(M,S){
+  const out=[],a=hbActives(M,S);
+  // Luật game: thẻ trong ô chờ KHÔNG tự bay lên chủ đề – phải kéo lên tay (tốn 1 lượt)
+  S.slots.forEach((card,si)=>{if(a.includes(card.t))out.push({a:{kind:'slotTopic',si},f:X=>{const x=X.slots.splice(si,1)[0];hbTickIce(X);hbScore(M,X,x.t);}});});
+  for(let c=0;c<COLS;c++){
+    if(c===TCOL)continue;
+    const r=S.cols[c];
+    for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++){
+      const card=r[j];if(card.k!==0)continue;
+      if(a.includes(card.t))out.push({a:{kind:'topic',c,j},f:X=>{hbReveal(X,c,j);hbTickIce(X);const x=X.cols[c].splice(j,1)[0];hbScore(M,X,x.t);}});
+      // Thẻ khớp chủ đề đang mở thì thả thẳng vào chủ đề, không đi qua ô chờ
+      if(!a.includes(card.t)&&S.slots.length<M.maxSlots)out.push({a:{kind:'slot',c,j},f:X=>{hbReveal(X,c,j);const x=X.cols[c].splice(j,1)[0];hbTickIce(X);X.slots.push(x);}});
+      for(let c2=0;c2<COLS;c2++)if(c2!==c&&c2!==TCOL&&S.cols[c2].length<visOf(c2))
+        out.push({a:{kind:'empty',c,j,toC:c2},f:X=>{hbReveal(X,c,j);hbTickIce(X);const x=X.cols[c].splice(j,1)[0];X.cols[c2].push(x);}});
+      const hidden=r.length-visOf(c);
+      if(hidden>0)out.push({a:{kind:'swap',c,j},f:X=>{hbTickIce(X);const t=hidden-1;[X.cols[c][t],X.cols[c][j]]=[X.cols[c][j],X.cols[c][t]];}});
+    }
+  }
+  return out;
+}
+const hbApply=(S,m)=>{const X=hbClone(S);m.f(X);return X;};
+// góc nhìn của người chơi: thẻ chưa từng thấy -> chủ đề ẩn (-1)
+function hbView(S){const V=hbClone(S);V.cols=V.cols.map(r=>r.map(x=>HB.seen.has(x.id)?x:{...x,t:-1}));return V;}
+function hbEval(M,S){
+  let v=0;const a=hbActives(M,S);
+  for(let i=0;i<M.nT;i++)v+=100*Math.min(S.prog[i],M.need[i])+(S.prog[i]>=M.need[i]?40:0);
+  v-=HB_SLOTPEN*S.slots.length;
+  for(const s of S.slots)if(a.includes(s.t))v+=6;
+  for(let c=0;c<COLS;c++){const r=S.cols[c];
+    for(let j=Math.max(0,r.length-visOf(c));j<r.length;j++)if(a.includes(r[j].t))v+=3;else if(!HB.seen.has(r[j].id))v+=HB_EXPLORE;
+    const hid=r.length-visOf(c);
+    for(let j=0;j<hid;j++)if(a.includes(r[j].t))v+=Math.max(1,9-(hid-1-j));
+  }
+  return v;
+}
+const hbKey=S=>S.cols.map(c=>c.map(x=>x.id+':'+x.k+x.p).join(',')).join('|')+'#'+S.slots.map(x=>x.id).sort().join(',')+'#'+S.prog.join(',');
+function hbChoose(M,S){
+  const V=hbView(S),noise=HB.attempt===1?20:15;
+  let beam=[{S:V,first:null,v:0}],best=null;
+  for(let d=0;d<HB_DEPTH;d++){
+    const next=[];
+    for(const n of beam)for(const m of hbMoves(M,n.S)){
+      const X=hbApply(n.S,m);
+      if(hbDone(M,X))return n.first||m;
+      if(d===0&&HB.tabu.has(hbKey(X)))continue;
+      if(!hbMoves(M,X).length)continue;
+      next.push({S:X,first:n.first||m,v:hbEval(M,X)-d*0.4+(d===0?Math.random()*noise:0)});
+    }
+    if(!next.length)break;
+    next.sort((x,y)=>y.v-x.v);beam=next.slice(0,HB_BEAM);
+    if(!best||beam[0].v>best.v)best=beam[0];
+  }
+  if(best)return best.first;
+  const all=hbMoves(M,V);return all.length?all[Math.floor(Math.random()*all.length)]:null;
+}
+function hbMark(){   // ghi nhớ mọi thẻ đang nhìn thấy (trừ thẻ "?" chưa lật)
+  const see=k=>{if(!(k.element==='mystery'&&!k.revealed))HB.seen.add(k.cid);};
+  P.cols.forEach((col,c)=>{if(c===TCOL)return;for(let j=Math.max(0,col.length-visOf(c));j<col.length;j++)see(col[j]);});
+  P.slots.forEach(k=>{if(k)HB.seen.add(k.cid);});
+}
+function hbExec(m){
+  const root=$('#stage'),a=m.a,src={type:'board',c:a.c,j:a.j};
+  let target=null,apply=null;
+  if(a.kind==='slotTopic'){
+    const live=[];P.slots.forEach((k,i)=>{if(k)live.push(i);});const i=live[a.si],ti=P.L.topics.findIndex(t=>t.id===P.slots[i].topic);
+    target=root.querySelector(`.tile[data-ti="${ti}"]`);const s={type:'slot',i};
+    if(!target)return false;return botAnimateMove(s,target,()=>applyMove(s,target));
+  }
+  if(a.kind==='topic'){const ti=P.L.topics.findIndex(t=>t.id===P.cols[a.c][a.j].topic);target=root.querySelector(`.tile[data-ti="${ti}"]`);apply=()=>applyMove(src,target);}
+  else if(a.kind==='slot'){const i=P.slots.findIndex((k,x)=>k===null&&!P.locked[x]);target=root.querySelector(`.slot[data-i="${i}"]`);apply=()=>applyMove(src,target);}
+  else if(a.kind==='empty'){target=root.querySelector(`.cell.empty[data-empty-c="${a.toC}"]`);apply=()=>applyMove(src,target);}
+  else{target=root.querySelector(`.stackbar[data-swap-c="${a.c}"]`);apply=()=>swapBoardCard(a.c,a.j);}
+  if(!target||!apply)return false;
+  return botAnimateMove(src,target,apply);
+}
+function hbRestart(){
+  startPlay(P.previewDraft?P.L:null);
+  P.botActive=true;P.botHuman=true;HB.tabu=new Set();
+  toast(`🧑 Lần ${HB.attempt}/${HB_MAXA}: bot đã nhớ ${HB.seen.size} thẻ`);
+  renderPlay();botTimer=setTimeout(botStep,600);
+}
+function hbStop(msg){if(msg)toast(msg);P.botActive=false;renderPlay();}
+function hbStep(){
+  if(!P||!P.botActive||!P.botHuman||P.botAnimating||P.hbPaused)return;
+  if(P.ad){botTimer=setTimeout(botStep,500);return;}
+  if(P.over){
+    if(P.over==='win')return hbStop(`🧑 Bot người chơi THẮNG ở lần ${HB.attempt}/${HB_MAXA} · dư ${P.moves} lượt · đã nhớ ${HB.seen.size} thẻ`);
+    if(HB.attempt>=HB_MAXA)return hbStop(`🧑 Bot người chơi KHÔNG thắng sau ${HB_MAXA} lần (đã nhớ ${HB.seen.size} thẻ)`);
+    HB.attempt++;return hbRestart();
+  }
+  hbMark();
+  const M=hbModel(),S=hbState();HB.tabu.add(hbKey(S));
+  let m=null;try{m=hbChoose(M,S);}catch(e){console.warn('human bot',e);return hbStop('Bot người chơi lỗi: '+e.message);}
+  if(!m||!hbExec(m)){
+    if(HB.attempt>=HB_MAXA)return hbStop(`🧑 Bot người chơi bế tắc, không thắng sau ${HB_MAXA} lần`);
+    HB.attempt++;return hbRestart();
+  }
+}
+/* Tạm dừng / tiếp tục: khi bot kẹt, bạn có thể tự mở ô chờ (xem QC), swap, đi vài nước… rồi bấm Tiếp tục để bot chơi tiếp từ bàn hiện tại (vẫn giữ trí nhớ). */
+function pauseHumanBot(){
+  if(!P||!P.botActive||!P.botHuman)return;
+  P.hbPaused=!P.hbPaused;clearTimeout(botTimer);
+  if(!P.hbPaused&&!P.botAnimating)botTimer=setTimeout(botStep,200);
+  toast(P.hbPaused?'⏸ Bot người chơi đã tạm dừng – bạn có thể tự đi / mở ô chờ rồi bấm Tiếp tục':'▶ Bot người chơi chơi tiếp');
+  renderPlay();
+}
+function toggleHumanBot(){
+  if(!P)return;
+  if(P.botActive){P.botActive=false;P.botHuman=false;P.hbPaused=false;P.botThinking=false;clearTimeout(botTimer);renderPlay();return;}
+  if(P.over||P.hist.length)startPlay(P.previewDraft?P.L:null);
+  HB={seen:new Set(),attempt:1,tabu:new Set()};
+  P.botActive=true;P.botHuman=true;P.botAnimating=false;
+  toast(`🧑 Bot người chơi: chỉ thấy thẻ đang hiện, thua thì nhớ và chơi lại (tối đa ${HB_MAXA} lần)`);
+  renderPlay();botTimer=setTimeout(botStep,300);
 }
 </script>
 <script>
@@ -3554,6 +3700,48 @@ window.addEventListener('keydown',e=>{
   else if(ctrl&&k==='y'){e.preventDefault();editRedo();}
   else if((e.key==='Delete'||e.key==='Backspace')&&mode==='edit'){e.preventDefault();deleteSelectedCard();}
 });
+</script>
+<script>
+/* ---- js/layout.js ---- */
+/* Kéo giãn / thu gọn từng khung: kéo thanh dọc giữa các khung (danh sách level | bàn | bảng chỉnh sửa).
+ * Nháy đúp vào thanh = thu gọn khung đó (nháy đúp lần nữa = mở lại). Kích thước được nhớ trong trình duyệt. */
+(function(){
+  const KEY='catedrop-layout-v1',main=document.querySelector('main'),left=$('#left'),right=$('#right');
+  if(!main||!left||!right)return;
+  const DEF={lw:230,rw:400},MAXW=700;
+  let sz=Object.assign({},DEF,(()=>{try{return JSON.parse(localStorage.getItem(KEY))||{};}catch(e){return {};}})());
+  let lastOpen={lw:sz.lw>40?sz.lw:DEF.lw,rw:sz.rw>40?sz.rw:DEF.rw};
+  const mk=(cls,title)=>{const d=document.createElement('div');d.className='splitter '+cls;d.title=title;main.append(d);return d;};
+  const sl=mk('sp-left','Kéo để đổi độ rộng danh sách level · nháy đúp để thu gọn / mở'),sr=mk('sp-right','Kéo để đổi độ rộng bảng chỉnh sửa · nháy đúp để thu gọn / mở');
+  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+  function place(){
+    const m=main.getBoundingClientRect(),l=left.getBoundingClientRect(),r=right.getBoundingClientRect();
+    sl.style.left=(l.right-m.left-4)+'px';sr.style.left=(r.left-m.left-4)+'px';
+  }
+  function apply(save=true){
+    main.style.setProperty('--lw',sz.lw+'px');main.style.setProperty('--rw',sz.rw+'px');
+    left.classList.toggle('collapsed',sz.lw<=0);right.classList.toggle('collapsed',sz.rw<=0);
+    place();if(save)try{localStorage.setItem(KEY,JSON.stringify(sz));}catch(e){}
+  }
+  function drag(handle,which){
+    handle.addEventListener('pointerdown',ev=>{
+      ev.preventDefault();handle.setPointerCapture(ev.pointerId);document.body.classList.add('resizing');
+      const mv=e=>{
+        const m=main.getBoundingClientRect();
+        let w=which==='lw'?e.clientX-m.left:m.right-e.clientX;
+        w=clamp(w,0,MAXW);if(w<60)w=0;          // kéo sát mép = thu gọn hẳn
+        sz[which]=Math.round(w);if(w>0)lastOpen[which]=sz[which];apply(false);
+      };
+      const up=()=>{handle.removeEventListener('pointermove',mv);handle.removeEventListener('pointerup',up);handle.removeEventListener('pointercancel',up);document.body.classList.remove('resizing');apply(true);};
+      handle.addEventListener('pointermove',mv);handle.addEventListener('pointerup',up);handle.addEventListener('pointercancel',up);
+    });
+    handle.addEventListener('dblclick',()=>{sz[which]=sz[which]>0?0:(lastOpen[which]||DEF[which]);apply();});
+  }
+  drag(sl,'lw');drag(sr,'rw');
+  addEventListener('resize',place);
+  if(window.ResizeObserver){const ro=new ResizeObserver(place);ro.observe(left);ro.observe(right);ro.observe(main);}
+  apply(false);
+})();
 </script>
 </body>
 </html>

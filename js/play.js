@@ -3,7 +3,8 @@ let P=null,uidc=0,adTimer=null,botTimer=null;
 function startPlay(levelOverride){
   const L=levelOverride||cur(),total=L.waitSlots+L.adSlots;
   clearInterval(adTimer);clearTimeout(botTimer);
-  P={L:clone(L),previewDraft:!!levelOverride,cols:L.cols.map(col=>col.map(k=>{const o=Object.assign({},k,{revealed:false,uid:++uidc});if(k.element==='ice')o.n=iceLeft(k);if(k.element==='lock')o.open=false;return o;})),
+  let ci=0;   // cid: mã thẻ cố định giữa các lần chơi lại (bot người chơi dùng để nhớ thẻ đã thấy)
+  P={L:clone(L),previewDraft:!!levelOverride,cols:L.cols.map(col=>col.map(k=>{const o=Object.assign({},k,{revealed:false,uid:++uidc,cid:ci++});if(k.element==='ice')o.n=iceLeft(k);if(k.element==='lock')o.open=false;return o;})),
      slots:Array(total).fill(null),locked:Array.from({length:total},(_,i)=>i>=L.waitSlots),ad:null,
      prog:L.topics.map(()=>0),moves:L.moves,over:null,hist:[],pos:new Map(),prevAct:[],bump:-1,wrongTi:-1,shakeSrc:null,unlocked:-1,revealed:new Set(),topicExtra:0,activeOrder:boardTopicIndices(L),nextTopic:Math.min(MAX_ACTIVE,L.topics.length),
      iceTick:new Set(),iceBreak:new Set(),unlockFx:[],keyFrom:null,swapMode:false,botActive:false,botStates:new Set(),botPlan:null,botPlanIndex:0,botThinking:false,botReplayOnly:false};
@@ -17,21 +18,7 @@ function activeIdx(){const limit=MAX_ACTIVE+P.topicExtra;return P.activeOrder.fi
 function fillActiveFromQueue(){const limit=MAX_ACTIVE+P.topicExtra;while(P.activeOrder.length<limit&&P.nextTopic<P.L.topics.length){P.activeOrder.unshift(P.nextTopic++);}}
 function advanceCompletedTopic(ti){const at=P.activeOrder.indexOf(ti);if(at>=0)P.activeOrder.splice(at,1);fillActiveFromQueue();}
 function queuedCount(act){return P.L.topics.filter((t,i)=>P.prog[i]<t.required&&!act.includes(i)).length;}
-function gatherSlots(){
-  if(!P)return;
-  let changed=true;
-  while(changed){
-    changed=false;const act=activeIdx();
-    for(let i=0;i<P.slots.length;i++){
-      const card=P.slots[i];if(!card)continue;
-      const ti=act.find(x=>P.L.topics[x]&&P.L.topics[x].id===card.topic);if(ti===undefined)continue;
-      const tp=P.L.topics[ti];P.slots[i]=null;P.prog[ti]++;P.bump=ti;changed=true;
-      if(P.prog[ti]>=tp.required)advanceCompletedTopic(ti);
-      if(hasKey(tp)&&P.prog[ti]===tp.required)openLocks(lockIdx(tp.key),true);
-    }
-  }
-}
-
+/* Luật game: thẻ trong ô chờ KHÔNG tự bay lên chủ đề – phải kéo lên tay (tốn 1 lượt) như mọi nước đi khác. */
 function renderPlay(){
   const L=P.L,act=activeIdx(),stage=$('#stage');stage.innerHTML='';
   const ph=el('div','phone');
@@ -91,7 +78,8 @@ function renderPlay(){
     const r=el('div','row');const b1=el('button','pri','Chơi lại'),b2=el('button','','↶ Undo');b1.onclick=()=>startPlay(P.previewDraft?P.L:null);b2.onclick=undo;r.append(b1,b2);o.append(r);ph.append(o);
   }
   const wrap=el('div');wrap.append(ph);
-  const tools=el('div','ptools');const u=el('button','','↶ Undo'),r=el('button','','⟲ Chơi lại'),sw=el('button',P.swapMode?'pri':'','↔ Swap'),bot=el('button',P.botActive?'pri':'','🤖 Bot tự chơi');u.onclick=undo;r.onclick=()=>startPlay(P.previewDraft?P.L:null);sw.title='Bật Swap, sau đó bấm một thẻ đang hiện trên board để đổi với thẻ dưới cùng của cột úp cùng cột';sw.onclick=()=>{P.swapMode=!P.swapMode;renderPlay();};bot.title='Bot tự chọn và thực hiện các nước đi hợp lệ';bot.onclick=toggleBot;tools.append(u,r,sw,bot);
+  const tools=el('div','ptools');const u=el('button','','↶ Undo'),r=el('button','','⟲ Chơi lại'),sw=el('button',P.swapMode?'pri':'','↔ Swap'),bot=el('button',P.botActive&&!P.botHuman?'pri':'','🤖 Bot tự chơi'),hbot=el('button',P.botActive&&P.botHuman?'pri':'','🧑 Bot người chơi'+(P.botActive&&P.botHuman&&HB?` (lần ${HB.attempt})`:''));hbot.title='Bot chỉ thấy thẻ đang hiện, không biết thẻ úp; thua thì nhớ thẻ đã thấy và chơi lại (tối đa 10 lần)';hbot.onclick=toggleHumanBot;u.onclick=undo;
+  const pz=el('button',P.hbPaused?'pri':'',P.hbPaused?'▶ Tiếp tục':'⏸ Tạm dừng');pz.title='Tạm dừng bot người chơi để tự mở ô chờ / dùng booster, rồi bấm Tiếp tục';pz.onclick=pauseHumanBot;r.onclick=()=>startPlay(P.previewDraft?P.L:null);sw.title='Bật Swap, sau đó bấm một thẻ đang hiện trên board để đổi với thẻ dưới cùng của cột úp cùng cột';sw.onclick=()=>{P.swapMode=!P.swapMode;renderPlay();};bot.title='Bot tự chọn và thực hiện các nước đi hợp lệ';bot.onclick=toggleBot;tools.append(u,r,sw,bot,hbot);if(P.botActive&&P.botHuman)tools.append(pz);
   if(P.previewDraft){const back=el('button','','↩ Về bản nháp');back.title='Quay lại bản nháp để chỉnh sửa trước khi áp dụng';back.onclick=returnToTransformDraft;tools.append(back);}wrap.append(tools);
   stage.append(wrap);
   ph.querySelectorAll('[data-ad]').forEach(e=>e.onclick=()=>startAd(e.dataset.ad));
@@ -134,7 +122,7 @@ function botAnimateMove(src,target,apply){
   let finished=false;
   // Hoạt ảnh không chạy khi tab bị ẩn/không focus hoặc trình duyệt giảm chuyển động -> onfinish không bao giờ tới và bot đứng im.
   // Luôn có timer dự phòng để nước đi vẫn được thực hiện.
-  const finish=()=>{if(finished)return;finished=true;ghost.remove();source.classList.remove('lift');target.classList.remove('hot','drop-hot');if(P){P.botAnimating=false;apply();if(P.botActive&&!P.over&&!P.ad)botTimer=setTimeout(botStep,BOT_GAP_MS);}};
+  const finish=()=>{if(finished)return;finished=true;ghost.remove();source.classList.remove('lift');target.classList.remove('hot','drop-hot');if(P){P.botAnimating=false;apply();if(P.botActive&&(P.botHuman||!P.over)&&!P.ad)botTimer=setTimeout(botStep,BOT_GAP_MS);}};
   anim.onfinish=finish;setTimeout(finish,BOT_MOVE_MS+250);
   return true;
 }
@@ -234,6 +222,7 @@ function jumpToSolutionPath(path){
 
 function botStep(){
   if(!P||!P.botActive||P.botThinking||P.botAnimating)return;
+  if(P.botHuman)return hbStep();
   if(P.over||P.ad){P.botActive=false;renderPlay();return;}
   const key=botStateKey();
   if(P.botStates.has(key)){P.botActive=false;toast('Bot dừng: phát hiện vòng lặp swap');renderPlay();return;}
@@ -258,7 +247,7 @@ function botStep(){
 }
 function toggleBot(){
   if(!P)return;
-  P.botActive=!P.botActive;clearTimeout(botTimer);
+  P.botActive=!P.botActive;clearTimeout(botTimer);P.botHuman=false;
   if(P.botActive){P.botStates=new Set();P.botPlan=null;P.botPlanIndex=0;P.botAnimating=false;P.botReplayOnly=false;prepareBotPlan();}
   renderPlay();
   // Kể cả khi đã có sẵn lời giải (từ "Kiểm tra") vẫn phải khởi động bot, nếu không nó bật mà đứng im.
@@ -378,7 +367,7 @@ function applyMove(src,t){
   if(toTopic){const ti=+t.dataset.ti,tp=P.L.topics[ti];P.prog[ti]++;P.bump=ti;
     if(P.prog[ti]>=tp.required)advanceCompletedTopic(ti);
     if(hasKey(tp)&&P.prog[ti]===tp.required){P.keyFrom=t.getBoundingClientRect();openLocks(lockIdx(tp.key),true);}}   // chủ đề mang chìa hoàn thành
-  else {P.slots[+t.dataset.i]=card;gatherSlots();}
+  else P.slots[+t.dataset.i]=card;
   P.moves--;checkEnd();renderPlay();
 }
 function applyWrong(src,t){

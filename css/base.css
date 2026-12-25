@@ -13,13 +13,13 @@ button.on{background:#e3edff;border-color:var(--blue);color:var(--blue2)}
 button.sm{padding:1px 7px;font-size:12px}
 button:disabled{opacity:.4;cursor:default}
 .tabs{display:flex;gap:4px;margin-left:16px}
-main{flex:1;display:grid;grid-template-columns:230px 1fr 400px;min-height:0}
+main{flex:1;display:grid;grid-template-columns:var(--lw,230px) minmax(0,1fr) var(--rw,400px);min-height:0;position:relative}
 aside{overflow:auto;padding:10px;background:#f8faff}
 #left{border-right:1px solid var(--line)}
 #right{border-left:1px solid var(--line)}
 #center{overflow:auto;display:flex;align-items:flex-start;padding:18px}
 #stage{margin:0 auto}
-@media (max-width:1150px){main{grid-template-columns:170px 1fr 340px}:root{--cw:64px;--ch:80px}.cell.card{font-size:32px}}
+@media (max-width:1150px){main{grid-template-columns:var(--lw,170px) minmax(0,1fr) var(--rw,340px)}:root{--cw:64px;--ch:80px}.cell.card{font-size:32px}}
 .panel{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:10px;margin-bottom:10px}
 .panel h3{margin:0 0 8px;font-size:13px}
 .panel h3 small{font-weight:400;color:var(--mute)}
@@ -198,3 +198,6 @@ body.canvas-previewing #stage .board.edit{pointer-events:none}
 .transform-result-text{display:flex;flex-direction:column;min-width:0;line-height:1.2}.transform-result-text b{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.transform-result-text small{font-size:10px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
 .level-progress-open{width:100%;margin:6px 0 8px;font-weight:700}.lv-meta{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.lv-theme,.lv-diff{padding:1px 5px;border-radius:5px;font-size:10px;font-weight:700}.lv-theme{background:#edf4ff;color:#245ba8}.lv-diff{background:#eef2f7;color:#536274}.lv-diff.ok{background:#e4f7eb;color:#14723b}.lv-diff.warn{background:#fff2d9;color:#9a6300}.lv-diff.bad{background:#ffe4e4;color:#a62222}.lv-diff.pending{background:#eef2f7;color:#718096}.level-progress-dialog{box-sizing:border-box;width:min(96vw,980px);max-width:calc(100vw - 24px);height:min(90vh,820px);max-height:calc(100vh - 24px);padding:18px;overflow:hidden}.level-progress-dialog[open]{display:flex;flex-direction:column}.level-progress-head{display:flex;gap:12px;align-items:flex-start;border-bottom:1px solid #d5e0ef;padding-bottom:10px}.level-progress-head>div{flex:1}.level-progress-head h3{margin:0;color:var(--blue2)}.level-progress-head p{margin:4px 0 0}.level-progress-summary{padding:8px 0;color:var(--mute);font-size:12px}.level-progress-list,#levelProgressList{min-height:0;overflow:auto;flex:1 1 auto}.level-progress-row{display:grid;grid-template-columns:42px minmax(150px,1fr) 150px 130px 150px;gap:8px;align-items:center;padding:7px 8px;border-bottom:1px solid #e6edf6;font-size:12px}.level-progress-row:nth-child(even){background:#f8fbff}.level-progress-row.current{background:#eaf3ff}.level-progress-row .pnum{font-weight:800;color:var(--blue2)}.level-progress-row .pname{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.progress-theme,.progress-diff,.progress-status{font-size:11px}.progress-theme{color:#245ba8;font-weight:700}.progress-diff{font-weight:800}.progress-status{color:var(--mute)}.progress-status.ok{color:#14723b}.progress-status.warn{color:#9a6300}.progress-status.bad{color:#a62222}@media(max-width:800px){.level-progress-row{grid-template-columns:32px minmax(120px,1fr) 110px 100px}.level-progress-row .progress-status{grid-column:2/-1}}
+
+/* thanh kéo giãn khung (js/layout.js) */
+.splitter{position:absolute;top:0;bottom:0;width:8px;cursor:col-resize;z-index:60;touch-action:none}.splitter::after{content:"";position:absolute;left:3px;top:50%;width:2px;height:44px;margin-top:-22px;border-radius:2px;background:#9fb2cf;opacity:.55}.splitter:hover::after,body.resizing .splitter::after{background:#3b82f6;opacity:1}body.resizing{user-select:none;cursor:col-resize}aside.collapsed{padding:0!important;overflow:hidden!important;min-width:0;border:0}
